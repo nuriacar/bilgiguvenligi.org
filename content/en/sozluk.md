@@ -12,15 +12,17 @@ hero: '/img/hero/sozluk.webp'
 This glossary briefly explains the terms you'll meet in this guide, mostly in a sentence or two. For more, see the chapter linked in the entry.
 {{< /alert >}}
 
-{{< accordion question="Numbers" id="letter-numbers" >}}
+{{< glossary-search >}}
+
+{{< glossary title="Numbers" id="letter-numbers" >}}
 
 - <span id="2fa"></span>**2FA** (Two-Factor Authentication): A second step when you sign in. On top of your password, you prove who you are with something else, such as a code from an app or a security key.
 - <span id="3-2-1"></span>**3-2-1 Backup Rule**: The golden rule of backups: 3 copies, on 2 different media, with 1 copy in another location. Ransomware encrypts your live data and any backup on the same network; the off-site copy is your last line of defense.
 - <span id="3-d-secure"></span>**3-D Secure**: The extra approval your bank asks for, by text or in its app, when you pay online by card. Read the store name and the amount before you approve.
 
-{{< /accordion >}}
+{{< /glossary >}}
 
-{{< accordion question="A" id="letter-a" >}}
+{{< glossary title="A" id="letter-a" >}}
 
 - <span id="abac"></span>**ABAC** (Attribute-Based Access Control): Access decisions based on attributes such as time, location or device, and not on the role alone.
 - <span id="access-block"></span>**Access Block**: A court or authority ordering that a site or page can't be opened from within a country.
@@ -62,9 +64,9 @@ This glossary briefly explains the terms you'll meet in this guide, mostly in a 
 - <span id="authorization"></span>**Authorization**: The answer to "What are you allowed to do?" Being signed in doesn't mean you may see everything.
 - <span id="aws"></span>**AWS / Azure / GCP** (Amazon Web Services / Microsoft Azure / Google Cloud Platform): The three largest cloud platforms. You rent servers, storage and databases; setting them up safely is your job.
 
-{{< /accordion >}}
+{{< /glossary >}}
 
-{{< accordion question="B" id="letter-b" >}}
+{{< glossary title="B" id="letter-b" >}}
 
 - <span id="backdoor"></span>**Backdoor**: A hidden way into a system that skips the normal login. Attackers leave one so they can come back.
 - <span id="backend"></span>**Backend / Frontend**: The frontend is what the user sees in a browser or on a phone; the backend runs on the server. Security checks belong in the backend, because anything in the frontend can be tampered with.
@@ -92,9 +94,9 @@ This glossary briefly explains the terms you'll meet in this guide, mostly in a 
 - <span id="byod"></span>**BYOD** (Bring Your Own Device): Employees using their personal devices for work. It needs clear rules and careful management.
 - <span id="bypass"></span>**Bypass**: Getting around a security measure without breaking it.
 
-{{< /accordion >}}
+{{< /glossary >}}
 
-{{< accordion question="C" id="letter-c" >}}
+{{< glossary title="C" id="letter-c" >}}
 
 - <span id="ca"></span>**CA** (Certificate Authority): An organization that confirms a site is who it claims to be and issues its TLS certificate.
 - <span id="cache"></span>**Cache**: A temporary copy kept so that things open faster.
@@ -151,9 +153,9 @@ This glossary briefly explains the terms you'll meet in this guide, mostly in a 
 - <span id="cyber-insurance"></span>**Cyber Insurance**: Insurance that covers the costs of a cyberattack. Read its terms before an incident, not after.
 - <span id="cyberstalking"></span>**Cyberstalking**: Persistently watching and harassing someone online.
 
-{{< /accordion >}}
+{{< /glossary >}}
 
-{{< accordion question="D" id="letter-d" >}}
+{{< glossary title="D" id="letter-d" >}}
 
 - <span id="dac"></span>**DAC** (Discretionary Access Control): A model where the owner of a file decides who can open it.
 - <span id="darknet"></span>**Darknet / Dark Web**: The part of the internet you reach only with special software such as Tor. Stolen data is often sold there.
@@ -210,9 +212,9 @@ This glossary briefly explains the terms you'll meet in this guide, mostly in a 
 - <span id="dumpster-diving"></span>**Dumpster Diving**: Collecting information from documents, disks or notes thrown in the trash. Destroy documents before you throw them away.
 - <span id="dwell-time"></span>**Dwell Time**: How long an attacker has been inside before anyone notices.
 
-{{< /accordion >}}
+{{< /glossary >}}
 
-{{< accordion question="E" id="letter-e" >}}
+{{< glossary title="E" id="letter-e" >}}
 
 - <span id="eavesdropping"></span>**Eavesdropping**: Gathering information by listening in on network traffic or on a physical space.
 - <span id="ecb"></span>**ECB** (Electronic Codebook): An encryption mode that turns the same data into the same result every time. That gives patterns away, so avoid it.
@@ -238,9 +240,9 @@ This glossary briefly explains the terms you'll meet in this guide, mostly in a 
 - <span id="explicit-consent"></span>**Explicit Consent**: Permission you give freely, for a specific purpose, after being told what happens with your data. A box that was ticked for you doesn't count.
 - <span id="exploit"></span>**Exploit**: A method or piece of code that uses a vulnerability to break into a system. It can be used again and again until the hole is patched.
 
-{{< /accordion >}}
+{{< /glossary >}}
 
-{{< accordion question="F" id="letter-f" >}}
+{{< glossary title="F" id="letter-f" >}}
 
 - <span id="fact-checking"></span>**Fact-Checking / Fact-Checkers**: Checking a claim against several reliable sources.
 - <span id="factory-reset"></span>**Factory Reset**: Returning a device to the state it was bought in. It erases everything, so back up first.
@@ -260,9 +262,9 @@ This glossary briefly explains the terms you'll meet in this guide, mostly in a 
 - <span id="function-calling"></span>**Function Calling**: An AI model's ability to run an outside tool, for example to send an email. Keep its permissions narrow.
 - <span id="fuzzing"></span>**Fuzzing**: A testing technique that feeds a program random or semi-random data to trigger crashes and unexpected behavior. An automated way to find vulnerabilities.
 
-{{< /accordion >}}
+{{< /glossary >}}
 
-{{< accordion question="G" id="letter-g" >}}
+{{< glossary title="G" id="letter-g" >}}
 
 - <span id="gaslighting"></span>**Gaslighting**: Steering someone by making them doubt what they saw and remember.
 - <span id="gcm"></span>**GCM / CBC** (Galois/Counter Mode / Cipher Block Chaining): Modes of running AES. GCM also notices when data has been altered; CBC on its own doesn't.
@@ -282,9 +284,9 @@ This glossary briefly explains the terms you'll meet in this guide, mostly in a 
 - <span id="gsm"></span>**GSMA / GSM** (Global System for Mobile Communications): GSM is the mobile phone network standard; the GSMA is the association of mobile operators.
 - <span id="guardrail"></span>**Guardrail / Guardrails**: A layer that checks what goes into and comes out of an AI model and stops what's dangerous. It helps, but it isn't enough on its own.
 
-{{< /accordion >}}
+{{< /glossary >}}
 
-{{< accordion question="H" id="letter-h" >}}
+{{< glossary title="H" id="letter-h" >}}
 
 - <span id="hacker"></span>**Hacker**: Someone who finds ways to use a system differently from how it was designed. Some report the holes, others commit crimes.
 - <span id="hacking"></span>**Hacking**: Using a system in a way it wasn't meant for, or getting in without permission.
@@ -309,9 +311,9 @@ This glossary briefly explains the terms you'll meet in this guide, mostly in a 
 - <span id="hybrid-warfare"></span>**Hybrid Warfare**: War waged with disinformation, cyberattacks and manipulation alongside or instead of tanks. It targets your mind rather than the battlefield.
 - <span id="hypervisor"></span>**Hypervisor**: Software that runs many virtual computers on one physical machine.
 
-{{< /accordion >}}
+{{< /glossary >}}
 
-{{< accordion question="I" id="letter-i" >}}
+{{< glossary title="I" id="letter-i" >}}
 
 - <span id="iaas-paas"></span>**IaaS / PaaS** (Infrastructure / Platform as a Service): Renting servers (IaaS) or running your app on a ready-made platform (PaaS).
 - <span id="iac"></span>**IaC** (Infrastructure as Code): Setting up servers and networks from files instead of by hand. Terraform is the best-known tool.
@@ -348,9 +350,9 @@ This glossary briefly explains the terms you'll meet in this guide, mostly in a 
 - <span id="it"></span>**IT** (Information Technology): An organization's computers, networks and software, and the team that looks after them.
 - <span id="iv"></span>**IV** (Initialization Vector): A value, never reused, that makes the same text encrypt differently every time.
 
-{{< /accordion >}}
+{{< /glossary >}}
 
-{{< accordion question="J" id="letter-j" >}}
+{{< glossary title="J" id="letter-j" >}}
 
 - <span id="jailbreak"></span>**Jailbreak**: Removing a phone's built-in security restrictions. Attackers do it to dig in on a device. Don't do it to your own phone either; it brings its defenses down.
 - <span id="jailbreak-llm"></span>**Jailbreak (LLM)**: Getting past an LLM's safety guardrails. Prompts such as "DAN" talk the model into producing harmful content. See [LLM and AI Security](/en/llm-and-ai-security/).
@@ -358,9 +360,9 @@ This glossary briefly explains the terms you'll meet in this guide, mostly in a 
 - <span id="json"></span>**JSON / XML / YAML**: Formats that programs use to exchange data and to write settings files.
 - <span id="jwt"></span>**JWT** (JSON Web Token): A kind of entry pass. After you sign in, your browser shows it to the site with each request, and a digital signature proves it's real. Anyone who holds it can read what's inside (it's Base64-encoded, not encrypted), so developers should never put sensitive data in it.
 
-{{< /accordion >}}
+{{< /glossary >}}
 
-{{< accordion question="K" id="letter-k" >}}
+{{< glossary title="K" id="letter-k" >}}
 
 - <span id="keychain"></span>**Keychain / Keystore**: The places where iOS and Android keep passwords and keys encrypted. That's where an app's secrets belong.
 - <span id="keylogger"></span>**Keylogger**: Software that secretly records every key you press and sends it to the attacker. However long your password is, it is stolen key by key, and an on-screen keyboard may not save you.
@@ -373,9 +375,9 @@ This glossary briefly explains the terms you'll meet in this guide, mostly in a 
 - <span id="kvkk"></span>**KVKK**: Turkey's Personal Data Protection Law (Law No. 6698), also used as the name of the authority that enforces it. It resembles the GDPR, but it is a separate law with its own rules and deadlines.
 - <span id="kyc"></span>**KYC** (Know Your Customer): How banks check who you are. Scammers also ask for ID photos and call it a "KYC update", so be careful.
 
-{{< /accordion >}}
+{{< /glossary >}}
 
-{{< accordion question="L" id="letter-l" >}}
+{{< glossary title="L" id="letter-l" >}}
 
 - <span id="lateral-movement"></span>**Lateral Movement**: When an attacker who's inside one device moves on to others in the same network.
 - <span id="least-privilege"></span>**Least Privilege**: Giving a user or system only the minimum permissions needed to do the job.
@@ -391,9 +393,9 @@ This glossary briefly explains the terms you'll meet in this guide, mostly in a 
 - <span id="lookalike-domain"></span>**Lookalike / Lookalike Domain**: A fake web address that closely resembles the real one: one letter changed, one hyphen added.
 - <span id="lotl"></span>**LotL** (Living off the Land): The attacker brings no malware. They use tools that are already on your computer (PowerShell, WMI, BitLocker and so on), like a burglar who uses your own ladder.
 
-{{< /accordion >}}
+{{< /glossary >}}
 
-{{< accordion question="M" id="letter-m" >}}
+{{< glossary title="M" id="letter-m" >}}
 
 - <span id="mac-address"></span>**MAC Address**: The network ID of your device's hardware. Don't rely on MAC filtering in your router, because the address is easy to fake. Your real protection is a strong password with WPA2 or WPA3.
 - <span id="maintainer"></span>**Maintainer**: The person who reviews and publishes the code of an open source project. If their account is stolen, everyone using the project is hit.
@@ -427,9 +429,9 @@ This glossary briefly explains the terms you'll meet in this guide, mostly in a 
 - <span id="multi-stage"></span>**Multi-Stage Build / Multi-Stage**: Making a Docker image in two steps: the build tools stay behind in the first, and only what's needed goes into the final image.
 - <span id="mvt"></span>**MVT** (Mobile Verification Toolkit): An open-source tool from Amnesty International that looks for traces of Pegasus and similar spyware, for example in a phone backup. Have an expert you trust run it.
 
-{{< /accordion >}}
+{{< /glossary >}}
 
-{{< accordion question="N" id="letter-n" >}}
+{{< glossary title="N" id="letter-n" >}}
 
 - <span id="nacl"></span>**NACL / NACLs** (Network Access Control List): In the cloud, the list of what may enter and leave a subnet.
 - <span id="ncmec"></span>**NCMEC / CEOP** (National Center for Missing & Exploited Children / Child Exploitation and Online Protection): The US and UK bodies you can report child sexual abuse online to.
@@ -443,9 +445,9 @@ This glossary briefly explains the terms you'll meet in this guide, mostly in a 
 - <span id="nsa"></span>**NSA** (National Security Agency): The US electronic intelligence agency.
 - <span id="nvd"></span>**NVD** (National Vulnerability Database): NIST's public database with details on CVE records.
 
-{{< /accordion >}}
+{{< /glossary >}}
 
-{{< accordion question="O" id="letter-o" >}}
+{{< glossary title="O" id="letter-o" >}}
 
 - <span id="oauth"></span>**OAuth 2.0**: A way to let one app do things for you in another, without giving it your password. It's what stands behind "Allow this app to post for you?"
 - <span id="scope"></span>**OAuth Scope / Token Scope**: The limit on what a key or app is allowed to do. The narrower, the better.
@@ -463,9 +465,9 @@ This glossary briefly explains the terms you'll meet in this guide, mostly in a 
 - <span id="osce"></span>**OSCE / ODIHR** (Organization for Security and Co-operation in Europe / Office for Democratic Institutions and Human Rights): An international organization and its office that observes elections.
 - <span id="owasp"></span>**OWASP** (Open Worldwide Application Security Project): A nonprofit community that publishes open security standards, guides and tools for applications.
 
-{{< /accordion >}}
+{{< /glossary >}}
 
-{{< accordion question="P" id="letter-p" >}}
+{{< glossary title="P" id="letter-p" >}}
 
 - <span id="package-manager"></span>**Package Manager**: A tool that downloads and updates ready-made code packages, such as npm or pip.
 - <span id="registry"></span>**Package Registry / Container Registry**: The store where software packages or container images are published and downloaded, such as npm or PyPI.
@@ -514,9 +516,9 @@ This glossary briefly explains the terms you'll meet in this guide, mostly in a 
 - <span id="puk"></span>**PUK** (PIN Unblocking Key): The code you need after three wrong SIM PIN tries. Ten wrong PUK tries lock the SIM for good.
 - <span id="pull-request"></span>**Pull Request / PR**: Offering a code change for review before it goes into the main code.
 
-{{< /accordion >}}
+{{< /glossary >}}
 
-{{< accordion question="Q" id="letter-q" >}}
+{{< glossary title="Q" id="letter-q" >}}
 
 - <span id="qr-code"></span>**QR Code** (Quick Response): A square code you scan with your camera. There's usually a link inside, so check where it goes before you open it.
 - <span id="quantitative"></span>**Quantitative / Qualitative**: Measuring risk in numbers and money (quantitative), or grading it low, medium or high (qualitative).
@@ -524,9 +526,9 @@ This glossary briefly explains the terms you'll meet in this guide, mostly in a 
 - <span id="quid-pro-quo"></span>**Quid Pro Quo**: An attacker offering a service or favor and asking for information in return. A form of [Social Engineering](/en/social-engineering/).
 - <span id="quishing"></span>**Quishing** (QR Code Phishing): Phishing with the fake link hidden in a QR code.
 
-{{< /accordion >}}
+{{< /glossary >}}
 
-{{< accordion question="R" id="letter-r" >}}
+{{< glossary title="R" id="letter-r" >}}
 
 - <span id="race-condition"></span>**Race Condition**: A flaw that appears when two things happen at the same moment and get in each other's way. For example, someone sends many requests at once, and they all slip through before the counter that limits them has caught up.
 - <span id="rag"></span>**RAG** (Retrieval-Augmented Generation): The AI looks things up in a collection of documents before it answers you. Take care with access rights: people must not see documents they aren't allowed to open. See [LLM and AI Security](/en/llm-and-ai-security/).
@@ -569,9 +571,9 @@ This glossary briefly explains the terms you'll meet in this guide, mostly in a 
 - <span id="rufadaa"></span>**RUFADAA** (Revised Uniform Fiduciary Access to Digital Assets Act): A model US law, adopted by most states, on who can reach your digital accounts after you die.
 - <span id="runtime"></span>**Runtime**: While the program is running. Checks made then catch what reading the code misses.
 
-{{< /accordion >}}
+{{< /glossary >}}
 
-{{< accordion question="S" id="letter-s" >}}
+{{< glossary title="S" id="letter-s" >}}
 
 - <span id="saas"></span>**SaaS** (Software as a Service): Software you use in the browser without installing it, such as Gmail or Google Drive.
 - <span id="safe-mode"></span>**Safe Mode**: Starting a device with only its basic programs, which helps you find and remove a troublesome app.
@@ -671,9 +673,9 @@ This glossary briefly explains the terms you'll meet in this guide, mostly in a 
 - <span id="sysdiagnose"></span>**sysdiagnose**: The iPhone's detailed system log. Experts look here for traces of spyware.
 - <span id="system-prompt"></span>**System Prompt**: The instructions a developer gives an AI model at the start. It can leak, so never put secrets in it.
 
-{{< /accordion >}}
+{{< /glossary >}}
 
-{{< accordion question="T" id="letter-t" >}}
+{{< glossary title="T" id="letter-t" >}}
 
 - <span id="tabletop-exercise"></span>**Tabletop Exercise**: A drill in which the incident response team talks through a scenario. At least 2 a year are recommended. See [Incident Response](/en/incident-response/).
 - <span id="tailgating"></span>**Tailgating**: An unauthorized person slipping through a secure door right behind you.
@@ -708,9 +710,9 @@ This glossary briefly explains the terms you'll meet in this guide, mostly in a 
 - <span id="txt"></span>**TXT Record**: A line of text in a domain's DNS settings. SPF, DKIM and DMARC live here.
 - <span id="typosquatting"></span>**Typosquatting**: Registering names that look like popular ones and waiting for typing mistakes. In code, that means fake packages such as `request` instead of `requests`; on the web, lookalike domains. See [Supply Chain Security](/en/supply-chain-security/).
 
-{{< /accordion >}}
+{{< /glossary >}}
 
-{{< accordion question="U" id="letter-u" >}}
+{{< glossary title="U" id="letter-u" >}}
 
 - <span id="ueba"></span>**UEBA** (User and Entity Behavior Analytics): Monitoring that spots unusual behavior, such as an account downloading thousands of files at 3 a.m.
 - <span id="deposit"></span>**Upfront Deposit**: Money paid in advance for a purchase or rental. Don't send one for something you haven't seen.
@@ -719,9 +721,9 @@ This glossary briefly explains the terms you'll meet in this guide, mostly in a 
 - <span id="usb"></span>**USB** (Universal Serial Bus): The common way to connect devices by cable. Don't plug in a USB stick you found on the ground.
 - <span id="uuid"></span>**UUID** (Universally Unique Identifier): A long random number that is very hard to guess. It doesn't replace an access check.
 
-{{< /accordion >}}
+{{< /glossary >}}
 
-{{< accordion question="V" id="letter-v" >}}
+{{< glossary title="V" id="letter-v" >}}
 
 - <span id="vault"></span>**Vault**: A system that stores secrets (API keys, passwords, encryption keys) centrally and securely. HashiCorp Vault is the best-known example. Applications fetch keys from it when needed instead of carrying them in code.
 - <span id="verbis"></span>**VERBIS**: Turkey's public registry of data controllers. Under KVKK, controllers must register before they start processing personal data, unless they are exempt. The GDPR has no equivalent general registry; it asks organizations to keep internal records of processing instead.
@@ -734,9 +736,9 @@ This glossary briefly explains the terms you'll meet in this guide, mostly in a 
 - <span id="vpn"></span>**VPN** (Virtual Private Network): An encrypted tunnel for your internet traffic. It hides your activity from the local network and your internet provider, but the VPN provider takes their place, so choose one you trust.
 - <span id="vulnerability"></span>**Vulnerability**: A security weakness in a system. See [Core Concepts](/en/core-concepts/).
 
-{{< /accordion >}}
+{{< /glossary >}}
 
-{{< accordion question="W" id="letter-w" >}}
+{{< glossary title="W" id="letter-w" >}}
 
 - <span id="waf"></span>**WAF** (Web Application Firewall): A filter in front of a website that stops known attacks. It doesn't make up for broken code.
 - <span id="watering-hole"></span>**Watering Hole**: Infecting a website you visit often so that it infects you in turn. Rather than going straight for the target, the attacker waits in ambush along the way.
@@ -754,17 +756,17 @@ This glossary briefly explains the terms you'll meet in this guide, mostly in a 
 - <span id="wps"></span>**WPS** (Wi-Fi Protected Setup): A feature for connecting to a router quickly with a button or PIN. The PIN method is easy to break; turn WPS off in your router settings.
 - <span id="write-blocker"></span>**Write Blocker**: A device that stops anything being written to a drive under examination. It helps prove the evidence wasn't altered.
 
-{{< /accordion >}}
+{{< /glossary >}}
 
-{{< accordion question="X" id="letter-x" >}}
+{{< glossary title="X" id="letter-x" >}}
 
 - <span id="xprotect"></span>**XProtect / Play Protect**: The malware scanning built into macOS and Android.
 - <span id="xss"></span>**XSS** (Cross-Site Scripting): Injecting JavaScript into a web page. The user's browser takes the code for part of the page and runs it, which can expose cookies and hand over the session. See [Injection Attacks and Defense](/en/injection-attacks/).
 - <span id="xxe"></span>**XXE** (XML External Entity): Making an XML document say "read that file as well" to steal files from a server. Switching off DTDs in the parser prevents it.
 
-{{< /accordion >}}
+{{< /glossary >}}
 
-{{< accordion question="Z" id="letter-z" >}}
+{{< glossary title="Z" id="letter-z" >}}
 
 - <span id="zero-click"></span>**Zero-Click**: An attack that infects a device without the user doing anything at all.
 - <span id="zero-day"></span>**Zero-Day**: A vulnerability the vendor doesn't know about yet, or hasn't yet patched.
@@ -773,7 +775,7 @@ This glossary briefly explains the terms you'll meet in this guide, mostly in a 
 - <span id="zip-slip"></span>**Zip Slip**: Putting `../` in a file name inside an archive so that the file lands outside the target folder.
 - <span id="ztna"></span>**ZTNA** (Zero Trust Network Access): The modern replacement for VPN access: you reach individual applications instead of the whole network. Examples: Cloudflare Access, Zscaler, Netskope.
 
-{{< /accordion >}}
+{{< /glossary >}}
 
 ## Related Chapters
 

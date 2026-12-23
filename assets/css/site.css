@@ -89,13 +89,11 @@
   --sp-7: 2.5rem;
   --sp-8: 4rem;
 
-  /* Tipografi ölçeği — nuriacar.com ile birebir aynı (7 değer) */
-  --fs-hero: clamp(2rem, 4vw, 3rem);
-  --fs-h1: 1.875rem;
+  /* Tipografi ölçeği: ekosistem standardı 12 / 16 / 20 / 24, başka boy yok */
   --fs-h2: 1.5rem;
   --fs-h3: 1.25rem;
-  --fs-body: 1.125rem;
-  --fs-label: 0.875rem;
+  --fs-body: 1rem;
+  --fs-label: 0.75rem;
 
   --fw-regular: 400;
   --fw-semibold: 600;
@@ -153,15 +151,11 @@
 }
 
 [data-font-size="small"] {
-  --fs-h1: 1.5rem;
   --fs-h2: 1.25rem;
-  --fs-h3: 1.125rem;
-  --fs-body: 1rem;
-  --fs-label: 0.875rem;
+  --fs-h3: 1rem;
+  --fs-body: 0.75rem;
 }
 [data-font-size="large"] {
-  --fs-h1: 2.25rem;
-  --fs-h2: 1.875rem;
   --fs-h3: 1.5rem;
   --fs-body: 1.25rem;
   --fs-label: 1rem;
@@ -190,10 +184,10 @@
 }
 
 .prose.prose :where(h1):not(:where([class~="not-prose"], [class~="not-prose"] *)) {
-  font-size: var(--fs-h1);
+  font-size: var(--fs-h2);
 }
 .prose.prose :where(h2):not(:where([class~="not-prose"], [class~="not-prose"] *)) {
-  font-size: var(--fs-h2);
+  font-size: var(--fs-h3);
 }
 .prose.prose :where(h3):not(:where([class~="not-prose"], [class~="not-prose"] *)) {
   font-size: var(--fs-h3);
@@ -221,7 +215,7 @@
 }
 
 .search-result-excerpt {
-  font-size: var(--fs-label);
+  font-size: var(--fs-body);
 }
 
 .prose :not(pre) > code {
@@ -439,7 +433,7 @@ table a:hover {
   color: var(--c-accent-dark);
   font-family: var(--font-body);
   font-weight: var(--fw-bold);
-  font-size: var(--fs-h2);
+  font-size: var(--fs-h3);
   letter-spacing: var(--ls-tight);
   margin-top: var(--sp-8);
   margin-bottom: var(--sp-4);
@@ -535,10 +529,9 @@ table a:hover {
 
 /* Kolay Okuma: hiçbir içerik gizlenmez; yalnız süs öğeleri kalkar, metin büyür ve ferahlar */
 [data-easy-read] {
-  --fs-body: 1.375rem;
   --fs-h3: 1.5rem;
-  --fs-h2: 1.75rem;
-  --fs-label: 1.125rem;
+  --fs-body: 1.25rem;
+  --fs-label: 1rem;
 }
 [data-easy-read] .hero-img,
 [data-easy-read] main > div {
@@ -555,7 +548,7 @@ table a:hover {
   margin: 0.5rem 0;
 }
 #easy-read-toggle {
-  font-size: var(--fs-label);
+  font-size: var(--fs-body);
   color: var(--text-dim);
   background: none;
   border: 1px solid var(--bg-mid);
@@ -646,7 +639,7 @@ table a:hover {
 .i-fw-semibold { font-weight: var(--fw-semibold); }
 
 .i-hero-title {
-  font-size: var(--fs-hero);
+  font-size: var(--fs-h2);
   font-weight: var(--fw-black);
   color: var(--text-bright);
   margin-bottom: var(--sp-3);
@@ -654,7 +647,7 @@ table a:hover {
 }
 
 .i-page-title {
-  font-size: var(--fs-h1);
+  font-size: var(--fs-h2);
   font-weight: var(--fw-black);
   color: var(--text-bright);
   margin-bottom: var(--sp-2);
@@ -662,14 +655,14 @@ table a:hover {
 }
 
 .i-page-title-alt {
-  font-size: var(--fs-h1);
+  font-size: var(--fs-h2);
   font-weight: var(--fw-black);
   margin-bottom: var(--sp-6);
   color: var(--text-bright);
 }
 
 .i-page-title-alt2 {
-  font-size: var(--fs-h1);
+  font-size: var(--fs-h2);
   font-weight: var(--fw-black);
   margin-bottom: var(--sp-2);
   line-height: var(--lh-tight);
@@ -759,21 +752,21 @@ table a:hover {
 }
 
 .i-h2-section-title {
-  font-size: var(--fs-h2);
+  font-size: var(--fs-h3);
   font-weight: var(--fw-bold);
   margin-bottom: var(--sp-4);
   color: var(--c-accent);
 }
 
 .i-h2-accent {
-  font-size: var(--fs-h2);
+  font-size: var(--fs-h3);
   font-weight: var(--fw-bold);
   margin-bottom: var(--sp-3);
   color: var(--c-accent);
 }
 
 .i-h2-bright {
-  font-size: var(--fs-h2);
+  font-size: var(--fs-h3);
   font-weight: var(--fw-bold);
   color: var(--text-bright);
   margin-bottom: var(--sp-3);
@@ -784,7 +777,7 @@ table a:hover {
   font-weight: var(--fw-bold);
   color: var(--c-accent);
   text-transform: uppercase;
-  letter-spacing: 0.05em;
+  letter-spacing: var(--ls-tight);
 }
 
 .i-label-heading {
@@ -795,7 +788,7 @@ table a:hover {
 }
 
 .i-dim-label {
-  font-size: var(--fs-label);
+  font-size: var(--fs-body);
   color: var(--text-dim);
 }
 
@@ -806,7 +799,7 @@ table a:hover {
 }
 
 .i-group-header {
-  font-size: var(--fs-h2);
+  font-size: var(--fs-h3);
   font-weight: var(--fw-black);
   color: var(--c-accent);
   margin-top: var(--sp-8);
@@ -859,7 +852,7 @@ table a:hover {
 }
 
 .i-404-title {
-  font-size: var(--fs-h1);
+  font-size: var(--fs-h2);
   color: var(--c-accent);
   margin-top: var(--sp-4);
   text-align: center;
@@ -877,7 +870,7 @@ table a:hover {
   margin: 0;
   padding-left: var(--sp-5);
   color: var(--text-dim);
-  font-size: var(--fs-label);
+  font-size: var(--fs-body);
   display: flex;
   flex-direction: column;
   gap: var(--sp-1);
@@ -891,7 +884,7 @@ ol.i-card-list {
   margin: 0;
   padding-left: var(--sp-4);
   color: var(--text-dim);
-  font-size: var(--fs-label);
+  font-size: var(--fs-body);
   display: flex;
   flex-direction: column;
   gap: var(--sp-1);
@@ -969,7 +962,7 @@ a.i-btn-link:hover {
   border: none;
   border-radius: 0;
   font-weight: var(--fw-bold);
-  font-size: var(--fs-label);
+  font-size: var(--fs-body);
   cursor: pointer;
 }
 
@@ -999,14 +992,14 @@ a.i-btn-link:hover {
   font-weight: var(--fw-bold);
   color: var(--c-do);
   margin-bottom: var(--sp-2);
-  font-size: var(--fs-label);
+  font-size: var(--fs-body);
 }
 
 .i-dont-heading {
   font-weight: var(--fw-bold);
   color: var(--c-dont);
   margin-bottom: var(--sp-2);
-  font-size: var(--fs-label);
+  font-size: var(--fs-body);
 }
 
 .i-text-do { color: var(--c-do); }
@@ -1014,7 +1007,7 @@ a.i-btn-link:hover {
 .i-text-critical-bold { color: var(--c-critical); font-weight: var(--fw-bold); }
 
 .i-card-title-big {
-  font-size: var(--fs-h2);
+  font-size: var(--fs-h3);
   font-weight: var(--fw-black);
   color: var(--text-bright);
   margin-top: var(--sp-1);
@@ -1261,7 +1254,7 @@ a.i-btn-link:hover {
   white-space: nowrap;
 }
 .nav-link {
-  font-size: var(--fs-label);
+  font-size: var(--fs-body);
   color: var(--text-dim);
   text-decoration: none;
   white-space: nowrap;
@@ -1277,7 +1270,7 @@ a.i-btn-link:hover {
   align-items: center;
   justify-content: center;
   color: var(--text-dim);
-  font-size: var(--fs-label);
+  font-size: var(--fs-body);
   transition: background var(--an-speed);
   flex-shrink: 0;
 }
@@ -1294,7 +1287,7 @@ a.i-btn-link:hover {
   border-radius: 0;
   background: var(--bg-deep);
   color: var(--text-bright);
-  font-size: var(--fs-label);
+  font-size: var(--fs-body);
   font-family: var(--font-body);
   outline: none;
   transition: border-color var(--an-fast);
@@ -1330,19 +1323,19 @@ a.i-btn-link:hover {
 .search-result-title {
   font-weight: var(--fw-bold);
   color: var(--c-accent);
-  font-size: var(--fs-label);
+  font-size: var(--fs-body);
   margin-bottom: var(--sp-1);
 }
 .search-result-excerpt {
   color: var(--text-dim);
-  line-height: 1.4;
+  line-height: var(--lh-body);
   padding-left: var(--sp-2);
   border-left: 2px solid var(--bg-mid);
 }
 .search-result-empty {
   padding: var(--sp-3);
   color: var(--text-dim);
-  font-size: var(--fs-label);
+  font-size: var(--fs-body);
 }
 .main {
   flex: 1;
@@ -1410,7 +1403,7 @@ a.i-btn-link:hover {
   background: none;
   color: var(--text-dim);
   cursor: pointer;
-  font-size: var(--fs-label);
+  font-size: var(--fs-body);
 }
 .font-btn-active {
   border-color: var(--c-accent);
@@ -1424,7 +1417,7 @@ a.i-btn-link:hover {
   background: none;
   color: var(--text-dim);
   cursor: pointer;
-  font-size: var(--fs-label);
+  font-size: var(--fs-body);
 }
 .contrast-btn-active {
   border-color: var(--c-accent);
@@ -1440,7 +1433,7 @@ a.i-btn-link:hover {
 }
 @media (max-width: 480px) {
   .nav-brand {
-    font-size: var(--fs-label);
+    font-size: var(--fs-body);
   }
   .i-grid-auto {
     grid-template-columns: 1fr;
@@ -1456,14 +1449,14 @@ a.i-btn-link:hover {
   margin-bottom: var(--sp-6);
 }
 .chapter-title {
-  font-size: var(--fs-h1);
+  font-size: var(--fs-h2);
   font-weight: var(--fw-black);
   color: var(--text-bright);
   margin-bottom: var(--sp-6);
   line-height: var(--lh-tight);
 }
 .back-link {
-  font-size: var(--fs-label);
+  font-size: var(--fs-body);
   color: var(--c-accent);
   text-decoration: none;
   display: block;
@@ -1479,7 +1472,7 @@ a.i-btn-link:hover {
   border-top: 1px solid var(--bg-mid);
 }
 .prev-link, .next-link {
-  font-size: var(--fs-label);
+  font-size: var(--fs-body);
   color: var(--c-accent);
   text-decoration: none;
 }
@@ -1701,7 +1694,7 @@ a.i-btn-link:hover {
 }
 .dfd-figure figcaption, .tt-figure figcaption {
   text-align: center;
-  font-size: 0.85rem;
+  font-size: var(--fs-label);
   color: var(--text-dim);
   margin-top: 0.5rem;
   font-style: italic;
@@ -1753,7 +1746,7 @@ a.i-btn-link:hover {
   flex-shrink: 0;
   height: var(--nav-ctl);
   border: 1px solid var(--bg-mid);
-  font-size: 0.9rem;
+  font-size: var(--fs-body);
   line-height: 1;
 }
 .lang-link {
@@ -1770,7 +1763,7 @@ a.lang-link:hover {
 .lang-current {
   background: var(--c-accent);
   color: var(--bg-dark);
-  font-weight: 700;
+  font-weight: var(--fw-bold);
 }
 /* Dar ekranda yalnız diğer dil görünür; arama da ötekiler gibi kare bir kutudur,
    dokununca (veya içinde yazı varken) site adının yerini alarak açılır. */
@@ -1806,7 +1799,14 @@ a.lang-link:hover {
   .nav:has(.search-input:focus, .search-input:not(:placeholder-shown)) :is(.nav-brands, .nav-spacer) { display: none; }
   .nav:has(.search-input:focus, .search-input:not(:placeholder-shown)) :is(.nav-right, .search-wrapper.nav-search) { flex: 1; }
 }
+/* Dar telefonda site adı büyütme ayarıyla büyümez; yoksa kutular ekrandan taşar */
+@media (max-width: 480px) {
+  .nav-brand { font-size: 1rem; }
+}
 @media (max-width: 360px) {
+  .nav-brand { letter-spacing: normal; }
+  .nav-spacer { display: none; }
+  .nav-right { margin-left: auto; }
   .nav { --nav-ctl: 2.25rem; padding-inline: var(--sp-2); gap: var(--sp-1); }
   .nav-right { gap: 0.25rem; }
 }
@@ -1818,7 +1818,7 @@ a.lang-link:hover {
   border-left: 4px solid var(--c-critical);
   background: var(--bg-dark);
 }
-.triage-title { font-size: var(--fs-h2); font-weight: var(--fw-bold); color: var(--text-bright); }
+.triage-title { font-size: var(--fs-h3); font-weight: var(--fw-bold); color: var(--text-bright); }
 .triage-lead { margin: var(--sp-2) 0 var(--sp-4); color: var(--text-light); }
 /* Sekiz kutu, hepsi aynı ölçüde: telefonda 1, tablette 2, geniş ekranda 4 sütun */
 .triage-grid { display: grid; grid-template-columns: 1fr; grid-auto-rows: 1fr; gap: var(--sp-3); }
@@ -1832,7 +1832,7 @@ a.lang-link:hover {
   background: var(--bg-mid);
   color: var(--text-bright);
   font-weight: var(--fw-semibold);
-  line-height: 1.4;
+  line-height: var(--lh-body);
   text-decoration: none;
 }
 .triage-link:hover, .triage-link:focus-visible { background: var(--c-accent); color: var(--bg-deep); }
@@ -1863,8 +1863,8 @@ a.lang-link:hover {
 .term-box button { padding: var(--sp-2) var(--sp-4); background: var(--c-accent); color: var(--bg-deep); font-weight: var(--fw-semibold); }
 
 /* Buzdolabı sayfası */
-.fridge { margin: var(--sp-5) 0; padding: var(--sp-5); border: 3px solid var(--text-bright); color: var(--text-bright); font-size: 1.4em; }
-.fridge .fridge-title { margin-top: 0; font-size: 1.4em; font-weight: var(--fw-black); }
+.fridge { margin: var(--sp-5) 0; padding: var(--sp-5); border: 3px solid var(--text-bright); color: var(--text-bright); font-size: var(--fs-h2); }
+.fridge .fridge-title { margin-top: 0; font-size: var(--fs-h2); font-weight: var(--fw-black); }
 .fridge .fridge-line { overflow-wrap: anywhere; }
 
 @media print {
@@ -1879,3 +1879,37 @@ a.lang-link:hover {
   .table-wrap { overflow: visible; }
   .table-wrap.measured :is(th, td) { white-space: normal; min-width: 0; }
 }
+
+/* Sözlük: sayaçlar, süzgeç ve terim tablosu. Bölümler alt alta açıldığında sütunlar aynı hizada kalsın
+   diye genişlikler sabittir; telefonda her madde alt alta dizilir. */
+.glossary-stats { display: flex; margin: var(--sp-5) 0 var(--sp-3); border: 1px solid var(--bg-mid); }
+.glossary-stats p { flex: 1; margin: 0; padding: var(--sp-4); text-align: center; font-size: var(--fs-label); letter-spacing: var(--ls-label); text-transform: uppercase; color: var(--text-dim); }
+.prose .glossary-stats p strong { display: block; letter-spacing: normal; font-size: var(--fs-h2); line-height: var(--lh-tight); color: var(--c-accent-bright); }
+.glossary-filter { margin-bottom: var(--sp-5); }
+.glossary-filter .search-input { height: 3rem; font-size: var(--fs-body); }
+.glossary-filter p { min-height: 1.5em; margin: var(--sp-2) 0 0; font-size: var(--fs-label); color: var(--text-dim); }
+.glossary-badge { margin-left: auto; padding: 0 var(--sp-2); border: 1px solid var(--c-accent); color: var(--c-accent); font-size: var(--fs-label); }
+.accordion-body:has(> .glossary-table) { padding: 0; }
+.prose .glossary-table { table-layout: fixed; margin: 0; }
+.glossary-table :is(th, td) { padding: var(--sp-3) var(--sp-5); border: 0; border-bottom: 1px solid var(--bg-mid); overflow-wrap: break-word; }
+.glossary-table thead th { letter-spacing: var(--ls-label); }
+.glossary-table thead th:first-child { width: 26%; }
+.glossary-table thead th:nth-child(2):not(:last-child) { width: 24%; }
+.glossary-table tbody th { background: none; font-size: var(--fs-body); letter-spacing: normal; text-transform: none; color: var(--text-bright); }
+.prose .glossary-table tbody tr > * { background: none; }
+.glossary-table tbody tr:last-child > * { border-bottom: 0; }
+.glossary-table tbody tr { scroll-margin-top: calc(var(--nav-h) + var(--sp-3)); }
+.glossary-table tbody tr:target { box-shadow: inset 4px 0 0 var(--c-accent); }
+.glossary-full { display: block; font-weight: var(--fw-regular); color: var(--text-dim); }
+@media (max-width: 48rem) {
+  .glossary-table, .glossary-table :is(tbody, tr, tbody th, td) { display: block; }
+  .glossary-table tr[hidden], .glossary-table .glossary-none { display: none; }
+  .glossary-table thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .glossary-table tr { padding: var(--sp-3) var(--sp-4); border-bottom: 1px solid var(--bg-mid); }
+  .glossary-table tr:last-child { border-bottom: 0; }
+  .glossary-table tbody :is(th, td) { padding: 0; border: 0; }
+  .glossary-table td:nth-child(2):not(:last-child) { color: var(--c-accent); }
+}
+
+/* Uzun bağlantı dar telefonda uyarı kutusunu taşırmasın */
+.alert-content { min-width: 0; overflow-wrap: anywhere; }

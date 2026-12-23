@@ -1,0 +1,30 @@
+{{- /* Sözlük bölümü: içindeki "- <span id="x"></span>**Terim** (karşılık): açıklama" satırlarını tabloya çevirir.
+       Kaynak liste olarak kalır; metin içi terim kutuları da aynı satırları okur (glossary-data.html). */ -}}
+{{- $tr := eq site.Language.Lang "tr" -}}
+{{- $rows := findRESubmatch `(?m)^- <span id="([^"]+)"></span>\*\*(.+?)\*\*(?: \(([^)]*)\))?: (.+)$` .Inner -}}
+{{- if ne (len $rows) (len (findRE `(?m)^- ` .Inner)) }}{{ errorf "%s: sözlük maddesi biçime uymuyor (%s)" .Page.File.Path (.Get "title") }}{{ end -}}
+<details id="{{ .Get "id" }}" class="accordion">
+  <summary class="accordion-summary">
+    <span>{{ .Get "title" }}</span>
+    <span class="glossary-badge" hidden></span>
+    <svg class="accordion-arrow" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+    </svg>
+  </summary>
+  <div class="accordion-body">
+    <table class="glossary-table">
+      <thead><tr><th scope="col">{{ T "glossary_term" }}</th>{{ if $tr }}<th scope="col">{{ T "glossary_equivalent" }}</th>{{ end }}<th scope="col">{{ T "glossary_meaning" }}</th></tr></thead>
+      <tbody>
+        {{- range $rows }}
+        {{- $full := index . 3 }}{{ $equivalent := "" }}
+        {{- if $tr }}
+          {{- $parts := split $full "İng. " }}
+          {{- $equivalent = strings.TrimSuffix ", " (index $parts 0) }}
+          {{- $full = "" }}{{ if gt (len $parts) 1 }}{{ $full = index $parts 1 }}{{ end }}
+        {{- end }}
+        <tr id="{{ index . 1 }}"><th scope="row">{{ index . 2 }}{{ with $full }} <span class="glossary-full">({{ . }})</span>{{ end }}</th>{{ if $tr }}<td{{ if not $equivalent }} class="glossary-none"{{ end }}>{{ $equivalent | default "—" }}</td>{{ end }}<td>{{ index . 4 | $.Page.RenderString }}</td></tr>
+        {{- end }}
+      </tbody>
+    </table>
+  </div>
+</details>

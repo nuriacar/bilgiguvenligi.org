@@ -1,6 +1,11 @@
 var TEXT = document.documentElement.lang === 'en'
-  ? { light: 'Light theme', dark: 'Dark theme', searchError: 'Search could not be loaded.', noResult: 'No results found.', normal: 'Normal View', easy: 'Easy Read', glossary: 'Open in the glossary', close: 'Close' }
-  : { light: 'Açık tema', dark: 'Koyu tema', searchError: 'Arama dizini yüklenemedi.', noResult: 'Sonuç bulunamadı.', normal: 'Normal Görünüm', easy: 'Kolay Okuma', glossary: 'Sözlükte aç', close: 'Kapat' };
+  ? { light: 'Light theme', dark: 'Dark theme', searchError: 'Search could not be loaded.', noResult: 'No results found.', normal: 'Normal View', easy: 'Easy Read', glossary: 'Open in the glossary', close: 'Close', matches: function (n, s) { return n + (n === 1 ? ' result · ' : ' results · ') + s + (s === 1 ? ' section' : ' sections'); } }
+  : { light: 'Açık tema', dark: 'Koyu tema', searchError: 'Arama dizini yüklenemedi.', noResult: 'Sonuç bulunamadı.', normal: 'Normal Görünüm', easy: 'Kolay Okuma', glossary: 'Sözlükte aç', close: 'Kapat', matches: function (n, s) { return n + ' sonuç · ' + s + ' bölüm'; } };
+
+// Aramalarda büyük/küçük harf ve Türkçe harf farkını yok sayar
+function normalize(s) {
+  return s.replace(/[âÂ]/g, 'a').replace(/[îÎ]/g, 'i').replace(/[ûÛ]/g, 'u').replace(/[çÇ]/g, 'c').replace(/[ğĞ]/g, 'g').replace(/[ıİ]/g, 'i').replace(/[öÖ]/g, 'o').replace(/[şŞ]/g, 's').replace(/[üÜ]/g, 'u').toLowerCase();
+}
 
 // Tarayıcı depolamayı engellerse tercihler yalnızca kaydedilmez, düğmeler çalışmaya devam eder
 var store = {
@@ -54,9 +59,6 @@ var store = {
     }
   }
 
-  function normalize(s) {
-    return s.replace(/[âÂ]/g, 'a').replace(/[îÎ]/g, 'i').replace(/[ûÛ]/g, 'u').replace(/[çÇ]/g, 'c').replace(/[ğĞ]/g, 'g').replace(/[ıİ]/g, 'i').replace(/[öÖ]/g, 'o').replace(/[şŞ]/g, 's').replace(/[üÜ]/g, 'u').toLowerCase();
-  }
 
   function excerpt(text, q) {
     var n = normalize(text);
@@ -427,7 +429,7 @@ document.querySelectorAll('[data-action="leave"]').forEach(function (el) {
   var seen = new ResizeObserver(function (entries) {
     entries.forEach(function (e) { fit(e.target); });
   });
-  document.querySelectorAll('.prose table').forEach(function (table) {
+  document.querySelectorAll('.prose table:not(.glossary-table)').forEach(function (table) {
     var wrap = document.createElement('div');
     wrap.className = 'table-wrap';
     table.before(wrap);
@@ -436,6 +438,59 @@ document.querySelectorAll('[data-action="leave"]').forEach(function (el) {
     seen.observe(wrap);
   });
   document.fonts.ready.then(function () { document.querySelectorAll('.table-wrap').forEach(fit); });
+})();
+
+// Sözlük: yazdıkça satırları süzer; adresteki terimin kapalı bölümünü açar
+(function () {
+  var input = document.getElementById('glossary-input');
+  if (!input) return;
+  var count = document.getElementById('glossary-count');
+  var sections = Array.from(document.querySelectorAll('details:has(> .accordion-body > .glossary-table)'), function (d) {
+    return {
+      details: d,
+      badge: d.querySelector('.glossary-badge'),
+      rows: Array.from(d.querySelectorAll('tbody tr'), function (tr) { return { tr: tr, text: normalize(tr.textContent) }; })
+    };
+  });
+  input.parentElement.hidden = false;
+
+  function apply() {
+    var q = normalize(input.value.trim());
+    var total = 0, open = 0;
+    sections.forEach(function (s) {
+      var n = 0;
+      s.rows.forEach(function (r) {
+        var ok = r.text.includes(q);
+        r.tr.hidden = !ok;
+        if (ok) n++;
+      });
+      s.details.open = !!q && n > 0;
+      s.details.hidden = n === 0;
+      s.badge.hidden = !q;
+      s.badge.textContent = n;
+      total += n;
+      if (n) open++;
+    });
+    count.textContent = !q ? '' : total ? TEXT.matches(total, open) : TEXT.noResult;
+  }
+
+  var timer;
+  input.addEventListener('input', function () { clearTimeout(timer); timer = setTimeout(apply, 120); });
+  input.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape') { input.value = ''; apply(); }
+  });
+
+  function openTarget() {
+    var id = decodeURIComponent(location.hash.slice(1));
+    var target = id && document.getElementById(id);
+    var details = target && target.closest('details');
+    if (!details) return;
+    if (input.value) { input.value = ''; apply(); }
+    details.open = true;
+    target.scrollIntoView({ behavior: 'instant' });
+  }
+  window.addEventListener('hashchange', openTarget);
+  openTarget();
 })();
 
 // Hareketli favicon: tarayıcılar hareketli GIF simgeyi oynatmadığı için üç kareyi sırayla gösterir

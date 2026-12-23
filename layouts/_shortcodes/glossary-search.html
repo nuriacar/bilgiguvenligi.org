@@ -1,0 +1,10 @@
+{{- /* Sözlüğün başındaki sayaçlar ve süzgeç. Süzgeç JavaScript ister; yoksa gizli kalır. */ -}}
+{{- $raw := .Page.RawContent -}}
+<div class="glossary-stats">
+  <p><strong>{{ len (findRE `(?m)^- <span id="` $raw) }}</strong> {{ T "glossary_count" }}</p>
+  <p><strong>{{ len (findRE `\{\{< glossary title=` $raw) }}</strong> {{ T "glossary_sections" }}</p>
+</div>
+<div class="glossary-filter no-print" hidden>
+  <input id="glossary-input" type="search" class="search-input" placeholder="{{ T "glossary_filter" }}" aria-label="{{ T "glossary_filter_label" }}" autocomplete="off" spellcheck="false">
+  <p id="glossary-count" role="status"></p>
+</div>

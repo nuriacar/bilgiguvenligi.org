@@ -11,15 +11,17 @@ hero: '/img/hero/sozluk.webp'
 Bu sözlük, rehber boyunca karşılaşacağın terimleri kısaca açıklar. Her terim en fazla bir iki cümleyle tanımlanır. Daha fazla bilgi için ilgili bölüme bak.
 {{< /alert >}}
 
-{{< accordion question="Sayılar" id="letter-sayi" >}}
+{{< glossary-search >}}
+
+{{< glossary title="Sayılar" id="letter-sayi" >}}
 
 - <span id="2fa"></span>**2FA** (Two-Factor Authentication): Girişte ikinci adım. Parolanın yanında, uygulamadaki kod veya güvenlik anahtarı gibi ikinci bir kanıt istenir. Parolan çalınsa bile hesabın korunur.
 - <span id="3-2-1"></span>**3-2-1 Yedekleme Kuralı**: Yedeklemenin altın kuralı: 3 kopya, 2 farklı ortam, 1 kopya başka konumda. Fidye yazılımı canlı veriyi ve ağdaki yedeği de şifreler; başka yerdeki kopya son savunmandır.
 - <span id="3d-secure"></span>**3D Secure**: İnternette kartla öderken bankanın SMS veya uygulama üzerinden istediği ek onay. Onaylamadan önce mağaza adını ve tutarı oku.
 
-{{< /accordion >}}
+{{< /glossary >}}
 
-{{< accordion question="A" id="letter-a" >}}
+{{< glossary title="A" id="letter-a" >}}
 
 - <span id="abac"></span>**ABAC** (Nitelik Tabanlı Erişim Kontrolü, İng. Attribute-Based Access Control): Yetkiyi yalnızca role göre değil; saat, konum, cihaz gibi özelliklere göre de veren erişim modeli.
 - <span id="acik-kaynak"></span>**Açık Kaynak** (Open Source): Kodu herkesin inceleyebildiği yazılım. İncelenebilir olması, incelendiği anlamına gelmez.
@@ -60,9 +62,9 @@ Bu sözlük, rehber boyunca karşılaşacağın terimleri kısaca açıklar. Her
 - <span id="aws"></span>**AWS / Azure / GCP** (Amazon Web Services / Microsoft Azure / Google Cloud Platform): En yaygın üç bulut platformu. Sunucu, depolama ve veritabanını kiralarsın; doğru ayarlamak sana düşer.
 - <span id="aydinlatma-metni"></span>**Aydınlatma Metni / Aydınlatma Yükümlülüğü** (Privacy Notice): Bir kurumun hangi verini neden topladığını, kime verdiğini ve haklarını sana baştan açıkça söylemesi. KVKK'ya göre zorunludur; onayını istemekle aynı şey değildir.
 
-{{< /accordion >}}
+{{< /glossary >}}
 
-{{< accordion question="B" id="letter-b" >}}
+{{< glossary title="B" id="letter-b" >}}
 
 - <span id="backend"></span>**Backend / Frontend** (Arka Uç / Ön Yüz): Frontend kullanıcının tarayıcıda veya telefonda gördüğü kısım, backend sunucuda çalışan kısımdır. Güvenlik denetimi backend'de yapılır, çünkü öndeki her şey değiştirilebilir.
 - <span id="badusb"></span>**BadUSB**: Sıradan USB bellek gibi görünüp takıldığında klavye gibi davranan sahte cihaz. Saniyeler içinde cihazına zararlı yükler. Bulduğun USB'yi asla takma.
@@ -92,9 +94,9 @@ Bu sözlük, rehber boyunca karşılaşacağın terimleri kısaca açıklar. Her
 - <span id="byod"></span>**BYOD** (Bring Your Own Device): Çalışanların kişisel cihazlarını iş amaçlı kullanması. Güvenlik politikaları gereği dikkatle yönetilmelidir.
 - <span id="bypass"></span>**Bypass** (Atlatma): Bir güvenlik önlemini kırmadan etrafından dolaşmak.
 
-{{< /accordion >}}
+{{< /glossary >}}
 
-{{< accordion question="C" id="letter-c" >}}
+{{< glossary title="C" id="letter-c" >}}
 
 - <span id="ca"></span>**CA** (Sertifika Otoritesi, İng. Certificate Authority): Bir sitenin gerçekten o site olduğunu onaylayıp TLS sertifikası veren kuruluş.
 - <span id="cache"></span>**Cache** (Önbellek): Daha hızlı açılsın diye saklanan geçici kopya.
@@ -138,9 +140,9 @@ Bu sözlük, rehber boyunca karşılaşacağın terimleri kısaca açıklar. Her
 - <span id="cerezi"></span>**Çerez** (Cookie): Sitelerin tarayıcına bıraktığı, seni tanımaya yarayan küçük dosya. Oturum çerezin çalınırsa parolan olmadan hesabına girilebilir. Üçüncü taraf çerezlerini engelle.
 - <span id="cyberstalking"></span>**Cyberstalking** (Siber Takip): Birini internet üzerinden ısrarla izleme ve rahatsız etme.
 
-{{< /accordion >}}
+{{< /glossary >}}
 
-{{< accordion question="D" id="letter-d" >}}
+{{< glossary title="D" id="letter-d" >}}
 
 - <span id="dac"></span>**DAC** (İsteğe Bağlı Erişim Kontrolü, İng. Discretionary Access Control): Bir dosyaya kimin erişeceğine sahibinin karar verdiği model.
 - <span id="darknet"></span>**Darknet** (Karanlık Ağ): İnternetin yalnızca Tor gibi özel yazılımlarla girilen kısmı. Çalınan veriler çoğu zaman burada satılır.
@@ -190,9 +192,9 @@ Bu sözlük, rehber boyunca karşılaşacağın terimleri kısaca açıklar. Her
 - <span id="data-at-rest"></span>**Durağan Veri** (Data at Rest): Diskte veya veritabanında duran veri. Yolda olan veriye ise iletim halindeki veri (data in transit) denir. İkisi de ayrı ayrı şifrelenir.
 - <span id="dwell-time"></span>**Dwell Time** (İçeride Kalma Süresi): Saldırganın sisteme girmesiyle fark edilmesi arasında geçen süre.
 
-{{< /accordion >}}
+{{< /glossary >}}
 
-{{< accordion question="E" id="letter-e" >}}
+{{< glossary title="E" id="letter-e" >}}
 
 - <span id="eavesdropping"></span>**Eavesdropping** (Gizlice Dinleme): Ağ trafiğini veya fiziksel ortamı gizlice dinleyerek bilgi toplama.
 - <span id="ecb"></span>**ECB** (Elektronik Kod Kitabı, İng. Electronic Codebook): Aynı veriyi hep aynı şifreye çeviren blok şifreleme kipi. Desenleri ele verdiği için kullanılmamalı.
@@ -219,9 +221,9 @@ Bu sözlük, rehber boyunca karşılaşacağın terimleri kısaca açıklar. Her
 - <span id="exif"></span>**EXIF** (Exchangeable Image File Format): Fotoğraf dosyasının içindeki gizli veri. Konum, saat, cihaz bilgisi taşır.
 - <span id="exploit"></span>**Exploit** (Sömürü): Bir zafiyetten yararlanıp sisteme sızmak için kullanılan yöntem veya kod. Açık kapanana kadar tekrar tekrar kullanılabilir.
 
-{{< /accordion >}}
+{{< /glossary >}}
 
-{{< accordion question="F" id="letter-f" >}}
+{{< glossary title="F" id="letter-f" >}}
 
 - <span id="fabrika-ayarlari"></span>**Fabrika Ayarları / Fabrika Ayarlarına Sıfırlama** (Factory Reset): Cihazı ilk alındığı haline döndürme. İçindeki her şeyi siler; önce yedek al.
 - <span id="fail-fast"></span>**Fail-Fast** (Hemen Dur): Eksik veya hatalı ayarla çalışmaya devam etmek yerine en başta hata verip durma.
@@ -239,9 +241,9 @@ Bu sözlük, rehber boyunca karşılaşacağın terimleri kısaca açıklar. Her
 - <span id="function-calling"></span>**Function Calling** (Araç Çağırma): Yapay zekâ modelinin e-posta göndermek gibi işler için dışarıdaki bir aracı çalıştırabilmesi. Yetkisi dar tutulmalıdır.
 - <span id="fuzzing"></span>**Fuzzing** (Rastgele Girdi Testi): Programa rastgele veya yarı-rastgele veri göndererek çökme veya beklenmeyen davranış bulma test tekniği. Otomatik açık bulma yöntemidir.
 
-{{< /accordion >}}
+{{< /glossary >}}
 
-{{< accordion question="G" id="letter-g" >}}
+{{< glossary title="G" id="letter-g" >}}
 
 - <span id="gaslighting"></span>**Gaslighting** (Gerçekliği Sorgulatma): Birine gördüğünden ve hatırladığından şüphe ettirerek onu yönlendirme.
 - <span id="gateway"></span>**Gateway** (Ağ Geçidi): Gelen isteklerin önce uğradığı kapı. Kimlik ve hız denetimi burada yapılır.
@@ -260,9 +262,9 @@ Bu sözlük, rehber boyunca karşılaşacağın terimleri kısaca açıklar. Her
 - <span id="guardrail"></span>**Guardrail / Guardrails** (Koruma Kuralı): Yapay zekâ modelinin girdisini ve çıktısını denetleyip tehlikeli olanı durduran katman. Yardımcıdır, tek başına yetmez.
 - <span id="guvenli-mod"></span>**Güvenli Mod** (Safe Mode): Cihazın yalnızca temel programlarla açılması. Sorun çıkaran uygulamayı bulup silmeye yarar.
 
-{{< /accordion >}}
+{{< /glossary >}}
 
-{{< accordion question="H" id="letter-h" >}}
+{{< glossary title="H" id="letter-h" >}}
 
 - <span id="guvenli-kelime"></span>**Güven Kelimesi / Güvenli Kelime** (Safe Word): Ailenle önceden kararlaştırdığın gizli sözcük. Tanıdık bir ses acil para isterse önce bunu sor; ses taklit edilebilir.
 - <span id="hacker"></span>**Hacker** (Bilgisayar Korsanı): Bir sistemi tasarlandığından farklı kullanmanın yolunu bulan kişi. Kimi açıkları bildirir, kimi suç işler.
@@ -285,9 +287,9 @@ Bu sözlük, rehber boyunca karşılaşacağın terimleri kısaca açıklar. Her
 - <span id="https"></span>**HTTPS / TLS / SSL**: Sitenin seninle arasındaki bağlantıyı şifreleyen protokol. Adres `https://` ile başlamıyorsa veya tarayıcı "güvenli değil" diyorsa banka, e-Devlet, kart bilgisi kesinlikle girme. HTTPS sitenin gerçek olduğunu kanıtlamaz, adresi de kontrol et.
 - <span id="hypervisor"></span>**Hypervisor** (Sanallaştırma Katmanı): Tek fiziksel bilgisayarda birçok sanal bilgisayar çalıştıran yazılım.
 
-{{< /accordion >}}
+{{< /glossary >}}
 
-{{< accordion question="I" id="letter-i" >}}
+{{< glossary title="I" id="letter-i" >}}
 
 - <span id="iaas"></span>**IaaS / PaaS** (Hizmet Olarak Altyapı / Platform, İng. Infrastructure / Platform as a Service): Sunucu kiralamak (IaaS) veya uygulamanı hazır bir platformda çalıştırmak (PaaS).
 - <span id="iac"></span>**IaC** (Kod Olarak Altyapı, İng. Infrastructure as Code): Sunucu ve ağları elle değil, dosyalarla tanımlayıp kurmak. Terraform en bilinen araçtır.
@@ -326,9 +328,9 @@ Bu sözlük, rehber boyunca karşılaşacağın terimleri kısaca açıklar. Her
 - <span id="iv"></span>**IV** (Başlangıç Vektörü, İng. Initialization Vector): Aynı metnin her seferinde farklı şifrelenmesi için eklenen, tekrar kullanılmayan değer.
 - <span id="iys"></span>**İYS** (İleti Yönetim Sistemi): Türkiye'de ticari mesaj izinlerinin tutulduğu sistem. Hangi firmaya izin verdiğini görür, istemediğini iptal edersin.
 
-{{< /accordion >}}
+{{< /glossary >}}
 
-{{< accordion question="J" id="letter-j" >}}
+{{< glossary title="J" id="letter-j" >}}
 
 - <span id="jailbreak"></span>**Jailbreak**: Telefonun güvenlik kısıtlamalarını kaldırma işlemi. Saldırgan cihazda kalıcı olmak için yapar. Kendi telefonuna da yapma, savunmasını düşürür.
 - <span id="jailbreak-llm"></span>**Jailbreak (LLM)**: LLM'in güvenlik sınırlarını aşma. "DAN" gibi istemlerle model, zararlı içerik üretmeye ikna edilir. [LLM ve AI Güvenliği](/tr/llm-ve-ai-guvenligi/) bölümüne bak.
@@ -336,9 +338,9 @@ Bu sözlük, rehber boyunca karşılaşacağın terimleri kısaca açıklar. Her
 - <span id="json"></span>**JSON / XML / YAML**: Programların veri alışverişinde ve ayar dosyalarında kullandığı yazım biçimleri.
 - <span id="jwt"></span>**JWT** (JSON Ağ Jetonu, İng. JSON Web Token): Giriş yaptıktan sonra tarayıcının her istekte siteye gösterdiği, dijital imzalı giriş kartı. İçindeki bilgi şifreli değildir (yalnızca Base64 ile kodlanır), eline geçiren okuyabilir; bu yüzden içine hassas veri konmaz.
 
-{{< /accordion >}}
+{{< /glossary >}}
 
-{{< accordion question="K" id="letter-k" >}}
+{{< glossary title="K" id="letter-k" >}}
 
 - <span id="kades"></span>**KADES** (Kadın Destek Uygulaması): Tehlike anında tek dokunuşla en yakın ekibe konum gönderen resmî uygulama.
 - <span id="kapora"></span>**Kapora** (Deposit): Alışveriş veya kira için önden verilen para. Görmediğin ürün ya da ev için gönderme.
@@ -366,9 +368,9 @@ Bu sözlük, rehber boyunca karşılaşacağın terimleri kısaca açıklar. Her
 - <span id="kvkk"></span>**KVKK** (Kişisel Verilerin Korunması Kanunu): Türkiye'de kişisel verilerin işlenme ve korunma koşullarını düzenleyen yasa.
 - <span id="kyc"></span>**KYC** (Müşterini Tanı, İng. Know Your Customer): Bankaların kimliğini doğrulama süreci. Dolandırıcılar da "KYC güncellemesi" diye kimlik fotoğrafı ister, dikkat et.
 
-{{< /accordion >}}
+{{< /glossary >}}
 
-{{< accordion question="L" id="letter-l" >}}
+{{< glossary title="L" id="letter-l" >}}
 
 - <span id="lateral-movement"></span>**Lateral Movement** (Yanal Hareket): Bir cihaza giren saldırganın ağdaki diğer cihazlara geçmesi.
 - <span id="least-privilege"></span>**Least Privilege** (En Az Yetki): Bir kullanıcının veya sistemin yalnızca görevini yerine getirmek için gereken en düşük yetki seviyesine sahip olması prensibi.
@@ -383,9 +385,9 @@ Bu sözlük, rehber boyunca karşılaşacağın terimleri kısaca açıklar. Her
 - <span id="lookalike-domain"></span>**Lookalike** (Benzer Alan Adı): Gerçeğine çok benzeyen sahte site adresi: bir harfi değişik, bir tire fazla.
 - <span id="lotl"></span>**LotL** (Living off the Land): Sistemde halihazırda var olan yasal araçları (PowerShell, WMI, BitLocker vb.) kullanarak yapılan dosyasız saldırı. Zararlı yazılım indirmeden, sadece sistemin kendi araçlarıyla saldırma tekniği.
 
-{{< /accordion >}}
+{{< /glossary >}}
 
-{{< accordion question="M" id="letter-m" >}}
+{{< glossary title="M" id="letter-m" >}}
 
 - <span id="mac-adresi"></span>**MAC Adresi** (Media Access Control): Cihazının ağ donanımına ait kimlik numarası. Modemdeki MAC filtrelemeye güvenme: MAC adresi kolayca taklit edilir. Asıl koruma güçlü parola ve WPA2/WPA3'tür.
 - <span id="maintainer"></span>**Maintainer** (Proje Sorumlusu): Açık kaynak bir projeye gelen kodu inceleyip yayımlayan kişi. Hesabı çalınırsa projeyi kullanan herkes etkilenir.
@@ -418,9 +420,9 @@ Bu sözlük, rehber boyunca karşılaşacağın terimleri kısaca açıklar. Her
 - <span id="musahit"></span>**Müşahit** (Poll Watcher): Seçimde oy verme ve sayımı parti veya aday adına izleyen kişi. Sayımı izler, itiraz eder, tutanağın örneğini ister.
 - <span id="mvt"></span>**MVT** (Mobil Doğrulama Aracı): Uluslararası Af Örgütü'nün geliştirdiği, telefon yedekinden Pegasus ve benzeri casus yazılım izi arayan açık kaynak araç. Güvenilir bir uzmana çalıştır.
 
-{{< /accordion >}}
+{{< /glossary >}}
 
-{{< accordion question="N" id="letter-n" >}}
+{{< glossary title="N" id="letter-n" >}}
 
 - <span id="nacl"></span>**NACL** (Ağ Erişim Kontrol Listesi, İng. Network Access Control List): Bulutta bir alt ağa giren ve çıkan trafiğe konan izin ve yasak listesi.
 - <span id="nfc"></span>**NFC** (Yakın Alan İletişimi, İng. Near Field Communication): Telefonla temassız ödemeyi sağlayan, birkaç santimetrede çalışan bağlantı.
@@ -433,9 +435,9 @@ Bu sözlük, rehber boyunca karşılaşacağın terimleri kısaca açıklar. Her
 - <span id="nsa"></span>**NSA** (Ulusal Güvenlik Ajansı, İng. National Security Agency): ABD'nin elektronik istihbarat kurumu.
 - <span id="nvd"></span>**NVD** (National Vulnerability Database): NIST'in, CVE kayıtlarını ayrıntılarıyla yayımladığı açık veritabanı.
 
-{{< /accordion >}}
+{{< /glossary >}}
 
-{{< accordion question="O" id="letter-o" >}}
+{{< glossary title="O" id="letter-o" >}}
 
 - <span id="oauth"></span>**OAuth 2.0**: Bir uygulamaya parolanı vermeden, başka bir uygulamada senin adına işlem yapma izni verme yolu. "Bu uygulama senin adına paylaşım yapsın mı?" sorusunun arkasında bu vardır.
 - <span id="obfuscation"></span>**Obfuscation** (Kod Karartma): Kodu okunması zor hale getirme. Tersine mühendisliği yavaşlatır, engellemez.
@@ -455,9 +457,9 @@ Bu sözlük, rehber boyunca karşılaşacağın terimleri kısaca açıklar. Her
 - <span id="owasp"></span>**OWASP** (Open Worldwide Application Security Project): Uygulama güvenliği için herkese açık standartlar, rehberler ve araçlar yayımlayan, kâr amacı gütmeyen topluluk.
 - <span id="ozel-nitelikli-veri"></span>**Özel Nitelikli Kişisel Veri / Özel Nitelikli Veri** (Special Category Data): Sızarsa ayrımcılığa yol açabilecek veri: sağlık, din, siyasi düşünce, parmak izi gibi. KVKK madde 6 daha sıkı korur.
 
-{{< /accordion >}}
+{{< /glossary >}}
 
-{{< accordion question="P" id="letter-p" >}}
+{{< glossary title="P" id="letter-p" >}}
 
 - <span id="paket-yoneticisi"></span>**Paket Yöneticisi** (Package Manager): Hazır kod paketlerini indirip güncelleyen araç (npm, pip gibi).
 - <span id="para-katiri"></span>**Para Katırı** (Money Mule): Hesabına gelen suç parasını başkasına aktaran kişi. "Komisyon kazan" diye kandırılmış olsan bile ceza soruşturmasıyla karşılaşabilirsin.
@@ -501,17 +503,17 @@ Bu sözlük, rehber boyunca karşılaşacağın terimleri kısaca açıklar. Her
 - <span id="puk"></span>**PUK** (PIN Kilidi Açma Kodu, İng. PIN Unblocking Key): SIM PIN'i üç kez yanlış girilince istenen kod. On kez yanlış girilirse SIM kalıcı kilitlenir.
 - <span id="pull-request"></span>**Pull Request / PR** (Kod İnceleme İsteği): Kod değişikliğinin ana koda alınmadan önce incelemeye sunulması.
 
-{{< /accordion >}}
+{{< /glossary >}}
 
-{{< accordion question="Q" id="letter-q" >}}
+{{< glossary title="Q" id="letter-q" >}}
 
 - <span id="qr"></span>**QR Kod** (Quick Response): Kamerayla okutulan kare kod. İçinde çoğu zaman bir link vardır; nereye gittiğini görmeden açma.
 - <span id="quarantine"></span>**Quarantine** (Karantina): Şüpheli dosyayı veya e-postayı zarar veremeyeceği yere ayırma. DMARC'ta spam klasörüne gönderme anlamındadır.
 - <span id="quid-pro-quo"></span>**Quid Pro Quo** (Bir Şey İçin Bir Şey): Saldırganın bir hizmet veya fayda sunup karşılığında bilgi istemesi. [Sosyal mühendislik](/tr/sosyal-muhendislik/) saldırı türüdür.
 
-{{< /accordion >}}
+{{< /glossary >}}
 
-{{< accordion question="R" id="letter-r" >}}
+{{< glossary title="R" id="letter-r" >}}
 
 - <span id="race-condition"></span>**Race Condition** (Yarış Durumu): İki işlem aynı anda çalışıp birbirinin önüne geçince ortaya çıkan açık. Örneğin biri aynı anda çok sayıda istek gönderir, sayaç güncellenene kadar hepsi sınırdan geçer.
 - <span id="rag"></span>**RAG** (Getirme Artırılmış Üretim, İng. Retrieval-Augmented Generation): Yapay zekânın cevap vermeden önce bir belge arşivine bakması. Erişim yetkilerine dikkat: kullanıcı, görmeye yetkisi olmayan belgeyi cevapta da görmemeli. [LLM ve AI Güvenliği](/tr/llm-ve-ai-guvenligi/) bölümüne bak.
@@ -545,9 +547,9 @@ Bu sözlük, rehber boyunca karşılaşacağın terimleri kısaca açıklar. Her
 - <span id="rua"></span>**rua**: DMARC kaydında günlük raporların gönderileceği e-posta adresi.
 - <span id="runtime"></span>**Runtime** (Çalışma Anı): Programın çalıştığı an. O sırada yapılan denetim, koda bakarak görülmeyeni yakalar.
 
-{{< /accordion >}}
+{{< /glossary >}}
 
-{{< accordion question="S" id="letter-s" >}}
+{{< glossary title="S" id="letter-s" >}}
 
 - <span id="saas"></span>**SaaS** (Hizmet Olarak Yazılım, İng. Software as a Service): Bilgisayara kurmadan, tarayıcıdan kullandığın yazılım. Gmail ve Google Drive gibi.
 - <span id="safety-check"></span>**Safety Check** (Güvenlik Denetimi): iPhone'da kimlerin sana erişimi olduğunu gösterip hızla kesmeni sağlayan özellik.
@@ -654,9 +656,9 @@ Bu sözlük, rehber boyunca karşılaşacağın terimleri kısaca açıklar. Her
 - <span id="sysdiagnose"></span>**sysdiagnose**: iPhone'un ayrıntılı sistem kaydı. Uzman, casus yazılım izini burada arar.
 - <span id="system-prompt"></span>**System Prompt** (Sistem İstemi): Geliştiricinin yapay zekâ modeline en başta verdiği talimat. Sızabilir, içine sır yazılmaz.
 
-{{< /accordion >}}
+{{< /glossary >}}
 
-{{< accordion question="T" id="letter-t" >}}
+{{< glossary title="T" id="letter-t" >}}
 
 - <span id="tabletop"></span>**Tabletop Exercise** (Masa Başı Tatbikatı): Olay müdahale ekibinin bir senaryoyu masa başında konuşarak yaptığı tatbikat. Yılda en az 2 önerilir. [Olay Müdahalesi](/tr/olay-mudahalesi/) bölümüne bak.
 - <span id="tag"></span>**Tag** (Etiket): Kod sürümüne, imaja veya bulut kaynağına verilen ad. Başka bir koda taşınabildiği için tek başına güvence değildir.
@@ -701,9 +703,9 @@ Bu sözlük, rehber boyunca karşılaşacağın terimleri kısaca açıklar. Her
 - <span id="txt"></span>**TXT Kaydı** (TXT Record): Alan adının DNS ayarlarına yazılan metin satırı. SPF, DKIM ve DMARC burada durur.
 - <span id="typosquatting"></span>**Typosquatting** (Yazım Hatası Tuzağı): Tanınmış adlara çok benzeyen adlar alıp yazım hatası yapanı bekleme. Kodda `requests` yerine `request` gibi sahte paketler, webde benzer alan adları. [Tedarik Zinciri Güvenliği](/tr/tedarik-zinciri-guvenligi/) bölümüne bak.
 
-{{< /accordion >}}
+{{< /glossary >}}
 
-{{< accordion question="U" id="letter-u" >}}
+{{< glossary title="U" id="letter-u" >}}
 
 - <span id="uçtan-uca"></span>**Uçtan Uca Şifreleme** (End-to-End Encryption): Mesajı sadece senin ve alıcının okuyabildiği, aradaki sunucunun (şirketin bile) göremediği şifreleme. Signal'de varsayılan; Telegram'da ancak "gizli sohbet" ile açılır.
 - <span id="third-party"></span>**Üçüncü Taraf** (Third Party): Seninle hizmet veren arasında olmayan başka şirket veya yazılım.
@@ -717,9 +719,9 @@ Bu sözlük, rehber boyunca karşılaşacağın terimleri kısaca açıklar. Her
 - <span id="remote-wipe"></span>**Uzaktan Silme** (Remote Wipe): Kaybolan cihazın içini internet üzerinden silme. Önceden açılmış olması gerekir.
 - <span id="uzlastirma"></span>**Uzlaştırma** (Mediation): Bazı suçlarda tarafların bir uzlaştırmacı eşliğinde anlaşması yolu. Kabul etmek zorunda değilsin.
 
-{{< /accordion >}}
+{{< /glossary >}}
 
-{{< accordion question="V" id="letter-v" >}}
+{{< glossary title="V" id="letter-v" >}}
 
 - <span id="vault"></span>**Vault**: Gizli anahtarları (API key, parola, şifreleme anahtarı) merkezi ve güvenli biçimde saklayan sistem. HashiCorp Vault en bilinen örnektir. Anahtarlar koda gömülmez, Vault'tan dinamik olarak alınır.
 - <span id="veraset-ilami"></span>**Veraset İlamı** (Certificate of Inheritance): Kimlerin mirasçı olduğunu gösteren resmî belge. Mahkemeden veya noterden alınır.
@@ -737,9 +739,9 @@ Bu sözlük, rehber boyunca karşılaşacağın terimleri kısaca açıklar. Her
 - <span id="vpc"></span>**VPC** (Sanal Özel Bulut, İng. Virtual Private Cloud): Bulut sağlayıcının içinde sana ayrılmış özel ağ.
 - <span id="vpn"></span>**VPN** (Virtual Private Network): İnternet trafiğin için şifreli tünel. Trafiğini bulunduğun ağdan ve İnternet sağlayıcından gizler, ama bu kez VPN şirketi görebilir; güvendiğin birini seç.
 
-{{< /accordion >}}
+{{< /glossary >}}
 
-{{< accordion question="W" id="letter-w" >}}
+{{< glossary title="W" id="letter-w" >}}
 
 - <span id="waf"></span>**WAF** (Web Uygulama Güvenlik Duvarı, İng. Web Application Firewall): Web sitesine gelen istekleri süzüp bilinen saldırıları durduran koruma. Hatalı kodun yerini tutmaz.
 - <span id="webauthn"></span>**WebAuthn** (Web Kimlik Doğrulama, İng. Web Authentication): Geçiş anahtarlarının (passkey) arkasındaki W3C standardı. Tarayıcıdan parolasız giriş yapmanı sağlar. [Kimlik Doğrulama ve Oturum Yönetimi](/tr/kimlik-dogrulama-ve-yetkilendirme/) bölümüne bak.
@@ -755,26 +757,26 @@ Bu sözlük, rehber boyunca karşılaşacağın terimleri kısaca açıklar. Her
 - <span id="wps"></span>**WPS** (Wi-Fi Korumalı Kurulum, İng. Wi-Fi Protected Setup): Modeme tuşa basarak hızlı bağlanma özelliği. Kırılması kolaydır; güvenlik için modem arayüzünden kapat.
 - <span id="write-blocker"></span>**Write Blocker** (Yazma Engelleyici): İncelenen diske yazılmasını önleyen cihaz. Delilin değişmediğini kanıtlamaya yarar.
 
-{{< /accordion >}}
+{{< /glossary >}}
 
-{{< accordion question="X" id="letter-x" >}}
+{{< glossary title="X" id="letter-x" >}}
 
 - <span id="xprotect"></span>**XProtect / Play Protect**: macOS'un ve Android'in yerleşik zararlı yazılım taraması.
 - <span id="xss"></span>**XSS** (Cross-Site Scripting): Saldırganın web sayfasına JavaScript kodu sokması. Tarayıcın o kodu sayfanın parçası sanıp çalıştırır; çerezlerin çalınabilir, oturumun ele geçirilebilir.
 - <span id="xxe"></span>**XXE** (XML Dış Varlık Saldırısı, İng. XML External Entity): XML belgesine "şu dosyayı da oku" dedirterek sunucudaki dosyaları çalma yöntemi. Ayrıştırıcıda DTD kapatılarak önlenir.
 
-{{< /accordion >}}
+{{< /glossary >}}
 
-{{< accordion question="Y" id="letter-y" >}}
+{{< glossary title="Y" id="letter-y" >}}
 
 - <span id="yeterlilik-karari"></span>**Yeterlilik Kararı** (Adequacy Decision): Bir ülkenin kişisel veriyi yeterince koruduğuna dair resmî karar. Varsa veri oraya ek güvence olmadan gidebilir.
 - <span id="yetki-matrisi"></span>**Yetki Matrisi** (Access Matrix): Kimin hangi sisteme hangi yetkiyle girdiğini gösteren tablo.
 - <span id="iam-rolu"></span>**Yetki Rolü** (Role): Kişiye değil göreve verilen yetki takımı: yönetici, editör, izleyici gibi.
 - <span id="ysk"></span>**YSK** (Yüksek Seçim Kurulu): Türkiye'de seçimleri yöneten ve denetleyen kurul.
 
-{{< /accordion >}}
+{{< /glossary >}}
 
-{{< accordion question="Z" id="letter-z" >}}
+{{< glossary title="Z" id="letter-z" >}}
 
 - <span id="zafiyet"></span>**Zafiyet** (Vulnerability): Bir sistemdeki güvenlik açığı. [Temel kavramlar](/tr/temel-kavramlar/) sayfasında daha fazla bilgi bulabilirsin.
 - <span id="zero-click"></span>**Zero-click** (Sıfır Tıklama): Kullanıcı hiçbir şeye dokunmadan cihaza bulaşan saldırı.
@@ -785,7 +787,7 @@ Bu sözlük, rehber boyunca karşılaşacağın terimleri kısaca açıklar. Her
 - <span id="mac-kontrol"></span>**Zorunlu Erişim Kontrolü** (MAC, İng. Mandatory Access Control): Kimin neye erişeceğini dosya sahibinin değil, sistemin merkezî kurallarının belirlediği model.
 - <span id="ztna"></span>**ZTNA** (Sıfır Güven Ağ Erişimi, İng. Zero Trust Network Access): VPN'in yerini alan modern erişim mimarisi. Tüm ağ yerine, uygulama düzeyinde erişim. Cloudflare Access, Zscaler, Netskope örnek.
 
-{{< /accordion >}}
+{{< /glossary >}}
 
 ## İlgili Bölümler
 
