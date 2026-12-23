@@ -384,3 +384,41 @@ document.querySelectorAll('[data-action="leave"]').forEach(function (el) {
     if (opener) opener.focus();
   }
 })();
+
+// Tablolar: yalnızca en uzun sütun alt satıra iner; yine sığmazsa ikinci uzun sütun da iner
+(function () {
+  var NARROW = 40; // rem; daha dar yerde (telefon) bütün sütunlar inebilir
+
+  function fit(wrap) {
+    var table = wrap.firstElementChild;
+    var room = wrap.clientWidth;
+    if (!room || !table.rows.length) return; // kapalı bölümdeki tablo açılınca ölçülür
+    table.querySelectorAll('.wraps').forEach(function (c) { c.classList.remove('wraps'); });
+    var rem = parseFloat(getComputedStyle(document.documentElement).fontSize);
+    wrap.classList.toggle('measured', room >= NARROW * rem);
+    if (room < NARROW * rem) return;
+
+    wrap.classList.add('measuring');
+    var widths = Array.from(table.rows[0].cells, function (c) { return c.getBoundingClientRect().width; });
+    wrap.classList.remove('measuring');
+    var order = widths.map(function (w, i) { return i; }).sort(function (a, b) { return widths[b] - widths[a]; });
+    for (var k = 0; k < 2 && k < order.length && wrap.scrollWidth > wrap.clientWidth; k++) {
+      Array.from(table.rows).forEach(function (r) { if (r.cells[order[k]]) r.cells[order[k]].classList.add('wraps'); });
+    }
+    // Üç ve daha çok uzun sütun: genişliği tarayıcı dengeli dağıtsın
+    if (wrap.scrollWidth > wrap.clientWidth) wrap.classList.remove('measured');
+  }
+
+  var seen = new ResizeObserver(function (entries) {
+    entries.forEach(function (e) { fit(e.target); });
+  });
+  document.querySelectorAll('.prose table').forEach(function (table) {
+    var wrap = document.createElement('div');
+    wrap.className = 'table-wrap';
+    table.before(wrap);
+    wrap.append(table);
+    fit(wrap);
+    seen.observe(wrap);
+  });
+  document.fonts.ready.then(function () { document.querySelectorAll('.table-wrap').forEach(fit); });
+})();

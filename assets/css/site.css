@@ -368,10 +368,15 @@ table {
   border-collapse: collapse;
   margin: var(--sp-6) 0;
   font-size: var(--fs-label);
-  display: block;
-  overflow-x: auto;
-  -webkit-overflow-scrolling: touch;
 }
+
+/* Tablo standardı: tam genişlik, hücreler üste hizalı, yalnızca en uzun sütun alt satıra iner.
+   Hangi sütunun ineceğini main.js ölçer; sığmazsa ikinci uzun sütun da iner. */
+.table-wrap { overflow-x: auto; margin: var(--sp-6) 0; }
+.prose .table-wrap > table { margin: 0; }
+.table-wrap.measured :is(th, td) { white-space: nowrap; }
+.table-wrap.measured :is(th, td).wraps { white-space: normal; min-width: 11rem; }
+.table-wrap.measuring > table { width: max-content; }
 
 caption {
   text-align: left;
@@ -388,7 +393,7 @@ th {
   text-align: left;
   padding: var(--sp-2) var(--sp-3);
   border: 1px solid var(--bg-mid);
-  white-space: nowrap;
+  vertical-align: top;
   color: var(--text-dim);
   font-size: var(--fs-label);
   letter-spacing: var(--ls-mid);
@@ -1936,4 +1941,9 @@ a.lang-link:hover {
   body:has(.fridge) .main-inner > :not(.page-body),
   .page-body:has(.fridge) > :not(.fridge) { display: none; }
   .fridge { border: 0; padding: 0; }
+}
+
+@media print {
+  .table-wrap { overflow: visible; }
+  .table-wrap.measured :is(th, td) { white-space: normal; min-width: 0; }
 }
