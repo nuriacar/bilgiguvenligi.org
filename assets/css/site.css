@@ -116,6 +116,7 @@
 
   --max-width: 75rem;
   --nav-h: 3.5rem;
+  --nav-ctl: 2.5rem; /* navbar'daki bütün kutuların ortak yüksekliği */
 
   /* Gorsel kenarliklari */
   --c-img-border: #2C3E50;
@@ -1206,8 +1207,8 @@ a.i-btn-link:hover {
   flex-direction: column;
   justify-content: center;
   gap: 4px;
-  width: 2.5rem;
-  height: 2.5rem;
+  width: var(--nav-ctl);
+  height: var(--nav-ctl);
   background: transparent;
   border: var(--border, 1px) solid var(--bg-mid);
   border-radius: 0;
@@ -1240,9 +1241,7 @@ a.i-btn-link:hover {
   list-style: none;
   margin: 0;
   padding: var(--sp-2) var(--sp-4) var(--sp-4);
-  background: var(--nav-bg);
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
+  background: var(--bg-deep);
   border: 1px solid var(--bg-mid);
   flex-direction: column;
   gap: var(--sp-1);
@@ -1271,8 +1270,8 @@ a.i-btn-link:hover {
   background: none;
   border: 1px solid var(--bg-mid);
   border-radius: 0;
-  width: 2rem;
-  height: 2rem;
+  width: var(--nav-ctl);
+  height: var(--nav-ctl);
   cursor: pointer;
   display: flex;
   align-items: center;
@@ -1289,7 +1288,8 @@ a.i-btn-link:hover {
 }
 .search-input {
   width: 100%;
-  padding: var(--sp-1) var(--sp-3);
+  height: var(--nav-ctl);
+  padding: 0 var(--sp-3);
   border: 1px solid var(--bg-mid);
   border-radius: 0;
   background: var(--bg-deep);
@@ -1749,13 +1749,18 @@ a.i-btn-link:hover {
 /* Dil seçimi */
 .lang-switch {
   display: flex;
-  align-items: center;
-  border: 1px solid var(--c-accent-border);
+  align-items: stretch;
+  flex-shrink: 0;
+  height: var(--nav-ctl);
+  border: 1px solid var(--bg-mid);
   font-size: 0.9rem;
   line-height: 1;
 }
 .lang-link {
-  padding: 0.65rem 0.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: calc(var(--nav-ctl) - 2px);
   color: var(--c-accent);
   text-decoration: none;
 }
@@ -1767,15 +1772,43 @@ a.lang-link:hover {
   color: var(--bg-dark);
   font-weight: 700;
 }
-/* Dar ekranda yalnız diğer dil görünür; arama kutusuna yer kalır */
-@media (max-width: 480px) {
+/* Dar ekranda yalnız diğer dil görünür; arama da ötekiler gibi kare bir kutudur,
+   dokununca (veya içinde yazı varken) site adının yerini alarak açılır. */
+@media (max-width: 700px) {
+  .nav { padding-inline: var(--sp-4); gap: var(--sp-2); }
   .lang-current { display: none; }
   .nav-right { gap: 0.375rem; }
-  .search-wrapper.nav-search { position: static; }
-  .nav-search .search-input { padding-inline: 0.5rem; }
-  /* Aramaya dokununca kutu site adının yerini de alır */
-  .nav:has(.search-input:focus) :is(.nav-brands, .nav-spacer) { display: none; }
-  .nav:has(.search-input:focus) :is(.nav-right, .nav-search) { flex: 1; }
+  .search-wrapper.nav-search { position: static; flex: 0 0 var(--nav-ctl); max-width: none; }
+  .nav-search form { position: relative; }
+  .nav-search:not(:has(.search-input:focus, .search-input:not(:placeholder-shown))) {
+    .search-input { padding: 0; cursor: pointer; }
+    .search-input::placeholder { color: transparent; }
+    /* Büyüteç: halka ve sap */
+    form::before,
+    form::after { content: ""; position: absolute; pointer-events: none; }
+    form::before {
+      top: calc(50% - 0.5rem);
+      left: calc(50% - 0.5rem);
+      width: 0.75rem;
+      height: 0.75rem;
+      border: 2px solid var(--text-dim);
+      border-radius: 50%;
+    }
+    form::after {
+      top: calc(50% + 0.25rem);
+      left: calc(50% + 0.125rem);
+      width: 0.4rem;
+      height: 2px;
+      background: var(--text-dim);
+      transform: rotate(45deg);
+    }
+  }
+  .nav:has(.search-input:focus, .search-input:not(:placeholder-shown)) :is(.nav-brands, .nav-spacer) { display: none; }
+  .nav:has(.search-input:focus, .search-input:not(:placeholder-shown)) :is(.nav-right, .search-wrapper.nav-search) { flex: 1; }
+}
+@media (max-width: 360px) {
+  .nav { --nav-ctl: 2.25rem; padding-inline: var(--sp-2); gap: var(--sp-1); }
+  .nav-right { gap: 0.25rem; }
 }
 
 /* Ana sayfa: "Başına ne geldi?" */

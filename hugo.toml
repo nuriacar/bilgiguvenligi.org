@@ -24,7 +24,7 @@ contentDir = "content/en"
 min = "0.158.0"
 
 [params]
-version = "4.8.0"
+version = "4.8.1"
 
 [outputs]
 home = ["html", "search"]
