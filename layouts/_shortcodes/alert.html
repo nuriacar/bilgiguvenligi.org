@@ -1,0 +1,9 @@
+{{- $level := .Get "level" | default "info" -}}
+{{- $label := index (dict "info" "Bilgi" "warning" "Uyarı" "critical" "Kritik uyarı" "tip" "İpucu") $level -}}
+{{- $icon := index (dict "info" "i" "warning" "!" "critical" "!!" "tip" "*") $level -}}
+<div role="note" aria-label="{{ $label }}" class="alert alert-{{ $level }}">
+  <div class="alert-inner">
+    <span aria-hidden="true" class="alert-icon">{{ $icon }}</span>
+    <div class="alert-content">{{ partial "inner.html" (dict "inner" .Inner "page" .Page) }}</div>
+  </div>
+</div>

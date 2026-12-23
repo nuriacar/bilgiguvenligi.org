@@ -1,0 +1,13 @@
+{{- /* Sayfanın bölüm bilgisini, grubunu ve komşu bölümlerini döndürür. */ -}}
+{{- $slug := .File.ContentBaseName -}}
+{{- $all := slice -}}
+{{- range $g := hugo.Data.chapters }}{{ range $g.chapters }}
+  {{- $all = $all | append (dict "slug" .slug "title" .title "group" (dict "id" $g.id "title" $g.title)) -}}
+{{- end }}{{ end -}}
+{{- $info := dict -}}
+{{- range $i, $c := $all }}{{ if eq $c.slug $slug }}
+  {{- $info = dict "current" $c "group" $c.group -}}
+  {{- if gt $i 0 }}{{ $info = merge $info (dict "prev" (index $all (sub $i 1))) }}{{ end -}}
+  {{- if lt (add $i 1) (len $all) }}{{ $info = merge $info (dict "next" (index $all (add $i 1))) }}{{ end -}}
+{{- end }}{{ end -}}
+{{- return $info -}}

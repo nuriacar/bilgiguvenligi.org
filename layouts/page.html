@@ -1,0 +1,20 @@
+{{ define "main" -}}
+{{- $chapter := partial "chapter-info.html" . -}}
+{{- if .Params.plain -}}
+  {{ .Content }}
+  {{- if $chapter.current }}{{ partial "chapter-nav.html" $chapter }}{{ end }}
+{{- else -}}
+  {{- with .Params.hero }}
+  <img class="hero-img" src="{{ . }}" alt="{{ $.Title }}" width="1024" height="1024" />
+  {{- end }}
+  <a href="/" aria-label="Ana sayfaya dön: içindekiler" class="back-link">&larr; İçindekiler</a>
+  {{- with $chapter.group }}
+  <a href="/#group-{{ .id }}" class="i-group-breadcrumb">{{ .title }}</a>
+  {{- end }}
+  <h1 class="chapter-title">{{ .Title }}</h1>
+  <div class="prose page-body">
+    {{ .Content }}
+  </div>
+  {{ partial "chapter-nav.html" $chapter }}
+{{- end -}}
+{{- end }}

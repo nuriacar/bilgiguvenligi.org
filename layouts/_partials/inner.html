@@ -1,0 +1,11 @@
+{{- /* Kısa kod içeriği: HTML sayfada olduğu gibi, tek satırsa <p> olmadan, çok satırsa blok olarak işlenir. */ -}}
+{{- $inner := .inner -}}
+{{- $out := "" -}}
+{{- if eq .page.File.Ext "html" -}}
+  {{- $out = $inner | safeHTML -}}
+{{- else if in $inner "\n" -}}
+  {{- $out = $inner | .page.RenderString (dict "display" "block") -}}
+{{- else -}}
+  {{- $out = $inner | .page.RenderString (dict "display" "inline") -}}
+{{- end -}}
+{{- return $out -}}

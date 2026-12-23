@@ -1,9 +1,9 @@
 # build output
 dist/
-public/pagefind/
 
-# generated types
-.astro/
+# hugo
+resources/
+.hugo_build.lock
 
 # dependencies
 node_modules/

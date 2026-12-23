@@ -1,0 +1,12 @@
+{{- $pages := slice -}}
+{{- range sort site.RegularPages "File.ContentBaseName" -}}
+  {{- $title := .Title -}}{{- $body := .Content -}}
+  {{- if .Params.plain -}}
+    {{- $parts := split $body "</h1>" -}}
+    {{- $title = replaceRE `(?s).*<h1[^>]*>` "" (index $parts 0) | plainify | htmlUnescape -}}
+    {{- $body = delimit (after 1 $parts) "" -}}
+  {{- end -}}
+  {{- $text := $body | replaceRE `(?s)<svg\b.*?</svg>|<button\b.*?</button>` " " | replaceRE `<[^>]+>` " " | htmlUnescape | replaceRE `\s+` " " -}}
+  {{- $pages = $pages | append (dict "title" $title "url" .RelPermalink "content" (trim $text " ")) -}}
+{{- end -}}
+{{- $pages | jsonify -}}

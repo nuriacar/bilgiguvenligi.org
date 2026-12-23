@@ -1,0 +1,30 @@
+{{- /* data/cards/<sayfa adı>.yaml dosyasındaki kartları basar. */ -}}
+{{- $titles := dict -}}
+{{- range hugo.Data.chapters }}{{ range .chapters }}{{ $titles = merge $titles (dict .slug .title) }}{{ end }}{{ end -}}
+<div class="i-grid-auto">
+  {{- range $i, $card := index hugo.Data.cards .Page.File.ContentBaseName }}
+  <div class="i-card-flat">
+    <div class="i-card-header">
+      <h2 class="i-card-header-title">Kart {{ add $i 1 }}: {{ index $titles $card.slug }}</h2>
+    </div>
+    <div class="i-card-body-grid">
+      <div>
+        <div class="i-do-heading" role="region" aria-label="Bunu Yap">Bunu Yap</div>
+        <ul class="i-checklist">
+          {{- range $card.do }}
+          <li><span class="i-text-do" aria-hidden="true">✓</span> {{ . }}</li>
+          {{- end }}
+        </ul>
+      </div>
+      <div>
+        <div class="i-dont-heading" role="region" aria-label="Bunu Yapma">Bunu Yapma</div>
+        <ul class="i-checklist">
+          {{- range $card.dont }}
+          <li><span class="i-text-dont" aria-hidden="true">✗</span> {{ . }}</li>
+          {{- end }}
+        </ul>
+      </div>
+    </div>
+  </div>
+  {{- end }}
+</div>

@@ -1,0 +1,36 @@
+baseURL = "https://bilgiguvenligi.org/"
+title = "Dijital Güvenlik Kılavuzu"
+locale = "tr-TR"
+defaultContentLanguage = "tr"
+publishDir = "dist"
+enableRobotsTXT = true
+disableHugoGeneratorInject = true
+disableKinds = ["taxonomy", "term", "section", "RSS"]
+
+[module.hugoVersion]
+min = "0.158.0"
+
+[params]
+version = "4.5.0"
+
+[outputs]
+home = ["html", "search"]
+
+[outputFormats.search]
+mediaType = "application/json"
+baseName = "search-index"
+isPlainText = true
+notAlternative = true
+
+[sitemap]
+filename = "sitemap-index.xml"
+
+[markup.goldmark.renderer]
+unsafe = true
+
+[markup.highlight]
+noClasses = false
+
+# content/ altındaki .html sayfalar bize ait; Hugo bunları varsayılan olarak engelliyor.
+[security]
+allowContent = ['! ^text/org$']

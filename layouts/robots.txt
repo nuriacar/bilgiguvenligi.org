@@ -1,0 +1,9 @@
+{{- range slice "GPTBot" "ChatGPT-User" "ClaudeBot" "Google-Extended" "CCBot" "PerplexityBot" "Meta-ExternalAgent" "Applebot-Extended" "Amazonbot" "Bytespider" -}}
+User-agent: {{ . }}
+Disallow: /
+
+{{ end -}}
+User-agent: *
+Allow: /
+
+Sitemap: {{ "sitemap-index.xml" | absURL }}

@@ -36,15 +36,24 @@ Bağımsız kılavuzlar ve referans sayfaları:
 
 ## Geliştirme
 
-Node.js 22.23.4 veya üstü gerekir.
+Site [Hugo](https://gohugo.io) ile derlenir. npm paketi kullanılmaz; Node.js yalnızca denetim betiğini çalıştırır.
 
 ```bash
-npm ci          # bağımlılıkları kur
-npm run dev     # yerel geliştirme (arama yalnızca derlenmiş sitede çalışır)
-npm run build   # siteyi derle ve denetle
+brew install hugo   # bir kez
+hugo server         # yerel geliştirme: http://localhost:1313
+npm run build       # siteyi dist/ klasörüne derle ve denetle
 ```
 
-`npm run build`, derlemeden sonra `scripts/check-site.mjs` ile kırık bağlantı, eksik görsel, boş başlık ve bozuk metin arar; sorun bulursa durur. `main` dalına gönderilen her değişiklik Cloudflare Pages tarafından otomatik derlenir.
+| Klasör | İçerik |
+|---|---|
+| `content/` | Bölümler ve sayfalar |
+| `data/chapters.yaml` | Bölüm sırası ve grupları |
+| `data/cards/` | Kontrol kartları |
+| `layouts/` | Şablonlar ve kısa kodlar |
+| `assets/css/` | Stiller |
+| `static/` | Görseller, yazı tipleri, betikler, `_headers`, `_redirects` |
+
+`npm run build`, derlemeden sonra `scripts/check-site.mjs` ile kırık bağlantı, eksik görsel, boş başlık ve bozuk metin arar; sorun bulursa durur. `main` dalına gönderilen her değişiklik Cloudflare Pages tarafından otomatik derlenir. Hugo sürümünü Cloudflare'deki `HUGO_VERSION` değişkeni belirler.
 
 ## Kullanım Koşulları
 

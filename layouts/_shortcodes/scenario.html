@@ -1,0 +1,5 @@
+{{- $label := .Get "label" | default "Senaryo" -}}
+<div role="note" aria-label="{{ $label }}" class="scenario">
+  <div class="scenario-label">{{ $label }}</div>
+  {{ partial "inner.html" (dict "inner" .Inner "page" .Page) }}
+</div>

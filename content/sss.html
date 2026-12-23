@@ -1,0 +1,172 @@
+---
+title: 'Sık Sorulan Sorular'
+description: 'Dijital güvenlik kılavuzuyla ilgili sık sorulan sorular ve kısa yanıtları.'
+hero: '/img/hero/sss.webp'
+plain: true
+---
+
+<img class="hero-img i-hero-img" src="/img/hero/sss.webp" alt="Sık Sorulan Sorular" width="1024" height="1024" />
+<h1 class="i-page-title">Sık Sorulan Sorular</h1>
+<p class="i-subtitle-dim">Kılavuzla ilgili en çok sorulan sorular ve kısa yanıtları.</p>
+
+<div class="page-body">
+
+  <section class="i-mb-6">
+    <h2 class="i-h2-section-title">Genel Sorular</h2>
+
+    {{< accordion question="Bu kılavuz kimin için?" id="genel-1" >}}
+      <p>Herkes için. Kendini ve ailesini korumak isteyenler, çalışanlarına bilgi güvenliği eğitimi vermek isteyen şirketler ve kurumlar, yazılım ekipleri. Seçim güvenliği de konulardan biri: müşahitler, siyasetçiler ve ekipleri için ayrı bölümler var.</p>
+    {{< /accordion >}}
+
+    {{< accordion question="Teknik bilgim yok, uygulayabilir miyim?" id="genel-2" >}}
+      <p>Evet. Her adım "Bunu yap / Bunu yapma" formatında, adım adım yazılmış. Teknik terimler açıklanıyor.</p>
+    {{< /accordion >}}
+
+    {{< accordion question="Hangi bölümden başlamalıyım?" id="genel-3" >}}
+      <p><a href="/temel-kavramlar/" class="link">Temel Kavramlar</a>'dan başla. Temel kavramları ve tehdit modelini anlamadan diğer adımlar anlamsız gelir.</p>
+    {{< /accordion >}}
+  </section>
+
+  <section class="i-mb-6">
+    <h2 class="i-h2-section-title">Cihaz Güvenliği</h2>
+
+    {{< accordion question="Ekran kilidi için yüz tanıma mı, parola mı daha güvenli?" id="cihaz-1" >}}
+      <p>İkisini birlikte kullan. Yüz tanıma hızlıdır ama birileri telefonu yüzüne tutup açtırabilir. Güçlü bir parola (en az 6 hane) temel korumandır. Sınır geçişi gibi riskli durumlarda yüz tanımayı kapat.</p>
+    {{< /accordion >}}
+
+    {{< accordion question="Halka açık şarj istasyonlarından nasıl şarj olayım?" id="cihaz-2" >}}
+      <p>Kendi şarj adaptörünü ve kablonu kullan. Ya da "USB veri koruyucu" adı verilen ucuz bir adaptör tak.</p>
+    {{< /accordion >}}
+
+    {{< accordion question="BadUSB nedir, neden tehlikeli?" id="cihaz-3" >}}
+      <p>Normal USB bellek gibi görünen bir cihazın, bilgisayara bağlandığında otomatik olarak zararlı yazılım yüklemesi. Kaynağını bilmediğin USB'yi asla bağlama.</p>
+    {{< /accordion >}}
+  </section>
+
+  <section class="i-mb-6">
+    <h2 class="i-h2-section-title">Hesap ve Parola</h2>
+
+    {{< accordion question="Tüm hesaplara farklı parola nasıl hatırlanır?" id="parola-1" >}}
+      <p>Ücretsiz bir parola yöneticisi kullan. Tek bir ana parola hatırla, gerisini o tutsun.</p>
+    {{< /accordion >}}
+
+    {{< accordion question="İki adımlı doğrulama (2FA) nedir?" id="parola-2" >}}
+      <p>Parolandan sonra telefonuna bir kod gelir. O kodu girmeden kimse hesabına giremez. SMS yerine doğrulama uygulaması (authenticator) daha güvenli.</p>
+    {{< /accordion >}}
+
+    {{< accordion question="E-Devlet parolamı sekreterime verebilir miyim?" id="parola-3" >}}
+      <p>Hayır. Vermek zorundaysan, iş bittiği an hemen değiştir.</p>
+    {{< /accordion >}}
+  </section>
+
+  <section class="i-mb-6">
+    <h2 class="i-h2-section-title">Mesajlaşma</h2>
+
+    {{< accordion question="WhatsApp güvenli mi?" id="mesaj-1" >}}
+      <p>Kısmen. Mesajlar uçtan uca şifreli ama Meta şirketi kiminle ne zaman konuştuğunu kaydediyor. Hassas siyasi içerik için Signal kullan.</p>
+    {{< /accordion >}}
+
+    {{< accordion question=`"Bana kod geldi" diyen biri var, ne yapayım?` id="mesaj-2" >}}
+      <p>Kodu asla söyleme. Arkadaşının hesabı çalınmış olabilir. Kodu veren kendi hesabını teslim eder.</p>
+    {{< /accordion >}}
+
+    {{< accordion question="Telegram neden güvenli değil?" id="mesaj-3" >}}
+      <p>Normal sohbetler uçtan uca şifreli değildir: mesajların Telegram'ın sunucularında durur ve şirket teknik olarak erişebilir. "Gizli Sohbet" modunu elle açman gerekir.</p>
+    {{< /accordion >}}
+  </section>
+
+  <section class="i-mb-6">
+    <h2 class="i-h2-section-title">Seçim Günü</h2>
+
+    {{< accordion question="Sandık çevresinde fotoğraf çekebilir miyim?" id="secim-1" >}}
+      <p>Cep telefonu veya kamerayla oy kabinine girmek yasak. Kabin dışında çekim yapacaksan diğer kişilerin yüzleri, oy pusulaları, kimlik bilgileri görünmemeli. Oy pusulasının fotoğrafını sosyal medyaya atma.</p>
+    {{< /accordion >}}
+
+    {{< accordion question="Seçim ofisindeki Wi-Fi'ye bağlanayım mı?" id="secim-2" >}}
+      <p>Hayır. Parolasız Wi-Fi'de tüm trafiğin görülebilir. Kendi mobil verini kullan.</p>
+    {{< /accordion >}}
+  </section>
+
+  <section class="i-mb-6">
+    <h2 class="i-h2-section-title">Casus Yazılım</h2>
+
+    {{< accordion question="Pegasus nedir, beni de etkiler mi?" id="casus-1" >}}
+      <p>NSO Group'un ürettiği devlet düzeyinde casus yazılım. Sıradan antivirüs görmez. Siyasetçi, gazeteci, aktivist hedeflenir. Sıradan vatandaş düşük riskli ama önlem almak önemli.</p>
+    {{< /accordion >}}
+
+    {{< accordion question="Telefondaki tuhaflıkları nasıl anlarım?" id="casus-2" >}}
+      <p>6 belirti:</p>
+      <ul>
+        <li>Aşırı ısınma</li>
+        <li>Batarya hızlı bitme</li>
+        <li>Ekran kendi açılma</li>
+        <li>Kamera/mikrofon ışığı yanıp sönme</li>
+        <li>İnternet kotası hızlı erime</li>
+        <li>Telefon yavaşlama</li>
+      </ul>
+    {{< /accordion >}}
+
+    {{< accordion question="Casus yazılım bulaştığını düşünüyorum, ne yapayım?" id="casus-3" >}}
+      <ol>
+        <li>Panik yapma. O telefonda hassas konuşma ve işlem yapmayı bırak.</li>
+        <li>Uygulama silme, güncelleme yapma, fabrika ayarlarına dönme: kanıt kaybolur.</li>
+        <li>Temiz, başka bir cihazdan güvenilir bir uzmana ulaş. Kapatma ve yedek alma kararını onunla birlikte ver.</li>
+        <li>Parolalarını temiz cihazdan değiştir.</li>
+      </ol>
+      <p>Ayrıntı: <a href="/casus-yazilim-teshisi/" class="link">Casus Yazılım Teşhis ve Temizlik</a></p>
+    {{< /accordion >}}
+  </section>
+
+  <section class="i-mb-6">
+    <h2 class="i-h2-section-title">Hesap Çalındı</h2>
+
+    {{< accordion question="Hesabım çalındı, ilk ne yapayım?" id="calma-1" >}}
+      <ol>
+        <li>Panik yapma.</li>
+        <li>Hâlâ erişebiliyorsan parolayı değiştir.</li>
+        <li>Erişemiyorsan platformun resmî kurtarma akışını kullan ("parolamı unuttum").</li>
+        <li>Tüm cihazlardan çıkış yap.</li>
+        <li>Kurtarma e-postanı ve telefonunu kontrol et, iki adımlı doğrulamayı aç.</li>
+      </ol>
+    {{< /accordion >}}
+  </section>
+
+  <section class="i-mb-6">
+    <h2 class="i-h2-section-title">Bilgi Savaşı</h2>
+
+    {{< accordion question="Deepfake nedir, nasıl anlarım?" id="bilgi-1" >}}
+      <p>Yapay zekâ ile üretilmiş sahte video veya ses. Doğal olmayan dudak hareketleri, metalik ses ve bulanık yüz hatları ipucu olabilir ama iyi yapılmış sahteler gözle anlaşılmaz. En sağlam yol, içeriği başka bir kanaldan doğrulamaktır.</p>
+    {{< /accordion >}}
+
+    {{< accordion question="Yalan haber nasıl doğrulanır?" id="bilgi-2" >}}
+      <ol>
+        <li>Ters görsel arama yap.</li>
+        <li>Kaynağı kontrol et.</li>
+        <li>En az 2 bağımsız kaynaktan doğrula.</li>
+        <li>Bağımsız doğrulama platformlarında araştır.</li>
+      </ol>
+    {{< /accordion >}}
+
+    {{< accordion question="Bot hesapları nasıl anlarım?" id="bilgi-3" >}}
+      <ul>
+        <li>Profil fotoğrafı çok temiz (stok)</li>
+        <li>Hesap yeni açılmış</li>
+        <li>Sadece bir konuda tweet atıyor</li>
+        <li>Aynı metin birden fazla hesaptan aynı saatte atılıyor</li>
+      </ul>
+    {{< /accordion >}}
+  </section>
+
+  <section class="i-mb-6">
+    <h2 class="i-h2-section-title">Seçim Yasakları</h2>
+
+    {{< accordion question="Seçim yasakları sosyal medyayı da kapsar mı?" id="yasak-1" >}}
+      <p>Evet. Yasak saatlerinde sosyal medyadan paylaşım yapma. Kişisel hesap bile olsa.</p>
+    {{< /accordion >}}
+
+    {{< accordion question="Sandık sonuçlarını paylaşabilir miyim?" id="yasak-2" >}}
+      <p>Sadece resmi kanallardan (YSK/SCS). Resmi olmayan sonuçları "kesin sonuç" gibi sunma.</p>
+    {{< /accordion >}}
+  </section>
+
+</div>

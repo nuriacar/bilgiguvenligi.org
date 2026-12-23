@@ -1,0 +1,18 @@
+<div role="region" aria-label="{{ .title }}" class="dodont-col {{ .class }}">
+    <div class="dodont-header">
+      <span aria-hidden="true">{{ .icon }}</span>
+      <span>{{ .title }}</span>
+    </div>
+    <ul role="list" class="dodont-list">
+      {{- range .items }}
+      {{- $level := "" -}}{{- $text := . -}}
+      {{- if hasPrefix . "[asgari] " }}{{ $level = "Asgari" }}{{ $text = strings.TrimPrefix "[asgari] " . }}{{ end -}}
+      {{- if hasPrefix . "[en iyisi] " }}{{ $level = "En iyisi" }}{{ $text = strings.TrimPrefix "[en iyisi] " . }}{{ end -}}
+      {{- $html := $text | htmlEscape | replaceRE `\*\*(.+?)\*\*` `<strong>$1</strong>` | replaceRE "`([^`]+)`" `<code>$1</code>` | safeHTML }}
+      <li aria-label="{{ $.label }}: {{ $text | replaceRE "\\*\\*|`" "" }}" class="dodont-item">
+        <span aria-hidden="true" class="dodont-bullet">•</span>
+        <span>{{ with $level }}<span class="{{ $.level }}">{{ . }}</span>{{ end }}{{ $html }}</span>
+      </li>
+      {{- end }}
+    </ul>
+  </div>

@@ -1,0 +1,14 @@
+{{- $n := 0 -}}
+{{- range hugo.Data.chapters }}
+<div>
+  <h2 id="group-{{ .id }}" class="i-group-header">{{ .title }}</h2>
+  <div class="i-stack-1">
+    {{- range .chapters }}{{ $n = add $n 1 }}
+    <a href="/{{ .slug }}/" class="i-chapter-link">
+      <span class="i-fw-semibold">{{ $n }}.</span>
+      <span>{{ .title }}</span>
+    </a>
+    {{- end }}
+  </div>
+</div>
+{{- end }}

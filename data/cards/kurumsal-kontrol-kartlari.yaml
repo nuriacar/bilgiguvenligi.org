@@ -1,0 +1,127 @@
+- slug: risk-temelleri
+  do:
+    - 'Risk, olasılık ve etkinin çarpımıdır; her tehdidi bu formülle değerlendir'
+    - 'Sistematik risk yönetimi sürecini işlet: tanımla, değerlendir, yanıtla, izle'
+    - 'CIA üçlüsünü (gizlilik, bütünlük, erişilebilirlik) korumayı hedefle'
+    - 'Risk iştahını net tanımla ve tüm kararları buna göre ver'
+    - 'Risk yönetimini bir defalık proje değil, sürekli süreç olarak gör'
+  dont:
+    - 'Riski sadece teknolojik tehdit olarak görme'
+    - '"Başımıza gelmez" diye düşünerek risk değerlendirmesini atlama'
+    - 'Riski tek başına değerlendirme'
+    - 'Risk değerlendirmesini bir kere yapıp unutma'
+- slug: risk-kategorileri-ve-degerlendirme
+  do:
+    - 'Riskleri kategorilere ayır: stratejik, finansal, operasyonel, teknik, insan, uyumluluk'
+    - 'Risk matrisi kullan: olasılık ve etki skorlarını çarp'
+    - 'Niceliksel (quantitative) analiz yap, sezgilerle değil veriyle karar ver'
+    - 'Varlık, tehdit ve zafiyet ilişkisini net kur'
+    - 'Risk kategorilerini düzenli gözden geçir ve güncelle'
+  dont:
+    - 'Tüm riskleri aynı önceliğe sokma'
+    - 'Sadece niteliksel (qualitative) değerlendirmeyle yetinme'
+    - 'İnsan faktörü riskini "çözülemeyen bir şey" diye yok sayma'
+    - 'Uyumluluk risklerini "yasal bir formalite" olarak görme'
+- slug: risk-yanitlari-ve-izleme
+  do:
+    - 'Her risk için net bir yanıt seç: kabul, azaltma, transfer, kaçınma'
+    - 'Risk sahibi ve takip tarihi ata; sahipsiz risk yönetilmez'
+    - 'KPI ve KRI ile riskleri sürekli izle'
+    - 'Olası risk senaryoları için olay müdahale planı hazırla'
+    - 'Risk yanıt kararlarını düzenli olarak gözden geçir'
+  dont:
+    - 'Riskleri "kabul ettik" deyip görmezden gelme'
+    - 'Risk yanıtını belirleyip sorumlu atamadan bırakma'
+    - 'Riski bir kez yanıtladıktan sonra izlemeyi kesme'
+    - 'KPI ve KRI''ları kurup takipsiz bırakma'
+- slug: tehdit-modelleme-cerceveleri
+  do:
+    - 'Tehdit modellemeyi tasarım aşamasında başlat, üretime çıkmadan tamamla'
+    - 'Veri akış diyagramı (DFD) çıkar ve güven sınırlarını belirle'
+    - 'STRIDE veya PASTA ile sistematik analiz yap'
+    - 'Microsoft SDL gibi bir çerçeve benimse ve sürece entegre et'
+    - 'Tehdit modelini canlı bir belge olarak güncelle'
+  dont:
+    - 'Tehdit modellemeyi "sonradan hallederiz" diye erteleme'
+    - 'DFD olmadan tehdit modellemeye başlama'
+    - 'Sadece bir kişinin görüşüyle tehdit modeli oluşturma'
+    - 'Tehdit modelini bir kere yapıp dosyaya kaldırma'
+- slug: stride-ve-pasta
+  do:
+    - 'STRIDE ile tehditleri kategorize et, sonra PASTA ile derinleş'
+    - 'Tehdit ağacı (stratejik) ve saldırı ağacını (taktiksel) birlikte kullan'
+    - 'Her STRIDE kategorisini kendi sistemine uyarla'
+    - 'PASTA''nın yedi adımını sırayla işle'
+    - 'Senaryo çalışmalarıyla teoriyi pratiğe dök'
+  dont:
+    - 'STRIDE ve PASTA''yı rakip olarak görme'
+    - 'Tehdit ağacını saldırı ağacıyla karıştırma'
+    - 'STRIDE kategorilerini geçiştirme'
+    - 'Hızlanmak için PASTA adımlarını atlama'
+- slug: tehdit-modelleme-pratigi
+  do:
+    - '5 kişilik ekiple 2 saatlik oturumlarla başla'
+    - 'Rolleri net dağıt: moderatör, mimar, geliştirici, iş analisti, testçi'
+    - 'Oturum sonunda her çözüme sorumlu ve tarih ata'
+    - 'Eleştiri yok kuralını uygula; tüm fikirleri yaz'
+    - 'Zaman çizelgesine sadık kal: 15+30+30+30+15 dakika'
+  dont:
+    - 'Tehdit modellemeyi tek başına yapma'
+    - 'Oturumda eleştiri kültürü yaratma, fikirleri engelleme'
+    - 'Çözümlere sorumlu atamadan oturumu bitirme'
+    - 'Teknik jargonla iş analistini ve karar vericileri dışarıda bırakma'
+- slug: shadow-it
+  do:
+    - 'Varlık envanterini düzenli güncelle, ne kullanıldığını bil'
+    - 'Çalışanların ihtiyaçlarına resmi BT çözümleri sun'
+    - 'Shadow IT risklerini eğitimlerle anlat'
+    - 'İzleme sistemleriyle izinsiz araç kullanımını tespit et'
+    - 'BYOD politikası ve MDM çözümü uygula'
+  dont:
+    - '"İşi yapsınlar da nasıl yaparlarsa yapsınlar" deme'
+    - 'Shadow IT''yi alternatif sunmadan yasaklama'
+    - 'Kişisel cihazları kontrolsüz kurum ağına bağlatma'
+    - 'Shadow IT''yi görmezden gelme, "bizde yok" sanma'
+- slug: olay-mudahalesi
+  do:
+    - 'Yazılı IR planı hazırla: hazırlık, tespit, izolasyon, temizlik, kurtarma, dersler'
+    - 'IR ekibini tanımla: teknik, iletişim, hukuk, yönetim'
+    - 'İletişim planını yaz: iç + dış; KVKK Kurulu''na, ihlali öğrendikten sonra en geç 72 saatte bildirim'
+    - 'Yılda en az 2 tabletop egzersiz yap'
+    - 'Çevrimdışı/immutable yedek tut (fidye yazılımına karşı)'
+    - 'Forensik zincir ve delil yönetimi sürecini tanımla'
+    - 'IR metriklerini takip et: MTTD, MTTR, MTTC'
+  dont:
+    - 'IR planını kağıt üstünde bırakma'
+    - 'Yedekleri aynı ağda tutma, fidye yazılımı onları da şifreler'
+    - 'İhlal bildirimini 72 saatin ötesine bırakma'
+    - 'Fidyeyi hemen ödeme'
+    - 'Etkilenen sistemi kapatma, RAM''deki kanıt kaybolur'
+- slug: zero-trust-mimarisi
+  do:
+    - 'SSO + MFA''yı tüm uygulamalarda zorunlu yap'
+    - 'Erişimden önce cihaz sağlığını kontrol et (MDM/EDR)'
+    - 'Ağı mikro-segmentasyon ile böl'
+    - 'VPN''den ZTNA''ya aşamalı geç, uygulama bazlı erişim ver'
+    - 'Erişim loglarını SIEM''de topla, anomali uyarılarını aç'
+    - 'Policy''leri rol + cihaz + lokasyon + zaman bazlı yaz'
+  dont:
+    - '"İç ağ güvenli" varsayımıyla tek politika uygulama'
+    - 'Tüm çalışanlara VPN ile tam ağ erişimi verme'
+    - 'Sadece parolaya güvenme'
+    - 'Policy''leri yönetilemez karmaşıklıkta biriktirme'
+- slug: eposta-altyapi-guvenligi
+  do:
+    - 'SPF kaydını DNS''te tanımla'
+    - 'DKIM imzalamayı aç (en az 1024-bit, önerilen 2048)'
+    - 'DMARC kaydını yayınla, p=quarantine veya reject''e taşı'
+    - 'DMARC raporlarını izle (rua mailbox)'
+    - 'MTA-STS''i aç, TLS''i zorunlu kıl'
+    - 'Çeyrekte bir BEC simülasyonu yap'
+    - 'Çift onaylı para transfer süreci kur: yeni IBAN = telefon doğrulaması'
+    - 'Pazarlama maillerini subdomain''den gönder'
+  dont:
+    - 'SPF kaydını eksik gönderen listesiyle bırakma'
+    - 'DMARC''ı p=none''da bırakma'
+    - '"CEO acil" maillerine doğrulamadan uyma'
+    - '3. parti mail sağlayıcıları SPF/DKIM dışında bırakma'

@@ -1,0 +1,2 @@
+{{- /* "28.1 Başlık" yazımındaki numarayı ayrı biçimlendirir. */ -}}
+<h{{ .Level }} id="{{ .Anchor }}">{{ .Text | replaceRE `^(\d+(?:\.\d+)+) ` `<span class="heading-num">$1</span> ` | safeHTML }}</h{{ .Level }}>

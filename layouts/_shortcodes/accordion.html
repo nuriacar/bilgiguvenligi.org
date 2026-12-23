@@ -1,0 +1,9 @@
+<details id="{{ .Get "id" }}" class="accordion">
+  <summary class="accordion-summary">
+    <span>{{ .Get "question" }}</span>
+    <svg class="accordion-arrow" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+    </svg>
+  </summary>
+  <div class="accordion-body">{{ partial "inner.html" (dict "inner" .Inner "page" .Page) }}</div>
+</details>
