@@ -80,7 +80,7 @@ Suçtan gelen parayı bilerek aklamanın cezası 3 yıldan 7 yıla, böyle bir p
 Tanıdık bir senaryo: "Kargonuz dağıtım merkezinde takıldı, teslimat için 5 TL vergi ödeyin" SMS'i. Linke tıklarsın, kart bilgilerini girersin, 5 TL yerine hesabındaki tüm para çekilir.
 
 **Nasıl anlaşılır:**
-- Kargo firmaları SMS ile ödeme istemez, vergi ve gümrük ücretleri kargocuya teslimatta ödenir.
+- SMS'teki linkten ödeme yapma. Gerçekten vergi veya gümrük ücreti çıkmışsa kargo firmasının sitesine kendin gir, takip numaranla kontrol et ya da müşteri hattını ara.
 - Fatura mesajlarındaki link asla resmi siteye gitmez; adres çubuğunu kontrol et.
 - "Elektrik borcun kesilecek" mesajları panik yaratır. Gerçek faturayı sadece resmi uygulama veya bankandan öde.
 
@@ -160,7 +160,7 @@ WhatsApp'tan tanımadığın bir numara: "Merhaba, ben Ahmet. Kardeşin Ali'den 
 
 ## 4.9 CEO ve Tedarikçi Dolandırıcılığı (BEC)
 
-BEC (Business Email Compromise), iş dünyasında en büyük mali kayıplara yol açan dolandırıcılık türlerinden biri. FBI'ın şikayet merkezi IC3'e 2023'te bildirilen kayıp 2,9 milyar dolardı. Çoğu zaman teknik bir açık gerekmez; saldırı sosyal mühendisliğe dayanır.
+BEC (Business Email Compromise), iş dünyasında en büyük mali kayıplara yol açan dolandırıcılık türlerinden biri. FBI'ın şikayet merkezi IC3'e 2025'te bildirilen kayıp yaklaşık 3 milyar dolardı. Çoğu zaman teknik bir açık gerekmez; saldırı sosyal mühendisliğe dayanır.
 
 **Senaryo 1 — CEO'dan acil transfer:** Muhasebe ekibine "CEO"dan mail gelir. "Büyük bir anlaşma var, hemen 450.000 EUR'yu şu IBAN'a gönderin, detayları sonra konuşuruz." Aciliyet baskısı, imza birebir, üslup doğru. Para gider; geri gelmez.
 

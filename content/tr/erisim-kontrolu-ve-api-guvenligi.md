@@ -120,6 +120,7 @@ import uuid
 class Order(db.Model):
     # int yerine UUID kullan
     # Saldırgan sırayla 1, 2, 3 deneyemez
+    # Rotayi da degistir: <int:order_id> yerine <uuid:order_id>, sorguda str(order_id)
     id = db.Column(db.String(36), primary_key=True, default=lambda: str(uuid.uuid4()))
     user_id = db.Column(db.Integer, db.ForeignKey('users.id'))
 ```
@@ -148,6 +149,8 @@ Saldırgan `filename` parametresi olarak şunu gönderir:
 ```
 
 `os.path.join` bunu `/app/uploads/../../../../etc/passwd` olarak birleştirir. İşletim sistemi `..`’yı "üst dizin" olarak yorumlar ve `/etc/passwd` dosyasını okur.
+
+Bu örneği denersen 404 alabilirsin: Flask'ın düz `<filename>` rotası eğik çizgi kabul etmez. Rota `<path:filename>` olduğunda ya da dosya adı sorgu parametresinden, formdan veya JSON'dan geldiğinde saldırı çalışır. `/etc/passwd` gibi mutlak bir yol da çalışır, çünkü `os.path.join` o durumda `/app/uploads` kısmını atar.
 
 ### Doğru Kod (Güvenli)
 
@@ -304,7 +307,7 @@ API gateway (Kong, AWS API Gateway, NGINX), tüm API isteklerinin tek noktadan g
 {{< /accordion >}}
 
 {{< scenario label="Senaryo: IDOR ile Veri Sızıntısı" >}}
-Bir fintech uygulamasında kullanıcılar kendi hesap hareketlerini görebiliyor. URL: `/api/transactions/12345`. Geliştirici authentication yapmış ama authorization'ı unutmuş. Bir kullanıcı, URL'deki ID'yi değiştirerek başka kullanıcıların hesap hareketlerini görmeye başlıyor. 1'den 100.000'e kadar tüm transaction ID'lerini tarıyor. 50.000 kullanıcının finansal verisi sızıyor. KVKK gereği 72 saat içinde bildirim zorunluluğu doğuyor. Çözüm tek satır: `if transaction.user_id != current_user.id: return 403`. Authentication yetmez, authorization şarttır.
+Bir fintech uygulamasında kullanıcılar kendi hesap hareketlerini görebiliyor. URL: `/api/transactions/12345`. Geliştirici authentication yapmış ama authorization'ı unutmuş. Bir kullanıcı, URL'deki ID'yi değiştirerek başka kullanıcıların hesap hareketlerini görmeye başlıyor. 1'den 100.000'e kadar tüm transaction ID'lerini tarıyor. 50.000 kullanıcının finansal verisi sızıyor. KVKK gereği 72 saat içinde bildirim zorunluluğu doğuyor. Çözüm tek satır: `if transaction.user_id != current_user.id: return 404`. Authentication yetmez, authorization şarttır.
 {{< /scenario >}}
 
 {{< checklist title="Erişim Kontrolü ve API Güvenliği Kontrol Listesi" >}}

@@ -60,7 +60,7 @@ Sola kaydırma (shift-left), güvenliği sürecin soluna, yani en başına çekm
 </tbody>
 </table>
 
-Geliştiricinin sorumluluğu sadece çalışan kod yazmak değildir. Güvenli kod yazmaktır. Güvenlik ekibi denetleyen değil, danışman rolüne geçmelidir. Geliştirici güvenli kodu yazmayı bilirse, denetim gereksiz hale gelir.
+Geliştiricinin sorumluluğu sadece çalışan kod yazmak değildir. Güvenli kod yazmaktır. Güvenlik ekibi denetleyen değil, danışman rolüne geçmelidir. Geliştirici güvenli kodu yazmayı bilirse, denetimde çıkan sorun azalır. Yine de denetim gerekir, herkesin gözünden bir şey kaçar.
 
 {{< alert level="warning" >}}
 Sola kaydırmanın başarısız olduğu en yaygın senaryo: geliştiriciye "güvenli kod yaz" denir ama eğitim verilmez. Geliştirici hangi açıkları nasıl yazdığını bilmiyorsa, farkında olmadan her gün yeni açık üretir. Eğitim şarttır.
@@ -130,7 +130,7 @@ Güvenlik dünyasında ortak bir dil oluşturmak için standartlar geliştirilmi
 
 **NIST (Ulusal Standartlar ve Teknoloji Enstitüsü):** ABD standart kuruluşu. NIST 800-53 (güvenlik kontrolleri), NIST 800-63B (kimlik doğrulama rehberi) gibi yayınları, kurumsal güvenlik politikalarının temelini oluşturur.
 
-**CERT (Bilgisayar Acil Müdahale Ekibi):** Güvenlik olaylarına müdahale eden ve güvenlik duyuruları yayınlayan ekiplerdir. CERT/CC (Carnegie Mellon), US-CERT, TR-CERT gibi ulusal ve uluslararası CERT'ler vardır. Yeni açıkların duyurusu ve acil müdahale süreçlerini yönetirler.
+**CERT (Bilgisayar Acil Müdahale Ekibi):** Güvenlik olaylarına müdahale eden ve güvenlik duyuruları yayınlayan ekiplerdir. CERT/CC (Carnegie Mellon), TR-CERT (USOM) gibi ulusal ve uluslararası CERT'ler vardır. Yeni açıkların duyurusu ve acil müdahale süreçlerini yönetirler.
 
 {{< accordion question="CWE, CVE ve CVSS arasındaki ilişki nedir?" id="std-iliski" >}}
 CWE zafiyet türünü tanımlar (örneğin CWE-89 SQL Injection). CVE, o türün somut bir örneğidir (örneğin CVE-2023-34362, MOVEit Transfer'daki SQL injection açığı). CVSS ise o CVE'nin kritikliğini puanlar (örneğin CVSS 9.8 kritik). Yani: CWE "ne tür hata?", CVE "hangi ürün, hangi sürümde?", CVSS "ne kadar acil?" sorularını cevaplar.

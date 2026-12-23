@@ -10,7 +10,7 @@ STRIDE ve PASTA, tehdit modellemenin iki ana çerçevesidir. STRIDE model odakl�
 
 ## 49.1 STRIDE
 
-STRIDE, her harfi bir tehdit kategorisini temsil eder. Temelinde CIA üçlüsü (Gizlilik, Bütünlük, Erişilebilirlik) vardır. OWASP gibi güvenlik standartları STRIDE'ı referans gösterir.
+STRIDE, her harfi bir tehdit kategorisini temsil eder. Her kategori, korumak istediğin bir özelliğin tersidir. Bunların üçü CIA üçlüsüdür (Gizlilik, Bütünlük, Erişilebilirlik), diğer üçü kimlik doğrulama, reddedilemezlik ve yetkilendirmedir. OWASP gibi güvenlik standartları STRIDE'ı referans gösterir.
 
 | Harf | Kategori | Neyi İhlal Eder |
 |------|----------|-----------------|
@@ -25,7 +25,7 @@ STRIDE, her harfi bir tehdit kategorisini temsil eder. Temelinde CIA üçlüsü 
 
 **Tampering:** Verinin yetkisiz bir kişi tarafından değiştirilmesi. API manipülasyonu, veritabanına müdahale.
 
-**Repudiation:** Eylemin izlerinin temizlenmesi, sonradan inkar edilebilmesi. Log kayıtlarının silinmesi, shared account kullanımı.
+**Repudiation:** Birinin yaptığı işi inkar edebilmesi, çünkü onun yaptığını gösteren kanıt yok. Eksik veya silinmiş log kayıtları, shared account kullanımı.
 
 **Information Disclosure:** Bilginin yetkisiz kişilere sızdırılması. API yanıtında fazla veri dönme, loglarda şifresiz kart bilgisi.
 
@@ -123,7 +123,7 @@ d. **PASTA ✓**
 
 {{< /accordion >}}
 
-{{< accordion question="S10. CIA Triad (Confidentiality, Integrity & Availability / Gizlilik, Bütünlük & Erişilebilirlik) temelli model hangisidir?" id="test-47-s10" >}}
+{{< accordion question="S10. CIA Triad (Confidentiality, Integrity & Availability / Gizlilik, Bütünlük & Erişilebilirlik) üçlüsünü tehdit kategorilerinde kapsayan model hangisidir?" id="test-47-s10" >}}
 
 a. SDL  
 b. DREAD  

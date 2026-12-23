@@ -51,7 +51,7 @@ Google hesabında ayarlardan "Etkin Olmayan Hesap Yöneticisi"ni bul. 3, 6, 12 v
 - Hesabının otomatik olarak silinmesini iste.
 
 **Apple: Legacy Contact (Miras Bağlantısı)**
-Apple ayarlarından "Legacy Contact" (Miras Bağlantısı) ekle. Seçtiğin kişi, ölümünden sonra bir erişim anahtarıyla iCloud hesabındaki fotoğraflara, notlara, e-postalara ve diğer verilere ulaşabilir. Miras bağlantısına bir erişim anahtarı (PDF veya kâğıt) ver ve bunu güvenli bir yerde saklamasını söyle.
+Apple ayarlarından "Legacy Contact" (Miras Bağlantısı) ekle. Seçtiğin kişi, ölümünden sonra bir erişim anahtarıyla iCloud hesabındaki fotoğraflara, notlara, e-postalara ve diğer verilere ulaşabilir. Parolaların ve geçiş anahtarların (passkey) buna dahil değildir, onları ayrıca planla. Miras bağlantısına bir erişim anahtarı (PDF veya kâğıt) ver ve bunu güvenli bir yerde saklamasını söyle.
 
 **Meta (Facebook/Instagram): Hatıra Hesabı**
 Facebook ve Instagram'da bir "miras bağlantısı" (legacy contact) belirleyebilirsin. Bu kişi, hesabının hatıra hesabına dönüşmesini yönetir. Alternatif olarak hesabının tamamen silinmesini de talep edebilirsin.
@@ -70,7 +70,7 @@ En büyük sorun: parolalar. Ölümünden sonra ailen hesaplarına giremezse, di
 
 Bir parola yöneticisi (Bitwarden, 1Password, Apple Anahtar Zinciri) kullan. Tüm parolalarını burada tut. Ardından parola yöneticisinin "acil durum erişimi" (emergency access) özelliğini aktif et:
 
-- **Bitwarden:** Ayarlar > Acil Durum Erişimi. Güvendiğin birini ekle. Bekleme süresini (en az 1 gün) belirle. Bu süre boyunca sen itiraz edebilirsin (hayatta olduğunu kanıtlamak için). Süre dolunca o kişi parola kasana erişebilir.
+- **Bitwarden:** Ayarlar > Acil Durum Erişimi. Güvendiğin birini ekle. Bekleme süresini (en az 1 gün) belirle. Bu süre boyunca sen itiraz edebilirsin (hayatta olduğunu kanıtlamak için). Süre dolunca o kişi parola kasana erişebilir. Bunun için senin ücretli (premium) planda olman gerekir, eklediğin kişiye ücretsiz hesap yeter.
 - **1Password:** Yerleşik bir acil durum erişimi özelliği yok. Bunun yerine Acil Durum Kiti'ni (Emergency Kit) yazdır, kilitli bir kasada veya avukatında sakla. İki adımlı doğrulama açıksa o koda nasıl ulaşılacağını da not et.
 - **Alternatif:** Parola yöneticisinin ana parolasını kapalı bir zarf içinde bir avukata veya notere bırak.
 
@@ -91,7 +91,7 @@ Bir parola yöneticisi (Bitwarden, 1Password, Apple Anahtar Zinciri) kullan. Tü
 
 Kripto para, dijital mirasın en karmaşık parçasıdır. Bankaların aksine, kripto paranı kimse "geri alamaz" veya "sorduğunda veremez". Cüzdan anahtarını kaybettiğinde veya senden habersiz kaldığında o para sonsuza kadar kaybolur.
 
-**Soğuk cüzdan (hardware wallet):** Donanım cüzdanının kurtarma ifadelerini (seed phrase) güvenli bir yerde sakla. Bu ifadeyi birden fazla parçaya bölüp farklı güvenli yerlerde tutabilirsin (Shamir yedekleme). Seed phrase'i güvendiğin bir avukata veya aile üyesine bırak, ama onu kullanmayı öğret.
+**Soğuk cüzdan (hardware wallet):** Donanım cüzdanının kurtarma ifadelerini (seed phrase) güvenli bir yerde sakla. İfadeyi elle ikiye üçe bölme: bir parça kaybolursa hepsi gider, eldeki parça da kalanını tahmin etmeyi kolaylaştırır. Bölmek istersen bunun için tasarlanmış Shamir yedeklemeyi destekleyen bir cüzdan kullan. Seed phrase'i güvendiğin bir avukata veya aile üyesine bırak, ama onu kullanmayı öğret.
 
 **Borsa hesapları:** Borsa hesabındaki kripto paralar için de parola yöneticisinde acil durum erişimi kur. Borsaların "ölüm durumunda hesap devri" politikalarını önceden araştır.
 

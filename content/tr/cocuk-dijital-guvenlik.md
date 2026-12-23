@@ -29,7 +29,7 @@ hero: '/img/hero/cocuk-dijital-guvenlik.webp'
 - Mahremiyet eğitimi ver: "İnternete koyduğun her şey kalıcıdır. Bir fotoğrafı silsen bile başkası tarafından kaydedilmiş olabilir."
 - 15 yaşını doldurana kadar sosyal medya hesabı açtırma. Doldurduysa gizlilik ayarlarını birlikte gözden geçir, profili gizli yap, konum paylaşımını kapat. Platformlar ebeveyn kontrol araçları sunmak zorunda, bunları kullan.
 - Siber zorbalık belirtilerini tanı: okuldan soğuma, içe kapanma, uyku düzeninde bozulma, okul başarısında ani düşüş.
-- Cinsel içerikli şantaj (sextortion) riskini anlat. "Tanımadığın biriyle özel fotoğraf paylaşma, karşındaki kişi göründüğü gibi olmayabilir."
+- Cinsel içerikli şantaj (sextortion) riskini anlat. "Tanımadığın biriyle özel fotoğraf paylaşma, karşındaki kişi göründüğü gibi olmayabilir. Başına gelirse bana söyle, kızmam." Olduysa: [Mağdur çocuksa](/santaj-ve-kriz/#cocuk-magdur).
 - Çocuğun arkadaş listelerini düzenli kontrol et. Tanımadığın profil varsa sor.
 - İki adımlı doğrulamayı çocuğun tüm hesaplarında aktif et. Parola yöneticisi kullanmasını teşvik et.
 - Okul, kurs, tatil bilgilerini sosyal medyada paylaşmaması gerektiğini öğret.
@@ -83,7 +83,7 @@ Denge önemli. Çocuğun yaşına göre ayarla. Küçük çocuklarda (7-10 yaş)
 {{< /accordion >}}
 
 {{< accordion question="Çocuğum siber zorbalığa uğruyorsa ne yapmalıyım?" id="siber-zorbalik-cocuk" >}}
-Önce dinle, suçlama. Kanıt topla (ekran görüntüleri). Okul yönetimiyle görüş. Sosyal medya platformundan şikayet et. Gerekirse savcılığa suç duyurusunda bulun. Çocuğu cezalandırma (telefonunu elinden alma), çünkü bu onu daha da izole eder. Çocuğuna "bunu hak etmedin, senin yanındayım" de. Detaylı rehber için [Siber Zorbalık ve Dijital Şiddet](/siber-zorbalik-ve-dijital-siddet/) bölümüne bak.
+Önce dinle, suçlama. Kanıt topla: mesajların ekran görüntüsü, profil adresleri, tarihler. Çocuğun mahrem görüntüsü varsa onu kopyalama, telefonu olduğu gibi savcılığa veya karakola götür. Okul yönetimiyle görüş. Sosyal medya platformundan şikayet et. Gerekirse savcılığa suç duyurusunda bulun. Çocuğu cezalandırma (telefonunu elinden alma), çünkü bu onu daha da izole eder. Çocuğuna "bunu hak etmedin, senin yanındayım" de. Detaylı rehber için [Siber Zorbalık ve Dijital Şiddet](/siber-zorbalik-ve-dijital-siddet/) bölümüne bak.
 {{< /accordion >}}
 
 {{< accordion question="Çocuğum tanımadığı biriyle oyun içi sohbet ediyor, ne yapayım?" id="yabanci-sohbet" >}}

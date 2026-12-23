@@ -28,7 +28,7 @@ Devlet düzeyinde ticari casus yazılımlar, özel şirketler tarafından geliş
 <tr>
   <td><strong>Pegasus</strong></td>
   <td>NSO Group (İsrail)</td>
-  <td>Sıfır tıklama (zero-click). WhatsApp aramasıyla, kurban açmasa bile sızar. Ardından arama kaydını siler.</td>
+  <td>Sıfır tıklama (zero-click). 2019'da WhatsApp aramasındaki bir açıkla, kurban aramayı açmasa bile sızdı. O açık kapatıldı, sonraki saldırılarda iMessage gibi başka yollar kullanıldı.</td>
   <td>Tüm fotoğraflar, şifreli mesajlar (Signal, WhatsApp dahil), anlık konum ve ortam dinlemesi doğrudan saldırgan paneline düşer.</td>
 </tr>
 <tr>
@@ -58,7 +58,7 @@ Devlet düzeyinde ticari casus yazılımlar, özel şirketler tarafından geliş
 </tbody>
 </table>
 
-**Gerçek olay:** NSO Group'un Pegasus casus yazılımı dünya genelinde gazeteci, aktivist ve siyasetçileri hedef aldı. 2021'de 50.000'den fazla telefon numarasını içeren bir listenin sızdırılmasıyla skandal büyüdü. Listede olmak, telefona casus yazılım bulaştığı anlamına gelmez. Pegasus, kurban hiçbir yere tıklamadan (sıfır tıklama) telefona bulaşabiliyor. 2018'de Amazon kurucusu Jeff Bezos'un telefonuna, Suudi Arabistan veliaht prensi Mohammed bin Salman'ın WhatsApp üzerinden gönderdiği bir video dosyası aracılığıyla casus yazılım bulaştığı iddia edildi. Hangi yazılımın kullanıldığı kesinleşmedi, NSO Group ve Suudi yetkililer iddiayı reddetti. Yine de ders aynı: tanıdığın birinden gelen dosya da risk taşıyabilir.
+**Gerçek olay:** NSO Group'un Pegasus casus yazılımı dünya genelinde gazeteci, aktivist ve siyasetçileri hedef aldı. 2021'de 50.000'den fazla telefon numarasını içeren bir listenin sızdırılmasıyla skandal büyüdü. Listede olmak, telefona casus yazılım bulaştığı anlamına gelmez. Pegasus, kurban hiçbir yere tıklamadan (sıfır tıklama) telefona bulaşabiliyor. 2018'de Amazon kurucusu Jeff Bezos'un telefonuna, Suudi Arabistan veliaht prensi Mohammed bin Salman'ın WhatsApp üzerinden gönderdiği bir video dosyası aracılığıyla casus yazılım bulaştığı iddia edildi. İnceleme telefonda zararlı yazılımın kendisini bulamadı, NSO Group ve Suudi yetkililer iddiayı reddetti. Yine de ders aynı: tanıdığın birinden gelen dosya da risk taşıyabilir.
 
 ## 27.3 Türkiye'den Bilinen Vakalar
 
@@ -91,7 +91,7 @@ Devlet düzeyinde ticari casus yazılımlar, özel şirketler tarafından geliş
 - **Oltalama sayfalarına karşı dikkat:** "CHP üye girişi", "Parti içi anket", "Yürüyüş takibi" gibi sahte web siteleri en çok siyasi dönemlerde kullanılır. Parolanı sadece resmi uygulama veya adreste gir. Adres çubuğunu her zaman kontrol et.
 - **Sahte İnternet adresi (domain) taktiklerini tanı:** Gelişmiş tehdit grupları (APT), gerçek kurumların İnternet adreslerine çok benzeyen sahte adresler kaydeder. Örnekler:
   - `gov.hu` (Macar Hükümeti) yerine `qov.hu.com`
-  - `gov.pl` (Polonya Hükümeti) yerine `q0v.pl`
+  - `gov.pl` (Polonya Hükümeti) yerine `q0v.pl` (gerçek saldırıda: `poczta.mon.q0v.pl`)
   - `standartnews.com` (Bulgar haber sitesi) yerine `standartnevvs.com` (iki tane v harfi)
   - `kavkazcenter.com` (haber ajansı) yerine `kavkazcentr.info`
   - `osce.org` (AGİT) yerine `login-osce.org`
@@ -101,8 +101,8 @@ Devlet düzeyinde ticari casus yazılımlar, özel şirketler tarafından geliş
   - Kripto varlıklarla ödeme kabul eden, kayıt bilgisi gerektirmeyen VPN'ler tercih edilmeli
   - VPN uygulaması yerine WireGuard veya OpenVPN gibi açık kaynaklı araçlarla VPN profili kullanılmalı
   - Yeni değil, geçmişi olan köklü VPN sağlayıcıları seçilmeli
-- **Ayda bir yedek al ve tarat:** iPhone'da iTunes/Finder yedeklemesi ayda bir alınmalı. Bu yedek, Mobil Doğrulama Aracı (MVT) ile Pegasus ve benzeri yazılımların izini taramak için kullanılır.
-- **Sistem tanılama çalıştır ve harici diske yedekle:** iPhone'da Ses Yukarı + Ses Aşağı + Güç tuşuna aynı anda basılarak sistem tanılama (sysdiagnose) oluşturulur. Bu dosya, ileride forensik analiz gerektiğinde kanıt niteliği taşır. Harici bir diske kopyalanmalı.
+- **Ayda bir yedek al:** iPhone'da iTunes/Finder yedeklemesi ayda bir alınmalı. Şüphe doğarsa bir uzman bu yedekte Mobil Doğrulama Aracı (MVT) ile Pegasus ve benzeri yazılımların izini arayabilir. MVT uzmanlar içindir, kendi kendine teşhis için yapılmadı. Temiz çıkan sonuç da telefonun temiz olduğunu kanıtlamaz.
+- **Sistem tanılama çalıştır ve harici diske yedekle:** iPhone'da Ses Yukarı + Ses Aşağı + Güç tuşuna aynı anda 1-1,5 saniye basıp bırakarak sistem tanılama (sysdiagnose) oluşturulur. Bu dosya, ileride forensik analiz gerektiğinde kanıt niteliği taşır. Harici bir diske kopyalanmalı.
 - **Jailbreak kontrolü yapan uygulama kullan:** Saldırgan, tekrar tekrar kapat-aç nedeniyle usanmışsa sonunda kalıcılık (persistence) oluşturmak için cihazı jailbreak yapacaktır. Bu, saldırganın yakalanma olasılığının en yüksek olduğu andır. Jailbreak tespiti yapan bir uygulama kur.
 - **İşletim sistemi değiştirmeyi düşün:** iOS kullanıyorsan bir süre Android'e, Android kullanıyorsan iOS'a geçmeyi düşün. Bazı tehdit aktörleri yalnızca belirli bir işletim sistemi için geliştirilmiş exploit sistemi satın alır. İşletim sistemi değiştirmek saldırganın planını bozar.
 - **İkincil güvenli cihaz edin:** Yüksek risk altındaki siyasiler, GrapheneOS (güvenlikle sertleştirilmiş Android) çalıştıran ikincil bir cihaz edinmeli. İçine ön ödemeli SIM kart takılmalı veya yalnızca uçak modundayken kablosuz ağ (Wi-Fi) ve Tor ile bağlanılmalı. Telefon numarasına bağlı olmayan Session gibi mesajlaşma uygulamaları tercih edilmeli. Çünkü saldırgan telefon numaranı ele geçirirse WhatsApp, Signal, Telegram gibi tüm uygulamalardan seni hedefleyebilir.
@@ -114,7 +114,7 @@ Devlet düzeyinde ticari casus yazılımlar, özel şirketler tarafından geliş
 + Firefox Focus gibi alternatif tarayıcı kullan
 + Google Play Koruması açık tut (Android)
 + Dosyaları yalnızca kaynağını doğruladıktan sonra indir
-+ Ayda bir yedek al ve MVT ile tarat
++ Ayda bir yedek al, şüphe varsa bir uzmana MVT ile tarat
 + Güncellemeleri çıkar çıkmaz yükle
 - Bilinmeyen kaynaklardan uygulama yükleme
 - Yüksek risk altındaysan iMessage ve FaceTime'ı açık bırakma
@@ -171,7 +171,7 @@ Eğer bir siyasetçinin telefonuna Pegasus, Predator veya benzeri üst düzey bi
 
 **Saldırı zinciri:** Paralı casus yazılım saldırıları genellikle üç aşamalıdır:
 
-1. **İlk aşama:** Hedefe sıfır tıklama (zero-click) veya tek tıklama yöntemiyle casus yazılım bulaştırılır (WhatsApp sesli arama veya SMS ile gönderilen özel hazırlanmış mesaj).
+1. **İlk aşama:** Hedefe sıfır tıklama (zero-click) veya tek tıklama yöntemiyle casus yazılım bulaştırılır (uygulamalardaki bir açık veya özel hazırlanmış bir mesaj).
 2. **İkinci aşama:** Casus yazılım hedef cihazın tüm sensörlerine erişir: mikrofon, kamera, GPS, mesajlar, arama kayıtları, WhatsApp ve Signal verisi.
 3. **Üçüncü aşama:** Toplanan veriler şifrelenerek saldırganın sunucusuna gönderilir.
 

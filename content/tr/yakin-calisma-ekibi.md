@@ -17,7 +17,7 @@ Bir siyasetçinin en büyük gücü, ekibidir. Ama en büyük zafiyeti de ekibid
 
 {{< dodont >}}
 + Acil durumda geçici erişim ver, iş bitince parolayı değiştir
-+ Sosyal medya için Business Manager / Teams rolü kullan
++ Sosyal medya için Business Manager (Meta) ve yetki devri (X) kullan
 + Personel ayrılınca yetkileri tek tıkla geri al
 - Siyasetçinin hesap parolasını yakın çalışma ekibine verme
 - Sosyal medya parolasını danışmanlarla paylaşma
@@ -27,14 +27,14 @@ Bir siyasetçinin en büyük gücü, ekibidir. Ama en büyük zafiyeti de ekibid
 ## 30.2 Rol Tabanlı Yetki Yönetimi
 
 - **Kural:** Sosyal medya hesaplarını yönetecek danışmanlara parola verilmez. Bunun yerine platformların resmi araçları kullanılır:
-  - **Facebook / Instagram:** Business Manager üzerinden "Sayfa Yöneticisi / Editör" rolü.
-  - **X (Twitter):** Teams üzerinden "Katkıda Bulunan" rolü.
+  - **Facebook / Instagram:** Business Manager üzerinden kısmi erişim (yalnızca gereken görevler).
+  - **X (Twitter):** Yetki devri (Delegate) özelliği.
 - **Avantaj:** Danışman ayrıldığında yetkisi tek tıkla geri alınır. Parola değiştirmeye gerek kalmaz.
 
 {{< accordion question="Yetki matrisi" id="auth-matrix" >}}
 **Sosyal Medya Yetki Matrisi:**
-- **Facebook / Instagram:** Business Manager üzerinden "Sayfa Yöneticisi / Editör" rolü verilir. Danışman doğrudan parola bilmeden içerik yönetebilir.
-- **X (Twitter):** Teams üzerinden "Katkıda Bulunan" rolü verilir. Tweet atma ve yanıt verme yetkisi sınırlı tutulur.
+- **Facebook / Instagram:** Business Manager üzerinden kısmi erişim verilir. Danışman parolayı bilmeden içerik yönetebilir. Sayfayı silmeye kadar her şeye izin veren tam kontrolü en az kişide tut.
+- **X (Twitter):** Yetki devri (Delegate) ile üye davet edilir, yalnızca ihtiyacı olan rol verilir.
 - **Diğer platformlar:** Benzer rol tabanlı erişim araçları kullanılır. Ana parola asla paylaşılmaz.
 - **Ayrılma anında:** Tüm roller tek tıkla kaldırılır, parola değişikliğine gerek kalmaz.
 {{< /accordion >}}
@@ -56,7 +56,7 @@ Bir siyasetçinin en büyük gücü, ekibidir. Ama en büyük zafiyeti de ekibid
 ## 30.4 Personel Ayrılma Protokolü
 
 - **Kural:** Ekipten ayrılan her personel için derhal şu adımlar atılır:
-  1. Tüm sosyal medya hesaplarındaki yetkileri kaldırılır (Business Manager, Teams).
+  1. Tüm sosyal medya hesaplarındaki yetkileri kaldırılır (Business Manager, X yetki devri).
   2. Paylaşılan e-posta gruplarından, WhatsApp gruplarından çıkarılır.
   3. Ortak belge depolarına (Google Drive, Dropbox vb.) erişimi kesilir.
   4. Bildiği veya bilebileceği tüm parolalar derhal değiştirilir.
@@ -72,11 +72,11 @@ Bir siyasetçinin en büyük gücü, ekibidir. Ama en büyük zafiyeti de ekibid
   - **Acil:** Telefonla arama (tanıdık numara).
   - **Strateji:** Signal / kaybolan mesaj.
   - **Genel bilgi:** İş e-postası.
-  - **Sosyal medya:** Yalnızca Business Manager / Teams üzerinden.
+  - **Sosyal medya:** Yalnızca Business Manager ve X yetki devri üzerinden.
 - **Kural:** Siyasetçi her konuda "acil" diye rahatsız edilmez. Aciliyet derecesini belirleyen bir filtre mekanizması (yakın çalışma ekibi) zorunludur.
 
 {{< scenario label="Senaryo: Ayrılan Personel" >}}
-Ekipte iki yıldır çalışan danışman ayrılıyor. Ayrılış anında: Business Manager'dan Facebook/Instagram yetkileri kaldırılıyor, Twitter Teams'ten "Katkıda Bulunan" rolü siliniyor. Tüm WhatsApp gruplarından çıkarılıyor. Google Drive ortak klasör erişimi kesiliyor. Danışmanın bildiği tüm parolalar değiştiriliyor. Ofis anahtarı ve araç teslim alınıyor. Danışmanın telefonu kurum verilerini içeriyorsa fabrika ayarlarına döndürülüyor.
+Ekipte iki yıldır çalışan danışman ayrılıyor. Ayrılış anında: Business Manager'dan Facebook/Instagram yetkileri kaldırılıyor, X'teki devredilmiş yetkisi siliniyor. Tüm WhatsApp gruplarından çıkarılıyor. Google Drive ortak klasör erişimi kesiliyor. Danışmanın bildiği tüm parolalar değiştiriliyor. Ofis anahtarı ve araç teslim alınıyor. Danışmanın telefonu kurum verilerini içeriyorsa fabrika ayarlarına döndürülüyor.
 {{< /scenario >}}
 
 **Örnek senaryo:** Bir kampanyadan ayrılan çalışan, eski parolasıyla e-posta sistemine girmeye devam ediyor. Aylarca strateji belgelerini rakip ekibe sızdırıyor. Durum ancak bir güvenlik denetiminde, eski hesabın kapatılmadığı fark edilince ortaya çıkıyor. Ayrılma protokolü bu yüzden "güvenilir" kişiler için bile atlanmaz.

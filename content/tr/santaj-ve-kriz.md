@@ -29,7 +29,7 @@ Sakin kal. Derin bir nefes al. Ardından aşağıdaki adımları izle.
 
 ## 24.2 Adım Adım Ne Yapılır?
 
-1. **Tehdit kanıtını koru:** Gelen mesajları, e-postaları, arama kayıtlarını asla silme. Ekran görüntüsü al. Konuşmaların tamamını kaydet. Bunlar hukuki delildir. Mesajları sildiğinde savcılık sürecinde elinde kanıt kalmaz. Profil adresini ve tarihleri de kaydet. Kanıt elindeyse iletişimi kes, hesabı platforma bildir ve engelle.
+1. **Tehdit kanıtını koru:** Gelen mesajları, e-postaları, arama kayıtlarını asla silme. Ekran görüntüsü al. Konuşmaların tamamını kaydet. Bunlar hukuki delildir. Mesajları sildiğinde savcılık sürecinde elinde kanıt kalmaz. Profil adresini ve tarihleri de kaydet. Ekran görüntüsü aslın yerini tutmaz, mesajlar telefonunda da kalsın. Mahrem görüntüdeki kişi 18 yaşından küçükse önce aşağıdaki "Mağdur çocuksa" başlığını oku. Kanıt elindeyse iletişimi kes, hesabı platforma bildir ve engelle.
 
 2. **Şantajcının iddiasını doğrula:** "Elindeki video veya kayıt" gerçek mi, derin sahte mi? Bir uzmana göster. Derin sahte üretimi günümüzde çok kolaylaştı. Sadece gözle ayırt etmek her zaman mümkün değildir. Meta verileri inceleyen bir uzman, dosyanın gerçek olup olmadığını tespit edebilir.
 
@@ -47,7 +47,7 @@ Bu klasik bir baskı taktiğidir. Şantajcı acele ettirmek ister çünkü senin
 
 {{< checklist title="Şantaj Anı Acil Kontrol Listesi" >}}
 - Derin nefes alındı, ödeme yapılmadı
-- Gelen mesajların ekran görüntüsü alındı
+- Gelen mesajların ekran görüntüsü alındı (çocuğa ait mahrem görüntü hariç)
 - Mesaj kayıtları ve kanıtlar yedeklendi
 - Kanıt kaydedildikten sonra şantajcı platforma bildirildi ve engellendi
 - Avukat arandı
@@ -83,11 +83,24 @@ Seçim bölgeni ziyaret ettin, otele yerleştin. Akşam Instagram'dan "Ayşe" ya
 - Kanıtı kaydettikten sonra hesabı bildir ve engelle.
 - Avukatına ulaş.
 - Savcılığa suç duyurusunda bulun.
-- 18 yaşından büyüksen görüntünün yayılmasını engellemek için StopNCII.org'u kullan.
+- Görüntüde 18 yaşını doldurmuşsan yayılmasını engellemek için StopNCII.org'u, 18 yaşından küçüksen Take It Down'ı kullan.
 - Materyal gerçek mi, derin sahte mi, uzmana kontrol ettir.
 {{< /scenario >}}
 
-**Gerçek olay:** 2020'de yayımlanan bir inceleme raporu, Amazon kurucusu Jeff Bezos'un telefonuna 2018'de Suudi Arabistan veliaht prensi Mohammed bin Salman'ın WhatsApp hesabından gelen bir video dosyasıyla casus yazılım bulaştığını öne sürdü. Suudi yetkililer iddiayı reddetti, kullanılan yazılım kesinleşmedi. Yine de ders açık: tanıdığın bir hesaptan gelen dosya bile özel verilerinin sızmasına yol açabilir.
+### Mağdur çocuksa {#cocuk-magdur}
+
+Şantajcılar ergenleri de hedef alır. Çocuğun sana geldiğinde ilk tepkin, teknik her adımdan önemlidir.
+
+1. **Önce sakinleştir.** "Suç sende değil, bunu birlikte çözeceğiz" de. Suçlama, ceza verme.
+2. **Ödeme yapma, yeni görüntü gönderilmesine izin verme.**
+3. **Yazışmayı kaydet.** Tehdit mesajlarının, kullanıcı adının, profil adresinin, tarihlerin ve ödeme bilgilerinin ekran görüntüsünü al. Bunlar delildir ve almakta sakınca yoktur.
+4. **Mahrem görüntünün kendisini çoğaltma.** Ekran görüntüsünü alma, indirme, kimseye gönderme. Çocuğun müstehcen görüntüsünü çoğaltmak, depolamak veya bulundurmak suçtur (TCK 226/3). Görüntü sohbetin içindeyse sohbeti silme, olduğu yerde bırak.
+5. **Telefonu olduğu gibi götür.** Bekletmeden savcılığa veya en yakın karakola git, görüntünün telefonda olduğunu söyle. Tespiti onlar yapsın. Görüntü silinmek üzereyse ya da çocuk tehlikedeyse hemen 112'yi ara. Mümkünse yanında bir avukat olsun. Gücün yetmiyorsa baronun adli yardım bürosuna başvur.
+6. **Yayılmasını engelle.** [Take It Down](https://takeitdown.ncmec.org/tr/), 18 yaşından küçükken çekilmiş görüntüler içindir. Türkçe ve ücretsizdir, görüntü cihazdan çıkmaz.
+
+Bunu tek başına okuyan bir çocuksan: suç sende değil. Bugün güvendiğin bir yetişkine anlat.
+
+**Gerçek olay:** 2020'de yayımlanan bir inceleme raporu, Amazon kurucusu Jeff Bezos'un telefonuna 2018'de Suudi Arabistan veliaht prensi Mohammed bin Salman'ın WhatsApp hesabından gelen bir video dosyasıyla casus yazılım bulaştığını öne sürdü. İnceleme telefonda zararlı yazılımın kendisini bulamadı, Suudi yetkililer iddiayı reddetti. Kesinleşmemiş bir iddia bu, yine de ders açık: tanıdığın bir hesaptan gelen dosya bile özel verilerinin sızmasına yol açabilir.
 
 ## 24.4 Kamu Görevlisi Özel: Medya ve Kriz İletişimi
 
@@ -152,6 +165,7 @@ Bu konuda daha detaylı bilgi için [Derin Sahte (Deepfake)](/deepfake/) bölüm
 - Paniğe kapılıp ödeme yapma
 - Şantajcıyla pazarlık yapma, onu tehdit etme
 - Kanıt olan mesajları silme
+- Çocuğa ait mahrem görüntüyü kopyalama veya kimseye gönderme
 - Avukatına danışmadan açıklama yapma
 - Sosyal medyadan şantajcıya açıkça yanıt verme
 - Olayı görmezden gelme

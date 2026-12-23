@@ -252,7 +252,7 @@ Mobil APK/IPA, kolayca decompile edilebilir. Banka uygulamasında hardcoded secr
 # APK decompile
 apktool d bankapp.apk
 # → Java koduna yakın kaynak
-# → Smali code
+# → Smali code (Java'ya yakin kaynak icin jadx kullan)
 # → AndroidManifest.xml
 # → strings.xml
 # → Tüm görseller, layout'lar

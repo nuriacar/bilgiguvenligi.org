@@ -29,21 +29,21 @@ Bir siyasetçinin telefonu düşün. Sabah kahvaltıda aile grubuna mesaj atar, 
 ## 29.2 "Kozmik Oda" Kuralı
 
 - **Kural:** Kritik ve gizli toplantıların yapıldığı odalara özel kalem dahil hiç kimsenin telefonu, akıllı saati, tableti sokulmaz.
-- **Uygulama:** Toplantı öncesi tüm cihazlar kapıda toplanır. Sadece siyasetçinin (gerekirse) cihazı odada kalır.
+- **Uygulama:** Toplantı öncesi tüm cihazlar kapıda toplanır. Kural siyasetçi için de geçerlidir. Bir cihaz mutlaka gerekiyorsa yalnızca o içeri alınır ve odadaki herkes bunu bilir.
 - **Neden:** Ortam dinlemesi ve gizli kayıtlar çoğunlukla "bizden" denen kişilerin sızdırılan cihazlarıyla yapılır.
 
 {{< alert level="warning" >}}Kozmik oda kuralı ihlal edildiğinde, toplantı içeriği anında sızdırılabilir. Özel kalem dahil hiç kimsenin cihazı kritik toplantı odasına sokulmaz.{{< /alert >}}
 
 ## 29.3 Kamera Kapatıcılar
 
-- **Kural:** Tüm dizüstü bilgisayar, tablet ve telefon kameralarında fiziksel kamera kapatıcı (webcam cover) takılı ve kapalı durur.
+- **Kural:** Tüm dizüstü bilgisayar, tablet ve telefon kameralarında fiziksel kamera kapatıcı (webcam cover) takılı ve kapalı durur. MacBook'ta kalın kapatıcı kullanma: Apple, kapak kapanırken ekranın zarar görebileceğini söylüyor. 0,1 mm'den kalınsa kapağı kapatmadan çıkar veya çıkarılabilir bant kullan.
 - **Kural:** Telefon masada dururken arka kamera daima zemine veya bir yüzeye bakacak şekilde konur.
 
 ## 29.4 Akıllı Saat ve Giyilebilir Cihaz Güvenliği
 
 - **Kural:** Akıllı saat, fitness bilekliği ve benzeri giyilebilir cihazlar (wearable) da tıpkı telefon gibi mikrofon, kamera, konum ve veri taşıyabilir.
 - **Kural:** "Kozmik Oda" kuralı akıllı saatleri de kapsar. Toplantılara akıllı saatle girilmez.
-- **Yap:** Akıllı saatte Bluetooth toplantı süresince kapatılır. Bağlı olduğu telefon aracılığıyla ses veya veri sızabilir.
+- **Yap:** Akıllı saat toplantı süresince odanın dışında bırakılır. Bluetooth'u kapatmak yetmez: birçok saatin kendi hattı vardır veya kaydı sonra aktarır.
 - **Kural:** Saatin kaydettiği sağlık verileri, konum geçmişi ve günlük rutin bilgiler hassastır. Saatin parolasız olmamasına dikkat edilir.
 
 ## 29.5 Şarj ve Temin Güvenliği
@@ -59,7 +59,7 @@ Bir siyasetçinin telefonu düşün. Sabah kahvaltıda aile grubuna mesaj atar, 
 - Özel telefonda otomatik yedekleme kapatıldı
 - İş telefonuna sadece iş amaçlı uygulamalar yüklendi
 - Her iki telefonda fiziksel kamera kapatıcı takıldı
-- Akıllı saat toplantılarda kapatılıyor
+- Akıllı saat toplantı odasının dışında bırakılıyor
 - Şarj aleti güvenilir kaynaktan temin edildi
 {{< /checklist >}}
 

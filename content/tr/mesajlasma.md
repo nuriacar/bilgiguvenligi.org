@@ -76,7 +76,7 @@ Telefonuna bir SMS gelir: "PTT Kargo: Paketin teslim edilemedi, teslimat ücreti
 - **Yap:** Parola kopyaladıktan sonra başka bir şey kopyalayarak panoyu temizle. Bazı parola yöneticileri bunu otomatik yapar.
 
 {{< checklist title="WhatsApp Güvenlik Kontrol Listesi" >}}
-- İki adımlı doğrulama (6 haneli PIN) aktif
+- İki adımlı doğrulama aktif
 - Grup davet ayarı "Yalnızca rehberimdekiler"
 - Bağlı cihazlar kontrol edildi, tanınmayan yok
 - Kilit ekranında mesaj içeriği gizli

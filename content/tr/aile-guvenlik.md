@@ -38,7 +38,7 @@ Bu yalnızca siyasetçiler için geçerli değil. Bir hakimin, bir polis müdür
 
 ## 33.4 Hizmetliler ve Ev Çalışanları
 
-- **Kural:** Siyasetçinin evinde çalışan temizlik personeli, bakıcı, aşçı gibi kişilerin cihazları da güvenlik kontrolünden geçirilmelidir. Ev içindeki cihazlar evin güvenlik seviyesini belirler.
+- **Kural:** Siyasetçinin evinde çalışan temizlik personeli, bakıcı, aşçı gibi kişilere ayrı bir misafir Wi-Fi ağı ver ve kuralları baştan yazılı konuş: evde fotoğraf çekilmez, aile hakkında paylaşım yapılmaz, çalışma odasına telefonla girilmez. Kişisel telefonlarını karıştırma, bu onların özel hayatıdır.
 - **Kural:** Evdeki kablosuz ağ (Wi-Fi) güçlü bir parolayla korunmalı, WPA2 veya WPA3 kullanmalıdır. Ağın adını gizlemek güvenlik sağlamaz. Misafir ve hizmetliler için ayrı bir "misafir ağı" oluşturulmalıdır.
 - **Kural:** Evdeki akıllı cihazlar (kamera sistemleri, sesli asistan, akıllı TV) güvenli parola ile korunmalı ve varsayılan parolalar değiştirilmelidir. İnternete bağlı bir akıllı kamera, zayıf parolayla saldırgana evin içini gösterebilir.
 
@@ -113,7 +113,7 @@ Yaşlı kullanıcılar, dijital güvenlik konusunda en kırılgan gruptur. Tekno
 - Paylaşımlarında siyasetçi aile bireyinin fotoğraflarını etiketleme.
 
 **5. Cihaz paylaşımı ve yedekleme:**
-- Yaşlı kullanıcının cihazına düzenli olarak uzaktan yardım (TeamViewer gibi güvenli bir yazılımla) bağlanarak güncelleme ve güvenlik kontrolü yap.
+- Yaşlı kullanıcının cihazına düzenli olarak uzaktan yardım (TeamViewer gibi güvenli bir yazılımla) bağlanarak güncelleme ve güvenlik kontrolü yap. Bağlantıyı hep sen başlat, iş bitince programı kapat veya kaldır. Şu kuralı öğret: "Bilgisayarına sadece ben bağlanırım, o da önce konuştuktan sonra." Dolandırıcılar da aynı programları kullanır.
 - Otomatik yedeklemeyi aç (iCloud veya Google yedekleme).
 - Haftalık güvenlik kontrolü: son gelen mesajları, uygulama izinlerini, güncellemeleri birlikte kontrol et.
 

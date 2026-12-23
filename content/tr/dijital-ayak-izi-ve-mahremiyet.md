@@ -38,7 +38,7 @@ Telefonunda bir uygulama kullanıyorsun. O uygulama, senin kim olduğunu, nerede
 - **Veri brokerları:** Senin hakkında toplanan verileri satın alıp satan şirketler (Türkiye'de de faaliyet gösteriyorlar)
 - **Uygulamalar:** Kullandığın neredeyse her uygulama bir miktar veri toplar
 
-**Gerçek olay:** 2018'de Cambridge Analytica skandalı ortaya çıktı. 87 milyon Facebook kullanıcısının verisi, bir test uygulaması aracılığıyla izinsiz toplandı. Bu veriler, kullanıcıların psikolojik profillerini çıkarmak ve onları siyasi reklamlarla hedeflemek için kullanıldı. Kullanıcılar sadece bir test yaptıklarını sanıyordu ama aslında tüm sosyal ağlarını, beğenilerini, paylaşımlarını bir şirkete teslim etmişlerdi. Veriler, seçim kampanyalarında kullanıldı. Bu olay, basit bir testin bile ne kadar büyük bir veri sızıntısına yol açabileceğini gösterdi.
+**Gerçek olay:** 2018'de Cambridge Analytica skandalı ortaya çıktı. 87 milyon Facebook kullanıcısının verisi, bir test uygulaması aracılığıyla izinsiz toplandı. Bu veriler, kullanıcıların psikolojik profillerini çıkarmak ve onları siyasi reklamlarla hedeflemek için kullanıldı. Bu kişilerin çoğu testi hiç yapmamıştı: testi yapan arkadaşları yüzünden onların verisi de toplandı. Veriler, seçim kampanyalarında kullanıldı. Bu olay, basit bir testin bile ne kadar büyük bir veri sızıntısına yol açabileceğini gösterdi.
 
 ## 14.4 Dijital Ayak İzini Azaltma Yöntemleri
 

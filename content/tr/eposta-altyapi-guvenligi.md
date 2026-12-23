@@ -4,7 +4,7 @@ description: 'SPF, DKIM, DMARC, BIMI, BEC savunması, e-posta altyapı sertleşt
 hero: '/img/hero/mesajlasma.webp'
 ---
 
-İş dünyasının #1 iletişim aracı hâlâ e-posta. Ve saldırganların en sevdiği kapılardan biri. Verizon'un 2024 Veri İhlali Araştırmaları Raporu'na (DBIR) göre ihlallerin %15'inde ilk giriş yolu oltalama. Bir çalışan hata yapar, saldırgan şirket domaininden çıktı gibi görünen bir e-posta gönderir, muhasebe "CEO'dan" gelen talimatla parayı yurt dışına gönderir. Bu senaryonun adı: BEC (Business Email Compromise). 2023'te yalnızca FBI'ın şikayet merkezine (IC3) bildirilen BEC kaybı 2,9 milyar dolar.
+İş dünyasının #1 iletişim aracı hâlâ e-posta. Ve saldırganların en sevdiği kapılardan biri. Verizon'un 2026 Veri İhlali Araştırmaları Raporu'na (DBIR) göre ihlallerin %16'sında ilk giriş yolu oltalama. Bir çalışan hata yapar, saldırgan şirket domaininden çıktı gibi görünen bir e-posta gönderir, muhasebe "CEO'dan" gelen talimatla parayı yurt dışına gönderir. Bu senaryonun adı: BEC (Business Email Compromise). 2025'te yalnızca FBI'ın şikayet merkezine (IC3) bildirilen BEC kaybı yaklaşık 3 milyar dolar.
 
 E-posta altyapı güvenliği, "kimin kim olduğu" belirsizliğini ortadan kaldırır. SPF (hangi IP'ler bizim adımıza mail atabilir), DKIM (imzalı mail), DMARC (politika uygulama), MTA-STS (TLS zorunluluğu) gibi standartlar, kurumunun mail adresini başkasının taklit etmesini zorlaştırır. Teknik kurulumdan önce farkındalık eğitimi; sonra sürekli izleme.
 
@@ -143,13 +143,15 @@ v=spf1 include:spf.protection.outlook.com -all
 
 **Google Workspace:**
 ```
-v=spf1 include:_spf.google.com -all
+v=spf1 include:_spf.google.com ~all
 ```
 
-**AWS SES:**
+**AWS SES (özel MAIL FROM alt alan adında, örneğin `bounce.sirketiniz.com`):**
 ```
-v=spf1 include:amazonses.com -all
+v=spf1 include:amazonses.com ~all
 ```
+
+SES varsayılan olarak zarf adresinde kendi alan adını kullanır. SPF o zaman Amazon için geçer, senin alan adın için geçmez ve DMARC ile hizalanmaz. Özel bir MAIL FROM alan adı kur, alan adın için DKIM imzasını aç veya ikisini de yap.
 
 **Mailchimp/Sendgrid ile pazarlama mailleri:**
 Ayrıca `mail.sirketiniz.com` gibi subdomain kullanın. Ana domain itibarı korunur.
@@ -171,7 +173,7 @@ Ayrıca `mail.sirketiniz.com` gibi subdomain kullanın. Ana domain itibarı koru
 - Çalışanlar "CEO acil" maillerini uygulamadan önce telefonla doğruluyor
 {{< /checklist >}}
 
-**Gerçek olay:** Ağustos 2019'da otomotiv parça üreticisi Toyota Boshoku'nun Avrupa'daki bir iştiraki, sahte ödeme talimatıyla kandırıldı. Şirket, beklenen kaybı en fazla yaklaşık 4 milyar yen (37 milyon dolar) olarak açıkladı. Talimatın sahte olduğu, ödeme yapıldıktan sonra anlaşıldı. Bu tek bir örnek: FBI'ın şikayet merkezi IC3, 2023'te 21.489 BEC şikayeti ve 2,9 milyar dolar kayıp kaydetti.
+**Gerçek olay:** Ağustos 2019'da otomotiv parça üreticisi Toyota Boshoku'nun Avrupa'daki bir iştiraki, sahte ödeme talimatıyla kandırıldı. Şirket, beklenen kaybı en fazla yaklaşık 4 milyar yen (37 milyon dolar) olarak açıkladı. Talimatın sahte olduğu, ödeme yapıldıktan sonra anlaşıldı. Bu tek bir örnek: FBI'ın şikayet merkezi IC3, 2025'te 24.768 BEC şikayeti ve yaklaşık 3 milyar dolar kayıp kaydetti.
 
 **Benzetme:** E-posta, fiziksel posta gibidir. SPF, "bizim postanenin bu arabayı kullandığını" beyan eder. DKIM, her zarfın mühürlenmiş damgasıdır. DMARC, postaneye "damgasız ya da yanlış arabayla geleni kabul etme" emridir. MTA-STS, "kuryeyi, takip edilebilir güvenli yoldan gönder" zorunluluğudur.
 

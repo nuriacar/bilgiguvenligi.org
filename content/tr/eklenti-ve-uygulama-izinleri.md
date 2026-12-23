@@ -94,7 +94,7 @@ Tarayıcı eklentileri de birer uygulamadır. Onların da izinleri vardır:
 **Benzetme:** Uygulama izinleri, evine gelen bir misafire verdiğin yetkiler gibidir. Birine evinin anahtarını verirsen her an gelebilir. Birine sadece zili çalmasına izin verirsen sadece kapıda durur. Her uygulamaya evinin anahtarını verme.
 
 {{< scenario label="Senaryo: El Feneri Uygulaması" >}}
-Telefonuna bir el feneri uygulaması indirdin. Kurarken "Kamera, rehber, konum ve mikrofon erişimi istiyor" uyarısı çıktı. "Kabul et" dedin, çünkü feneri kullanmak istiyordun. Oysa bir fener uygulamasının sadece kameraya (flaş ışığı için) ihtiyacı var. Rehberine neden baksın? Konumunu neden bilsin? Uygulama arka planda rehberini alıp bir sunucuya gönderiyor, senin haberin olmadan. Ayarlara gir, izinleri kontrol et: sadece kamera izni kalsın, diğerlerini kapat. Gereksiz izin isteyen uygulama, şüpheye değer.
+Telefonuna bir el feneri uygulaması indirdin. Kurarken "Kamera, rehber, konum ve mikrofon erişimi istiyor" uyarısı çıktı. "Kabul et" dedin, çünkü feneri kullanmak istiyordun. Oysa bir fener uygulamasının bunların hiçbirine ihtiyacı yok, güncel telefonlarda ışığı yakmak için kamera izni bile gerekmez. Rehberine neden baksın? Konumunu neden bilsin? Uygulama arka planda rehberini alıp bir sunucuya gönderiyor, senin haberin olmadan. Ayarlara gir, izinlerin hepsini kapat. Daha iyisi uygulamayı sil: telefonunun kendi feneri var. Gereksiz izin isteyen uygulama, şüpheye değer.
 {{< /scenario >}}
 
 {{< accordion question="Bir uygulamanın izinlerini nasıl geri alırım?" id="izin-geri-al" >}}

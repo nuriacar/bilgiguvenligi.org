@@ -26,7 +26,7 @@ Ama bu bir "ön deneme"ydi. Gelecekteki deepfake'ler çok daha kusursuz olacak.
 
 **Biden Ses Deepfake Robocall (Ocak 2024)**
 
-ABD'nin New Hampshire eyaletinde, Demokratik parti ön seçimlerinden iki gün önce, binlerce seçmen telefonla arandı (tahminler 5.000 ile 25.000 arasında). Arayan kişi ABD Başkanı Joe Biden'dı (en azından öyle düşünülüyordu). Ses, seçmenlere ön seçimde oy kullanmamalarını söylüyordu. Ancak bu ses tamamen yapay zekâ ile üretilmişti. Aramaları siyasi bir danışman yaptırdı. ABD iletişim kurumu FCC ona 2024'te 6 milyon dolar ceza kesti. FCC (ABD İletişim Komisyonu) ardından robocall'larda yapay zekâ sesini yasakladı.
+ABD'nin New Hampshire eyaletinde, Demokratik parti ön seçimlerinden iki gün önce, binlerce seçmen telefonla arandı (tahminler 5.000 ile 25.000 arasında). Arayan kişi ABD Başkanı Joe Biden'dı (en azından öyle düşünülüyordu). Ses, seçmenlere ön seçimde oy kullanmamalarını söylüyordu. Ancak bu ses tamamen yapay zekâ ile üretilmişti. Aramaları siyasi bir danışman yaptırdı. ABD İletişim Komisyonu (FCC) Şubat 2024'te, otomatik aramalarda izinsiz yapay zekâ sesinin yasa dışı olduğuna karar verdi. Eylül 2024'te danışmana 6 milyon dolar ceza kesti. Danışman 2025'te New Hampshire'daki ceza davasında beraat etti.
 
 **Slovakya Seçimi Ses Deepfake (Eylül 2023)**
 

@@ -128,7 +128,7 @@ DLP, kişisel verinin kurum dışına izinsiz çıkmasını engellemeye yarar am
 {{< /accordion >}}
 
 {{< accordion question="Yama yönetimi (patch management) KVKK açısından neden kritik?" id="yama-yonetimi" >}}
-Bilinen bir zafiyetin yaması çıktıktan sonra kapatılmaması, "gerekli teknik tedbirin alınmaması" olarak değerlendirilebilir. Equifax tarzı büyük ihlallerin çoğu aylar önce yaması çıkmış zafiyetlerin kapatılmamasından kaynaklandı. Kritiklik sırasına göre yama SLA'sı tanımla, uygulanmayı test et, doğrula. Yama yapılmadığı belgelendirilemezse, ihlal anında "elimizden gelmiyordu" savunması geçersizdir.
+Bilinen bir zafiyetin yaması çıktıktan sonra kapatılmaması, "gerekli teknik tedbirin alınmaması" olarak değerlendirilebilir. 2017'deki Equifax ihlali, yaması Mart'ta çıkmış bir zafiyetin aylarca kapatılmamasından kaynaklandı. Kritiklik sırasına göre yama SLA'sı tanımla, uygulanmayı test et, doğrula. Yama yapılmadığı belgelendirilemezse, ihlal anında "elimizden gelmiyordu" savunması geçersizdir.
 {{< /accordion >}}
 
 ## İlgili Bölümler

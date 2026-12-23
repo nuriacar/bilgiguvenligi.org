@@ -78,7 +78,7 @@ docker run -v "$(pwd)":/zap/wrk/:rw -t zaproxy/zap-stable zap-full-scan.py \
     -r zap-report.html
 ```
 
-ZAP raporu şunları bulur:
+Temel tarama pasiftir: siteyi gezer, yanıtlara bakar, saldırı göndermez. Tam tarama gerçekten saldırı dener. İkisi birlikte şunları bulabilir:
 - SQL injection açıkları (forma `' OR 1=1` gönderir, yanıtı analiz eder)
 - XSS açıkları (forma `<script>alert(1)</script>` gönderir)
 - Missing security headers (HSTS, X-Frame-Options, CSP)
@@ -200,16 +200,10 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1, SHA ile sabit
-      - name: Bandit ile Python kod tara
+      - name: Bandit ile tara, HIGH severity varsa basarisiz ol
         run: |
           pip install bandit
-          bandit -r src/ -f json -o bandit-report.json || true
-      - name: HIGH severity varsa basarisiz ol
-        run: |
-          if grep -q '"issue_severity": "HIGH"' bandit-report.json; then
-            echo "HIGH severity guvenlik açığı bulundu!"
-            exit 1
-          fi
+          bandit -r src/ --severity-level high
 
   # 2. SCA: Bagimlilik taramasi
   dependency-check:
@@ -252,7 +246,7 @@ Bu pipeline'da:
 3. `trufflehog` secret sızıntısı arar
 4. `trivy` Docker image'ı tarar
 
-Herhangi bir adımda HIGH/CRITICAL bulunursa pipeline durur. Kod üretime ulaşamaz. (Bunun için GitHub'da branch protection ile bu job'ları zorunlu yap.)
+Bir adım sorun bulursa pipeline durur: `bandit` HIGH bulguda, `pip-audit` bilinen her açıkta, `trufflehog` sızmış bir secret'ta, `trivy` CRITICAL/HIGH açıkta. Kod üretime ulaşamaz. (Bunun için GitHub'da branch protection ile bu job'ları zorunlu yap.)
 
 **Neden tag değil SHA?** Mart 2026'da saldırganlar `trivy-action` deposunu ele geçirdi ve 0.35.0'dan eski sürüm tag'lerinin neredeyse tamamını, CI secret'larını çalan bir koda yönlendirdi (CVE-2026-33634). `@0.20.0` gibi bir tag kullanan pipeline'lar, tek satır değiştirmeden zararlı kodu çalıştırdı. Commit SHA'sı ise başka bir koda yönlendirilemez. SHA'ları güncel tutmak için Dependabot veya Renovate kullan.
 

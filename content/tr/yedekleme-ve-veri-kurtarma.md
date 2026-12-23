@@ -80,7 +80,7 @@ Telefonun elinden kaydı, yere düştü. Ekran kırıldı, telefon açılmıyor.
 ## 19.6 Veri Kurtarma Araçları
 
 - **Silinen dosyalar:** Bir dosyayı sildikten sonra hemen yeni bir şey yazma. Silinen dosyalar tamamen gitmez, üzerine yeni veri yazılana kadar kurtarılabilir.
-- **Android:** DiskDigger gibi uygulamalar silinen fotoğrafları kurtarabilir (telefonun köklendiyse).
+- **Android:** DiskDigger gibi uygulamalar silinen bazı fotoğrafları kurtarabilir. Köklenmemiş telefonda sonuç sınırlıdır; sırf bunun için telefonunu kökleme.
 - **iPhone:** Silinen fotoğraflar "Son Silinenler" albümünde 30 gün kalır.
 - **Bilgisayar:** Recuva (Windows) veya TestDisk ile silinen dosyalar kurtarılabilir.
 - **Kural:** Profesyonele ihtiyacın varsa veri kurtarma firmalarına başvur. Ama çok pahalı olabilir.

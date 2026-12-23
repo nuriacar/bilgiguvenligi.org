@@ -94,7 +94,7 @@ Bir fotoğraf gerçekten o haberle mi alakalı, yoksa yıllar önce çekilmiş b
 **2. Ters video arama:**
 
 - **InVID/WeVerify:** Tarayıcı eklentisi. Videoyu karelere bölüp her kareyi ters görsel aramaya gönderir. Euronews ve diğer haber kuruluşlarının geliştirdiği profesyonel araç.
-- **YouTube DataViewer:** Amnesty International'ın aracı. YouTube videosunun gerçek yükleme tarihini gösterir.
+- **YouTube DataViewer:** Amnesty International'ın aracı. YouTube videosunun gerçek yükleme tarihini gösterir. Bazen açılmıyor; o durumda InVID/WeVerify eklentisini kullan.
 
 **3. Kaynak kontrolü:**
 

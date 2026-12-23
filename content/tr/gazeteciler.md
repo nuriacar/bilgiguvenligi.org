@@ -32,7 +32,7 @@ Bir gazetecinin en değerli varlığı haber kaynaklarıdır. Kaynak kimliğinin
 
 ### Kaynakla İlk Temas
 
-- Kaynağa ilk mesajında kendini tanıt ama doğrudan haber konusuna girme. "Merhaba, X konusu hakkında konuşmak istiyorum. Signal kullanıyor musun?" gibi bir giriş yap.
+- Kaynağa ilk mesajında kendini tanıt ama doğrudan haber konusuna girme. "Merhaba, ben gazeteci [adın]. Seninle güvenli bir kanaldan konuşmak isterim. Signal kullanıyor musun?" gibi bir giriş yap.
 - Kaynağa Signal kurulumu ve kullanımı konusunda yardımcı ol. Kaynak teknik bilgiye sahip değilse adım adım rehberlik et. Signal kullanımı için: [Mesajlaşma Güvenliği →](/mesajlasma/)
 - Kaynağın kullandığı cihazın güvenliğini sorgula. "Telefonunu başkası kullanıyor mu?" veya "Başkalarının erişebileceği bir uygulama var mı?"
 - İlk temas mümkünse yüz yüze yapılmalıdır. Mümkün değilse şifreli bir kanal seç.
@@ -73,7 +73,7 @@ Edward Snowden'ın NSA belgelerini sızdırma süreci, kaynak koruması için ge
 
 Kaynakların sana güvenli bir şekilde belge gönderebilmesi için anonim sızıntı platformları kullan:
 
-- **SecureDrop:** En yaygın kullanılan açık kaynaklı sızıntı platformudur. Tor ağı üzerinden çalışır. Hem kaynak hem gazeteci kimliği gizli kalır. Birçok büyük haber kuruluşu (The Guardian, The New Yorker, Washington Post) SecureDrop kullanır.
+- **SecureDrop:** En yaygın kullanılan açık kaynaklı sızıntı platformudur. Tor ağı üzerinden çalışır. Hem kaynak hem gazeteci kimliği gizli kalır. Birçok büyük haber kuruluşu (The Guardian, Washington Post gibi) SecureDrop kullanır.
 - **Kendi SecureDrop instance'ını** kurmak teknik bilgi gerektirir. Alternatif olarak, kaynağını doğrudan sana e-posta göndermek yerine ProtonMail gibi şifreli bir servise yönlendir.
 - Tor Browser üzerinden .onion adreslerine erişmek, anonimlik için kritiktir. Tor kullanımı: [Mesajlaşma Güvenliği →](/mesajlasma/)
 
@@ -86,7 +86,7 @@ Kaynakların sana güvenli bir şekilde belge gönderebilmesi için anonim sız�
 </thead>
 <tbody>
 <tr><td>Signal</td><td>Kaynak iletişimi</td><td>Yok</td></tr>
-<tr><td>ProtonMail / Tutanota</td><td>Güvenli e-posta</td><td>Gmail+PGP (karmaşık)</td></tr>
+<tr><td>Proton Mail / Tuta (eski adı Tutanota)</td><td>Güvenli e-posta</td><td>Gmail+PGP (karmaşık)</td></tr>
 <tr><td>Tor Browser</td><td>Anonim araştırma</td><td>Yok</td></tr>
 <tr><td>Tails</td><td>İz bırakmayan çalışma</td><td>Yok</td></tr>
 <tr><td>VeraCrypt</td><td>Disk şifreleme</td><td>BitLocker (Windows)</td></tr>

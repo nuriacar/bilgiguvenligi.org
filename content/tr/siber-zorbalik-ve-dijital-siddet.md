@@ -37,14 +37,14 @@ Dijital şiddet de fiziksel şiddet kadar gerçektir. Yaşanan kaygı, korku ve 
 ## 35.2 İlk An: Ne Yapmalı?
 
 - **Panik yapma.** Derin nefes al. Duygusal tepki verme.
-- **Ekran görüntüsü al.** Her şeyi belgelemek için ekran görüntüsü al. Tarih, saat, gönderici görünsün.
-- **Cevap verme.** Şiddet uygulayana cevap vermek onu güçlendirir. Engelle ve bildir.
+- **Ekran görüntüsü al.** Her şeyi belgelemek için ekran görüntüsü al. Tarih, saat, gönderici görünsün. Bunu engellemeden önce yap: engelledikten sonra profile ulaşamayabilirsin.
+- **Cevap verme.** Şiddet uygulayana cevap vermek onu güçlendirir. Kanıtı kaydettikten sonra engelle ve bildir.
 - **Konuşmaları silme.** Kanıt olarak sakla. Silme.
 - **Güvenilir birine anlat.** Yalnız başınaymış gibi hissetsen bile birine anlat.
 
 {{< dodont >}}
 + [asgari] Ekran görüntüsü al, kanıt topla
-+ Saldırganı engelle ve platforma bildir
++ Kanıtı kaydettikten sonra saldırganı engelle ve platforma bildir
 + Güvenilir birine anlat, yalnız kalma
 + [en iyisi] Hukuki yardım al (savcılığa başvur)
 - Saldırgana cevap verme
@@ -69,10 +69,12 @@ Her platformun kendi engelleme ve bildirme yöntemi vardır. Genel kurallar:
 
 - Ekran görüntülerini al (tarih ve saat görünsün)
 - Mesajları silme, uygulamada kalsın
-- Gönderenin profilini ve kullanıcı adını kaydet
+- Gönderenin kullanıcı adını, profil adresini ve gönderinin bağlantısını (URL) kaydet
 - Varsa e-posta başlıklarını (header) sakla
 - Tüm kanıtları birden fazla yerde sakla (bulut, bilgisayar, USB)
 - Kanıtları değiştirme, orijinal haliyle sakla
+- Çocuğa ait mahrem görüntüyü kopyalama ([çocuk mağdur için adımlar](/santaj-ve-kriz/#cocuk-magdur))
+- Ekran görüntüsü ve ses kaydının delil değeri: [Yasal Haklar, 31.6](/yasal-haklar/)
 
 ## 35.5 Hukuki Haklar
 
@@ -121,11 +123,11 @@ Unutma: bu senin suçun değil ve sessiz kalmak zorunda değilsin. Yasalar senin
 {{< /checklist >}}
 
 {{< accordion question="Siber zorbalığa uğrayınca kanıtları nasıl saklamalıyım?" id="kanit-saklama" >}}
-Ekran görüntülerini al ama orijinal mesajları silme. Bazı platformlarda silinen mesajlar kanıt sayılmayabilir. Görüntüde tarih, saat ve gönderenin kullanıcı adı görünsün. Kanıtları tek bir cihazda tutma: buluta, bilgisayara ve USB'ye kopyala. Gönderenin profil linkini (URL) da kaydet, çünkü kullanıcı adı sonradan değişebilir. E-posta ile tehdit geldiyse e-posta başlıklarını (header) da sakla; buradan gönderenin IP adresi tespit edilebilir.
+Ekran görüntülerini al ama orijinal mesajları silme. Mesajın aslı yoksa ekran görüntüsü tek başına yetmeyebilir. Görüntüde tarih, saat ve gönderenin kullanıcı adı görünsün. Kanıtları tek bir cihazda tutma: buluta, bilgisayara ve USB'ye kopyala. Gönderenin profil linkini (URL) da kaydet, çünkü kullanıcı adı sonradan değişebilir. E-posta ile tehdit geldiyse e-posta başlıklarını (header) da sakla; gönderenin izini bulmaya yarayabilir.
 {{< /accordion >}}
 
 {{< accordion question="Hakaret ve tehdit için nereye başvurabilirim?" id="hakaret-basvuru" >}}
-Önce platforma bildir ve engelle. Sonra en yakın karakola veya cumhuriyet başsavcılığına suç duyurusunda bulun. Yanında kanıt dosyalarını (ekran görüntüleri) götür. Tehdit (TCK 106), ısrarlı takip (TCK 123/A), hakaret (TCK 125), özel hayatın gizliliğini ihlal (TCK 134) ve kişisel verileri yayma (TCK 136) suçtur. Bir şirket veya kurum verilerini izinsiz kullandıysa önce ona, sonuç alamazsan Kişisel Verileri Koruma Kurulu'na başvur. Avukatın varsa süreç daha hızlı işler.
+Önce kanıtı kaydet, sonra platforma bildir ve engelle. Ardından en yakın karakola veya cumhuriyet başsavcılığına suç duyurusunda bulun. Yanında kanıt dosyalarını (ekran görüntüleri) götür. Tehdit (TCK 106), ısrarlı takip (TCK 123/A), hakaret (TCK 125), özel hayatın gizliliğini ihlal (TCK 134) ve kişisel verileri yayma (TCK 136) suçtur. Bir şirket veya kurum verilerini izinsiz kullandıysa önce ona, sonuç alamazsan Kişisel Verileri Koruma Kurulu'na başvur. Avukatın varsa süreç daha hızlı işler.
 {{< /accordion >}}
 
 {{< accordion question="Çocuğum siber zorbalığa uğruyorsa telefonunu elinden almalı mıyım?" id="telefon-elinden-alma" >}}

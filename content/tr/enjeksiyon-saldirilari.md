@@ -42,7 +42,7 @@ SQL sorgusu şu hale gelir:
 SELECT * FROM users WHERE email = 'admin@app.com' OR '1'='1'
 ```
 
-`'1'='1'` her zaman doğrudur. Bu sorgu tüm kullanıcıları döndürür. Saldırgan tüm veritabanını okur.
+`'1'='1'` her zaman doğrudur. Bu sorgu tüm kullanıcılarla eşleşir. Buradaki kod yalnızca ilk satırı alır, o da çoğu zaman ilk açılan yönetici hesabıdır. Saldırgan `UNION` gibi eklemelerle başka tabloları da okuyabilir.
 
 Daha kötüsü:
 
@@ -331,13 +331,14 @@ Forma CSRF token eklenir:
 
 ```python
 # Cookie'yi SameSite=Lax ile set et
-# Bu, baska siteden gelen isteklerde cookie gonderilmesini engeller
+# Baska siteden gelen POST ve gomulu isteklerde cookie gitmez.
+# Linke tiklayarak acilan GET isteklerinde gider: GET ile veri degistirme
 response.set_cookie(
     'session',
     session_id,
     httponly=True,     # JavaScript erisemesin
     secure=True,       # Sadece HTTPS
-    samesite='Lax'     # Baska siteden gelen isteklerde cookie gonderme
+    samesite='Lax'     # Baska siteden gelen POST'ta cookie gonderme
 )
 ```
 
@@ -440,7 +441,7 @@ Bir e-ticaret sitesinde ürün yorumları var. Kullanıcılar yorum yazabiliyor.
 - Çıktı kodlama (output encoding) hedef bağlama göre doğru yapılıyor
 {{< /checklist >}}
 
-**Gerçek olay:** 2012'de LinkedIn, 6.5 milyon kullanıcının parolasını sızdırdı. Parolalar SHA-1 ile hash (özet)'lenmişti ama tuzsuz (unsalted). Saldırganlar, hazır rainbow table'larla dakikalar içinde milyonlarca parolayı kırdı. 2016'da sızıntının aslında 160 milyondan fazla hesabı kapsadığı ortaya çıktı. Ders: tek başına hash yetmez; tuz (salt) ve yavaş algoritma (bcrypt, Argon2) şarttır.
+**Gerçek olay:** Ekim 2015'te saldırganlar, İngiliz telekom şirketi TalkTalk'ın yıllar önce satın aldığı bir işletmeden kalan eski web sayfalarına SQL injection ile sızdı. 156.959 müşterinin kişisel verisine ulaştılar, bunların 15.656'sında banka hesap bilgisi de vardı. İngiltere veri koruma kurumu ICO 400.000 sterlin ceza kesti ve bu saldırının önleminin yıllardır bilindiğini vurguladı. Ders: unutulan sayfa da saldırı yüzeyidir. İnternette neyin açık olduğunu bil, hepsini test et.
 
 **Benzetme:** Enjeksiyon, bir garsona sipariş verirken "ayrıca kasaya gidip bana 1000 TL ver" cümlesini siparişin içine gizlemektir. Garson iki talimatı tek bir sipariş sanar ve ikisini de uygular. Parametreli sorgu, garsona "bu kelimeler sipariş değil, sadece not" diye ayrı bir kağıda yazmayı öğretmektir.
 

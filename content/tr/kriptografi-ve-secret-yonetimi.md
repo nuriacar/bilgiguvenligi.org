@@ -10,7 +10,7 @@ Kriptografi, veriyi okunamaz hale getirip yalnızca doğru anahtara sahip kişin
 
 **Özlü kural:** Kendi şifreleme algoritmanı yazma. Standart, test edilmiş, açık kriptografi kütüphaneleri kullan. Kendi kriptografini yazmak, güvenlik dünyasındaki en büyük ölümcül hatalardan biridir.
 
-**Hızlı ipucu:** Kod tabanında `grep -ri "md5\|sha1\|DES\|RC4\|ECB" .` çalıştır. Çıkan her satırda kırılmış bir algoritma kullanılıyor olabilir.
+**Hızlı ipucu:** Kod tabanında `grep -rinE "md5|sha-?1|\bdes\b|3des|rc4|ecb" .` çalıştır. Çıkan her satırda kırılmış bir algoritma kullanılıyor olabilir.
 
 ## 62.1 Zayıf Şifreleme Algoritmaları
 

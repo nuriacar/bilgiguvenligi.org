@@ -10,11 +10,11 @@ Kaç tane hesabın var? Bir sessizlik oluyor, saymaya başlıyorsun. E-posta, ba
 
 ## 7.1 Parolalar Nasıl Kırılır?
 
-Bir web sitesi parolanı olduğu gibi saklamaz. Parolanı matematiksel bir işlemden geçirir ve sonucunu, buna **hash (özet)** denir, saklar. Hash tek yönlüdür: paroladan hash üretilir ama hash'den parolaya geri dönülemez. Bu yüzden "parolamı unuttum" denildiğinde site sana sıfırlama linki gönderir, parolanı geri gönderemez; çünkü parolanı o da bilmez.
+Doğru yapılmış bir web sitesi parolanı olduğu gibi saklamaz. Parolanı matematiksel bir işlemden geçirir ve sonucunu, buna **hash (özet)** denir, saklar. Hash tek yönlüdür: paroladan hash üretilir ama hash'den parolaya geri dönülemez. Bu yüzden "parolamı unuttum" denildiğinde site sana sıfırlama linki gönderir, parolanı geri gönderemez; çünkü parolanı o da bilmez.
 
 Saldırı şu şekilde çalışır: Saldırgan elinde milyonlarca parola barındıran listelerle gelir. "123456", "qwerty", "parola123" gibi yaygın parolalar saniyeler içinde kırılır. İnternette daha önce sızdırılmış milyarlarca parola da bu listelerdedir. Parolan karmaşık görünse bile, bir sızıntıda ele geçtiyse listededir ve dakikalar içinde bulunur. Buna **sözlük saldırısı** denir.
 
-Kısa bir parola, tüm olası karakter kombinasyonları sırayla denenerek (**deneme yanılma**, İng. *brute force*) dakikalar içinde kırılabilir. 12 karakter ve üzeri bir parolanın bu yöntemle kırılması yüzyıllar sürer. İşte "en az 12 karakter" kuralının sebebi budur. Şimdi kurallara geçelim.
+Kısa bir parola, tüm olası karakter kombinasyonları sırayla denenerek (**deneme yanılma**, İng. *brute force*) dakikalar içinde kırılabilir. Rastgele seçilmiş 12 karakter ve üzeri bir parolayı bu yöntemle kırmak ise pratikte mümkün olmayacak kadar uzun sürer. Tahmin edilebilir bir parolayı (isim, tarih, "Ankara123456") uzunluk kurtarmaz. İşte "en az 12 karakter" kuralının sebebi budur. Şimdi kurallara geçelim.
 
 ## 7.2 Parola Kuralları
 
@@ -63,8 +63,8 @@ E-Devlet parolanı kimseye verme. Sekreter, yardımcı, aile fark etmez. Vermek 
 
 **WhatsApp:**
 1. Ayarlar > Hesap > İki adımlı doğrulama
-2. "Etkinleştir" > 6 haneli PIN belirle
-3. Kurtarma e-postası ekle (PIN unutulursa)
+2. "Etkinleştir" > istenen PIN'i veya parolayı belirle
+3. Kurtarma e-postası ekle (unutursan)
 
 **X (Twitter):**
 1. Ayarlar ve destek > Ayarlar ve gizlilik > Güvenlik ve hesap erişimi
@@ -74,7 +74,7 @@ E-Devlet parolanı kimseye verme. Sekreter, yardımcı, aile fark etmez. Vermek 
 {{< checklist title="İki Aşamalı Doğrulama Açma" >}}
 - Google hesabında iki adımlı doğrulama açıldı
 - Instagram'da doğrulayıcı uygulaması aktif
-- WhatsApp iki adımlı doğrulama (6 haneli PIN) aktif
+- WhatsApp iki adımlı doğrulama aktif
 - X (Twitter) doğrulayıcı uygulaması aktif
 - E-Devlet iki adımlı doğrulama açık
 - E-posta hesabında iki adımlı doğrulama açık

@@ -85,7 +85,7 @@ Telefonun kaybolur, çalınır veya çöker. Cihaz yerine konur, veri yerine kon
 </tbody>
 </table>
 
-**Kamu görevlisi önerisi:** Fiziksel, şifreli harici diske yedekleme en güvenli seçenektir. Bulut yedekleme kullanılacaksa mutlaka şifreli bulut aracı (Cryptomator, VeraCrypt) ile korunmalı.
+**Kamu görevlisi önerisi:** Fiziksel, şifreli harici diske yedekleme en güvenli seçenektir. Bulut yedekleme kullanılacaksa mutlaka bir şifreleme aracı (buluttaki dosyalar için Cryptomator, şifreli tek kasa dosyası için VeraCrypt) ile korunmalı.
 
 {{< /accordion >}}
 
@@ -108,7 +108,7 @@ Telefonun kaybolur, çalınır veya çöker. Cihaz yerine konur, veri yerine kon
 
 - **Yap:** "Cihazımı Bul" özelliğinin önceden açık olduğundan emin ol. Kapalıysa uzaktan kilitleyemezsin.
   - **iPhone:** Ayarlar > Apple ID > Cihazımı Bul açık olmalı.
-  - **Android:** Ayarlar > Google > Cihazımı Bul açık olmalı.
+  - **Android:** Ayarlar > Google bölümünde cihaz bulma özelliği açık olmalı (yeni adı Find Hub, eski adı "Cihazımı Bul").
 - **Yap:** Düzenli yedekleme al (şifreli). Telefon kaybında en büyük kayıp veri olur, cihaz değil.
 
 **Benzetme:** Telefon kaybı, ev anahtarını kaybetmek gibidir. Anahtarın kendisi değil, anahtarla açılan kapılar asıl kaygı vericidir. Neyse ki dijital dünyada anahtarı değiştirmek, evin kilidini değiştirmekten çok daha kolaydır.

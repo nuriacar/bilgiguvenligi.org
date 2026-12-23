@@ -75,7 +75,7 @@ Sanal kart, bankanın mobil uygulamasından oluşturduğun tek kullanımlık vey
 {{< /accordion >}}
 
 {{< accordion question="Apple Pay / Google Pay güvenli mi?" id="mobil-odeme" >}}
-Evet, normal kredi kartından daha güvenlidir. Çünkü ödeme sırasında gerçek kart numaran satıcıya iletilmez; tek kullanımlık bir token gönderilir. Ayrıca işlem için parmak izi veya yüz tanıma gerekir. Telefonunu kaybedersen, başka bir cihazdan Apple'da "Bul", Android'de "Cihazımı Bul" ile telefonu kilitle ve bankanı ara.
+Evet, normal kredi kartından daha güvenlidir. Çünkü ödeme sırasında gerçek kart numaran satıcıya iletilmez; yerine telefonuna özel bir vekil numara ile her işlemde değişen bir güvenlik kodu gönderilir. Ayrıca işlem için parmak izi veya yüz tanıma gerekir. Telefonunu kaybedersen, başka bir cihazdan Apple'da "Bul", Android'de Find Hub (eski adı "Cihazımı Bul") ile telefonu kilitle ve bankanı ara.
 {{< /accordion >}}
 
 ## İlgili Bölümler

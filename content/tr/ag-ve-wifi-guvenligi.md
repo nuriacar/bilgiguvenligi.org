@@ -63,7 +63,7 @@ Komşunla veya arkadaşınla Wi-Fi parolanı paylaşma. Aynı ağdan çıktıkla
 - **Yap:** Bağlandığın kamuya açık ağı işin bitince telefondan sil ("Bu ağı unut"). Silmezsen telefon bir sonraki seferde otomatik bağlanır ve saldırgan aynı isimle sahte ağ kurduğunda farkına varmazsın.
 
 {{< alert level="warning" >}}
-Kamuya açık Wi-Fi ağlarına VPN'siz bağlanma. Kafe, havalimanı, otel Wi-Fi'sinde saldırgan aynı ağdaysa trafiğini dinleyebilir. VPN yoksa mobil verini kullan.
+Kamuya açık Wi-Fi ağlarına VPN'siz bağlanma. Kafe, havalimanı, otel Wi-Fi'sinde saldırgan aynı ağdaysa şifresiz trafiğini dinleyebilir, seni sahte sayfalara yönlendirmeyi deneyebilir. VPN yoksa mobil verini kullan.
 {{< /alert >}}
 
 ## 6.5 VPN Kullanımı
@@ -102,7 +102,7 @@ Evet, özellikle zayıf parola veya eski şifreleme kullanıyorsan. Saldırgan e
 {{< /accordion >}}
 
 {{< accordion question="Kahvehanedeki Wi-Fi'ya bağlanmak riskli mi?" id="kahve-Wi-Fi" >}}
-Evet. Açık Wi-Fi ağlarında şifresiz trafiğin dinlenebilir. Bankacılık, e-posta veya parola girişi yapma. Mecbursan VPN kullan veya mobil verine geç. "Benim elimden ne gelir?" diyorsan, en azından banka ve e-Devlet gibi hassas işleri evde kendi ağınla yap.
+Evet, ama abartmaya gerek yok. Bugün çoğu site HTTPS kullanır, içerik şifreli gider. Asıl risk şifresiz siteler, sahte ağlar ve tarayıcı uyarısını geçmektir. Bankacılık, e-posta veya parola girişi yapma. Mecbursan VPN kullan veya mobil verine geç. "Benim elimden ne gelir?" diyorsan, en azından banka ve e-Devlet gibi hassas işleri evde kendi ağınla yap.
 {{< /accordion >}}
 
 {{< accordion question="Evimdeki Wi-Fi yönlendiricisi nasıl güvenli hale getirilir?" id="router-guvenlik" >}}
@@ -120,7 +120,7 @@ Akıllı lambalar, kameralar, termostatlar, kapı zilleri, sesli asistanlar, ak�
 - **Varsayılan parolalar:** Üretici "admin/admin" bırakır, kullanıcı değiştirmez
 - **Güncelleme yok:** Çoğu IoT cihazına firmware güncellemesi gelmez
 - **Açık portlar:** UPnP ile İnternete otomatik açılan portlar
-- **Zayıf şifreleme:** Bazıları hâlâ WEP veya Telnet kullanıyor
+- **Zayıf veya hiç olmayan şifreleme:** Bazıları hâlâ kırılmış WEP'i ya da hiç şifrelemeyen Telnet'i kullanıyor
 - **Sabit (hardcoded) parola:** Cihaza gömülü parola, değiştirilemiyor
 
 **Savunma:**

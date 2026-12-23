@@ -14,7 +14,7 @@ Tedarik zinciri güvenliği, yazılımınızın yaşam döngüsü boyunca bütü
 
 En yaygın tedarik zinciri saldırısı. Bağımlı olduğunuz kütüphane tehlikeye girer.
 
-**event-stream olayı (2018):** Popüler npm kütüphanesi `event-stream`, bakımcısı tarafından tanıdığı bir geliştiriciye devredildi. Yeni bakımcı, `flatmap-stream` adlı dependency ekledi. Bu dependency, BTC cüzdanı Copay'i hedefleyen kötü amaçlı kod içeriyordu. Haftalarca kimse fark etmedi. Milyonlarca indirme.
+**event-stream olayı (2018):** Popüler npm kütüphanesi `event-stream`, yardım teklif eden bir gönüllüye devredildi. Bakımcı onu tanımıyordu. Yeni bakımcı, `flatmap-stream` adlı dependency ekledi. Bu dependency, BTC cüzdanı Copay'i hedefleyen kötü amaçlı kod içeriyordu. Haftalarca kimse fark etmedi. Milyonlarca indirme.
 
 **Tehlike, doğrudan eklediğin pakette değil, bağımlılığın bağımlılığında olabilir (transitive dependency). Temsili örnek:**
 

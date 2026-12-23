@@ -142,8 +142,8 @@ PASTA (Process for Attack Simulation and Threat Analysis), saldırıyı adım ad
 
 Yedi aşama şöyledir:
 
-1. **Tanım:** Korumak istediğin sistemi ve hedeflerini belirle
-2. **Tanımlama:** Varlıkları ve güvenlik gereksinimlerini listele
+1. **Hedefler:** İş hedeflerini ve güvenlik gereksinimlerini belirle
+2. **Teknik kapsam:** Yazılımı, donanımı ve bağımlılıkları listele
 3. **Uygulama bileşenlerine ayırma:** Sistemin bileşenlerini ve veri akışını çiz
 4. **Tehdit analizi:** Olası tehdit aktörlerini ve saldırı vektörlerini belirle
 5. **Zafiyet analizi:** Sistemdeki zayıf noktaları tespit et
@@ -171,7 +171,7 @@ Saldırı ağacı, bir hedefe ulaşmak için izlenebilecek tüm yolları ağaç 
   - Uygulama mağazasındaki sahte uygulamayla bulaştır
 - **Dal 4: Ağ üzerinden**
   - Aynı Wi-Fi ağından ortadaki adam saldırısı yap
-  - Telekom altyapısından IMSI catcher ile dinle
+  - Sahte baz istasyonuyla (IMSI catcher) dinle
 
 Her dalın olasılığı ve maliyeti farklıdır. Savunma bütçesini en olası dallara ayırmak en akıllıca yoldur.
 {{< /accordion >}}
@@ -255,7 +255,7 @@ Seçim haberleri için kaynaklarla görüşüyorsun. Kaynaklarının kimliği gi
 
 Tehdit modelleme, tek seferlik bir işlem değildir. Seçim süreci ilerledikçe tehditler de değişir. Modelini haftada bir gözden geçir, yeni gelişmelere göre güncelle. Hazırlıklı olmak, korkmak demek değildir. Bilinçli olmak, güvenli olmak demektir.
 
-**Gerçek olay:** 2016'da ABD'de Demokratik Ulusal Komite'nin (DNC) e-posta sistemine sızıldı. 19.000'den fazla e-posta kamuoyuna sızdırıldı, iç yazışmalar açığa çıktı ve seçim kampanyasının gündemine oturdu. Bu tür bir saldırı önceden öngörülebilirdi. Dört temel soruya cevap verilseydi: "Neyi korumalıyız? (Strateji e-postaları) Kim hedefleyebilir? (Rakip kampanya ekipleri, yabancı istihbarat) Nasıl saldırabilirler? (Oltalama, zayıf parola) Sonuç ne olur? (Kampanyanın çökmesi, seçim kaybı)". Sorular cevaplansa, gerekli önlemler alınırdı. Kısacası, tehdit modelleme sadece bir teori değil, seçim kaybetmekle kazanmak arasındaki farktır.
+**Gerçek olay:** 2016'da ABD'de Demokratik Ulusal Komite'nin (DNC) e-posta sistemine sızıldı. On binlerce e-posta ve belge kamuoyuna sızdırıldı, iç yazışmalar açığa çıktı ve seçim kampanyasının gündemine oturdu. Bu tür bir saldırı önceden öngörülebilirdi. Dört temel soruya cevap verilseydi: "Neyi korumalıyız? (Strateji e-postaları) Kim hedefleyebilir? (Rakip kampanya ekipleri, yabancı istihbarat) Nasıl saldırabilirler? (Oltalama, zayıf parola) Sonuç ne olur? (Kampanyanın çökmesi, seçim kaybı)". Sorular cevaplansa, gerekli önlemler alınırdı. Kısacası, tehdit modelleme sadece bir teori değil, seçim kaybetmekle kazanmak arasındaki farktır.
 
 **Saldırı zinciri:** ABD'nin 2018 tarihli iddianamesine göre saldırı üç aşamalıydı:
 

@@ -12,7 +12,7 @@ hero: '/img/hero/hesap-parola.webp'
 
 ## 57.1 Parola Saklama
 
-Parola saklamanın tek doğru yolu vardır: yavaş, tuzlu, parametreli bir hash (özet) fonksiyonu kullanmak. Hızlı algoritmalar (MD5, SHA-1, SHA-256) parola saklamak için YANLIŞ'tır. Neden? Çünkü bu algoritmalar saniyede milyonlarca deneme yapabilir. Saldırgan bir GPU ile saniyede 100 milyar MD5 hash üretebilir. 8 karakterlik bir parola dakikalar içinde kırılır.
+Parola saklamanın tek doğru yolu vardır: yavaş, tuzlu, parametreli bir hash (özet) fonksiyonu kullanmak. Hızlı algoritmalar (MD5, SHA-1, SHA-256) parola saklamak için YANLIŞ'tır. Neden? Çünkü bu algoritmalar saldırgana saniyede milyarlarca deneme yaptırır. Saldırgan bir GPU ile saniyede 100 milyar MD5 hash üretebilir. Harf ve rakamdan oluşan 8 karakterlik her parola bir saatten kısa sürede denenir.
 
 ### Kötü Yaklaşımlar
 
@@ -219,7 +219,7 @@ def login():
 |----------------|---------|-------------|
 | `HttpOnly` | JavaScript cookie'ye erişemez | XSS ile cookie çalınmasını engeller |
 | `Secure` | Cookie sadece HTTPS'te gönderilir | Dinleme (sniffing) saldırılarını engeller |
-| `SameSite=Lax` | Başka siteden gelen istekte cookie gitmez | CSRF koruması sağlar |
+| `SameSite=Lax` | Başka siteden gelen POST ve gömülü isteklerde cookie gitmez (linke tıklamada gider) | CSRF'ye karşı ek koruma sağlar |
 | `max_age` | Cookie'nin ömrü | Sonsuz oturum riskini azaltır |
 
 {{< alert level="warning" >}}
@@ -249,7 +249,7 @@ JWT (JSON Web Token), oturum bilgilerini JSON olarak taşıyan, dijital imzalı 
 JWT üç bölümden oluşur: `header.payload.signature`
 
 ```
-eyJhbGciOiJIUzI1NiJ9.eyJ1c2VyX2lkIjoxMjMsImV4cCI6MTcwMA==.aBcDeFgHiJkL
+eyJhbGciOiJIUzI1NiJ9.eyJ1c2VyX2lkIjoxMjMsImV4cCI6MTcwMH0.aBcDeFgHiJkL
 |--- header ---||-------- payload --------||----- signature -----|
 ```
 
@@ -371,7 +371,7 @@ access_token = response.json()["access_token"]
 **PKCE (Proof Key for Code Exchange):** Mobil ve tek sayfa uygulamalarında client_secret güvenli saklanamaz. PKCE, her yetki isteği için dinamik bir secret üretir. OAuth güvenlik rehberi RFC 9700 (Ocak 2025), mobil ve tek sayfa uygulamaları gibi public client'larda PKCE'yi zorunlu tutar, sunucu tarafındaki confidential client'larda önerir. Sen hepsinde kullan.
 
 {{< accordion question="Implicit flow neden önerilmiyor?" id="implicit-flow" >}}
-Eski OAuth 2.0 uygulamalarında "implicit flow" kullanılırdı. Bu akışta access token doğrudan URL fragment'ında (`#token=...`) gönderilir. Sorun: token tarayıcı geçmişinde kalır, JavaScript'e sızar, loglanabilir. Modern uygulamalarda implicit flow yerine authorization code flow + PKCE kullanılır. Token URL'de taşınmaz, ayrı bir POST isteğiyle alınır.
+Eski OAuth 2.0 uygulamalarında "implicit flow" kullanılırdı. Bu akışta access token doğrudan URL fragment'ında (`#access_token=...`) gönderilir. Sorun: token tarayıcı geçmişinde kalır, JavaScript'e sızar, loglanabilir. Modern uygulamalarda implicit flow yerine authorization code flow + PKCE kullanılır. Token URL'de taşınmaz, ayrı bir POST isteğiyle alınır.
 {{< /accordion >}}
 
 ## 57.5 MFA (Çok Faktörlü Doğrulama, İng. Multi-Factor Authentication) Mimarisi
@@ -469,7 +469,7 @@ Giriş yaparken:
 1. Sunucu size bir challenge gönderir
 2. Cihazınız, private key ile challenge'ı imzalar (Face ID, Touch ID, ekran kilidi ile)
 3. Sunucu, public key ile imzayı doğrular
-4. Private key hiçbir zaman cihazı terk etmez
+4. Private key siteye hiçbir zaman gönderilmez. Senkronize passkey'ler cihazların arasında uçtan uca şifreli taşınır, donanım anahtarındaki ise anahtardan çıkmaz
 
 **Avantajları:**
 

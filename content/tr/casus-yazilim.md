@@ -50,7 +50,7 @@ Telefonda casus yazılım olduğunu gösteren tek bir kesin kanıt yoktur. Ama b
   <td>Klavyede harfler arkadan geliyorsa, uygulamalar donuyorsa bir klavye kaydedici (keylogger) her parolanı kaydediyor olabilir. Klavye kaydediciler yüklü olarak kalabileceği gibi, hiç iz bırakmadan yalnızca bellekte (RAM) çalışan taşınabilir (portable) versiyonları da vardır.</td>
 </tr>
 <tr>
-  <td><strong>Fare tıklamalarında ekran titremesi</strong></td>
+  <td><strong>Bilgisayarda fare tıklamalarında ekran titremesi</strong></td>
   <td>Ekran görüntüsü kaydedici (screenlogger) aktif olabilir. Bu tür yazılımlar fareyle her tıklamada ekran görüntüsü alır. Özellikle bankaların sanal klavyelerine tıkladığın yerleri kaydetmek için kullanılır.</td>
 </tr>
 <tr>

@@ -95,7 +95,7 @@ Seçim dönemine bir hafta kala Twitter/X'te bir hashtag aniden trend topic oluy
 
 **2. TweetDeck / X Pro:** Hesap aktivitelerini aynı anda izleme imkânı sunar. Koordineli paylaşımları tespit etmede etkili.
 
-**3. Hoaxy:** Bot hesapların nasıl yayıldığını ve hangi haberleri amplifiye ettiğini görselleştirir.
+**3. Hoaxy:** Bir haberin veya iddianın sosyal medyada nasıl yayıldığını görselleştirir. Artık bot puanı vermez.
 
 **4. Manuel kontrol:** Profil fotoğrafı, açılış tarihi, paylaşım sıklığı ve içerik tekdüzeliliğini kontrol et. En güvenilir yöntem hâlâ dikkatli insan gözüdür.
 {{< /accordion >}}

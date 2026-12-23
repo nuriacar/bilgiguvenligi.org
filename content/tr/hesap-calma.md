@@ -32,8 +32,8 @@ Saldırgan kurtarma e-postasını kendi e-postasına değiştirdiyse normal kurt
 
 1. Platformun destek formunu kullan (facebook.com/hacked, instagram.com/hacked, Google Destek)
 2. Kimlik doğrulama sürecine hazırlan: kimlik fotokopisi, selfie istenebilir
-3. Hesap ne kadar eskiyse, kurtarma ihtimalin o kadar yüksek
-4. Bekleme süresi 1-7 gün arası olabilir
+3. Hesabı açtığın tarihi, eski parolalarını ve kullandığın cihazları hatırlamaya çalış, sahibi olduğunu göstermeye yarar
+4. Sabırlı ol: süre platforma göre birkaç saatten birkaç güne, bazen daha uzuna çıkabilir
 
 ## 28.4 SIM Swap Saldırısı
 
@@ -65,7 +65,7 @@ Hesabı kurtardıktan sonra:
 <tbody>
 <tr><td>Facebook</td><td>facebook.com/hacked</td></tr>
 <tr><td>Instagram</td><td>instagram.com/hacked</td></tr>
-<tr><td>X (Twitter)</td><td>twitter.com/account/begin_password_reset</td></tr>
+<tr><td>X (Twitter)</td><td>help.x.com ("ele geçirilmiş hesap" yardımı)</td></tr>
 <tr><td>Google (Gmail)</td><td>accounts.google.com/signin/recovery</td></tr>
 <tr><td>TikTok</td><td>tiktok.com/feedback/report</td></tr>
 <tr><td>LinkedIn</td><td>linkedin.com/help/linkedin/ask</td></tr>

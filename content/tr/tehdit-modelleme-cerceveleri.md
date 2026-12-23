@@ -95,7 +95,7 @@ d. **Bir sistemin gerçek halini diyagramlarla görselleştirerek nesnelleştirm
 
 {{< /accordion >}}
 
-{{< accordion question="S12. Varolan sistemler üzerine geliştirdiğin yazılımın güvenli olmasını sağlamak için aşağıdaki hangi ikiliyi kullanmalısın?" id="test-46-s12" >}}
+{{< accordion question="S12. Geliştirme sürecinin her aşamasına güvenliği katan çerçeveyi, risk odaklı ve saldırgan bakışlı çerçeveyle birlikte kullanmak istiyorsun. Hangi ikiliyi seçersin?" id="test-46-s12" >}}
 
 a. SDL - DREAD  
 b. DREAD - STRIDE  

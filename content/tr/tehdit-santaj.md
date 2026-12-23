@@ -76,7 +76,7 @@ Telefona "Sayın Başkan, hakkında böyle bir haber çıktı: [link]" mesajı g
 
 **2. Asla para gönderme.** Para gönderdiğin an şantajcı elini güçlendirir. Ödedikçe daha çok ister. Bitmez.
 
-**3. Kanıt topla.** Mesajları silme. Tüm yazışmanın ekran görüntüsünü al. Tehdit eden hesabın adını, profil adresini (URL), tarih ve saati kaydet.
+**3. Kanıt topla.** Mesajları silme. Tüm yazışmanın ekran görüntüsünü al. Tehdit eden hesabın adını, profil adresini (URL), tarih ve saati kaydet. Mesajların aslı telefonunda kalsın, savcılık onu inceleyebilir. Mahrem görüntüdeki kişi 18 yaşından küçükse görüntünün kendisini kopyalama ([çocuk mağdur için adımlar](/santaj-ve-kriz/#cocuk-magdur)).
 
 **4. İletişimi kes ve engelle.** Kanıtı kaydettikten sonra cevap yazma, hesabı platforma bildir ve engelle.
 
@@ -84,7 +84,7 @@ Telefona "Sayın Başkan, hakkında böyle bir haber çıktı: [link]" mesajı g
 
 **6. Savcılığa suç duyurusu yap.** Cumhuriyet Başsavcılığına veya en yakın karakola git, kanıtlarla birlikte şikayette bulun. Can güvenliğin tehlikedeyse 112'yi ara.
 
-**Mahrem görüntünle tehdit ediliyorsan:** 18 yaşından büyüksen StopNCII.org, görüntünün katılımcı platformlarda paylaşılmasını engellemeye yardım eder. Görüntü cihazından çıkmaz.
+**Mahrem görüntünle tehdit ediliyorsan:** Görüntüde 18 yaşını doldurmuşsan [StopNCII.org](https://stopncii.org/), 18 yaşından küçüksen [Take It Down](https://takeitdown.ncmec.org/tr/) görüntünün katılımcı platformlarda paylaşılmasını engellemeye yardım eder. İkisi de ücretsizdir ve görüntü cihazından çıkmaz.
 
 **Saldırı zinciri:** Şantaj bazen parola çalma ile başlar. Saldırgan hesabına girer, rehberini tarar, özel mesajlarını okur. Bulduğu hassas içeriği kullanarak seni tehdit eder. Bu zinciri kırmanın yolu: şantajcıyla pazarlık yapmamak, kanıtı saklamak ve yetkililere gitmektir.
 {{< /accordion >}}

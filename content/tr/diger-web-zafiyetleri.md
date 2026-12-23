@@ -159,7 +159,7 @@ Nesnelerin (object) disk üzerine kaydedilip geri yüklenmesi (serialization/des
 - **PHP unserialize:** Tarihin en sömürülmüş açığı
 - **Java ObjectInputStream:** Apache Commons Collections RCE zinciri
 - **Node.js:** `node-serialize`
-- **YAML:** `yaml.load()` (güvenli olan `yaml.safe_load()`)
+- **YAML:** Güvensiz yükleyiciyle `yaml.load()` (güvenli olan `yaml.safe_load()`)
 
 ```python
 # KÖTÜ: pickle ile güvenilmeyen veri

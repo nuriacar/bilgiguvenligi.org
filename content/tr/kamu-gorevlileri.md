@@ -157,7 +157,7 @@ Detaylı bilgi: [Kriz Karar Ağacı →](/kriz/), [Hesap Çalındığında →](
 1. Asla para gönderme, talep edileni yapma.
 2. Kanıtları kaydet: profil adresi, tüm yazışma, ekran görüntüsü, tarih. Mesajları silme.
 3. İletişimi kes ve engelle.
-4. Platforma ve savcılığa bildir, hukuki destek al. Mahrem görüntü varsa ve 18 yaşından büyüksen StopNCII.org'u kullan.
+4. Platforma ve savcılığa bildir, hukuki destek al. Mahrem görüntü varsa StopNCII.org'u kullan (görüntüdeki kişi 18 yaşından küçükse Take It Down).
 5. Dijital güvenlik uzmanına danış.
 
 Detaylı bilgi: [Tehdit ve Şantaj →](/tehdit-santaj/) ve [Şantaj ve Kriz Yönetimi →](/santaj-ve-kriz/)

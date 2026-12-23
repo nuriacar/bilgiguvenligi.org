@@ -52,7 +52,7 @@ Riskin büyüklüğünü ölçmek için olasılık ve etki devreye girer. Tehdit
 
 ## 44.4 Risk İştahı ve Toleransı
 
-ISO 31000 Risk Yönetimi Standardı temelinde riskleri üç seviyede değerlendirebilirsin. İçten dışa doğru halkalar hayal et:
+Riskleri üç seviyede düşünmek pratik bir yoldur. İçten dışa doğru halkalar hayal et:
 
 - **Risk İştahı:** Organizasyon için optimum, kabul edilebilir risk seviyesi. "Ne kadar risk göze alabiliriz?" sorusunun cevabıdır.
 - **Risk Toleransı:** İştahı aşan ama organizasyon kaynaklarıyla tolere edilebilen riskler. "Kabul edilemez ama yönetebiliriz."

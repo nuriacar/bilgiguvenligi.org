@@ -36,7 +36,7 @@ KVKK Madde 12'deki ihlal bildirimi yükümlülüğü, IR planının bir parças�
 Olayın fark edilmesi ve kapsamının belirlenmesi.
 
 - **Kaynaklar:** SIEM (Güvenlik Bilgi ve Olay Yönetimi, İng. Security Information and Event Management) uyarıları, EDR (Uç Nokta Tehdit Tespiti ve Yanıtı, İng. Endpoint Detection and Response) bildirimleri, kullanıcı şikayetleri, dış ihbar (araştırmacı, medya)
-- **İlk triyaj:** Gerçek pozitif mi, yanlış alarm mı? (MTTD — Mean Time to Detect)
+- **İlk triyaj:** Gerçek pozitif mi, yanlış alarm mı?
 - **Kapsam:** Hangi sistemler, hangi hesaplar, hangi veriler etkilendi?
 - **Önceliklendirme:** İş sürekliliği etkisi, KVKK kapsamı, finansal kayıp riski
 
@@ -46,7 +46,7 @@ Bu üç aşama pratikte iç içe geçer.
 
 **İzolasyon (Containment):** Kan akışını durdur. Ama kanı tamamen kesme — saldırganın ne yaptığını görmek için bazen "honey pot" tarzı izleme yapılır.
 - Hesapları dondur (parola sıfırla, oturumları kapat)
-- Etkilenen cihazları ağdan ayır (ama KAPATMA — RAM'deki kanıt kaybolur)
+- Etkilenen cihazları ağdan ayır (ama KAPATMA, RAM'deki kanıt kaybolur. Tek istisna: ağdan başka türlü ayıramıyorsan ve fidye yazılımı yayılıyorsa kapat)
 - Saldırganın C2 sunucusuna giden trafiği engelle
 
 **Temizlik (Eradication):** Saldırganın geri dönüş yollarını yok et.

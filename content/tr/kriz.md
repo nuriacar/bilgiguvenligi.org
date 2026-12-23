@@ -33,7 +33,7 @@ Ayrıntılı adımlar için: [Hesap Çalındığında Acil Protokol](/hesap-calm
 Senden bilgi veya para talep eden, korkutucu mesajlar alıyorsan:
 
 1. Ödeme yapma, boyun eğme.
-2. Kanıtı kaydet: tüm yazışma, profil adresi, tarih. Mesajları silme.
+2. Kanıtı kaydet: tüm yazışma, profil adresi, tarih. Mesajları silme. Çocuğa ait mahrem görüntüyü kopyalama, telefonu olduğu gibi savcılığa veya karakola götür.
 3. Kanıtı kaydettikten sonra iletişimi kes ve engelle.
 4. Platforma ve savcılığa ya da en yakın karakola bildir. Can güvenliğin tehlikedeyse 112'yi ara.
 

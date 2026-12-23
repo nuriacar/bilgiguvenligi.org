@@ -45,7 +45,7 @@ Cihaz güvenliği teknik bir konu gibi görünür ama aslında en önemli adım 
 
 - **Kural:** Bluetooth'u kullanmadığında kapalı tut. Açık Bluetooth, yakınındaki bir saldırgana cihazına sızma fırsatı verir.
 - **Yapma:** "Herkes tarafından bulunabilir" / "Herkese açık" modda Bluetooth bırakma.
-- **Yap:** iPhone'da AirDrop özelliğini yalnızca "Yalnızca Kişiler" veya "Kapalı" olarak ayarla. "Herkes" modunda tanımadığın biri telefonuna istenmeyen dosya veya zararlı içerik gönderebilir.
+- **Yap:** iPhone'da AirDrop özelliğini yalnızca "Yalnızca Kişiler" veya "Kapalı" olarak ayarla. "Herkes" seçeneği yeni sürümlerde 10 dakikayla sınırlıdır, o sürede bile tanımadığın biri telefonuna istenmeyen dosya veya zararlı içerik gönderebilir.
 - **Android:** "Yakındaki Cihazlar" / "Hızlı Paylaşım" ayarını kontrol et, "Herkes" seçeneğini kapat.
 
 ## 5.6 Şarj Kablosu ve USB Saldırıları
@@ -59,7 +59,7 @@ Cihaz güvenliği teknik bir konu gibi görünür ama aslında en önemli adım 
 **Gerçek olay:** 2010'da ortaya çıkan Stuxnet solucanı, İran'ın Natanz nükleer tesisindeki santrifüjleri hedef aldı. Saldırının arkasında ABD ve İsrail'in olduğu yaygın olarak kabul edilir, ama iki ülke de bunu resmen üstlenmedi. Solucan USB belleklerle de yayılabiliyordu; İnternete kapalı tesise bu yolla ulaştığı düşünülüyor. Bu olay, USB cihazlarının ne kadar tehlikeli olabileceğinin en bilinen örneğidir.
 
 {{< alert level="warning" >}}
-Halka açık şarj istasyonlarında USB kablosuyla telefonunu şarja takma. USB hem enerji hem veri taşır. Kendi adaptörünü veya "USB veri koruyucu" kullan.
+Halka açık şarj istasyonlarında USB kablosuyla telefonunu şarja takma. USB hem enerji hem veri taşır. Bu yolla gerçekleşmiş saldırı çok az biliniyor, ama önlemi kolay: kendi adaptörünü veya "USB veri koruyucu" kullan.
 {{< /alert >}}
 
 ## 5.7 VPN Kullanımı
@@ -78,7 +78,7 @@ Bu rehber ağırlıklı olarak mobil cihazlara odaklansa da, bilgisayarlar da en
 
 ### İşletim Sistemi Güncellemeleri
 
-- **Windows:** Ayarlar > Windows Update > Güncellemeleri denetle. Otomatik güncellemeleri açık tut. Windows 10'un standart desteği Ekim 2025'te bitti; mümkünse Windows 11'e geç.
+- **Windows:** Ayarlar > Windows Update > Güncellemeleri denetle. Otomatik güncellemeleri açık tut. Windows 10'un standart desteği Ekim 2025'te bitti. Mümkünse Windows 11'e geç, geçemiyorsan uzatılmış güvenlik güncellemelerine (ESU) kaydol; bu da süreli bir çözümdür.
 - **macOS:** Sistem Ayarları > Genel > Yazılım Güncelleme. Otomatik güncellemeleri etkinleştir.
 - **Linux:** Dağıtımına bağlı olarak `sudo apt update && sudo apt upgrade` veya grafik arayüzden güncelle.
 - **Kural:** Güncelleme geldiğinde 24 saat içinde yükle. Telefonlarda olduğu gibi bilgisayarlarda da güncellemeler güvenlik açıklarını kapatır.

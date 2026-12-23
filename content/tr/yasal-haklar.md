@@ -176,9 +176,9 @@ Dijital deliller, savcılık sürecinin temelini oluşturur. Doğru toplanan del
 
 ### Adım Adım Kanıt Toplama
 
-1. **Ekran görüntüleri al:** Gelen mesajların ekran görüntüsünü al. Tarih, saat, gönderen numara veya profil görünsün. Tam ekran görünümü tercih et. Görüntüleri orijinal formatında (PNG) sakla.
+1. **Ekran görüntüleri al:** Gelen mesajların ekran görüntüsünü al. Tarih, saat, gönderen numara veya profil görünsün. Tam ekran görünümü tercih et. Görüntüleri orijinal formatında (PNG) sakla. Mahrem görüntüdeki kişi 18 yaşından küçükse görüntüyü kopyalama ([çocuk mağdur için adımlar](/santaj-ve-kriz/#cocuk-magdur)).
 
-2. **E-posta başlıklarını koru:** Şüpheli e-postaları silme. E-postanın kaynak kodunu göster seçeneğiyle orijinal başlıkları kaydet. Başlıklarda gönderen IP adresi ve sunucu bilgileri bulunur. Bu bilgiler savcılık için kritiktir.
+2. **E-posta başlıklarını koru:** Şüpheli e-postaları silme. E-postanın kaynak kodunu göster seçeneğiyle orijinal başlıkları kaydet. Başlıklarda sunucu bilgileri, bazen de gönderenin IP adresi bulunur. Bu bilgiler savcılık için kritiktir.
 
 3. **Bağlantı adreslerini kaydet:** Şüpheli linklerin tam İnternet adresini kopyala ve bir metin dosyasına yapıştır. Linklere tıklama, sadece adresi not et. Linklerin ekran görüntüsünü de al.
 
@@ -187,6 +187,30 @@ Dijital deliller, savcılık sürecinin temelini oluşturur. Doğru toplanan del
 5. **Log kayıtlarını iste:** Platformların destek ekiplerinden hesap erişim loglarını talep et. IP adreslerini, giriş tarihlerini ve kullanılan cihaz bilgilerini iste. Bu talebi yazılı olarak yap ve kayıt altına al.
 
 6. **Tüm delilleri güvenli bir yere teslim et:** Şifreli bir USB belleğe kopyala. Güvenilir bir avukata ver. Birden fazla kopya bulundur. Orijinal delilleri saklamaya devam et.
+
+{{< accordion question="Ekran görüntüsü mahkemede tek başına yeter mi?" id="ekran-goruntusu-delil" >}}
+Ekran görüntüsü delil olarak sunulur, elinde başka bir şey yoksa da mutlaka al. Ama Yargıtay, aslı telefonda bulunmayan ve hakkında tutanak tutulmamış mesaj çıktılarını tek başına yeterli görmeyebiliyor. Delilini güçlendirmek için:
+
+- Mesajın aslını telefonunda tut, sohbeti silme.
+- Şikayete giderken telefonunu da götür, mesajların tutanağa geçirilmesini iste.
+- Kullanıcı adını, profil adresini ve tarihi yaz. Gönderenin kim olduğunun araştırılmasını talep et.
+- Varsa tanıklarını bildir.
+- Silinebilecek bir İnternet sayfası veya paylaşım için noterden e-tespit yaptırabilirsin. Zorunlu değildir ve ücretlidir, ama içeriğin o tarihte orada olduğunu göstermeye yarar.
+
+Mesaj sonradan silindiyse vazgeçme, elindeki ekran görüntüsünü yine de sun. Savcılık diğer delillerle birlikte değerlendirir.
+{{< /accordion >}}
+
+{{< accordion question="Beni tehdit eden kişinin sesini gizlice kaydedebilir miyim?" id="gizli-kayit-delil" >}}
+Kural olarak hayır, ama bir istisna var. Yargıtay, şu koşullar bir aradaysa kaydı hukuka uygun sayabiliyor:
+
+- Suç sana karşı ve o anda, ansızın işleniyor.
+- Başka türlü kanıtlama imkânın yok ve o an yetkililere başvuramıyorsun.
+- Kaydı yalnızca delil kaybolmasın diye yapıyor ve yetkili makama veriyorsun.
+
+Sonradan görüşme ayarlayıp karşı tarafı konuşturarak yapılan kayıt bu istisnaya girmez. Ceza Genel Kurulu böyle bir kaydı delil saymadı (2018/39 E., 2020/485 K.). Vaktin varsa önce savcılığa git, dinleme ve kayıt kararını yetkililer alsın.
+
+**Kaydı kimseye gönderme, paylaşma.** Sadece avukatına ve savcılığa ver. Kayıtları hukuka aykırı olarak ifşa etmek ayrı bir suçtur (TCK 133 ve 134). İçinde olmadığın bir konuşmayı gizlice kaydetmek de suçtur. Her olay farklıdır, mümkünse kaydı sunmadan önce bir avukata danış.
+{{< /accordion >}}
 
 ### Kanıt Toplama Araçları
 

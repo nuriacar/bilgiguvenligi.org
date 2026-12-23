@@ -168,7 +168,7 @@ Bulut güvenlik olaylarının önemli bir bölümü misconfiguration (yanlış y
 {{< dodont >}}
 + **IAM Access Analyzer:** Dışarıdan erişilebilen kaynakları otomatik tespit
 + **AWS Config / GCP Security Command Center:** Sürekli policy compliance kontrolü
-+ **CSPM aracı:** Prowler, ScoutSuite, Lacework, Wiz — açık kaynak ve ticari
++ **CSPM aracı:** Prowler, ScoutSuite, FortiCNAPP (eski adı Lacework), Wiz — açık kaynak ve ticari
 + **GuardDuty / Cloud IDS:** Anomali tespiti (saldırı, credential sızıntısı)
 + **CloudTrail / Cloud Audit Logs:** Tüm API çağrıları loglanır
 + **MFA'yı tüm IAM user'larda aç:** AWS root dahil, hardware MFA tercih et
@@ -193,7 +193,7 @@ CSPM araçları, bulut hesabınızı sürekli tarar ve misconfiguration'ları ra
 - **CloudSploit** (Azure/AWS/GCP)
 
 **Ticari:**
-- Wiz, Lacework, Palo Alto Prisma Cloud, CheckPoint CloudGuard, Microsoft Defender for Cloud
+- Wiz, FortiCNAPP (eski adı Lacework), Palo Alto Prisma Cloud, CheckPoint CloudGuard, Microsoft Defender for Cloud
 
 CSPM'nin tipik bulguları:
 - "S3 bucket X public erişilebilir"
@@ -215,7 +215,7 @@ Bulut için yeniden düşün:
 - **VPC ve private subnet:** Database'ler private subnet'te, sadece uygulama subnet'i ulaşır
 - **NACL + Security Group:** Savunma derinliği
 - **Cloudflare / CDN:** Uygulama önünde WAF + DDoS koruması
-- **Container registry:** ECR/GCR/ACR private, image scanning (Trivy, Snyk)
+- **Container registry:** ECR/Artifact Registry/ACR private, image scanning (Trivy, Snyk)
 
 {{< checklist title="Bulut Güvenliği Kontrol Listesi" >}}
 - AWS root / Azure Global Admin MFA zorunlu
@@ -256,5 +256,5 @@ Hayır. WAF, ön savunma; arkadaki uygulama hâlâ senin sorumluluğun. WAF bypa
 {{< /accordion >}}
 
 {{< accordion question="Multi-cloud (AWS + GCP + Azure) kullanıyoruz, güvenlik yönetimi nasıl?" id="cloud-multi" >}}
-Multi-cloud güvenlik karmaşıktır, her bulutun farklı SDK'sı, farklı terimleri (IAM vs IAM vs IAM), farklı policy dili. Strateji: (1) Merkezi IAM (Okta/Entra ID → SAML → tüm bulutlar). (2) Multi-cloud CSPM (Wiz, Lacework, Orca). (3) Infrastructure as Code (Terraform) — tek manifestten tüm bulutlar. (4) Tag policy (cost-allocation + security). (5) Audit'de CIS Benchmark'lar her bulut için. Multi-cloud'un avantajı (vendor lock-in yok) maliyetli — ekip yetkinliği, multi-tool, karmaşıklık.
+Multi-cloud güvenlik karmaşıktır, her bulutun farklı SDK'sı, farklı terimleri (IAM vs IAM vs IAM), farklı policy dili. Strateji: (1) Merkezi IAM (Okta/Entra ID → SAML → tüm bulutlar). (2) Multi-cloud CSPM (Wiz, FortiCNAPP, Orca). (3) Infrastructure as Code (Terraform) — tek manifestten tüm bulutlar. (4) Tag policy (cost-allocation + security). (5) Audit'de CIS Benchmark'lar her bulut için. Multi-cloud'un avantajı (vendor lock-in yok) maliyetli — ekip yetkinliği, multi-tool, karmaşıklık.
 {{< /accordion >}}

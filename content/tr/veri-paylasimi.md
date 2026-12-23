@@ -72,15 +72,15 @@ Strateji belgeleri, anket sonuçları, aday belirleme listeleri gibi hassas dosy
 
 **LibreOffice ile:**
 
-1. PDF olarak dışa aktarırken "Parola ile şifrele" kutusunu işaretle
-2. Parolayı gir ve onayla
+1. PDF olarak dışa aktarma penceresinde "Güvenlik" sekmesine geç
+2. "Parolaları ayarla"ya tıkla, açma parolasını gir ve onayla
 3. Dosyayı kaydet
 
 **macOS Önizleme ile:**
 
 1. PDF dosyasını Önizleme uygulamasında aç
 2. "Dosya" menüsünden "Dışa Aktar" seçeneğini seç
-3. "Şifrele" kutusunu işaretle ve parolayı gir
+3. "İzinler"e tıkla, belgeyi açmak için parola isteyen kutuyu işaretle ve parolayı gir
 4. Dosyayı kaydet
 
 {{< alert level="tip" >}}Parolayı dosyayı gönderdiğin kanaldan ayrı bir kanal üzerinden ilet. Dosyayı e-postayla gönderiyorsan parolayı Signal veya SMS ile ilet. Dosyayı Signal ile gönderiyorsan parolayı telefonla sesli olarak aktar.{{< /alert >}}

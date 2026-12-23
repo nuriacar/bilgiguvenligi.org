@@ -266,6 +266,7 @@
   dont:
     - 'Paniğe kapılıp ödeme yapma'
     - 'Şantajcıyla pazarlık yapma veya tehdit etme'
+    - 'Çocuğa ait mahrem görüntüyü kopyalama veya kimseye gönderme'
     - 'Kanıt olan mesajları silme'
     - 'Avukatına danışmadan açıklama yapma'
     - 'Olayı görmezden gelme'

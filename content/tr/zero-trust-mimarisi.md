@@ -28,7 +28,7 @@ Bu felsefe şu varsayımlara dayanır (NIST SP 800-207):
 
 "Kim olduğunu" doğrulama, sadece parola ile bitmez. Modern kimlik doğrulama:
 
-- **Çok faktörlü (MFA):** Parola + SMS + biyometrik + donanım anahtarı (FIDO2)
+- **Çok faktörlü (MFA):** Parolanın yanına ikinci bir faktör ekle. En güçlüsü passkey veya donanım anahtarı (FIDO2), sonra doğrulama uygulaması. SMS en zayıfıdır, yalnızca başka seçenek yoksa kullan
 - **Adaptive / Risk-based:** Olağandışı girişlerde ek faktör sor (yeni lokasyon, yeni saat, yeni cihaz)
 - **Single Sign-On (SSO):** Tek giriş, tüm uygulamalar — ama her uygulamaya geçişte bağlam kontrolü
 - **Directory service:** Azure AD (Entra ID), Okta, Google Workspace
@@ -64,7 +64,7 @@ ABD Ulusal Standartlar ve Teknoloji Enstitüsü'nün Zero Trust standardı, 7 te
 
 1. Tüm veri kaynakları ve servisler kaynak olarak kabul edilir (yerel/bulut fark etmez)
 2. İster şirket içi ister dış, tüm iletişim şifrelidir
-3. Erişim kaynak bazında verilir, ağ bazlı değil
+3. Erişim her oturum için ayrı ve kaynak bazında verilir, ağ bazlı değil
 4. Erişim her istek için dinamik policy'e göre verilir
 5. Varlık bütünlüğü ve güvenliği sürekli izlenir
 6. Tüm kaynakların kimlik doğrulaması ve yetkilendirmesi dinamik yapılır
@@ -96,7 +96,7 @@ VPN'in yerine geçen ZTNA pazarı hızla büyüyor:
 
 - **Ticari:** Zscaler, Cloudflare Access, Akamai Enterprise Access, Netskope, Cisco Duo
 - **Açık kaynak:** Pomerium, Oathkeeper, Keycloak + SPIRE
-- **Bulut yerel:** AWS IAM Identity Center, Azure Entra Private Access, Google BeyondCorp
+- **Bulut yerel:** AWS Verified Access, Microsoft Entra Private Access, Google BeyondCorp
 
 ZTNA'nın VPN'e göre avantajları:
 - Saldırgan "kullanıcı hesabı çaldı → tüm ağ" modeli kırılır
