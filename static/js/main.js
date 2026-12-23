@@ -385,28 +385,29 @@ document.querySelectorAll('[data-action="leave"]').forEach(function (el) {
   }
 })();
 
-// Tablolar: yalnızca en uzun sütun alt satıra iner; yine sığmazsa ikinci uzun sütun da iner
+// Tablolar: kısa sütunlar hiçbir ekranda alt satıra inmez. Önce yalnızca en uzun sütun iner,
+// yetmezse ikincisi, o da yetmezse bütün uzun sütunlar; yine sığmazsa tablo kendi içinde kayar
 (function () {
-  var NARROW = 40; // rem; daha dar yerde (telefon) bütün sütunlar inebilir
+  var SHORT = 15; // rem; bundan dar sütun hep tek satır kalır
 
   function fit(wrap) {
     var table = wrap.firstElementChild;
-    var room = wrap.clientWidth;
-    if (!room || !table.rows.length) return; // kapalı bölümdeki tablo açılınca ölçülür
+    if (!wrap.clientWidth || !table.rows.length) return; // kapalı bölümdeki tablo açılınca ölçülür
     table.querySelectorAll('.wraps').forEach(function (c) { c.classList.remove('wraps'); });
-    var rem = parseFloat(getComputedStyle(document.documentElement).fontSize);
-    wrap.classList.toggle('measured', room >= NARROW * rem);
-    if (room < NARROW * rem) return;
-
-    wrap.classList.add('measuring');
+    wrap.classList.add('measured', 'measuring');
     var widths = Array.from(table.rows[0].cells, function (c) { return c.getBoundingClientRect().width; });
     wrap.classList.remove('measuring');
-    var order = widths.map(function (w, i) { return i; }).sort(function (a, b) { return widths[b] - widths[a]; });
-    for (var k = 0; k < 2 && k < order.length && wrap.scrollWidth > wrap.clientWidth; k++) {
-      Array.from(table.rows).forEach(function (r) { if (r.cells[order[k]]) r.cells[order[k]].classList.add('wraps'); });
+
+    var short = SHORT * parseFloat(getComputedStyle(document.documentElement).fontSize);
+    var long = widths.map(function (w, i) { return i; })
+      .filter(function (i) { return widths[i] > short; })
+      .sort(function (a, b) { return widths[b] - widths[a]; });
+    function wrapColumn(i) {
+      Array.from(table.rows).forEach(function (r) { if (r.cells[i]) r.cells[i].classList.add('wraps'); });
     }
-    // Üç ve daha çok uzun sütun: genişliği tarayıcı dengeli dağıtsın
-    if (wrap.scrollWidth > wrap.clientWidth) wrap.classList.remove('measured');
+    function overflows() { return wrap.scrollWidth > wrap.clientWidth; }
+    long.slice(0, 2).forEach(function (i) { if (overflows()) wrapColumn(i); });
+    if (overflows()) long.forEach(wrapColumn);
   }
 
   var seen = new ResizeObserver(function (entries) {

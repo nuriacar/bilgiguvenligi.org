@@ -371,11 +371,12 @@ table {
 }
 
 /* Tablo standardı: tam genişlik, hücreler üste hizalı, yalnızca en uzun sütun alt satıra iner.
-   Hangi sütunun ineceğini main.js ölçer; sığmazsa ikinci uzun sütun da iner. */
+   Hangi sütunun ineceğini main.js ölçer; kısa sütunlar her ekranda tek satır kalır. */
 .table-wrap { overflow-x: auto; margin: var(--sp-6) 0; }
 .prose .table-wrap > table { margin: 0; }
 .table-wrap.measured :is(th, td) { white-space: nowrap; }
 .table-wrap.measured :is(th, td).wraps { white-space: normal; min-width: 11rem; }
+@media (max-width: 40rem) { .table-wrap.measured :is(th, td).wraps { min-width: 9rem; } }
 .table-wrap.measuring > table { width: max-content; }
 
 caption {
