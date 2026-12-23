@@ -52,7 +52,7 @@
 
     <nav class="nav">
       <div class="nav-brands">
-        <a href="{{ site.Home.RelPermalink }}" aria-label="{{ T "home" }}" class="nav-brand">bilgiguvenligi.org</a>
+        <a href="{{ site.Home.RelPermalink }}" class="nav-brand">bilgiguvenligi.org</a>
       </div>
       <div class="nav-spacer"></div>
       <div class="nav-right">
@@ -70,9 +70,9 @@
           <span class="nav-toggle-bar"></span>
         </button>
         <ul id="nav-menu" class="nav-menu nav-dropdown">
-          <li><a href="{{ site.Home.RelPermalink }}" aria-label="{{ T "home" }}" class="nav-link">{{ T "contents" }}</a></li>
+          <li><a href="{{ site.Home.RelPermalink }}" class="nav-link">{{ T "contents" }}</a></li>
           <li><a href="{{ (site.GetPage "/sozluk").RelPermalink }}" class="nav-link">{{ T "glossary" }}</a></li>
-          <li><a href="{{ (site.GetPage "/sss").RelPermalink }}" aria-label="{{ T "faq_long" }}" class="nav-link">{{ T "faq" }}</a></li>
+          <li><a href="{{ (site.GetPage "/sss").RelPermalink }}" title="{{ T "faq_long" }}" class="nav-link">{{ T "faq" }}</a></li>
           <li><a href="{{ (site.GetPage "/egitim").RelPermalink }}" class="nav-link">{{ T "training" }}</a></li>
           <li><a href="{{ (site.GetPage "/lisans").RelPermalink }}" class="nav-link">{{ T "licence" }}</a></li>
         </ul>
@@ -90,9 +90,9 @@
         <div class="footer-controls">
           <button id="easy-read-toggle" aria-label="{{ T "easy_read_label" }}" aria-pressed="false">{{ T "easy_read" }}</button>
           <span id="font-size-group" class="font-size-group" role="group" aria-label="{{ T "font_size" }}">
-            <button id="font-shrink" aria-label="{{ T "font_smaller" }}" aria-pressed="false" class="font-btn">A&#8722;</button>
-            <button id="font-reset" aria-label="{{ T "font_default" }}" aria-pressed="true" class="font-btn font-btn-active">A</button>
-            <button id="font-grow" aria-label="{{ T "font_larger" }}" aria-pressed="false" class="font-btn">A&#43;</button>
+            <button id="font-shrink" aria-label="A&#8722;, {{ T "font_smaller" }}" aria-pressed="false" class="font-btn">A&#8722;</button>
+            <button id="font-reset" aria-label="A, {{ T "font_default" }}" aria-pressed="true" class="font-btn font-btn-active">A</button>
+            <button id="font-grow" aria-label="A&#43;, {{ T "font_larger" }}" aria-pressed="false" class="font-btn">A&#43;</button>
           </span>
           <button id="contrast-toggle" aria-label="{{ T "contrast_label" }}" aria-pressed="false" class="contrast-btn">{{ T "contrast" }}</button>
         </div>

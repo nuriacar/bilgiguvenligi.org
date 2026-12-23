@@ -15,7 +15,7 @@ Article 32 of the GDPR and Article 12 of Turkey's KVKK both make security a lega
 <a href="https://eur-lex.europa.eu/eli/reg/2016/679/oj" target="_blank" rel="noopener noreferrer" class="i-btn-link">Full text of the GDPR (EUR-Lex) &#8599;</a>
 <a href="https://www.kvkk.gov.tr/Icerik/6649/Personal-Data-Protection-Law" target="_blank" rel="noopener noreferrer" class="i-btn-link">KVKK in English (Personal Data Protection Authority) &#8599;</a>
 
-### What the Two Laws Say About Security
+## What the Two Laws Say About Security
 
 | Topic | GDPR (EU and EEA) | KVKK (Turkey) |
 |-------|-------------------|---------------|

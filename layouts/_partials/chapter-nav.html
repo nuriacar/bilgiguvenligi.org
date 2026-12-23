@@ -2,7 +2,7 @@
   {{ with .prev -}}
   <a href="{{ .url }}" aria-label="{{ T "prev" }}: {{ .title }}" class="prev-link">&larr; {{ .title }}</a>
   {{- else -}}
-  <a href="{{ site.Home.RelPermalink }}" aria-label="{{ T "back" }}" class="prev-link">&larr; {{ T "contents" }}</a>
+  <a href="{{ site.Home.RelPermalink }}" class="prev-link">&larr; {{ T "contents" }}</a>
   {{- end }}
   {{ with .next -}}
   <a href="{{ .url }}" aria-label="{{ T "next" }}: {{ .title }}" class="next-link">{{ .title }} &rarr;</a>

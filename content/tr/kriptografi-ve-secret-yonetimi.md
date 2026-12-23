@@ -168,9 +168,9 @@ JWT_SECRET = os.environ['JWT_SECRET']
 
 ```bash
 # .env (bu dosya .gitignore'da OLMALI)
-API_KEY=sk-real-key-from-aws-secrets-manager
-DB_PASSWORD=strong-password-here
-JWT_SECRET=32-byte-random-string-here
+API_KEY=api-anahtarin-buraya
+DB_PASSWORD=guclu-parola-buraya
+JWT_SECRET=32-bayt-rastgele-deger-buraya
 ```
 
 **`.gitignore`:**

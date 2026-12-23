@@ -346,22 +346,6 @@ details[open] > summary {
   border-bottom: 1px solid var(--bg-mid);
 }
 
-.section-marker {
-  width: 0.5rem;
-  height: 0.5rem;
-  border-radius: 0;
-  background: var(--c-accent);
-  display: inline-block;
-  margin-right: var(--sp-2);
-}
-
-.section-title {
-  font-family: var(--font-mono);
-  font-size: var(--fs-label);
-  letter-spacing: var(--ls-label);
-  color: var(--text-dim);
-  text-transform: uppercase;
-}
 
 table {
   width: 100%;
@@ -556,10 +540,6 @@ table a:hover {
   --fs-label: 1.125rem;
 }
 [data-easy-read] .hero-img,
-[data-easy-read] .section-marker,
-[data-easy-read] .section-title {
-  display: none !important;
-}
 [data-easy-read] main > div {
   max-width: 48rem !important;
 }
@@ -588,7 +568,7 @@ table a:hover {
 }
 
 @media print {
-  nav, .sidebar, .prev-next, footer, .no-print, .i-print-btn {
+  nav, .prev-next, footer, .no-print, .i-print-btn {
     display: none !important;
   }
   .dodont, .alert, .checklist {
@@ -661,7 +641,6 @@ table a:hover {
 .i-mb-8 { margin-bottom: var(--sp-8); }
 .i-mt-4 { margin-top: var(--sp-4); }
 .i-mt-6 { margin-top: var(--sp-6); }
-.i-mt-8 { margin-top: var(--sp-8); }
 .i-my-6 { margin-top: var(--sp-6); margin-bottom: var(--sp-6); }
 .i-fw-semibold { font-weight: var(--fw-semibold); }
 
@@ -814,12 +793,6 @@ table a:hover {
   margin: 0 0 var(--sp-3) 0;
 }
 
-.i-label-note {
-  font-size: var(--fs-label);
-  color: var(--text-dim);
-  margin: var(--sp-2) 0 0 0;
-}
-
 .i-dim-label {
   font-size: var(--fs-label);
   color: var(--text-dim);
@@ -939,17 +912,6 @@ ol.i-card-list {
   gap: var(--sp-1);
 }
 
-.i-legend-list {
-  font-size: var(--fs-label);
-  display: flex;
-  flex-direction: column;
-  gap: var(--sp-1);
-  color: var(--text-dim);
-  list-style: none;
-  padding: 0;
-  margin: 0;
-}
-
 .i-resource-link {
   display: flex;
   align-items: center;
@@ -971,33 +933,6 @@ ol.i-card-list {
   border: 1px solid var(--bg-mid);
   border-radius: 0;
   transition: background var(--an-speed), border-color var(--an-speed);
-}
-
-.i-badge-sm {
-  font-size: var(--fs-label);
-  font-weight: var(--fw-bold);
-  color: var(--c-accent);
-  width: 2.5rem;
-  text-align: center;
-  flex-shrink: 0;
-}
-
-.i-badge-lg {
-  font-size: var(--fs-label);
-  font-weight: var(--fw-bold);
-  color: var(--c-accent);
-  width: 4rem;
-  text-align: center;
-  flex-shrink: 0;
-}
-
-.i-badge-critical {
-  font-size: var(--fs-h2);
-  font-weight: var(--fw-black);
-  color: var(--c-critical);
-  width: 2.5rem;
-  text-align: center;
-  flex-shrink: 0;
 }
 
 .i-btn-link {
@@ -1049,14 +984,6 @@ a.i-btn-link:hover {
   font-weight: var(--fw-bold);
   color: var(--c-critical);
   margin-bottom: var(--sp-2);
-}
-
-.i-card-heading-warn {
-  font-weight: var(--fw-bold);
-  color: var(--c-warning);
-  margin-bottom: var(--sp-2);
-  border-bottom: 2px solid var(--c-accent-border);
-  padding-bottom: var(--sp-1);
 }
 
 .i-card-heading-do {
@@ -1245,12 +1172,6 @@ a.i-btn-link:hover {
 .nav-spacer {
   flex: 1;
 }
-.nav-links {
-  display: flex;
-  align-items: center;
-  gap: var(--sp-4);
-}
-
 /* ---------- Navbar standardı — nuriacar.com ile aynı ----------
    Hamburger her ekranda; .nav-dropdown paylaşımlı geometri:
    top = nav altı (--nav-h); sağ kenar = sağ içerik hizası (--page-pad).
@@ -1343,12 +1264,6 @@ a.i-btn-link:hover {
 .nav-link {
   font-size: var(--fs-label);
   color: var(--text-dim);
-  text-decoration: none;
-  white-space: nowrap;
-}
-.nav-link-ext {
-  font-size: var(--fs-label);
-  color: var(--c-accent);
   text-decoration: none;
   white-space: nowrap;
 }
@@ -1540,13 +1455,6 @@ a.i-btn-link:hover {
   display: block;
   margin-bottom: var(--sp-6);
 }
-.chapter-meta {
-  margin-bottom: var(--sp-1);
-  display: flex;
-  align-items: center;
-  gap: var(--sp-3);
-  flex-wrap: wrap;
-}
 .chapter-title {
   font-size: var(--fs-h1);
   font-weight: var(--fw-black);
@@ -1574,16 +1482,6 @@ a.i-btn-link:hover {
   font-size: var(--fs-label);
   color: var(--c-accent);
   text-decoration: none;
-}
-
-.badge {
-  display: inline-block;
-  font-size: var(--fs-label);
-  font-weight: var(--fw-bold);
-  padding: 0.125rem var(--sp-2);
-  border-radius: 0;
-  background: var(--c-accent-border);
-  color: var(--c-accent-dark);
 }
 
 .alert {

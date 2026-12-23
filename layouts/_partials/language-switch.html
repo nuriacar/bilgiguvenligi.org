@@ -7,7 +7,7 @@
   {{- else }}
   {{- $url := .Home.RelPermalink }}
   {{- with where $.Translations "Language.Lang" $lang }}{{ $url = (index . 0).RelPermalink }}{{ end }}
-  <a href="{{ $url }}" hreflang="{{ $lang }}" lang="{{ $lang }}" aria-label="{{ .Language.Label }}" class="lang-link">{{ upper $lang }}</a>
+  <a href="{{ $url }}" hreflang="{{ $lang }}" lang="{{ $lang }}" aria-label="{{ upper $lang }}, {{ .Language.Label }}" class="lang-link">{{ upper $lang }}</a>
   {{- end }}
   {{- end }}
 </div>

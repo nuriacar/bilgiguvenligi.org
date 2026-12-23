@@ -2,6 +2,12 @@ var TEXT = document.documentElement.lang === 'en'
   ? { light: 'Light theme', dark: 'Dark theme', searchError: 'Search could not be loaded.', noResult: 'No results found.', normal: 'Normal View', easy: 'Easy Read', glossary: 'Open in the glossary', close: 'Close' }
   : { light: 'Açık tema', dark: 'Koyu tema', searchError: 'Arama dizini yüklenemedi.', noResult: 'Sonuç bulunamadı.', normal: 'Normal Görünüm', easy: 'Kolay Okuma', glossary: 'Sözlükte aç', close: 'Kapat' };
 
+// Tarayıcı depolamayı engellerse tercihler yalnızca kaydedilmez, düğmeler çalışmaya devam eder
+var store = {
+  get: function (k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set: function (k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+};
+
 (function () {
   var html = document.documentElement;
   // İlk tema ataması /js/theme.js içinde (sayfa çizilmeden önce) yapılır
@@ -11,7 +17,7 @@ var TEXT = document.documentElement.lang === 'en'
       var current = html.getAttribute('data-mode');
       var next = current === 'dark' ? 'light' : 'dark';
       html.setAttribute('data-mode', next);
-      localStorage.setItem('mode', next);
+      store.set('mode', next);
       updateIcon(next);
     });
   }
@@ -166,6 +172,12 @@ var TEXT = document.documentElement.lang === 'en'
       }
     });
 
+    document.getElementById('search-wrapper').addEventListener('keydown', function (e) {
+      if (e.key !== 'Escape') return;
+      results.style.display = 'none';
+      input.focus();
+    });
+
     input.addEventListener('focus', function () {
       if (input.value.trim().length >= 2) {
         search(input.value.trim());
@@ -202,7 +214,7 @@ var TEXT = document.documentElement.lang === 'en'
   var btn = document.getElementById('easy-read-toggle');
   var html = document.documentElement;
   if (btn) {
-    var stored = localStorage.getItem('easy-read');
+    var stored = store.get('easy-read');
     if (stored === 'true') {
       html.setAttribute('data-easy-read', '');
       btn.textContent = TEXT.normal;
@@ -214,12 +226,12 @@ var TEXT = document.documentElement.lang === 'en'
         html.removeAttribute('data-easy-read');
         btn.textContent = TEXT.easy;
         btn.setAttribute('aria-pressed', 'false');
-        localStorage.setItem('easy-read', 'false');
+        store.set('easy-read', 'false');
       } else {
         html.setAttribute('data-easy-read', '');
         btn.textContent = TEXT.normal;
         btn.setAttribute('aria-pressed', 'true');
-        localStorage.setItem('easy-read', 'true');
+        store.set('easy-read', 'true');
       }
     });
   }
@@ -233,7 +245,7 @@ var TEXT = document.documentElement.lang === 'en'
   function setFontSize(size) {
     html.removeAttribute('data-font-size');
     if (size !== 'normal') html.setAttribute('data-font-size', size);
-    localStorage.setItem('font-size', size);
+    store.set('font-size', size);
     if (btnShrink && btnReset && btnGrow) {
       [btnShrink, btnReset, btnGrow].forEach(function (b) {
         b.className = 'font-btn';
@@ -245,7 +257,7 @@ var TEXT = document.documentElement.lang === 'en'
     }
   }
   if (btnShrink && btnReset && btnGrow) {
-    var stored = localStorage.getItem('font-size') || 'normal';
+    var stored = store.get('font-size') || 'normal';
     setFontSize(stored);
     btnShrink.addEventListener('click', function () { setFontSize('small'); });
     btnReset.addEventListener('click', function () { setFontSize('normal'); });
@@ -257,7 +269,7 @@ var TEXT = document.documentElement.lang === 'en'
   var btn = document.getElementById('contrast-toggle');
   var html = document.documentElement;
   if (btn) {
-    var stored = localStorage.getItem('high-contrast');
+    var stored = store.get('high-contrast');
     if (stored === 'true') {
       html.setAttribute('data-high-contrast', '');
       btn.className = 'contrast-btn contrast-btn-active';
@@ -269,12 +281,12 @@ var TEXT = document.documentElement.lang === 'en'
         html.removeAttribute('data-high-contrast');
         btn.className = 'contrast-btn';
         btn.setAttribute('aria-pressed', 'false');
-        localStorage.setItem('high-contrast', 'false');
+        store.set('high-contrast', 'false');
       } else {
         html.setAttribute('data-high-contrast', '');
         btn.className = 'contrast-btn contrast-btn-active';
         btn.setAttribute('aria-pressed', 'true');
-        localStorage.setItem('high-contrast', 'true');
+        store.set('high-contrast', 'true');
       }
     });
   }
@@ -306,7 +318,7 @@ document.querySelectorAll('[data-action="leave"]').forEach(function (el) {
 (function () {
   var body = document.querySelector('[data-glossary]');
   if (!body) return;
-  var SKIP = 'a, code, pre, h1, h2, h3, h4, button, summary, th, .fridge, .scenario-label, .checklist-title';
+  var SKIP = 'a, svg, code, pre, h1, h2, h3, h4, button, summary, th, .fridge, .scenario-label, .checklist-title';
   var box = null;
   var opener = null;
 
@@ -408,6 +420,8 @@ document.querySelectorAll('[data-action="leave"]').forEach(function (el) {
     function overflows() { return wrap.scrollWidth > wrap.clientWidth; }
     long.slice(0, 2).forEach(function (i) { if (overflows()) wrapColumn(i); });
     if (overflows()) long.forEach(wrapColumn);
+    // Kayan tablo klavyeyle de kaydırılabilsin
+    if (overflows()) wrap.tabIndex = 0; else wrap.removeAttribute('tabindex');
   }
 
   var seen = new ResizeObserver(function (entries) {
