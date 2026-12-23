@@ -132,7 +132,9 @@ pip-audit --requirement requirements.txt
 # Generate an SBOM (Software Bill of Materials)
 pip install cyclonedx-bom
 cyclonedx-py requirements requirements.txt -o sbom.json
-# The SBOM lists the project's components
+# This command lists only what is written in requirements.txt.
+# To include the dependencies of your dependencies, run this in the project's virtual environment:
+#   cyclonedx-py environment -o sbom.json
 # When a new CVE comes out, you check the SBOM: "do we have this library?"
 ```
 

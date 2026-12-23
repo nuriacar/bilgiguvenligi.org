@@ -1552,7 +1552,8 @@ a.i-btn-link:hover {
   font-size: var(--fs-label);
   color: var(--c-accent);
   text-decoration: none;
-  display: inline-block;
+  display: block;
+  width: fit-content;
   margin-bottom: var(--sp-4);
 }
 .prev-next {

@@ -172,9 +172,11 @@ def session_data():
     data = pickle.loads(base64.b64decode(cookie))  # RCE!
     return data['username']
 
-# Saldırgan cookie'ye şu pickle'ı yazar:
-# pickle.dumps(Sınıf(__reduce__=lambda: (os.system, ('rm -rf /',))))
-# Sunucu bunu açınca os.system('rm -rf /') çalışır
+# Saldırgan şu sınıftan bir nesneyi pickle'lar ve cookie'ye yazar:
+# class Saldiri:
+#     def __reduce__(self):
+#         return (os.system, ('id',))
+# Sunucu cookie'yi açtığı anda os.system('id') çalışır; 'id' yerine her komut gelebilir
 ```
 
 ```python
@@ -285,10 +287,11 @@ function Comment({ text }) {
   return <div>{text}</div>;  // HTML değil text, otomatik güvenli
 }
 
-// Markdown için: DOMPurify ile sanitize
+// Markdown için: önce HTML'e çevir, sonra sonucu DOMPurify ile temizle
 import DOMPurify from 'dompurify';
+import { marked } from 'marked';
 function Comment({ text }) {
-  const clean = DOMPurify.sanitize(text);
+  const clean = DOMPurify.sanitize(marked.parse(text));
   return <div dangerouslySetInnerHTML={{ __html: clean }} />;
 }
 ```

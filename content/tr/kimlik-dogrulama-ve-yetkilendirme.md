@@ -114,7 +114,7 @@ def verify_password_argon2(password: str, hash_str: str) -> bool:
         return False  # Hash formati bozuk
 ```
 
-Argon2, GPU ve ASIC saldırılarına karşı daha dirençli çünkü bellek gereksinimi yüksektir. Bir GPU 100 milyar MD5 hesaplayabilir ama sadece birkaç Argon2 hesaplayabilir çünkü her hesap 64 MB bellek ister.
+Argon2, GPU ve ASIC saldırılarına karşı daha dirençli çünkü bellek gereksinimi yüksektir. Saniyede 100 milyar MD5 hesaplayan bir ekran kartı, aynı anda ancak belleğine sığdığı kadar Argon2 hesabı yapabilir; burada her hesap 64 MB ister.
 
 {{< alert level="critical" >}}
 Hangi algoritmayı kullanırsan kullan, kullanıcının parolasını ASLA loglama, ASLA ekrana yazma, ASLA hata mesajına ekleme. Parola hash'i bile loglanmamalı. Eğer bir hata ayıklama (debug) yapman gerekiyorsa, "parola doğru/yanlış" şeklinde çalış, parolanın kendisini asla yazdırma.
@@ -250,7 +250,7 @@ JWT üç bölümden oluşur: `header.payload.signature`
 
 ```
 eyJhbGciOiJIUzI1NiJ9.eyJ1c2VyX2lkIjoxMjMsImV4cCI6MTcwMH0.aBcDeFgHiJkL
-|--- header ---||-------- payload --------||----- signature -----|
+|-----header-----||------------payload------------||-signature|
 ```
 
 ### Doğru Kullanım
@@ -315,7 +315,7 @@ JWT iptal edilemez. Bir token yayınladığında, süresi dolana kadar geçerlid
 
 ## 57.4 OAuth 2.0 ve OIDC
 
-OAuth 2.0, bir uygulamanın başka bir uygulama adına hareket etmesine izin veren bir yetki protokolüdür. "Bu uygulamaya kendi adına tweet atma izni veriyor musun?" mantığı. OIDC (OpenID Connect), OAuth 2.0'ın üzerine inşa edilmiş bir kimlik doğrulama katmanıdır.
+OAuth 2.0, bir uygulamanın başka bir uygulamada senin adına işlem yapmasına izin veren bir yetki protokolüdür. "Bu uygulamaya kendi adına tweet atma izni veriyor musun?" mantığı. OIDC (OpenID Connect), OAuth 2.0'ın üzerine inşa edilmiş bir kimlik doğrulama katmanıdır.
 
 En yaygın akış: Authorization Code Flow + PKCE
 
@@ -453,7 +453,7 @@ SMS ile gönderilen doğrulama kodu, SIM swap saldırısına açıktır. Saldır
 
 **Gerçek olay:** 2012'de LinkedIn sızdırıldı; 2016'da 160 milyondan fazla hesabın etkilendiği ortaya çıktı. Parolalar SHA-1 ile hash'lenmişti ama tuzsuz (unsalted). Saldırganlar, hazır tablolarla milyonlarca parolayı kırdı. Sonuç: parolalar darknet'te satıldı, kullanıcıların diğer hesapları da ele geçirildi. Ders: hash yetmez, tuz (salt) ve yavaş algoritma şarttır.
 
-**Benzetme:** Kimlik doğrulama, bir binanın kapısındaki güvenlik görevlisidir. Parolanı söylersin, içeri alır. Oturum yönetimi, içeride dolaşırken "hâlâ sen misin?" diye biletini kontrol eden görevlidir. JWT ise kapıda biletini yırtıp cebine koyduğun sistemdir: içeride kimse seni tekrar kontrol etmez. Bilet çalınırsa, başkası senin yerine gezer.
+**Benzetme:** Kimlik doğrulama, bir binanın kapısındaki güvenlik görevlisidir. Parolanı söylersin, içeri alır. Oturum yönetimi, içeride dolaşırken "hâlâ sen misin?" diye biletini kontrol eden görevlidir. JWT ise mühürlü bir bilettir: görevli her seferinde mühre ve son kullanma saatine bakar, ama "bu bilet iptal edildi mi?" diye listeye bakmaz. Bilet çalınırsa, süresi dolana kadar başkası senin yerine gezer.
 
 ## 57.6 Passkeys ve WebAuthn — Parola Sonrası
 

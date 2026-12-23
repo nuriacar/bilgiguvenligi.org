@@ -173,9 +173,11 @@ def session_data():
     data = pickle.loads(base64.b64decode(cookie))  # RCE!
     return data['username']
 
-# The attacker puts this pickle in the cookie:
-# pickle.dumps(Class(__reduce__=lambda: (os.system, ('rm -rf /',))))
-# When the server opens it, os.system('rm -rf /') runs
+# The attacker pickles an object of this class and puts it in the cookie:
+# class Attack:
+#     def __reduce__(self):
+#         return (os.system, ('id',))
+# The moment the server opens the cookie, os.system('id') runs. It could be any command
 ```
 
 ```python

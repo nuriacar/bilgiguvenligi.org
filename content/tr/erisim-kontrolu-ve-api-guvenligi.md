@@ -230,8 +230,9 @@ def add_cors_headers(response):
         response.headers['Access-Control-Allow-Credentials'] = 'true'
         response.headers['Access-Control-Allow-Methods'] = 'GET, POST, PUT, DELETE'
         response.headers['Access-Control-Allow-Headers'] = 'Content-Type, Authorization'
-        response.headers['Vary'] = 'Origin'  # Onbellek kirliligini onle
     
+    # Izin verilmeyen origin'de de ekle: yoksa onbellek yanlis yaniti baskasina verir
+    response.vary.add('Origin')
     return response
 ```
 
@@ -257,7 +258,8 @@ def rate_limit(max_requests: int, window_seconds: int):
         @wraps(func)
         def wrapper(*args, **kwargs):
             user = get_current_user()
-            key = user.id if user else request.remote_addr
+            # Sayac her uc nokta icin ayri: yoksa gevsek limitli uc, siki limitin kaydini siler
+            key = (func.__name__, user.id if user else request.remote_addr)
             
             now = time.time()
             # Son window_seconds saniyedeki istekleri say
@@ -307,7 +309,7 @@ API gateway (Kong, AWS API Gateway, NGINX), tüm API isteklerinin tek noktadan g
 {{< /accordion >}}
 
 {{< scenario label="Senaryo: IDOR ile Veri Sızıntısı" >}}
-Bir fintech uygulamasında kullanıcılar kendi hesap hareketlerini görebiliyor. URL: `/api/transactions/12345`. Geliştirici authentication yapmış ama authorization'ı unutmuş. Bir kullanıcı, URL'deki ID'yi değiştirerek başka kullanıcıların hesap hareketlerini görmeye başlıyor. 1'den 100.000'e kadar tüm transaction ID'lerini tarıyor. 50.000 kullanıcının finansal verisi sızıyor. KVKK (Kişisel Verilerin Korunması Kanunu) gereği 72 saat içinde bildirim zorunluluğu doğuyor. Çözüm tek satır: `if transaction.user_id != current_user.id: return 404`. Authentication yetmez, authorization şarttır.
+Bir fintech uygulamasında kullanıcılar kendi hesap hareketlerini görebiliyor. URL: `/api/transactions/12345`. Geliştirici authentication yapmış ama authorization'ı unutmuş. Bir kullanıcı, URL'deki ID'yi değiştirerek başka kullanıcıların hesap hareketlerini görmeye başlıyor. 1'den 100.000'e kadar tüm transaction ID'lerini tarıyor. 50.000 kullanıcının finansal verisi sızıyor. KVKK (Kişisel Verilerin Korunması Kanunu) gereği 72 saat içinde bildirim zorunluluğu doğuyor. Çözüm tek satır: `if transaction.user_id != current_user.id: abort(404)`. Authentication yetmez, authorization şarttır.
 {{< /scenario >}}
 
 {{< checklist title="Erişim Kontrolü ve API Güvenliği Kontrol Listesi" >}}

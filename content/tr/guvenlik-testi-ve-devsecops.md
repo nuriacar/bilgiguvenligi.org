@@ -131,7 +131,9 @@ pip-audit --requirement requirements.txt
 # SBOM (Software Bill of Materials) uret
 pip install cyclonedx-bom
 cyclonedx-py requirements requirements.txt -o sbom.json
-# SBOM, projenin tum bağımlılık agacini cikarır
+# Bu komut yalnizca requirements.txt'te yazanlari listeler.
+# Bagimliliklarin bagimliliklari da gelsin istersen, projenin sanal ortaminda:
+#   cyclonedx-py environment -o sbom.json
 # Yeni bir CVE yayinlandiginda "bu kutuphane bizde var mi?" diye SBOM'a bakarsin
 ```
 
