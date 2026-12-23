@@ -4,7 +4,7 @@ description: 'Zero Trust prensipleri, NIST SP 800-207, "asla güvenme, sürekli 
 hero: '/img/hero/eklenti-ve-uygulama-izinleri.webp'
 ---
 
-Eskiden "içerisi güvenli, dışarısı tehlikeli" mantığı vardı. Şirket ağına giren herkes güvenilirdi; VPN ile bağlanan çalışana tüm sistemler açılırdı. Sınır güçlü, içeride özgürdü. Bu mantık 2010'lardan itibaren çöktü: bulut, uzaktan çalışma, SaaS, mobil cihazlar, tedarikçi erişimi... "İçerisi" diye bir şey kalmadı. Saldırgan bir kez o sınırdan geçti, içeride istediği gibi dolaştı. Zero Trust (Sıfır Güven) bu varsayıma "hayır" diyor.
+Eskiden "içerisi güvenli, dışarısı tehlikeli" mantığı vardı. Şirket ağına giren herkes güvenilirdi; VPN ile bağlanan çalışana tüm sistemler açılırdı. Sınır güçlü, içeride özgürdü. Bu mantık 2010'lardan itibaren çöktü: bulut, uzaktan çalışma, SaaS (Hizmet Olarak Yazılım, İng. Software as a Service), mobil cihazlar, tedarikçi erişimi... "İçerisi" diye bir şey kalmadı. Saldırgan bir kez o sınırdan geçti, içeride istediği gibi dolaştı. Zero Trust (Sıfır Güven) bu varsayıma "hayır" diyor.
 
 Zero Trust (Sıfır Güven), "asla güvenme, sürekli doğrula" felsefesidir. Klasik sınır güvenliğinin (firewall, VPN) aksine, her erişim isteğini — içeriden veya dışarıdan — her seferinde doğrular. NIST SP 800-207 standardı, kimlik merkezli, mikro-segmentasyonlu, sürekli izlemeli bir mimari tanımlar.
 
@@ -20,7 +20,7 @@ Bu felsefe şu varsayımlara dayanır (NIST SP 800-207):
 2. **Her cihaz doğrulanır:** Şirket cihazı mı, kişisel cihaz mı? Güncel mi, enfekte mi? Her erişimde kontrol.
 3. **Her kullanıcı doğrulanır:** CEO da stajyer de aynı sürece tabi. Unvan, yetki belirlemez; bağlam belirler.
 4. **Sürekli doğrulama:** Tek seferlik giriş yetmiyor. Bağlam değişirse (lokasyon, cihaz, davranış), erişim yeniden değerlendirilir.
-5. **En az ayrıcalık:** Bir kullanıcı, bir görev için sadece ihtiyacı olan kaynağa erişir. "Tüm sunucular" değil, "sadece finans DB'si, sadece okuma, sadece 1 saat".
+5. **En az ayrıcalık (least privilege):** Bir kullanıcı, bir görev için sadece ihtiyacı olan kaynağa erişir. "Tüm sunucular" değil, "sadece finans DB'si, sadece okuma, sadece 1 saat".
 
 ## 52.2 Zero Trust'ın 3 Sütunu
 
@@ -55,7 +55,7 @@ Erişilen kaynağın kendisi.
 {{< scenario label="Klasik VPN vs Zero Trust" >}}
 **Klasik VPN:** Çalışan VPN ile bağlanır. Tüm şirket ağına ulaşır: finance server, HR database, code repository, yönetim paneli. Saldırgan o kullanıcının VPN hesabını çalarsa, aynı geniş erişime kavuşur.
 
-**Zero Trust (ZTNA):** Çalışan ZTNA istemcisi ile bağlanır. Sadece "finance app"e erişim ister. Sistem: (1) kullanıcı MFA geçti mi? (2) cihaz şirketin mi + güncel mi? (3) lokasyon normal mi? (4) saat mesai içinde mi? Hepsi evet → sadece finance app açılır. Diğer sistemleri göremez bile. Bir tehlike anında tek tıkla erişim kesilir.
+**Zero Trust (ZTNA):** Çalışan ZTNA istemcisi ile bağlanır. Sadece "finance app"e erişim ister. Sistem: (1) kullanıcı MFA (Çok Faktörlü Doğrulama, İng. Multi-Factor Authentication) geçti mi? (2) cihaz şirketin mi + güncel mi? (3) lokasyon normal mi? (4) saat mesai içinde mi? Hepsi evet → sadece finance app açılır. Diğer sistemleri göremez bile. Bir tehlike anında tek tıkla erişim kesilir.
 {{< /scenario >}}
 
 ## 52.3 NIST SP 800-207 İlkeleri
@@ -67,7 +67,7 @@ ABD Ulusal Standartlar ve Teknoloji Enstitüsü'nün Zero Trust standardı, 7 te
 3. Erişim her oturum için ayrı ve kaynak bazında verilir, ağ bazlı değil
 4. Erişim her istek için dinamik policy'e göre verilir
 5. Varlık bütünlüğü ve güvenliği sürekli izlenir
-6. Tüm kaynakların kimlik doğrulaması ve yetkilendirmesi dinamik yapılır
+6. Tüm kaynakların kimlik doğrulaması ve yetkilendirmesi (authorization) dinamik yapılır
 7. Kullanıcılar, cihazlar, ağ hakkında mümkün maksimum telemetri toplanır
 
 ## 52.4 Uygulama Yol Haritası
@@ -76,9 +76,9 @@ Zero Trust bir proje değil, bir dönüşümdür. Aşamalı yapılır.
 
 **Aşama 1: Görünürlük** — Ne var? Kim hangi kaynağa erişiyor? Shadow IT, yetkisiz erişimler, kullanılmayan hesaplar. En basit adım: log toplama ve analiz.
 
-**Aşama 2: Kimlik merkezli** — SSO + MFA tüm uygulamalara. Parola yöneticisi. Hesap hayat döngüsü (joiner/mover/leaver).
+**Aşama 2: Kimlik merkezli** — SSO + MFA tüm uygulamalara. Parola yöneticisi (password manager). Hesap hayat döngüsü (joiner/mover/leaver).
 
-**Aşama 3: Cihaz güvenliği** — MDM, EDR, health check. Şirket cihazı kişisel cihazdan ayır.
+**Aşama 3: Cihaz güvenliği** — MDM, EDR (Uç Nokta Tehdit Tespiti ve Yanıtı, İng. Endpoint Detection and Response), health check. Şirket cihazı kişisel cihazdan ayır.
 
 **Aşama 4: Mikro-segmentasyon** — Ağ böl. Her segmentte farklı policy. Doğu-batı trafiğini (içerideki) de izle.
 
@@ -127,7 +127,7 @@ Zero Trust, KVKK Madde 12 "teknik tedbirler" ve ISO 27001:2022 Ek A (Annex A) ko
 - **Şifreleme** (A.8.24) — Zero Trust mTLS ile iç trafiği şifreler
 - **Ağ segmentasyonu** (A.8.22) — Mikro-segmentasyon ile sağlanır
 
-KVKK ihlal bildirimlerinde "Zero Trust mimarisi nedeniyle ihlalin etki alanı sınırlı kaldı" argümanı, hem regülatör hem müşteri gözünde güçlü bir savunma.
+KVKK (Kişisel Verilerin Korunması Kanunu) ihlal bildirimlerinde "Zero Trust mimarisi nedeniyle ihlalin etki alanı sınırlı kaldı" argümanı, hem regülatör hem müşteri gözünde güçlü bir savunma.
 
 {{< checklist title="Zero Trust Olgunluk Kontrol Listesi" >}}
 - SSO + MFA tüm uygulamalarda zorunlu

@@ -28,17 +28,17 @@ hero: '/img/hero/cocuk-dijital-guvenlik.webp'
 **Ergen (13-17 yaş):**
 - Mahremiyet eğitimi ver: "İnternete koyduğun her şey kalıcıdır. Bir fotoğrafı silsen bile başkası tarafından kaydedilmiş olabilir."
 - 15 yaşını doldurana kadar sosyal medya hesabı açtırma. Doldurduysa gizlilik ayarlarını birlikte gözden geçir, profili gizli yap, konum paylaşımını kapat. Platformlar ebeveyn kontrol araçları sunmak zorunda, bunları kullan.
-- Siber zorbalık belirtilerini tanı: okuldan soğuma, içe kapanma, uyku düzeninde bozulma, okul başarısında ani düşüş.
+- Siber zorbalık (cyberbullying) belirtilerini tanı: okuldan soğuma, içe kapanma, uyku düzeninde bozulma, okul başarısında ani düşüş.
 - Cinsel içerikli şantaj (sextortion) riskini anlat. "Tanımadığın biriyle özel fotoğraf paylaşma, karşındaki kişi göründüğü gibi olmayabilir. Başına gelirse bana söyle, kızmam." Olduysa: [Mağdur çocuksa](/santaj-ve-kriz/#cocuk-magdur).
 - Çocuğun arkadaş listelerini düzenli kontrol et. Tanımadığın profil varsa sor.
-- İki adımlı doğrulamayı çocuğun tüm hesaplarında aktif et. Parola yöneticisi kullanmasını teşvik et.
+- İki adımlı doğrulamayı (two-factor authentication, 2FA) çocuğun tüm hesaplarında aktif et. Parola yöneticisi (password manager) kullanmasını teşvik et.
 - Okul, kurs, tatil bilgilerini sosyal medyada paylaşmaması gerektiğini öğret.
 
 ## 34.2 Çocuklara Yönelik Saldırı Türleri
 
-**Oyun içi oltalama:** Çocuğun oynadığı oyunda "ücretsiz kostüm" veya "hile kodu" vaadiyle zararlı bağlantı gönderilir. Tıklandığında casus yazılım bulaşır veya hesap bilgileri çalınır.
+**Oyun içi oltalama (phishing):** Çocuğun oynadığı oyunda "ücretsiz kostüm" veya "hile kodu" vaadiyle zararlı bağlantı gönderilir. Tıklandığında casus yazılım (spyware) bulaşır veya hesap bilgileri çalınır.
 
-**Sahte arkadaşlık:** Saldırgan, çocuğun yaşında biri gibi davranarak güven kazanır, zamanla aile bilgilerini toplar. Uzun vadeli sosyal mühendislik saldırısıdır.
+**Sahte arkadaşlık:** Saldırgan, çocuğun yaşında biri gibi davranarak güven kazanır, zamanla aile bilgilerini toplar. Uzun vadeli sosyal mühendislik (social engineering) saldırısıdır.
 
 **Yankesici uygulamalar:** Çocukların indirdiği ücretsiz oyun uygulamaları, rehber, kamera, mikrofon gibi izinler isteyerek aile cihazlarına sızabilir.
 
@@ -57,7 +57,7 @@ hero: '/img/hero/cocuk-dijital-guvenlik.webp'
 2. Şüpheli uygulamaları tespit et, ekran görüntüsü al. Henüz silme.
 3. Çocuğun hesaplarının parolalarını başka, güvenli bir cihazdan değiştir ve açık oturumları kapat.
 4. Sıradan bir reklam veya oyun uygulamasıysa kaldır, cihazı tara ve güncelle. Düzelmezse sıfırla.
-5. Birinin çocuğu bilerek izlediğinden şüpheleniyorsan hiçbir şeyi silme, cihazı sıfırlama: kanıt kaybolur. O telefonun yanında hassas konuşma yapma. Başka bir cihazdan bir adli bilişim uzmanına ve savcılığa ulaş.
+5. Birinin çocuğu bilerek izlediğinden şüpheleniyorsan hiçbir şeyi silme, cihazı sıfırlama: kanıt kaybolur. O telefonun yanında hassas konuşma yapma. Başka bir cihazdan bir adli bilişim (digital forensics) uzmanına ve savcılığa ulaş.
 6. Durumu aile güvenlik planı kapsamında değerlendir.
 
 {{< dodont >}}

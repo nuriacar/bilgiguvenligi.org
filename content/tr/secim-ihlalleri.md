@@ -35,7 +35,7 @@ Seçim günü. Elin telefonunda. Sandıktan çıkan ilk sonuçları gördün. Pa
 - **Yapma:** Adayın özel hayatına ilişkin (aile, sağlık, inanç) içerik paylaşma. Bu hem etik değildir hem hukuki sorumluluk doğurur.
 - **Yapma:** Rakip aday veya parti hakkında doğrulanmamış iddiaları "Son dakika!" heyecanıyla paylaşma.
 - **Yap:** Paylaşımlarında seçim kanunlarına aykırı ifade (hakaret, iftira, nefret söylemi) kullanmaktan kaç. Bu içerikler silinse bile ekran görüntüsü kanıt olarak kullanılabilir.
-- **Yap:** Seçim kampanyalarında kişisel verileri (seçmen listeleri, anket verileri) KVKK'ya uygun kullan.
+- **Yap:** Seçim kampanyalarında kişisel verileri (seçmen listeleri, anket verileri) KVKK'ya (Kişisel Verilerin Korunması Kanunu) uygun kullan.
 
 ## 39.4 Dijital İhlallerde Hukuki Yaptırımlar
 
@@ -128,7 +128,7 @@ Seçim dönemlerinde kötü niyetli kişiler, hukuki bilgisizliğinden faydalanm
 
 **1. "Son dakika!" tuzağı:** Sana "Rakip aday hakkında son dakika!" diye bir mesaj gelir. Heyecanlanıp paylaşırsın. Oysa mesaj sahtedir, seni yasa dışı paylaşıma teşvik etmek için hazırlanmıştır.
 
-**2. "Herkes paylaşıyor" tuzağı:** Aynı görsel veya iddia yüzlerce hesaptan paylaşılıyordur. "Madem herkes paylaşıyor, doğrudur" dersin. Oysa bu, koordineli bir dezenformasyon kampanyası olabilir.
+**2. "Herkes paylaşıyor" tuzağı:** Aynı görsel veya iddia yüzlerce hesaptan paylaşılıyordur. "Madem herkes paylaşıyor, doğrudur" dersin. Oysa bu, koordineli bir dezenformasyon (disinformation) kampanyası olabilir.
 
 **3. "Anonim kaynak" tuzağı:** "YSK içinden sızdırılmış belge" veya "güvenilir kaynak" diye paylaşılan bilgiler. Kaynak isimsiz olduğu için sorumluluk alınmaz. Sen paylaştığında hukuki sorumluluk sana kalır.
 

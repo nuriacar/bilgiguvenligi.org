@@ -24,7 +24,7 @@ Bir siyasetçinin telefonu düşün. Sabah kahvaltıda aile grubuna mesaj atar, 
 - Özel telefonu toplantı masasında açık bırakma
 {{< /dodont >}}
 
-Çift telefon kullanmanın temel mantığı "bölümlendirme" ilkesidir (compartmentalization). Bir telefon ele geçirilirse veya casus yazılım bulaşırsa, diğer telefon güvende kalır. İki dünyanı fiziksel olarak ayırarak riski azaltırsın. Örneğin bir siyasetçinin tek telefonuna sıradan bir WhatsApp grubundaki link yüzünden casus yazılım bulaştığını düşün. Saldırgan aynı anda strateji görüşmelerini, günlük programı ve özel yazışmaları izler. Kişisel ve iş yaşamının aynı cihazda buluşması bu yüzden tehlikelidir.
+Çift telefon kullanmanın temel mantığı "bölümlendirme" ilkesidir (compartmentalization). Bir telefon ele geçirilirse veya casus yazılım (spyware) bulaşırsa, diğer telefon güvende kalır. İki dünyanı fiziksel olarak ayırarak riski azaltırsın. Örneğin bir siyasetçinin tek telefonuna sıradan bir WhatsApp grubundaki link yüzünden casus yazılım bulaştığını düşün. Saldırgan aynı anda strateji görüşmelerini, günlük programı ve özel yazışmaları izler. Kişisel ve iş yaşamının aynı cihazda buluşması bu yüzden tehlikelidir.
 
 ## 29.2 "Kozmik Oda" Kuralı
 
@@ -78,7 +78,7 @@ Siyasetçi önemli bir strateji toplantısına video konferans ile katılacak. T
 
 **5. Kişisel telefonu kontrolünde tut.** İş telefonu elden ele dolaşabilir ama kişisel telefon asla başkasının eline geçmemeli. Hassas toplantılarda kişisel telefonu kapat, başka odada kilitli bir yerde tut.
 
-**6. Yüksek risk durumunda özel telefona GrapheneOS kur.** En üst düzey koruma için özel telefona, Google Pixel donanımında çalışan GrapheneOS işletim sistemi kurulabilir. Bu sistem, Google servislerini sandbox'ta çalıştırır, varsayılan olarak hiçbir telemetri göndermez ve Pegasus benzeri sıfır tıklama saldırılarına karşı ek katmanlar sunar. Ön ödemeli bir SIM kartla kullanılması önerilir. Not: Tüm uygulamalar uyumlu olmayabilir, bu nedenle yedek iletişim kanalı olarak düşünülmelidir.
+**6. Yüksek risk durumunda özel telefona GrapheneOS kur.** En üst düzey koruma için özel telefona, Google Pixel donanımında çalışan GrapheneOS işletim sistemi kurulabilir. Bu sistem, Google servislerini sandbox'ta çalıştırır, varsayılan olarak hiçbir telemetri göndermez ve Pegasus benzeri sıfır tıklama (zero-click) saldırılarına karşı ek katmanlar sunar. Ön ödemeli bir SIM kartla kullanılması önerilir. Not: Tüm uygulamalar uyumlu olmayabilir, bu nedenle yedek iletişim kanalı olarak düşünülmelidir.
 {{< /accordion >}}
 
 **Savunma perspektifi:** İki telefon kullanmak, siber güvenlikte "ağ segmentasyonu" (network segmentation) kavramının günlük hayata uygulanmış halidir. Saldırgan bir sisteme sızmayı başarıp oradan diğer sistemlere geçmeye çalışır. İş telefonun ele geçirilirse saldırgan özel telefonuna geçemez çünkü arada fiziksel bir ayrım vardır (network segmentation / ağ segmentasyonu). Bir cihaz ele geçirilirse diğeri güvende kalır. Aynı mantık bilgisayarlar, tabletler ve akıllı saatler için de geçerlidir: hassas işlemler için ayrı cihaz, gündelik kullanım için ayrı cihaz.

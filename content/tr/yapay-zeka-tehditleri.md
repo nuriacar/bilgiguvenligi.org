@@ -48,7 +48,7 @@ AI chatbot'lar (LLM'ler) saatlerce seninle yazışabilir. Bir romantik dolandır
 
 Bu sadece kod değil:
 - Müşteri listesini "analiz et" diye Claude'a yapıştırmak
-- KVKK kapsamındaki kişisel veriyi "temizle" diye Gemini'a vermek
+- KVKK (Kişisel Verilerin Korunması Kanunu) kapsamındaki kişisel veriyi "temizle" diye Gemini'a vermek
 - Stratejik belgeleri "özet çıkar" diye AI'a göndermek
 - Hastane kayıtlarını teşhis amaçlı AI'a yüklemek
 
@@ -59,7 +59,7 @@ Hepsi veri sızıntısıdır. AI araçlarının gizlilik politikalarını okumad
 [Derin Sahte (Deepfake) →](/deepfake/) bölümünde video deepfake'leri detaylı işledik. Burada AI ile üretilmiş diğer içeriklere odaklanıyoruz:
 
 - **AI üretilmiş fotoğraf:** Profil fotoğrafı olarak kullanılan sahte yüzler, sahte kimlik belgeleri
-- **AI üretilmiş makale:** SEO amaçlı sahte içerik çiftlikleri, dezenformasyon
+- **AI üretilmiş makale:** SEO amaçlı sahte içerik çiftlikleri, dezenformasyon (disinformation)
 - **AI üretilmiş ses kaydı:** "Kanıt" olarak sunulan sahte telefon görüşmesi kayıtları
 - **AI üretilmiş yorum:** Ürün/hizmet değerlendirmelerini manipüle eden binlerce sahte yorum
 
@@ -110,7 +110,7 @@ Kulağınla güvenilir biçimde ayırt edemezsin. Güncel araçlar nefesi, durak
 {{< /accordion >}}
 
 {{< accordion question="Hangi verileri ChatGPT'ye güvenle verebilirim?" id="ai-veri-guvenli" >}}
-Genel kural: yayınlayamayacağın bir şeyi AI'a da verme. Kişisel notların, açık kaynak projeler, genel bilgi soruları güvenli. Şirket kodu, müşteri verisi, parola, API anahtarı, stratejik belge, KVKK kapsamındaki veri — hiçbiri güvenli değil. Kurumsal kullanım için şirketinin AI politikasını kontrol et. Bazı "Enterprise" planlar verinin eğitimde kullanılmayacağını taahhüt eder, ama gizli veriyi göndermeden önce yine de sözleşmeyi ve politikayı oku.
+Genel kural: yayınlayamayacağın bir şeyi AI'a da verme. Kişisel notların, açık kaynak projeler, genel bilgi soruları güvenli. Şirket kodu, müşteri verisi, parola, API (Uygulama Programlama Arayüzü, İng. Application Programming Interface) anahtarı, stratejik belge, KVKK kapsamındaki veri — hiçbiri güvenli değil. Kurumsal kullanım için şirketinin AI politikasını kontrol et. Bazı "Enterprise" planlar verinin eğitimde kullanılmayacağını taahhüt eder, ama gizli veriyi göndermeden önce yine de sözleşmeyi ve politikayı oku.
 {{< /accordion >}}
 
 {{< accordion question="AI dolandırıcılığına kurban gittim, ne yapmalıyım?" id="ai-dolandiricilik" >}}

@@ -5,15 +5,15 @@ slug: 'shadow-it'
 hero: '/img/hero/eklenti-ve-uygulama-izinleri.webp'
 ---
 
-Employees are using solutions of their own, and the IT department knows nothing about it. An app they downloaded, a cloud service they found, a USB Wi-Fi adapter they plugged in. This is called shadow IT. Most organizations have it, and most don't know they do.
+The people who work for you are using tools of their own, and nobody told you. An app they downloaded, a cloud service they found, a USB Wi-Fi adapter they plugged in. This is called shadow IT. Most workplaces have it, and most don't know they do. It happens in a shop with three employees too: think of the customer list in someone's private WhatsApp.
 
-**Example:** An office computer that stores fingerprint records is kept off the internet on purpose. A clerk plugs a USB Wi-Fi adapter into it to listen to music on YouTube. That is shadow IT in one picture.
+**Example:** An office computer that stores fingerprint records is kept off the internet on purpose. A clerk plugs a USB Wi-Fi adapter into it to listen to music on YouTube. That's shadow IT in one picture.
 
-**Rule of thumb:** You can't get rid of shadow IT completely. But ignoring it is an open invitation to a Trojan horse.
+**Rule of thumb:** You can't get rid of shadow IT completely. But if you ignore it, you're holding the door open for a Trojan horse.
 
 ## 51.1 What Is Shadow IT?
 
-Shadow IT is any technology, tool or service that employees buy or use without the knowledge or approval of the IT department. Because these solutions bypass official policy, they carry security risks and work against the organization's IT strategy.
+Shadow IT is any tool, app or service that people at work buy or use without the IT department knowing or agreeing. No IT department? Then it means without you knowing. Nobody has checked these tools, so they can be risky, and they get in the way of what you're trying to set up.
 
 {{< scenario label="Scenario: The Company Phone" >}}
 You give an employee a company phone. That evening he installs a cheap game on it to keep his kids entertained. The game turns out to be a data-stealing tool that talks to a server on the other side of the world. When he walks into the office the next morning and joins the corporate network, the Trojan horse walks in with him.
@@ -34,24 +34,24 @@ Shadow IT is more common than you think. Some examples:
 
 ## 51.2 Why Does It Appear?
 
-- Official processes are inadequate or too complicated
-- Employees are trying to get their work done faster
-- The tools IT provides don't meet the need
+- The official way doesn't work well or is too complicated
+- People want to get their work done faster
+- The tools they were given don't do what they need
 - A "just get it done, I don't care how" attitude
 
-There is a good side to it: people who find their own solutions can be more productive. But those solutions have to meet the organization's security standards. Treat shadow IT as feedback, too. It shows you exactly where the official tools fall short.
+There's a good side to it: people who find their own way can get more done. But what they find has to be safe enough for your business. And listen to what it's telling you. Shadow IT shows you exactly where the official tools let people down.
 
 ## 51.3 Security Risks
 
-- **Data breach:** Apps that don't comply with official policy can open sensitive data to malicious access.
-- **Malware:** Cracked software or a free app downloaded by an employee can infect the corporate network.
-- **Loss of visibility:** IT doesn't know which data is where. Where does it go, who has access, which cloud is it in? None of it is under control.
-- **Compliance violations:** Data covered by the GDPR, KVKK or other privacy laws is processed on systems nobody approved.
+- **Data breach:** An app nobody checked can let the wrong people see sensitive data.
+- **Malware:** Someone downloads cracked software or a free app, and it infects the whole company network.
+- **Loss of visibility:** Nobody knows where the data is. Where does it go, who can open it, which cloud is it in? You've lost control of it.
+- **Compliance violations:** Data that the GDPR, KVKK or other privacy laws protect ends up on systems nobody approved.
 - **Orphaned accounts:** When the employee leaves, nobody closes an account that nobody knew about.
 
 ## 51.4 The BYOD Connection
 
-BYOD (bring your own device) is a close relative of shadow IT. When employees use personal devices for work, official IT policies can be bypassed.
+BYOD (bring your own device) is a close relative of shadow IT. When people use their own phones and laptops for work, the rules you made for work devices may not reach them.
 
 {{< alert level="warning" >}}
 When a personal device joins the company network, every risk on that device comes with it. Connecting a child's tablet to the corporate Wi-Fi means inviting in whatever malware was hiding in the games downloaded at home. Give guests and personal devices a separate network.
@@ -59,14 +59,14 @@ When a personal device joins the company network, every risk on that device come
 
 ## 51.5 AI Tools
 
-AI tools have slipped quietly into the workflow. They summarize reports, analyze spreadsheets, interpret contracts, debug code and format patient files. Productivity goes up, and that is a good thing. But every time, company data may be copied to a server that belongs to someone else. Without notice. Without permission. Without masking.
+AI tools have slipped quietly into the working day. They summarize reports, go through spreadsheets, explain contracts, fix code and tidy up patient files. Work gets done faster, and that's a good thing. But every time, company data may be copied to a server that belongs to someone else. Without notice. Without permission. Without masking.
 
 {{< scenario label="Scenario: Finance and the Quarterly Report" >}}
 Your financial analyst pastes the quarterly accounts into an AI chatbot and writes "summarize this for the board." Revenue figures, expenses, salaries, customer contracts, all in a single prompt. The data is now stored on the provider's servers and may even help train a future model. A data protection violation? Very likely, because personal data went to a provider without a legal basis, a contract or anyone's approval. Who knows about it? Nobody. The analyst is just pleased to have finished early.
 {{< /scenario >}}
 
 {{< scenario label="Scenario: Healthcare and Patient Files" >}}
-A private hospital employee pastes the day's 40 patient files (ID number, diagnosis, prescription, doctor's notes) into an AI tool to format a report. "Two hours by hand, five minutes with AI." The health data of 40 people now sits on somebody else's server. Getting it back is very hard. Hospital management has no idea. The patients have even less.
+A private hospital employee pastes the day's 40 patient files (ID number, diagnosis, prescription, doctor's notes) into an AI tool to format a report. "Two hours by hand, five minutes with AI." The health data of 40 people now sits on somebody else's server. Getting it back is very hard. The hospital's managers have no idea. The patients have even less.
 {{< /scenario >}}
 
 These are the kinds of things that happen in everyday work:
@@ -94,7 +94,7 @@ These are the kinds of things that happen in everyday work:
 - A defense contractor's employee gives classified design drawings to an AI tool and asks it to optimize them
 
 {{< scenario label="Scenario: The Classified Meeting" >}}
-A meeting with restricted attendance. One participant switches on an AI browser extension "to take better notes." The extension transcribes the whole conversation, summarizes it and sends it to a server. What was discussed? Shared intelligence, strategic decisions, confidential negotiations, state secrets. Nobody was asked for consent; nobody even noticed the extension. The data is now on an AI provider's server. In which country? Who can access it? Unknown.
+A meeting with restricted attendance. One participant switches on an AI browser extension "to take better notes." The extension transcribes the whole conversation, summarizes it and sends it to a server. What did they talk about? Shared intelligence, strategic decisions, confidential negotiations, state secrets. Nobody was asked for consent; nobody even noticed the extension. The data is now on an AI provider's server. In which country? Who can access it? Unknown.
 {{< /scenario >}}
 
 {{< alert level="critical" >}}
@@ -103,7 +103,7 @@ This goes beyond data protection. A browser extension can carry the full content
 
 Why do people do this? Not because they mean harm:
 
-- "The AI is smart, so it must keep my data safe" (a fallacy)
+- "The AI is smart, so it must keep my data safe" (it doesn't work that way)
 - "It's a free tool, what harm can it do?"
 - "Nobody reads my prompts"
 - "Why would anyone track me? I have nothing to hide!"
@@ -113,7 +113,7 @@ Why do people do this? Not because they mean harm:
 - They give an AI agent access to company systems "just to try it out"
 
 {{< alert level="warning" >}}
-Someone who says "I have nothing to hide" thinks this is about them. Your own life may well hold no secrets worth stealing. The data you pass along is another matter: customer identities, patient files, financial statements, contracts. It isn't about you. It is about your company, your customers and your patients.
+Someone who says "I have nothing to hide" thinks this is about them. Maybe your own life really holds no secrets worth stealing. But look at what you're passing along: customer identities, patient files, accounts, contracts. It isn't about you. It's about your company, your customers and your patients.
 {{< /alert >}}
 
 **Personal data, or PII (personally identifiable information):** Information that identifies a person. Name, national ID or Social Security number, phone, address, email, health record, financial situation, fingerprint. The legal term in the GDPR and KVKK is "personal data," and it is broader than many people expect: it also covers information that identifies someone only indirectly. Employees may not know this, but the moment they paste the data, all of it is gone.
@@ -127,10 +127,10 @@ The employee thinks "there's no personal data in here" and pastes the document. 
 - **Data leak:** What you paste goes to the AI provider's servers. How long it stays there is decided by the provider and the plan you use, not by you.
 - **Exposure of personal data:** Customer, patient and employee data is sent without protection. That can violate the GDPR, KVKK and similar laws, and health data gets extra protection under both.
 - **Training data:** Some AI tools, especially on consumer plans, may use input for training. Your data could resurface in the answer to someone else's question. Check the setting and the contract.
-- **Loss of intellectual property:** Source code, design files and proprietary algorithms leak the moment they are pasted.
+- **Loss of intellectual property:** Your code, your designs, the recipe that makes your business special: the moment you paste them, they're out.
 - **No undo:** Once data has gone in, you can never be sure you have removed it completely.
 - **Cross-border transfer:** Personal data is sent to servers abroad without a valid basis. The table below shows what the law asks for.
-- **AI agents:** Autonomous agents connect to company systems. What are they collecting, who are they sending it to, with what permissions? Nobody knows. The employee was "just trying it out," and the agent began reading documents and reaching systems the employee never looked at.
+- **AI agents:** These are AI tools that act on their own, and people connect them to company systems. What are they collecting, who are they sending it to, with what permissions? Nobody knows. The employee was "just trying it out," and the agent began reading documents and reaching systems the employee never looked at.
 
 | Sending personal data abroad | GDPR (EU/EEA) | KVKK (Turkey) |
 |---|---|---|
@@ -156,22 +156,22 @@ Read the document once before you send it to an AI tool. Is there a name in it? 
 
 ## 51.6 Threat Modeling Shadow IT with STRIDE
 
-Let's apply STRIDE to shadow IT:
+STRIDE is a way of sorting threats into six boxes. Let's try it on shadow IT:
 
-- **Spoofing:** An unofficial mail server set up by an employee is used to send fake emails that look trustworthy inside the company.
-- **Tampering:** An employee installs cracked software and unknowingly alters the system.
+- **Spoofing:** An employee sets up a mail server of their own, and someone uses it to send fake emails that look trustworthy inside the company.
+- **Tampering:** An employee installs cracked software and changes the system without knowing it.
 - **Repudiation:** Things agreed in an unofficial messaging app can be denied, because there is no official record.
 - **Information Disclosure:** Sensitive information leaks through an unofficial screenshot-sharing tool.
 - **Denial of Service:** An unofficial network setup, such as a rogue router, can bring down the corporate network.
-- **Elevation of Privilege:** An unofficial tool running with too many rights becomes a stepping stone to higher privileges.
+- **Elevation of Privilege:** An unofficial tool has more rights than it needs, and an attacker uses it to climb higher.
 
 ## 51.7 Shadow IT with PASTA
 
-Now let's apply the thinking behind PASTA. The scenario is a phishing attack aimed at the company's executives, known as whaling.
+PASTA plays an attack through from start to finish. Let's do that with a phishing attack on the company's bosses, known as whaling.
 
 - **Attack scenario:** Fake emails are sent to the company through the unofficial mail server an employee set up.
 - **Threat tree:** The phishing targets executives first. Through the executive's identity, a fake payment request goes to the bank.
-- **Ranking the attacks:** Whaling is the most destructive scenario. If the order comes from an executive, junior staff carry it out without asking.
+- **Ranking the attacks:** Whaling is the most destructive scenario. If the order comes from the boss, people carry it out without asking.
 - **Weakness:** Executives believe "nobody would attack me" and take the bait more easily.
 - **Risk assessment:** Fake payment request → financial loss + operational disruption + legal penalties.
 - **Countermeasure:** Regular security awareness training at every level, executives above all, and a rule that every unusual payment request is confirmed by a phone call to a known number.
@@ -184,12 +184,12 @@ STRIDE finds the threats. PASTA plays the attack scenario through from beginning
 
 You can't eliminate shadow IT, but you can manage it:
 
-- **Identify and monitor:** Build an inventory of all IT assets in the organization. Use monitoring to detect shadow IT, and tell employees that you monitor and why. Many countries regulate workplace monitoring.
-- **Policy and training:** Set clear IT policies. Explain the risks of shadow IT to employees. Make it easy to report a tool to IT without fear of punishment.
-- **Detect and block:** Use technical controls that block access to unauthorized applications.
-- **Security assessment:** Review the shadow IT you find at regular intervals.
-- **Offer alternatives:** Provide official IT solutions that meet people's needs, including an approved AI tool with a proper contract. Where there is no unmet need, there is no shadow IT.
-- **Cooperation:** Build a culture of open communication between IT and other departments.
+- **Identify and monitor:** Make a list of every device, app and service you use at work. In a small business, just ask people what they use. If you use monitoring to find shadow IT, tell employees that you do and why. Many countries have rules about monitoring people at work.
+- **Policy and training:** Make clear rules. Explain to people why shadow IT is risky. Make it easy to say "I'm using this tool" without fear of punishment.
+- **Detect and block:** Block the apps you don't allow with technical tools.
+- **Security assessment:** Look again at the shadow IT you find, regularly.
+- **Offer alternatives:** Give people official tools that do what they need, including an approved AI tool with a proper contract. If people have what they need, there's no shadow IT.
+- **Cooperation:** Get IT and everyone else talking openly to each other.
 
 {{< dodont >}}
 + Keep the asset inventory up to date and know what is being used
@@ -197,7 +197,7 @@ You can't eliminate shadow IT, but you can manage it:
 + Explain the risks of shadow IT in training
 - Don't say "just get it done, I don't care how"
 - Don't ban shadow IT without offering an alternative
-- Don't let personal devices onto the corporate network unchecked
+- Don't let personal devices onto the company network unchecked
 {{< /dodont >}}
 
 ## 51.9 Knowledge Check

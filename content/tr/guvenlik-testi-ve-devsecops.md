@@ -61,7 +61,7 @@ SAST araçları false positive (yanlış alarm) üretir. Bandit'in her bulgusu g
 
 ## 63.2 DAST (Dinamik Uygulama Güvenlik Testi, İng. Dynamic Application Security Testing)
 
-DAST, çalışan uygulamayı dışarıdan tarar. Kaynak koda ihtiyacı yoktur. Uygulamaya HTTP istekleri gönderir, SQL injection, XSS, CSRF gibi açıkları canlı test eder. "Kara kutu" testidir: saldırganın bakış açısıyla.
+DAST, çalışan uygulamayı dışarıdan tarar. Kaynak koda ihtiyacı yoktur. Uygulamaya HTTP istekleri gönderir, SQL injection, XSS (Siteler Arası Betik Çalıştırma, İng. Cross-Site Scripting), CSRF (Siteler Arası İstek Sahteciliği, İng. Cross-Site Request Forgery) gibi açıkları canlı test eder. "Kara kutu" testidir: saldırganın bakış açısıyla.
 
 ### ZAP (Zed Attack Proxy, eski adıyla OWASP ZAP)
 
@@ -83,7 +83,7 @@ Temel tarama pasiftir: siteyi gezer, yanıtlara bakar, saldırı göndermez. Tam
 - XSS açıkları (forma `<script>alert(1)</script>` gönderir)
 - Missing security headers (HSTS, X-Frame-Options, CSP)
 - Broken authentication
-- Session management zafiyetleri
+- Session management zafiyetleri (vulnerability)
 
 **SAST vs DAST:**
 
@@ -181,7 +181,7 @@ Asla production'da. Fuzzing, programa kasıtlı olarak geçersiz/bozuk veri gön
 
 ## 63.5 CI/CD Güvenlik Pipeline'ı
 
-DevSecOps'un kalbi CI/CD pipeline'ıdır. Her commit, her pull request otomatik olarak güvenlik testinden geçer. Tekrarlayan kontroller otomatikleşir; insan incelemesi mimari ve iş mantığına odaklanır.
+DevSecOps'un (geliştirme, güvenlik ve operasyon birlikte, İng. Development, Security, Operations) kalbi CI/CD (Sürekli Entegrasyon ve Sürekli Dağıtım, İng. Continuous Integration / Continuous Deployment) pipeline'ıdır. Her commit, her pull request otomatik olarak güvenlik testinden geçer. Tekrarlayan kontroller otomatikleşir; insan incelemesi mimari ve iş mantığına odaklanır.
 
 ### GitHub Actions Örneği
 
@@ -322,11 +322,11 @@ checkov -d src/terraform/
 ```
 
 {{< accordion question="Distroless image nedir, neden daha güvenli?" id="distroless" >}}
-Distroless image, içinde işletim sistemi paket yöneticisi (apt, yum), shell, debug araçları BARINDIRMAYAN minimal Docker image'dir. Sadece uygulama çalışması için gereken paylaşılan kütüphaneler ve uygulamanın kendisi vardır. Avantajı: saldırgan container'a girse bile shell yok, package manager yok, yeni araç indiremez. Saldırı yüzeyi minimumdadır. Google Distroless ve Chainguard Images en bilinen sağlayıcılardır.
+Distroless image, içinde işletim sistemi paket yöneticisi (apt, yum), shell, debug araçları BARINDIRMAYAN minimal Docker image'dir. Sadece uygulama çalışması için gereken paylaşılan kütüphaneler ve uygulamanın kendisi vardır. Avantajı: saldırgan container'a girse bile shell yok, package manager yok, yeni araç indiremez. Saldırı yüzeyi (attack surface) minimumdadır. Google Distroless ve Chainguard Images en bilinen sağlayıcılardır.
 {{< /accordion >}}
 
 {{< accordion question="SBOM'u pipeline'a nasıl eklerim?" id="sbom-pipeline" >}}
-CI/CD pipeline'ında her build'de SBOM üret ve artifact olarak sakla. Syft (container image için) veya cyclonedx (dil bazlı) araçlarını kullan. SBOM'u güncel tut: her yeni build'de yeni SBOM üret, eskisini arşivle. Yeni bir CVE yayınlandığında, en son SBOM'u al, etkilenen paket var mı diye sorgula. SBOM'u olmayan bir proje, bağımlılık krizinde günlerce manuel arama yapar.
+CI/CD pipeline'ında her build'de SBOM üret ve artifact olarak sakla. Syft (container image için) veya cyclonedx (dil bazlı) araçlarını kullan. SBOM'u güncel tut: her yeni build'de yeni SBOM üret, eskisini arşivle. Yeni bir CVE (Ortak Zafiyet Kaydı, İng. Common Vulnerabilities and Exposures) yayınlandığında, en son SBOM'u al, etkilenen paket var mı diye sorgula. SBOM'u olmayan bir proje, bağımlılık krizinde günlerce manuel arama yapar.
 {{< /accordion >}}
 
 {{< dodont >}}
@@ -341,7 +341,7 @@ CI/CD pipeline'ında her build'de SBOM üret ve artifact olarak sakla. Syft (con
 {{< /dodont >}}
 
 {{< scenario label="Senaryo: Pipeline Olmasaydı" >}}
-Bir geliştirici, yeni bir özellik için bir görüntü işleme kütüphanesinin eski bir sürümünü ekledi. Bu sürümde uzaktan kod çalıştırmaya izin veren, bilinen bir kritik açık var. Ekip hızlı shipping için pipeline'ı atladı, kodu direkt main branch'e merge etti. 1 hafta sonra otomatik bir tarayıcı, şirketin public API'sinde bu açığı buldu. Saldırgan, açığı sömürerek sunucuda kod çalıştırdı. SCA pipeline olsaydı, merge anında "bu sürümde CRITICAL açık var, güncel sürüme yükselt" derdi ve merge'i engellerdi. Pipeline, birkaç dakikalık gecikmeye mal olur ama çok daha pahalı bir ihlali önler.
+Bir geliştirici, yeni bir özellik için bir görüntü işleme kütüphanesinin eski bir sürümünü ekledi. Bu sürümde uzaktan kod çalıştırmaya izin veren, bilinen bir kritik açık var. Ekip hızlı shipping için pipeline'ı atladı, kodu direkt main branch'e merge etti. 1 hafta sonra otomatik bir tarayıcı, şirketin public API'sinde (Uygulama Programlama Arayüzü, İng. Application Programming Interface) bu açığı buldu. Saldırgan, açığı sömürerek sunucuda kod çalıştırdı. SCA pipeline olsaydı, merge anında "bu sürümde CRITICAL açık var, güncel sürüme yükselt" derdi ve merge'i engellerdi. Pipeline, birkaç dakikalık gecikmeye mal olur ama çok daha pahalı bir ihlali önler.
 {{< /scenario >}}
 
 {{< checklist title="DevSecOps Pipeline Kontrol Listesi" >}}
@@ -358,7 +358,7 @@ Bir geliştirici, yeni bir özellik için bir görüntü işleme kütüphanesini
 - False positive'ler için baseline tanımlı
 {{< /checklist >}}
 
-**Gerçek olay:** 2021'de Codecov adlı bir CI/CD aracı tedarik zinciri saldırısına uğradı. Saldırgan, Codecov'un bash uploader betiğini değiştirdi. Betiği çalıştıran müşterilerin CI/CD ortamındaki gizli bilgiler saldırganın sunucusuna gönderildi. Sızan veriler arasında API anahtarları, token'lar ve gizli değişkenler vardı. Saldırı yaklaşık 2 ay fark edilmedi. Ders: CI/CD pipeline'ı güvenlik testi yapan bir araç bile olsa, kendisi de saldırı hedefidir. Tedarik zinciri güvenliği şarttır.
+**Gerçek olay:** 2021'de Codecov adlı bir CI/CD aracı tedarik zinciri saldırısına (supply chain attack) uğradı. Saldırgan, Codecov'un bash uploader betiğini değiştirdi. Betiği çalıştıran müşterilerin CI/CD ortamındaki gizli bilgiler saldırganın sunucusuna gönderildi. Sızan veriler arasında API anahtarları, token'lar ve gizli değişkenler vardı. Saldırı yaklaşık 2 ay fark edilmedi. Ders: CI/CD pipeline'ı güvenlik testi yapan bir araç bile olsa, kendisi de saldırı hedefidir. Tedarik zinciri güvenliği şarttır.
 
 **Benzetme:** DevSecOps, bir otomobil fabrikasının kalite kontrol bandına benzer. Her parça (kod) monte edilirken (commit), kalite kontrol (SAST) kontrol eder. Boya sonrası (test), denetmen (DAST) aracı test eder. Yola çıkmadan (dağıtım), son muayene (secret scan) yapılır. Hiçbir adım atlanamaz. Atlanan adım, yolda kalmanın garantisidir.
 

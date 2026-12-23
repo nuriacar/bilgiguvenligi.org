@@ -3,7 +3,7 @@ title: 'Kurumsal Dijital Güvenlik'
 description: 'BT yöneticileri, sistem uzmanları, KVKK sorumluları ve karar vericiler için IT risk yönetimi, tehdit modelleme, KVKK uyumu ve kurumsal güvenlik yönetişimi.'
 ---
 
-Kurumunda binlerce kişisel veri işleniyor. Müşteri kimlikleri, çalışan kayıtları, sözleşmeler, finansal veriler. Bir gün bir çalışan, "kargonuzu takip edin" başlıklı bir e-postadaki linke tıklıyor. Tek tıklama. O tıklama, tüm ağa zararlı yazılım sızdıran bir kapı açıyor. Veriler karaborsada satılıyor. KVKK Kurumu kapınızda. Gazetelerde kurumunuzun adı. Müşteriler güvenini kaybediyor. Bu senaryo kurgu değil: her gün bir kurumda yaşanıyor.
+Kurumunda binlerce kişisel veri işleniyor. Müşteri kimlikleri, çalışan kayıtları, sözleşmeler, finansal veriler. Bir gün bir çalışan, "kargonuzu takip edin" başlıklı bir e-postadaki linke tıklıyor. Tek tıklama. O tıklama, tüm ağa zararlı yazılım (malware) sızdıran bir kapı açıyor. Veriler karaborsada satılıyor. KVKK Kurumu kapınızda. Gazetelerde kurumunuzun adı. Müşteriler güvenini kaybediyor. Bu senaryo kurgu değil: her gün bir kurumda yaşanıyor.
 
 **Özlü kural:** Kurumsal güvenlik bir BT projesi değil, yönetişim meselesidir. Yazılım ve donanım, insan ve süreç olmadan hiçbir şey ifade etmez.
 
@@ -13,13 +13,13 @@ Bu sayfa, BT ve kurumsal güvenlik sorumluluğu taşıyan herkes için role özg
 
 ## Tehdit Profilin
 
-Bir kurumun tehdit yüzeyi, bireysel tehdit yüzünden çok daha geniştir. Sadece senin cihazların değil, yüzlerce çalışanın cihazları, sunucular, bulut servisleri, üçüncü taraf tedarikçiler, hatta çalışanların kişisel telefonları birer saldırı vektörüdür.
+Bir kurumun tehdit yüzeyi, bireysel tehdit yüzünden çok daha geniştir. Sadece senin cihazların değil, yüzlerce çalışanın cihazları, sunucular, bulut servisleri, üçüncü taraf tedarikçiler, hatta çalışanların kişisel telefonları birer saldırı vektörüdür (attack vector).
 
 **İnsider tehditleri:** Kötü niyetli bir çalışan veri sızdırabilir. Ama daha yaygın olanı: iyi niyetli ama bilinçsiz bir çalışanın hatasıdır. Parolasını paylaşan, yetkisiz bulut servisi kullanan (Shadow IT), şüpheli e-postaya tıklayan çalışan kurumun en zayıf halkasıdır.
 
-**Dışsal saldırılar:** Fidye yazılımı, tedarik zinciri saldırıları, kimlik avı kampanyaları, DDoS saldırıları. Kurumların finansal kaynakları ve veri miktarı, saldırganlar için prim hedef oluşturur.
+**Dışsal saldırılar:** Fidye yazılımı (ransomware), tedarik zinciri saldırıları, kimlik avı kampanyaları, DDoS (Dağıtık Hizmet Engelleme, İng. Distributed Denial of Service) saldırıları. Kurumların finansal kaynakları ve veri miktarı, saldırganlar için prim hedef oluşturur.
 
-**Yasal ve düzenleyici tehditler:** KVKK uyumsuzluğu, idari para cezaları, itibar kaybı, lisans iptali. Teknik bir güvenlik açığı kadar, yasal bir boşluk da kurumu yıkabilir.
+**Yasal ve düzenleyici tehditler:** KVKK (Kişisel Verilerin Korunması Kanunu) uyumsuzluğu, idari para cezaları, itibar kaybı, lisans iptali. Teknik bir güvenlik açığı kadar, yasal bir boşluk da kurumu yıkabilir.
 
 **Shadow IT:** Çalışanların BT departmanından habersiz kullandığı bulut servisleri, uygulamalar ve araçlar. Gölge BT, kurumun veri akışını görmezden geldiği ve denetleyemediği alanlar yaratır. Detaylı bilgi: [Shadow IT](/shadow-it/)
 
@@ -45,14 +45,14 @@ Bir kurumun tehdit yüzeyi, bireysel tehdit yüzünden çok daha geniştir. Sade
 
 En yaygın hata: güvenliği sadece BT departmanının sorunu olarak görmek. Oysa güvenliğin üç ayağı vardır:
 
-1. **İnsan:** Çalışan eğitimi, güvenlik bilinci, rol bazlı yetkilendirme
-2. **Süreç:** Politika, olay müdahale planı, denetim, iyileştirme döngüsü
-3. **Teknoloji:** Güvenlik duvarı, EDR, DLP, log toplama, yedekleme
+1. **İnsan:** Çalışan eğitimi, güvenlik bilinci, rol bazlı yetkilendirme (authorization)
+2. **Süreç:** Politika, olay müdahale (incident response) planı, denetim, iyileştirme döngüsü
+3. **Teknoloji:** Güvenlik duvarı, EDR (Uç Nokta Tehdit Tespiti ve Yanıtı, İng. Endpoint Detection and Response), DLP (Veri Kaybı Önleme, İng. Data Loss Prevention), log toplama, yedekleme
 
 Üçünden biri eksikse, diğer ikisi ne kadar güçlü olursa olsun güvenlik çöker.
 
 {{< alert level="warning" >}}
-KVKK Madde 12(5): Kişisel veri ihlalini en kısa sürede Kurula ve ilgili kişilere bildirmek zorunludur. Kurul kararına göre Kurula bildirim için süre, ihlali öğrendiğin andan itibaren en geç 72 saattir. Bildirim sürecini önceden tanımlamamış bir kurum kriz anında gecikir ve cezayla karşılaşabilir.
+KVKK Madde 12(5): Kişisel veri ihlalini (data breach) en kısa sürede Kurula ve ilgili kişilere bildirmek zorunludur. Kurul kararına göre Kurula bildirim için süre, ihlali öğrendiğin andan itibaren en geç 72 saattir. Bildirim sürecini önceden tanımlamamış bir kurum kriz anında gecikir ve cezayla karşılaşabilir.
 {{< /alert >}}
 
 ### Olay Müdahale Planı
@@ -63,7 +63,7 @@ Bir güvenlik olayı olduğunda panik yapmamak için önceden bir planın olsun:
 2. **Kontrol:** Sızıntıyı durdur, etkilenen sistemleri izole et
 3. **İyileştirme:** Sistemleri güvenli duruma geri yükle, yedekten dön
 4. **Bildirim:** İhlali en geç 72 saat içinde Kurula, makul olan en kısa sürede ilgili kişilere bildir. Gerekirse kamuyu bilgilendir
-5. **Sonuç Çıkarma:** Olay sonrası analiz, kök neden tespiti, iyileştirme
+5. **Sonuç Çıkarma:** Olay sonrası analiz, kök neden (root cause) tespiti, iyileştirme
 
 Detaylı bilgi: [KVKK: İdari Tedbirler](/kvkk-idari-tedbirler/) ve [KVKK: Teknik Tedbirler](/kvkk-teknik-tedbirler/)
 
@@ -72,7 +72,7 @@ Detaylı bilgi: [KVKK: İdari Tedbirler](/kvkk-idari-tedbirler/) ve [KVKK: Tekni
 KVKK uyumu tek seferlik bir proje değil, sürekli bir süreçtir. İşte kritik başlıklar:
 
 {{< accordion question="VERBİS kaydı ne zaman yapılmalı?" id="verbis-kayit" >}}
-Kural olarak veri işlemeye başlamadan önce VERBİS'e (Veri Sorumluları Sicil Bilgi Sistemi) kaydolmak gerekir. Kurul bazı veri sorumlularını kayıttan istisna tutar. Kapsamda olup olmadığını kvkk.gov.tr'deki güncel ölçütlerden kontrol et. Yükümlüysen kaydolmamanın idari para cezası vardır. Detaylı bilgi: [KVKK: İdari Tedbirler](/kvkk-idari-tedbirler/)
+Kural olarak veri işlemeye başlamadan önce VERBİS'e (Veri Sorumluları Sicil Bilgi Sistemi) kaydolmak gerekir. Kurul bazı veri sorumlularını (data controller) kayıttan istisna tutar. Kapsamda olup olmadığını kvkk.gov.tr'deki güncel ölçütlerden kontrol et. Yükümlüysen kaydolmamanın idari para cezası vardır. Detaylı bilgi: [KVKK: İdari Tedbirler](/kvkk-idari-tedbirler/)
 {{< /accordion >}}
 
 {{< accordion question="Özel nitelikli kişisel veri nedir ve nasıl korunur?" id="ozel-nitelikli" >}}
@@ -99,7 +99,7 @@ Detaylı bilgi: [Risk Temelleri](/risk-temelleri/), [Risk Kategorileri](/risk-ka
 
 ## Tehdit Modelleme
 
-Kurumsal tehdit modelleme, bireysel tehdit modellemeden farklıdır. Sistem mimarisini, veri akışını, güven sınırlarını ve çoklu aktörleri kapsar. DFD (Veri Akış Diyagramı) çizerek sistemi görselleştir, STRIDE veya PASTA çerçeveleriyle tehditleri sınıflandır.
+Kurumsal tehdit modelleme (threat modeling), bireysel tehdit modellemeden farklıdır. Sistem mimarisini, veri akışını, güven sınırlarını ve çoklu aktörleri kapsar. DFD (Veri Akış Diyagramı) çizerek sistemi görselleştir, STRIDE (Spoofing, Tampering, Repudiation, Information Disclosure, Denial of Service, Elevation of Privilege) veya PASTA çerçeveleriyle tehditleri sınıflandır.
 
 Temel tehdit modelleme kavramları için: [Tehdit Modelleme](/tehdit-modelleme/). Kurumsal çerçeveler için: [Tehdit Modelleme Çerçeveleri](/tehdit-modelleme-cerceveleri/) ve [STRIDE ve PASTA](/stride-ve-pasta/).
 

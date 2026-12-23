@@ -10,7 +10,7 @@ Bir seçim stratejisi belgesi hazırladığını düşün. Anket sonuçları, ad
 
 Mesajlaşma ve dosya paylaşımı, siyasetçinin günlük işleyişinin merkezindedir. Strateji belgeleri, anket sonuçları, aday belirleme listeleri ve iç yazışmalar sürekli el değiştirir. Bu bölümde, mesajlarını ve dosyalarını nasıl koruyacağını adım adım göreceksin.
 
-**Saldırı zinciri:** Güvenli mesajlaşma uygulamaları (Signal, WhatsApp) uçtan uca şifreli olsa da, saldırganlar bu korumayı aşmak için insanı hedef alır. Önce sahte bir profil oluşturup kendini tanıdığın biri gibi tanıtır. Sohbet ilerledikçe güven kazanır. Bir gün "Şu dosyaya bakar mısın?" diye link gönderir. Link tıklanır, cihaza casus yazılım iner. Casus yazılım şifreli mesajları okumaz, okumasına gerek yoktur. Sadece ekran görüntüsü alır, tuş vuruşlarını kaydeder. Şifreleme bile bu noktada işe yaramaz. Çünkü zayıf halka protokol değil, insandır.
+**Saldırı zinciri:** Güvenli mesajlaşma uygulamaları (Signal, WhatsApp) uçtan uca şifreli olsa da, saldırganlar bu korumayı aşmak için insanı hedef alır. Önce sahte bir profil oluşturup kendini tanıdığın biri gibi tanıtır. Sohbet ilerledikçe güven kazanır. Bir gün "Şu dosyaya bakar mısın?" diye link gönderir. Link tıklanır, cihaza casus yazılım (spyware) iner. Casus yazılım şifreli mesajları okumaz, okumasına gerek yoktur. Sadece ekran görüntüsü alır, tuş vuruşlarını kaydeder. Şifreleme bile bu noktada işe yaramaz. Çünkü zayıf halka protokol değil, insandır.
 
 **Saldırgan gözüyle:** Şifreleme kırmakla uğraşmayız. O kadar uğraşacağımıza senin ekranını görüntülemek daha kolay. En sağlam kasa bile içindekini fotoğraflayana kadar dayanır. Unutma: sistem değil, insan zayıf halkadır.
 
@@ -35,7 +35,7 @@ Hassas siyasi karar, strateji veya kişisel veri içeren tüm mesajlaşmalarda "
 {{< alert level="tip" >}}Kaybolan mesajlar, ekran görüntüsü almayı engellemez. Karşı taraf ekran görüntüsü alabilir. Bu nedenle mesaj içeriğinde bile en az bilgi paylaş; kritik detayları yüz yüze veya şifreli sesli aramayla aktar.{{< /alert >}}
 
 {{< accordion question="Kaybolan mesajlar yedeklemelerde görünür mü?" id="faq-kaybolan-yedek" >}}
-Signal'de yedekleme varsayılan olarak kapalıdır; Signal'in güvenli yedeklemesini açarsan yalnızca bir kez görüntülenen medya ve 24 saat içinde kaybolacak mesajlar dışarıda kalır. Daha uzun süreli kaybolan mesajlar yedeğe girebilir. WhatsApp'ta durum daha karmaşıktır: yerel yedekleme zamanlamasına göre kaybolan mesajlar kısa süreliğine yedekte yer alabilir. Uçtan uca şifrelenmiş bulut yedeklemesi kullanmıyorsan, yedek dosyasındaki mesajlar açık metin olarak durabilir. Güvenlik açısından WhatsApp bulut yedeklemesini uçtan uca şifreli hale getir.
+Signal'de yedekleme varsayılan olarak kapalıdır; Signal'in güvenli yedeklemesini açarsan yalnızca bir kez görüntülenen medya ve 24 saat içinde kaybolacak mesajlar dışarıda kalır. Daha uzun süreli kaybolan mesajlar yedeğe girebilir. WhatsApp'ta durum daha karmaşıktır: yerel yedekleme zamanlamasına göre kaybolan mesajlar kısa süreliğine yedekte yer alabilir. Uçtan uca şifrelenmiş (end-to-end encryption) bulut yedeklemesi kullanmıyorsan, yedek dosyasındaki mesajlar açık metin olarak durabilir. Güvenlik açısından WhatsApp bulut yedeklemesini uçtan uca şifreli hale getir.
 {{< /accordion >}}
 
 ## 11.2 Ekran Görüntüsü Koruması
@@ -131,7 +131,7 @@ Signal, mesajlaşmanın yanı sıra dosya paylaşımı için de güvenli bir kan
 
 **Bitwarden Send ile güvenli paylaşım:**
 
-Bitwarden, parola yöneticisi olmasının yanı sıra "Send" özelliğiyle şifreli metin ve dosya paylaşımı sunar.
+Bitwarden, parola yöneticisi (password manager) olmasının yanı sıra "Send" özelliğiyle şifreli metin ve dosya paylaşımı sunar.
 
 1. Bitwarden uygulamasını veya web arayüzünü aç
 2. "Send" bölümüne gir, yeni bir paylaşım oluştur

@@ -9,7 +9,7 @@ Organizational measures are about people and processes. Technical measures are a
 
 Article 32 of the GDPR and Article 12 of Turkey's KVKK both make security a legal duty. Neither hands you a shopping list. They ask for a level of security that is appropriate to the risk, and they expect you to be able to explain your choices.
 
-**Rule of thumb:** Technical measures are not something you install once. They are a line of defense that has to be kept up to date.
+**Rule of thumb:** Technical measures aren't something you install once. They're a line of defense that has to be kept up to date.
 
 <a href="https://eur-lex.europa.eu/eli/reg/2016/679/oj" target="_blank" rel="noopener noreferrer" class="i-btn-link">Full text of the GDPR (EUR-Lex) &#8599;</a>
 <a href="https://www.kvkk.gov.tr/Icerik/6649/Personal-Data-Protection-Law" target="_blank" rel="noopener noreferrer" class="i-btn-link">KVKK in English (Personal Data Protection Authority) &#8599;</a>
@@ -42,7 +42,7 @@ Article 32 of the GDPR and Article 12 of Turkey's KVKK both make security a lega
 - Manage encryption keys securely
 {{< /checklist >}}
 
-Neither law requires every item on this list from everyone. A two-person practice does not need an enterprise IDS. It does need updates, MFA, encrypted laptops and tested backups. Write down why you chose what you chose.
+Neither law requires every item on this list from everyone. A two-person practice doesn't need an enterprise IDS. It does need updates, MFA, encrypted laptops and tested backups. Write down why you chose what you chose.
 
 Remove software and services you don't use instead of patching them forever. Every installed application is a target.
 
@@ -53,15 +53,15 @@ Encryption is one of the few measures the GDPR mentions by name. You need it in 
 - **Data at rest:** in databases, on file servers, laptops and phones, and in backups
 - **Data in transit:** moving across a network, protected with a current version of TLS
 
-Encryption also changes what happens after a breach. Under Article 34 of the GDPR, you may not have to inform the people affected if the stolen data was unintelligible to the thief, for example because it was properly encrypted and the key was not taken. That only works if the key was stored somewhere else.
+Encryption also changes what happens after a breach. Under Article 34 of the GDPR, you may not have to inform the people affected if the stolen data was unintelligible to the thief, for example because it was properly encrypted and the key wasn't taken. That only works if the key was stored somewhere else.
 
 {{< alert level="warning" >}}
-Encrypt sensitive data such as health or biometric records, and keep the keys in a separate, secure place. Under KVKK this is not optional: Board Decision 2018/10 lists cryptographic storage, separate keys, logging of every operation and at least two-factor authentication for remote access among the adequate measures. Under the GDPR you would have to explain why you decided against it.
+Encrypt sensitive data such as health or biometric records, and keep the keys in a separate, secure place. Under KVKK this isn't optional: Board Decision 2018/10 lists cryptographic storage, separate keys, logging of every operation and at least two-factor authentication for remote access among the adequate measures. Under the GDPR you would have to explain why you decided against it.
 {{< /alert >}}
 
-### Pseudonymization Is Not Anonymization
+### Pseudonymization Isn't Anonymization
 
-Replacing names with codes is **pseudonymization**. It lowers the risk, but if someone holds the key that links codes to names, the data is still personal and the law still applies. **Anonymization** means nobody can reasonably identify the person anymore, even by combining data sets. It is much harder than it looks. Date of birth, postal code and gender together can be enough to single someone out.
+Replacing names with codes is **pseudonymization**. It lowers the risk, but if someone holds the key that links codes to names, the data is still personal and the law still applies. **Anonymization** means nobody can reasonably identify the person anymore, even by combining data sets. It's much harder than it looks. Date of birth, postal code and gender together can be enough to single someone out.
 
 ## 42.2 Access Control
 
@@ -84,7 +84,7 @@ You can't report a breach you never noticed. Monitoring is what starts the 72-ho
 - Store logs so that they can't be altered, and keep server clocks in sync
 - Run vulnerability scans and penetration tests
 
-Logs contain personal data too. Limit who can see them, set a retention period and tell employees that they are being logged. Secretly reading staff messages is not security monitoring, and in many countries it is illegal.
+Logs contain personal data too. Limit who can see them, set a retention period and tell employees that they are being logged. Secretly reading staff messages isn't security monitoring, and in many countries it is illegal.
 
 {{< scenario label="Scenario: Caught by the logs" >}}
 The logging system flags an odd query on the customer database. It came on a weekend, at an unusual hour, from a location where nobody works. The account belongs to an accountant who is on holiday. The team locks the account and ends the session. The logs show that 40 records were opened and that nothing was exported. The team can now assess the risk, document the incident and decide whether it has to be reported. Without logs, the breach might have been discovered months later, and nobody could have said how much was taken.
@@ -98,7 +98,7 @@ You can outsource the servers. You can't outsource the responsibility.
 - Know **where** the data is stored, and who can access it from which country. Remote support from abroad can also count as a transfer
 - Check the provider's **independent audits**, such as ISO/IEC 27001 certification or a SOC 2 report, and read the scope: it may not cover the service you use
 - Configure **encryption** and **access control** yourself. Storage left open to the public is the customer's mistake, not the provider's
-- Don't leave your **backup strategy** to the provider. Synchronization is not a backup
+- Don't leave your **backup strategy** to the provider. Synchronization isn't a backup
 
 | Example | What to check under the GDPR | What to check under KVKK |
 |---------|------------------------------|--------------------------|
@@ -107,7 +107,7 @@ You can outsource the servers. You can't outsource the responsibility.
 
 ## 42.5 Physical Security and Device Management
 
-Personal data is not lost only through cyberattacks. A stolen server, a flood, a fire or a stranger in the server room are security incidents too. So is a folder left on a train.
+Personal data isn't lost only through cyberattacks. A stolen server, a flood, a fire or a stranger in the server room are security incidents too. So is a folder left on a train.
 
 - Keep paper files with personal data in locked cabinets
 - Restrict access to server rooms and log who goes in and out
@@ -169,10 +169,10 @@ Backups are your last line of defense against data loss. The GDPR explicitly exp
 + Test your backups by restoring them
 + Remove the disk before a device goes out for repair
 + Uninstall software you don't use
-- Put off security updates
-- Share one administrator password among the whole team
-- Delay a breach notification in the hope that it will blow over
-- Leave all your backups connected to the live network
+- Don't put off security updates
+- Don't share one administrator password among the whole team
+- Don't delay a breach notification in the hope that it will blow over
+- Don't leave all your backups connected to the live network
 {{< /dodont >}}
 
 {{< accordion question="Why isn't a DLP product enough on its own?" id="dlp-alone" >}}
@@ -180,7 +180,7 @@ Data loss prevention helps stop personal data from leaving without permission, b
 {{< /accordion >}}
 
 {{< accordion question="Why does patch management matter so much legally?" id="patch-management" >}}
-Because leaving a known hole open is very hard to defend as "appropriate". In the 2017 Equifax breach, a fix for the Apache Struts flaw was already available in March, and according to the US Federal Trade Commission the company left the affected system unpatched for months. Set deadlines by severity, check that patches were really applied, and keep records. If a patch can't be installed, document why and what you did instead. If you can't show any of this, "there was nothing we could do" will not convince anyone.
+Because leaving a known hole open is very hard to defend as "appropriate". In the 2017 Equifax breach, a fix for the Apache Struts flaw was already available in March, and according to the US Federal Trade Commission the company left the affected system unpatched for months. Set deadlines by severity, check that patches were really applied, and keep records. If a patch can't be installed, document why and what you did instead. If you can't show any of this, "there was nothing we could do" won't convince anyone.
 {{< /accordion >}}
 
 {{< accordion question="Does ISO 27001 certification mean we comply with the GDPR and KVKK?" id="iso-27001-compliance" >}}

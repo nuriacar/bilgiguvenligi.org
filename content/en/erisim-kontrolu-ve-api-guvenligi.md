@@ -17,9 +17,9 @@ Authentication asks "who are you?" Access control, or authorization, asks "are y
 
 There are four basic access control models:
 
-**DAC (Discretionary Access Control):** The owner of a resource decides who gets access. Think of "share this file with Emma". It is flexible but weak: users can give access to the wrong person.
+**DAC (Discretionary Access Control):** The owner of a resource decides who gets access. Think of "share this file with Emma". It's flexible but weak: users can give access to the wrong person.
 
-**MAC (Mandatory Access Control):** The system sets the access rules centrally and users can't change them. It is used in military systems. Nobody without "Secret" clearance can see a document classified "Secret". It is the strictest model.
+**MAC (Mandatory Access Control):** The system sets the access rules centrally and users can't change them. It's used in military systems. Nobody without "Secret" clearance can see a document classified "Secret". It's the strictest model.
 
 **RBAC (Role-Based Access Control):** Permissions belong to roles, and users are assigned to roles. An "Editor" can write, a "Viewer" can read. This is the most common model in organizations.
 
@@ -110,10 +110,10 @@ def get_order(order_id):
 ```
 
 {{< alert level="warning" >}}
-This flaw is number one in the OWASP API Security Top 10, where it is called Broken Object Level Authorization (BOLA). It is so common because developers fall for the idea that "I did authentication, so I don't need an authorization check". For every access to every resource, the question "can this user access this resource?" is MANDATORY.
+This flaw is number one in the OWASP API Security Top 10, where it is called Broken Object Level Authorization (BOLA). It's so common because developers fall for the idea that "I did authentication, so I don't need an authorization check". For every access to every resource, the question "can this user access this resource?" is MANDATORY.
 {{< /alert >}}
 
-**Using UUIDs:** Sequential numeric IDs (1, 2, 3...) give attackers targets that are easy to guess. UUIDs do not "fix" IDOR, but they make it harder to exploit:
+**Using UUIDs:** Sequential numeric IDs (1, 2, 3...) give attackers targets that are easy to guess. UUIDs don't "fix" IDOR, but they make it harder to exploit:
 
 ```python
 import uuid
@@ -152,7 +152,7 @@ The attacker sends this as the `filename` parameter:
 
 `os.path.join` turns it into `/app/uploads/../../../../etc/passwd`. The operating system reads `..` as "parent directory" and opens `/etc/passwd`.
 
-Don't be fooled if this exact example seems safe when you try it. Flask's plain `<filename>` does not accept slashes, so the request never reaches the function. As soon as the route is written as `<path:filename>`, or the name comes from a query parameter, a form or a JSON body, the attack works. An absolute path does too: `os.path.join` throws away `/app/uploads` when the second part starts with `/`.
+Don't be fooled if this exact example seems safe when you try it. Flask's plain `<filename>` doesn't accept slashes, so the request never reaches the function. As soon as the route is written as `<path:filename>`, or the name comes from a query parameter, a form or a JSON body, the attack works. An absolute path does too: `os.path.join` throws away `/app/uploads` when the second part starts with `/`.
 
 ### Good Code (Secure)
 
@@ -191,7 +191,7 @@ These layers keep the attacker inside the folder. They don't decide whose file i
 
 ## 58.4 CORS Security
 
-CORS (Cross-Origin Resource Sharing) is the mechanism that lets a web page read responses from an API on another origin. By default the browser applies the same-origin policy: JavaScript on `evil.com` can't read responses from the API on `app.com`. Note that simple requests, such as a form POST, still reach the server. That is why CORS is not a protection against CSRF.
+CORS (Cross-Origin Resource Sharing) is the mechanism that lets a web page read responses from an API on another origin. By default the browser applies the same-origin policy: JavaScript on `evil.com` can't read responses from the API on `app.com`. Note that simple requests, such as a form POST, still reach the server. That's why CORS isn't a protection against CSRF.
 
 CORS relaxes the same-origin policy. Configure it wrongly, and any site can read data from your API.
 
@@ -241,12 +241,12 @@ def add_cors_headers(response):
 ```
 
 {{< alert level="info" >}}
-CORS is a browser mechanism. Clients that aren't browsers (curl, Postman, mobile apps) are not affected by it. Don't mistake CORS for "API security". It only answers the question "can JavaScript on another site read my API's responses?" Real API security needs authentication, authorization and rate limiting.
+CORS is a browser mechanism. Clients that aren't browsers (curl, Postman, mobile apps) aren't affected by it. Don't mistake CORS for "API security". It only answers the question "can JavaScript on another site read my API's responses?" Real API security needs authentication, authorization and rate limiting.
 {{< /alert >}}
 
 ## 58.5 API Rate Limiting and Security
 
-Rate limiting caps how many requests a user (or an IP address) can make in a given period. It is a first line of defense against brute force, credential stuffing (trying passwords leaked from other sites) and floods of requests to your application.
+Rate limiting caps how many requests a user (or an IP address) can make in a given period. It's a first line of defense against brute force, credential stuffing (trying passwords leaked from other sites) and floods of requests to your application.
 
 ```python
 import time
@@ -301,9 +301,9 @@ A large DDoS attack fills your connection before a request ever reaches this cod
 + Use resolve() + is_relative_to() against path traversal
 + Allow only trusted origins in CORS
 + Apply strict rate limiting to sensitive endpoints
-- Skip authorization because "authentication is done"
-- Combine Access-Control-Allow-Origin: * with credentials: true
-- Put user input directly into a file path
+- Don't skip authorization because "authentication is done"
+- Don't combine Access-Control-Allow-Origin: * with credentials: true
+- Don't put user input directly into a file path
 {{< /dodont >}}
 
 {{< accordion question="Can I use RBAC and ABAC together?" id="rbac-abac-mix" >}}
@@ -315,7 +315,7 @@ An API gateway (Kong, AWS API Gateway, NGINX) is a reverse proxy that all API re
 {{< /accordion >}}
 
 {{< scenario label="Scenario: A Data Leak Through IDOR" >}}
-Users of a fintech app can see their own transactions at `/api/transactions/12345`. The developer built authentication and forgot authorization. One user starts changing the ID in the URL and sees other people's transactions, then scans every transaction ID from 1 to 100,000. The financial data of 50,000 users leaks. Now the clock is ticking. Under the GDPR, the company has to notify the supervisory authority without undue delay and, where feasible, within 72 hours of becoming aware of the breach, unless it is unlikely to put people at risk. Under Turkey's KVKK, the Personal Data Protection Board also expects notification within 72 hours of the company learning of the breach. A company with users in both places may have to do both. Other countries have their own rules and deadlines. The fix would have been a single check: `if transaction.user_id != current_user.id: return {"error": "Not found"}, 404`. Authentication is not enough, authorization is a must.
+Users of a fintech app can see their own transactions at `/api/transactions/12345`. The developer built authentication and forgot authorization. One user starts changing the ID in the URL and sees other people's transactions, then scans every transaction ID from 1 to 100,000. The financial data of 50,000 users leaks. Now the clock is ticking. Under the GDPR, the company has to notify the supervisory authority without undue delay and, where feasible, within 72 hours of becoming aware of the breach, unless it is unlikely to put people at risk. Under Turkey's KVKK, the Personal Data Protection Board also expects notification within 72 hours of the company learning of the breach. A company with users in both places may have to do both. Other countries have their own rules and deadlines. The fix would have been a single check: `if transaction.user_id != current_user.id: return {"error": "Not found"}, 404`. Authentication isn't enough, authorization is a must.
 {{< /scenario >}}
 
 {{< checklist title="Access Control and API Security Checklist" >}}

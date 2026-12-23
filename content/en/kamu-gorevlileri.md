@@ -5,19 +5,19 @@ slug: 'public-officials'
 hero: '/img/hero/kamu-gorevlileri.webp'
 ---
 
-You are one of the closest people to a public official: an adviser, a chief of staff, an assistant, a field coordinator. The official's schedule, private messages and strategy papers are on your phone. An attacker doesn't have to go after the official directly. They can go after someone like you, who is less protected. Your phone is a door to the official's information.
+You're one of the closest people to a public official: an adviser, a chief of staff, an assistant, a field coordinator. The official's schedule, private messages and strategy papers are on your phone. An attacker doesn't have to go after the official directly. They can go after someone like you, who is less protected. Your phone is a door to the official's information.
 
-**Rule of thumb:** They aren't after you. They are after your phone. Team members are often the easiest way in.
+**Rule of thumb:** They aren't after you. They're after your phone. The people around the boss are often the easiest way in.
 
 {{< alert level="info" >}}
-This page is for public officials and everyone who works with them. The basics (passwords, devices, messaging, crises) are explained in the main chapters. You will find links to them here.
+This page is for public officials and everyone who works with them, from the mayor's driver to the volunteer handing out leaflets. The basics (passwords, devices, messaging, crises) are explained in the main chapters. You'll find links to them here.
 {{< /alert >}}
 
 ## Your Threat Profile
 
-As a public official or a member of their team, you are targeted on four fronts:
+If you're a public official or on their team, trouble can come from four sides:
 
-**State-backed attacks:** Spyware such as Pegasus and Predator has been used against politicians and officials in several countries. Messages, calls and location can all be monitored. More: [Spyware →](/en/spyware/)
+**State-backed attacks:** Spyware such as Pegasus and Predator has been used against politicians and officials in several countries. Once it's on your phone, someone can read your messages, listen to your calls and see where you are. More: [Spyware →](/en/spyware/)
 
 **Your access is the target:** To reach the official, the attacker reaches you first. Your phone, your email and your social media accounts are all doors.
 
@@ -26,7 +26,7 @@ As a public official or a member of their team, you are targeted on four fronts:
 **Physical threats:** Stolen or seized devices, office break-ins, searches at borders. More: [Travel and Border Security →](/en/travel-and-borders/)
 
 {{< alert level="critical" >}}
-A common pattern: the attacker first steals one team member's account. They go through the contacts and map the network. Then they write to the rest of the team from the stolen account. That is how one break-in becomes a chain.
+A common pattern: the attacker first steals one team member's account. They go through the contacts and map the network. Then they write to the rest of the team from the stolen account. That's how one break-in becomes a chain.
 {{< /alert >}}
 
 ### Who Is This For?
@@ -44,13 +44,13 @@ A common pattern: the attacker first steals one team member's account. They go t
 </tbody>
 </table>
 
-You all have one thing in common: you handle sensitive data, and you probably don't have enough protection.
+You all have one thing in common: sensitive information passes through your hands, and you probably aren't protected well enough.
 
 ## Managing Permissions and Access
 
 ### Least Privilege
 
-Every team member should have only the access they need for their job. Strategy papers shouldn't be open to everyone.
+Everyone on the team gets the keys they need for their job, and no others. Not everybody has to be able to open the strategy papers.
 
 {{< checklist title="Access Review Checklist" >}}
 - I know which team member has access to which documents
@@ -77,9 +77,9 @@ Every team member should have only the access they need for their job. Strategy 
 {{< accordion question="Why is sharing passwords dangerous?" id="password-sharing" >}}
 Three reasons:
 
-1. The more people know a password, the greater the risk of a leak.
-2. If something leaks, you can't tell who was responsible.
-3. If the device of anyone who knows the password is compromised, the account is compromised too.
+1. The more people know a password, the more likely it is to get out.
+2. If something leaks, you can't tell who it came from.
+3. If anyone who knows the password gets hacked, that account is gone too.
 {{< /accordion >}}
 
 ## Protecting the Official
@@ -87,9 +87,9 @@ Three reasons:
 As a team member, you protect yourself and the official:
 
 1. **Don't keep their data on your devices:** Don't store recordings, photos or messages of the official on your personal phone. If they leak from your device, the official pays the price.
-2. **Follow the phone-free room rule:** Go into sensitive meetings without your phone. It could be compromised without your knowledge.
+2. **Follow the phone-free room rule:** Go into sensitive meetings without your phone. Someone could be listening through it, and you wouldn't know.
 3. **Report anything suspicious at once:** If you received a phishing message or your phone is behaving strangely, tell your security contact immediately. Nobody should be punished for reporting a mistake.
-4. **Cut the ties when you leave:** When your job, the campaign or the term ends, make sure all your access is closed. An open account can be misused long after you have gone.
+4. **Cut the ties when you leave:** When your job, the campaign or the term ends, check that all your access is closed. An open account can be misused long after you have gone.
 
 More: [Inner Team Security →](/en/inner-team-security/)
 
@@ -97,7 +97,7 @@ More: [Inner Team Security →](/en/inner-team-security/)
 
 ### The Phone-Free Room Rule
 
-Remove all electronic devices from the room before your most sensitive conversations. Phones, smartwatches, laptops: each one is a potential microphone. Even if you use two phones, leave the work phone outside too. More: [The Two-Phone System →](/en/two-phone-system/)
+Before your most sensitive conversations, take every electronic device out of the room. Phones, smartwatches, laptops: any of them could be a microphone. Even if you use two phones, leave the work phone outside too. More: [The Two-Phone System →](/en/two-phone-system/)
 
 {{< alert level="tip" >}}
 Test the rule: before a meeting, ask everyone to put their phone in a box outside the room. The person who says "but I might get an urgent call" is the one who needs the rule most. Give that caller a landline number or a colleague outside the room.
@@ -111,12 +111,12 @@ Test the rule: before a meeting, ask everyone to put their phone in a box outsid
 - Use Signal for confidential campaign communication and set a message timer. More: [Messaging Security →](/en/messaging-security/)
 
 {{< alert level="warning" >}}
-Campaign work and public office are not the same. If you hold public office, record-keeping and freedom of information laws may cover your messages, including those on private apps. Before you turn on disappearing messages for official business, ask your legal or records office. Keep party, private and official communication on separate accounts.
+Campaign work and public office aren't the same. If you hold public office, record-keeping and freedom of information laws may cover your messages, including those on private apps. Before you turn on disappearing messages for official business, ask your legal or records office. Keep party, private and official communication on separate accounts.
 {{< /alert >}}
 
 ### Team Security
 
-Your team is your strength and also your weak point. When one adviser's phone is compromised, part of the strategy is compromised. More: [Inner Team Security →](/en/inner-team-security/)
+Your team is your strength and also your weak point. When someone gets into one adviser's phone, they have part of your strategy. More: [Inner Team Security →](/en/inner-team-security/)
 
 {{< dodont >}}
 + Enter sensitive meetings without phones
@@ -147,9 +147,9 @@ More: [Deepfakes →](/en/deepfakes/) and [Disinformation →](/en/disinformatio
 
 Prepare a plan now, so that you don't panic when there is a leak, a blackmail attempt or a deepfake:
 
-1. **Name the crisis team:** A lawyer, a digital security expert, a communications adviser. Each one should know what to do.
-2. **Draw a contact tree:** It must be clear who informs whom, and in which order.
-3. **Prepare statements:** Have templates ready, such as "Our account has been targeted. We are taking the necessary legal and technical steps. Please rely only on our official website."
+1. **Pick your crisis team:** A lawyer, a digital security expert, a communications adviser. Each one should know what to do.
+2. **Draw a contact tree:** Write down who calls whom, and in which order.
+3. **Prepare what you'll say:** Have a few texts ready, such as "Our account has been targeted. We're taking the necessary legal and technical steps. Please rely only on our official website."
 4. **Review afterwards:** What happened, how did it happen and how could it have been prevented?
 
 More: [Crisis Decision Tree →](/en/crisis-decision-tree/), [Hacked Account: Emergency Protocol →](/en/hacked-account-recovery/), [Threats and Blackmail →](/en/threats-and-blackmail/)
@@ -157,7 +157,7 @@ More: [Crisis Decision Tree →](/en/crisis-decision-tree/), [Hacked Account: Em
 ## Blackmail and Compromising Material
 
 {{< alert level="critical" >}}
-Blackmail is one of the most destructive attacks an official can face. There is one rule: don't give in. The moment you do, you hand the attacker something they can use against you again and again.
+Blackmail is one of the hardest things an official can go through. There's one rule: don't give in. The moment you do, you hand the attacker something they can use against you again and again.
 {{< /alert >}}
 
 If someone blackmails you:
@@ -171,12 +171,12 @@ More: [Threats and Blackmail →](/en/threats-and-blackmail/) and [Blackmail and
 
 ## Rules for the Field Team
 
-Additional rules for event organizers, canvassers and election day coordinators:
+If you organize events, knock on doors or coordinate things on election day, these are for you:
 
 **Communication:**
 - Use Signal in the field and set a message timer.
 - Agree on a backup channel for election day. What will you use if Signal stops working?
-- A phone connected to the mobile network reveals its approximate location. In sensitive moments, use airplane mode or leave the phone behind.
+- As long as your phone is connected to the mobile network, it gives away roughly where you are. In sensitive moments, use airplane mode or leave the phone behind.
 
 **Physical security:**
 - Keep an eye on your equipment (tablets, phones, chargers).

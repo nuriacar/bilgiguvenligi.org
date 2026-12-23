@@ -67,7 +67,7 @@ Bu bölüm özellikle **kamu görevlileri** için:
 
 Kurum eski bilgisayarları bağışlıyor veya satıyorsa:
 
-1. **Kurumsal profili kaldır.** Cihazda "Bu cihaz kurum tarafından yönetiliyor" uyarısı kalırsa yeni sahibi kullanamaz. BT birimi MDM profilini kaldırmalı.
+1. **Kurumsal profili kaldır.** Cihazda "Bu cihaz kurum tarafından yönetiliyor" uyarısı kalırsa yeni sahibi kullanamaz. BT birimi MDM (Mobil Cihaz Yönetimi, İng. Mobile Device Management) profilini kaldırmalı.
 
 2. **Her cihazı tek tek sıfırla.** Toplu sıfırlama yapacak yazılım varsa kullan, yoksa tek tek yap. Atlanan cihaz olmasın.
 

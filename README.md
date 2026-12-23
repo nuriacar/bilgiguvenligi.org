@@ -6,7 +6,7 @@
 
 ## Ne Yapıyor?
 
-66 bölümlük dijital güvenlik rehberi. İçerik üç eğitim grubuna ayrılır:
+66 bölümlük dijital güvenlik rehberi. Türkçe ve İngilizce ([bilgiguvenligi.org/en/](https://bilgiguvenligi.org/en/)). İngilizcesi birebir çeviri değildir, uluslararası okura göre uyarlanmıştır. İçerik üç eğitim grubuna ayrılır:
 
 - **Herkes İçin Temel Bilgi Güvenliği Farkındalık Eğitimi** (43 bölüm): Temel kavramlardan dijital mirasa, sosyal mühendislikten casus yazılıma, yapay zeka tehditlerinden KVKK'ya kadar günlük hayatın her anında geçerli farkındalık
 - **İT/BT Risk Yönetimi, Tehdit Modelleme ve Shadow IT** (11 bölüm): Kurumsal risk yönetimi, tehdit modelleme çerçeveleri, olay müdahalesi, Zero Trust mimarisi, e-posta altyapı güvenliği ve shadow IT
@@ -46,9 +46,10 @@ npm run build       # siteyi dist/ klasörüne derle ve denetle
 
 | Klasör | İçerik |
 |---|---|
-| `content/` | Bölümler ve sayfalar |
+| `content/tr/`, `content/en/` | Türkçe ve İngilizce bölümler, sayfalar. Aynı bölüm iki klasörde de aynı dosya adını taşır, İngilizce adresi `slug` belirler |
+| `i18n/` | Arayüz metinleri (Türkçe ve İngilizce) |
 | `data/chapters.yaml` | Bölüm sırası ve grupları |
-| `data/cards/` | Kontrol kartları |
+| `data/cards/tr/`, `data/cards/en/` | Kontrol kartları |
 | `layouts/` | Şablonlar ve kısa kodlar |
 | `assets/css/` | Stiller |
 | `static/` | Görseller, yazı tipleri, betikler, `_headers`, `_redirects` |

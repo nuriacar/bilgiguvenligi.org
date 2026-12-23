@@ -5,21 +5,21 @@ slug: 'online-scams'
 hero: '/img/hero/cevrimici-dolandiricilik.webp'
 ---
 
-A message arrives: "Congratulations! You have won €5,000. Pay a €20 processing fee to claim your prize." What does your gut say? "This is a scam." Yet people fall for messages like this every day, because feelings get there before reason does: greed, fear, loneliness, urgency. Online scams are social engineering with one goal: your money.
+A message arrives: "Congratulations! You have won €5,000. Pay a €20 processing fee to claim your prize." What does your gut say? "This is a scam." Yet people fall for messages like this every day, because feelings get there before reason does: greed, fear, loneliness, being in a hurry. Online scams are social engineering (working on people instead of machines) with one goal: your money.
 
 **Rule of thumb:** If a stranger promises you money, they either want to take yours or want to use you to move someone else's. You lose both ways.
 
-{{< alert level="warning" >}}A genuine opportunity never says "pay now or miss out". Urgency is a manipulation tool, designed to take away your time to think. Stop, take a breath, check.{{< /alert >}}
+{{< alert level="warning" >}}A genuine opportunity never says "pay now or miss out". They rush you on purpose, so you don't have time to think. Stop, take a breath, check.{{< /alert >}}
 
 ## 4.1 Investment and Crypto Scams
 
-It starts with a promise: "Earn €500 a day from home." At first you see small profits, and they win your trust. Then they ask for a large sum and disappear. In crypto, the usual forms are fake exchanges, fake coins and Ponzi schemes. Many begin with an ad showing a deepfaked celebrity, or with a "wrong number" text that turns into a friendly chat.
+It starts with a promise: "Earn €500 a day from home." At first you see small profits, and they win your trust. Then they ask for a large sum and disappear. With crypto, it's usually fake exchanges, fake coins and Ponzi schemes. Many begin with an ad showing a deepfaked celebrity, or with a "wrong number" text that turns into a friendly chat.
 
 **How it works:**
-1. The scammer presents themselves as a successful investor on social media, in a dating app or in a WhatsApp group.
-2. They suggest starting small. You put in €100, and the app shows €120. You may even be allowed to withdraw it. That is the bait.
+1. The scammer plays the successful investor on social media, in a dating app or in a WhatsApp group.
+2. They tell you to start small. You put in €100, and the app shows €120. They may even let you take it out. That's the bait.
 3. They ask for a large sum: "If you invest now, you'll make ten times as much."
-4. Once you have paid, the site shuts down, or you are told to pay a "tax" or a "release fee" before you can withdraw. There is nothing to withdraw. The profits were only numbers on a screen.
+4. Once you've paid, the site shuts down, or they tell you to pay a "tax" or a "release fee" before you can take your money out. There's nothing to take out. The profits were only numbers on a screen.
 
 {{< alert level="critical" >}}Before you invest, check that the firm is authorized. Type the address yourself instead of using a link in a message.
 
@@ -39,14 +39,14 @@ Scammers also clone real firms, so use the contact details in the register, not 
 - An "adviser" who tells you what to say if your bank asks questions
 
 {{< accordion question="What is a Ponzi scheme, and how do I recognize one?" id="ponzi" >}}
-A Ponzi scheme pays earlier investors with money from newer ones. There is no real investment and no real product. The signs: unusually high and steady returns, no clear explanation of where the profit comes from, difficulty withdrawing money, and often rewards for bringing in friends. It is named after Charles Ponzi, who became notorious for it in the 1920s. Today it often appears in crypto projects. Every Ponzi scheme collapses in the end, because the supply of new investors always runs out.
+A Ponzi scheme pays earlier investors with money from newer ones. Nobody is really investing anything, and there's no real product. The signs: profits that are unusually high and never dip, no clear answer when you ask where they come from, trouble getting your money out, and often rewards for bringing in friends. It's named after Charles Ponzi, who became notorious for it in the 1920s. Today it often appears in crypto projects. Every Ponzi scheme collapses in the end, because sooner or later there are no new investors left.
 {{< /accordion >}}
 
 ## 4.2 Romance Scams
 
-Loneliness is one of the most expensive feelings there is. The scammer creates a fake profile and spends weeks or months building closeness: attractive photos, long conversations, plans for the future. Then one day there is an emergency: a hospital, a trip, a business crisis. The requests for money begin. In a growing number of cases the request never comes. Instead, the new love "teaches" you to invest on a platform that belongs to the scammers.
+Loneliness is one of the most expensive feelings there is. The scammer sets up a fake profile and spends weeks or months getting close to you: nice photos, long conversations, plans for the future. Then one day there's an emergency: a hospital, a trip, a business crisis. They start asking for money. More and more often, though, they never ask for it. Instead, the new love "teaches" you to invest on a platform that belongs to the scammers.
 
-**Example:** A retired teacher spends months writing to an "army surgeon" she met on social media, who says he is serving overseas. He tells her he is coming to live with her and has sent his valuables ahead. Then a "customs officer" gets in touch: the parcel is being held, and there are duties to pay. She pays €8,000 in three installments. There is no surgeon and no parcel.
+**Example:** A retired teacher spends months writing to an "army surgeon" she met on social media, who says he is serving overseas. He tells her he's coming to live with her and has sent his valuables ahead. Then a "customs officer" gets in touch: the parcel is being held, and there are duties to pay. She pays €8,000 in three installments. There's no surgeon and no parcel.
 
 **Warning signs:**
 - They keep putting off meeting in person or on video (another country, a military posting, an oil rig)
@@ -65,76 +65,76 @@ Loneliness is one of the most expensive feelings there is. The scammer creates a
 - Don't share personal details (address, ID documents) or intimate photos with someone you don't know
 {{< /dodont >}}
 
-If this has happened to you, it is not because you were foolish. These are professionals, often working in teams from a script. Talk to someone you trust and report it.
+If this has happened to you, it isn't because you were foolish. These people do this for a living, often in teams and from a script. Talk to someone you trust, and report it.
 
 ## 4.3 Job Scams
 
-It begins with an ad or an unexpected message: "Work from home, €200 a day." It looks real. There is an interview, perhaps even a contract. But before you can start, you are asked to pay for training, a certificate or equipment. You pay, and they disappear.
+It begins with an ad or an unexpected message: "Work from home, €200 a day." It looks real. There's an interview, perhaps even a contract. But before you can start, they want you to pay for training, a certificate or equipment. You pay, and they disappear.
 
-**The task trap:** You are paid small amounts for simple online tasks, such as liking videos or rating products. Then you are told to deposit your own money to unlock better-paid tasks. The balance on the screen keeps growing, and you never get it out.
+**The task trap:** You're paid small amounts for simple online tasks, such as liking videos or rating products. Then they tell you to put in your own money to unlock better-paid tasks. The balance on the screen keeps growing, and you never get it out.
 
-**The reshipping trap:** A fake company hires you to receive packages at home and forward them. The goods were bought with stolen cards. Without realizing it, you are helping criminals move stolen property.
+**The reshipping trap:** A fake company hires you to receive packages at home and forward them. The goods were bought with stolen cards. Without knowing it, you're helping criminals move stolen goods.
 
-**The money mule trap:** "We'll send money to your account. Pass it on and keep a commission." The money was stolen from another victim, and it is being laundered through you. When the bank notices, your account is closed and you become a suspect.
+**The money mule trap:** "We'll send money to your account. Pass it on and keep a commission." The money was stolen from someone else, and they're using you to hide where it came from. That's money laundering. When the bank notices, your account is closed and you become a suspect.
 
-{{< alert level="critical" >}}An honest employer never asks you to pay to get a job. And if a job consists of receiving money in your own account and passing it on, treat it as money laundering.{{< /alert >}}
+{{< alert level="critical" >}}An honest employer never asks you to pay to get a job. And if a job consists of receiving money in your own account and passing it on, assume it's money laundering.{{< /alert >}}
 
 {{< accordion question="How do I avoid becoming a money mule?" id="mule" >}}
-If someone you don't know says "I'll send money to your account, please pass it on", assume it is money laundering, even if they call it a job, a favor or a relationship. If you receive an offer like this:
+If someone you don't know says "I'll send money to your account, please pass it on", assume it's money laundering, even if they call it a job, a favor or love. If you get an offer like this:
 
-1. Refuse, and break off contact.
+1. Say no, and stop talking to them.
 2. If money has already arrived, don't spend it, forward it or send it back yourself. Call your bank and explain.
 3. Report the ad and the contact details to the police or your national fraud reporting service.
 
-Laundering money is a crime almost everywhere, and the penalties differ by country. In the UK, for example, the maximum sentence is 14 years in prison. Mules can also end up with a criminal record, a closed account and great difficulty opening another one. Even if you did not know what you were involved in, you may face an investigation. If you think you have been used, get legal advice early.
+Laundering money is a crime almost everywhere, and the penalties differ by country. In the UK, for example, the maximum sentence is 14 years in prison. You can also end up with a criminal record, a closed account and a hard time opening another one. Even if you had no idea what was going on, you may be investigated. If you think you have been used, get legal advice early.
 {{< /accordion >}}
 
 ## 4.4 Parcel, Toll and Bill Texts
 
-A familiar scene: "Your package is being held at our depot. Please pay €1.99 for redelivery." You tap the link and enter your card details. The €1.99 was never the point. They wanted your card number, and next they will try to add your card to their own phone by asking you for the code your bank has just sent.
+A familiar scene: "Your package is being held at our depot. Please pay €1.99 for redelivery." You tap the link and enter your card details. The €1.99 was never the point. They wanted your card number, and next they'll try to add your card to their own phone by asking you for the code your bank has just sent.
 
 These messages copy whichever name people know best: DHL, UPS, DPD, Royal Mail, USPS, your national postal service. The same trick is used with unpaid tolls, parking fines, energy bills and streaming subscriptions.
 
 **How to tell:**
 - Were you expecting a package? Even if you were, check the tracking number in the carrier's own app or on its website.
-- Know the rules of your carrier. USPS says it does not text you unless you requested tracking, and that its messages contain no link. Royal Mail says it does not ask by text or email for payment on an underpaid item: it leaves a grey "Fee to Pay" card.
+- Know the rules of your carrier. USPS says it doesn't text you unless you requested tracking, and that its messages contain no link. Royal Mail says it doesn't ask by text or email for payment on an underpaid item: it leaves a grey "Fee to Pay" card.
 - Customs charges are where it gets tricky, because some carriers really do send messages about them. Don't pay through the link. Look up the shipment on the carrier's official site.
 - "Your electricity will be cut off today" is meant to make you panic. Pay bills only through the company's official app or website, or through your bank.
-- Look closely at the address. "royalmail-redelivery.com" is not "royalmail.com".
+- Look closely at the address. "royalmail-redelivery.com" isn't "royalmail.com".
 
 {{< scenario >}}
-You have ordered a birthday present and are waiting for it. A text arrives: "DHL: we could not deliver your parcel. Update your address: [link]." The timing is perfect, so you tap. The page looks exactly like the real one. It asks for your address, then for your card "to confirm your identity", then for the code your bank texts you. Minutes later, your card is being used in another country. The scammers did not know about your order. They sent the same text to thousands of people, and some of them were bound to be waiting for a package.
+You have ordered a birthday present and are waiting for it. A text arrives: "DHL: we couldn't deliver your parcel. Update your address: [link]." The timing is perfect, so you tap the link. The page looks exactly like the real one. It asks for your address, then for your card "to confirm your identity", then for the code your bank texts you. Minutes later, your card is being used in another country. The scammers didn't know about your order. They sent the same text to thousands of people, and of course some of them were waiting for a package.
 {{< /scenario >}}
 
 ## 4.5 Fake Bank, Police and Government Calls
 
 "This is your bank's fraud team. Someone is trying to empty your account. To keep your money safe, we need to move it to a secure account." The voice is calm and professional. The number on the screen may be your bank's own, because caller ID can be faked. They may know your name and address and even part of your card number.
 
-The same script comes in other uniforms: a tax office that threatens arrest, a police officer who needs your help in a secret investigation, an immigration official, a "consumer protection agency". Sometimes one caller passes you to the next to make the story more convincing.
+The same story comes in other uniforms: a tax office that threatens to arrest you, a police officer who needs your help in a secret investigation, an immigration official, a "consumer protection agency". Sometimes one caller passes you on to the next, so it all sounds more real.
 
-**What the real ones do not do:**
-- Your bank does not ask you to move money to a "safe account", read out a one-time code, reveal your full PIN or password, or hand your card to a courier.
-- The police do not ask you to withdraw cash or make transfers to help an investigation.
-- In the US, the IRS normally makes first contact by mail and does not call to demand immediate payment by gift card, prepaid card or wire transfer.
-- In the UK, HMRC does not threaten arrest by phone and does not ask for payment in gift cards or vouchers. If a text offers you a tax refund in exchange for personal or financial details, don't open the link.
+**What the real ones don't do:**
+- Your bank doesn't ask you to move money to a "safe account", read out a one-time code, reveal your full PIN or password, or hand your card to a courier.
+- The police don't ask you to withdraw cash or make transfers to help an investigation.
+- In the US, the IRS normally makes first contact by mail and doesn't call to demand immediate payment by gift card, prepaid card or wire transfer.
+- In the UK, HMRC doesn't threaten arrest by phone and doesn't ask for payment in gift cards or vouchers. If a text offers you a tax refund in exchange for personal or financial details, don't open the link.
 
 {{< alert level="critical" >}}Hang up. Wait a few minutes or use another phone, then call the number on the back of your card. In the UK, you can also dial 159, which connects customers of most major banks to their own bank. No genuine official will be offended if you check.{{< /alert >}}
 
 {{< scenario label="Scenario: The safe account" >}}
-It is Friday evening. A caller from your "bank" says two payments to an electronics shop are pending. Did you make them? You didn't. "Then your account has been compromised. We've opened a new one in your name. Let me help you move your money." He stays on the line and tells you to ignore the warning in the app, because "the fraudster may be someone at the branch". That sentence gives him away. A real bank never asks you to ignore its own warnings or keep a secret from its own staff. Hang up.
+It is Friday evening. A caller from your "bank" says two payments to an electronics shop are pending. Did you make them? You didn't. "Then someone has got into your account. We've opened a new one in your name. Let me help you move your money." He stays on the line and tells you to ignore the warning in the app, because "the fraudster may be someone at the branch". That sentence gives him away. A real bank never tells you to ignore its own warnings or keep secrets from the people who work there. Hang up.
 {{< /scenario >}}
 
 ## 4.6 Marketplace Scams
 
-Facebook Marketplace, eBay, Vinted, Craigslist and local classifieds sites are full of honest people and a few who are not. Scammers work both sides of the deal.
+Facebook Marketplace, eBay, Vinted, Craigslist and local classifieds sites are full of honest people and a few who aren't. Scammers work both sides of the deal.
 
 **When you buy:** The item is cheap, the photos are good, and the seller wants a bank transfer or a "friends and family" payment to avoid fees. You pay, and nothing arrives. Concert tickets, phones, games consoles, pets and used cars are the classics.
 
 **When you sell:**
 - A "buyer" sends a link to "receive your payment" and the page asks for your card details or bank sign-in. You never need to enter your card's security code or your banking password to receive money.
-- The buyer "accidentally" pays too much and asks you to refund the difference. The original payment was fake or will be reversed.
+- The buyer "accidentally" pays too much and asks you to refund the difference. The first payment was fake, or it will be taken back.
 - You get an email saying the payment has arrived. It hasn't. Check your balance in the app itself.
-- They ask for the code that was just sent to your phone "to prove you are real". That code opens one of your accounts.
+- They ask for the code that was just sent to your phone "to prove you're real". That code opens one of your accounts.
 
 **Protect yourself:**
 - Keep the chat and the payment on the platform. Its buyer protection usually ends when you leave it.
@@ -142,35 +142,35 @@ Facebook Marketplace, eBay, Vinted, Craigslist and local classifieds sites are f
 - For expensive items, meet in a busy public place, inspect the item, then pay.
 - For online shops you don't know, search for the name together with the word "scam", and check for a real address and company details.
 
-If your problem is with a genuine trader in another EU country rather than a scammer, the European Consumer Centres Network (eccnet.eu) gives free advice to consumers in the EU, Norway and Iceland.
+If you're having trouble with a real shop in another EU country and not a scammer, the European Consumer Centres Network (eccnet.eu) gives free advice to consumers in the EU, Norway and Iceland.
 
 ## 4.7 Rental Scams
 
-A realistic listing for a flat at an attractive price. "Eight people are interested, please decide today." The owner is abroad, so they will mail you the keys. They want the deposit and the first month's rent up front. You send the money and never see the flat, the keys or your money again. Students and people moving to a new country are hit hardest, because they often can't visit first.
+The apartment looks real, and the price is lovely. "Eight people are interested, please decide today." The owner is abroad, so they'll mail you the keys. They want the deposit and the first month's rent up front. You send the money and never see the apartment, the keys or your money again. Students and people moving to a new country are hit hardest, because they often can't visit first.
 
 **Protect yourself:**
 - Never pay before you or someone you trust has seen the property from the inside.
-- Run a reverse image search on the photos, as they may have been copied from another listing or a hotel site.
+- Search the web with the photos themselves (a reverse image search). They may be copied from another listing or a hotel site.
 - Check who owns the property. Many countries have a public land registry you can search.
-- Ask for proof of the landlord's or agent's identity and compare it with the contract and the bank account name.
+- Ask the landlord or agent to show you who they are, and compare the name with the one on the contract and the bank account.
 - If you can't travel, look for housing through your university, your employer or an established agency.
-- Don't send a copy of your passport to someone you have not verified. It can be used in the next scam.
+- Don't send a copy of your passport to someone you haven't verified. It can be used in the next scam.
 
-{{< alert level="tip" >}}A price well below the market plus pressure to decide now almost always means a scam. Genuine landlords want to know who you are, too.{{< /alert >}}
+{{< alert level="tip" >}}Much cheaper than everything else nearby, and you have to decide right now? That's almost always a scam. Genuine landlords want to know who you are, too.{{< /alert >}}
 
 ## 4.8 Tech Support Scams
 
-A warning suddenly fills your browser: "Your computer is infected. Call this number immediately." You panic and call. The person who answers says they are from "Microsoft Support". They connect to your computer, run a fake scan and ask for $300 to fix the problem. If you pay, either nothing happens or they use their access to get into your online banking.
+A warning suddenly fills your browser: "Your computer is infected. Call this number immediately." You panic and call. The person who answers says they're from "Microsoft Support". They connect to your computer, run a fake scan and ask for $300 to fix the problem. You pay, and either nothing happens or they use the connection to get into your online banking.
 
 **What you need to know:**
 - Microsoft, Apple and Google don't call you out of the blue to say you have a virus.
-- A full-screen warning in the browser is just a web page. Close the tab, or force the browser to quit. Real security software does not show a phone number to call.
-- Be suspicious of anyone who asks for remote access through AnyDesk, TeamViewer or a similar tool. The tools are legitimate, but the caller is not.
+- A full-screen warning in the browser is just a web page. Close the tab, or force the browser to quit. Real security software doesn't show a phone number to call.
+- Be suspicious of anyone who asks for remote access through AnyDesk, TeamViewer or a similar tool. There's nothing wrong with the tools. The problem is the caller.
 - If you have already let someone in, disconnect from the internet, change your passwords from another device and call your bank.
 
 ## 4.9 Prize and Giveaway Scams
 
-"You've won €5,000. Pay a €20 fee to claim it" is one of the oldest traps, and it still works. People think: a small payment for a large prize. But if you have really won something, you don't have to pay to receive it.
+"You've won €5,000. Pay a €20 fee to claim it" is one of the oldest traps, and it still works. People think: I'll pay a little and get a lot. But if you have really won something, you don't have to pay to receive it.
 
 **Variations:**
 - A foreign lottery you never entered: "Your ticket has won $1 million, just pay the tax"
@@ -180,7 +180,7 @@ A warning suddenly fills your browser: "Your computer is infected. Call this num
 
 {{< dodont >}}
 + Question any prize message from a person or company you don't know
-+ Remember that paying to receive a prize means it is a scam
++ Remember that paying to receive a prize means it's a scam
 + If you suspect a romance scam, talk to a friend or relative
 + Research an investment platform through independent sources first
 - Don't tap links in delivery or bill texts
@@ -191,32 +191,32 @@ A warning suddenly fills your browser: "Your computer is infected. Call this num
 
 ## 4.10 Recovery Scams: The Second Hit
 
-You have lost money. Weeks later someone gets in touch: a "crypto recovery expert", a "lawyer", an "investigator" or even an "official" who says your money has been found. All you need to do is pay a fee, a tax or a deposit. This is the second scam, and it is often run by the same people. Victims' details are sold on lists, because someone who has paid once may pay again.
+You have lost money. Weeks later someone gets in touch: a "crypto recovery expert", a "lawyer", an "investigator" or even an "official" who says your money has been found. All you need to do is pay a fee, a tax or a deposit. This is the second scam, and it's often run by the same people. Victims' details are sold on lists, because someone who has paid once may pay again.
 
 **Remember:**
 - Nobody can guarantee to get your money back.
 - Police forces and government agencies don't charge a fee to return your money.
-- Anyone who contacts you first about your loss is almost certainly a scammer. That includes helpful strangers in the comments under scam warnings who recommend a "hacker" who got their money back.
+- If someone contacts you first about the money you lost, they're almost certainly a scammer. That includes helpful strangers in the comments under scam warnings who recommend a "hacker" who got their money back.
 - Never give a "recovery agent" your bank sign-in, your crypto wallet's recovery phrase or remote access to your computer.
 
 ## 4.11 What to Do If You Have Been Scammed
 
-Don't panic, and don't let embarrassment slow you down. The first few hours matter most.
+Try not to panic. This happens to all kinds of people, and there's nothing to be ashamed of. Act quickly, because the first few hours matter most.
 
 1. **Stop the payment:** Call your bank now, using the number on your card. Ask them to stop or recall the transfer and block your card. If you paid by card, ask for a chargeback. If you paid through an app, by gift card or in crypto, contact that company right away and tell them it was fraud.
 2. **Cut off contact:** Stop replying and don't pay anything more, whatever they threaten or promise.
 3. **Save the evidence:** Keep messages, emails, screenshots, phone numbers, web addresses and wallet addresses. Write down dates, amounts and the account details you paid to. Don't delete the chat.
 4. **Secure your accounts:** Change any password you shared, starting with your email, and turn on two-factor authentication. If you gave someone remote access, disconnect that device from the internet, change your passwords from another one, and have it checked before you use it again.
-5. **Report it to the police or your national fraud service:** The routes are listed below. Ask for a reference number, as your bank or insurer may want it.
+5. **Report it to the police or your national fraud service:** The routes are listed below. Ask for a reference number, because your bank or insurer may want it.
 6. **Report it to the platform:** Tell the site or app where it happened, so the account can be taken down.
 7. **Watch your identity:** If you shared ID documents or your national ID number, check your credit file. In the US, you can freeze your credit for free at all three bureaus and get a recovery plan at IdentityTheft.gov.
-8. **If a company leaked your data:** Under the **GDPR**, you can complain to a data protection authority, in particular in the EU country where you live, where you work or where the breach happened. Under Turkey's **KVKK**, you must first apply to the company or institution itself. If it refuses, gives an unsatisfactory answer or does not reply within 30 days, you can complain to the Board (kvkk.gov.tr).
+8. **If a company leaked your data:** Under the **GDPR**, you can complain to a data protection authority, in particular in the EU country where you live, where you work or where the breach happened. Under Turkey's **KVKK**, you must first apply to the company or institution itself. If it refuses, gives an unsatisfactory answer or doesn't reply within 30 days, you can complain to the Board (kvkk.gov.tr).
 
 {{< alert level="info" >}}
 **Can you get the money back?** It depends on the country and on how you paid.
 
-- **You did not authorize the payment** (someone used your card or got into your account): in the EU and the UK, your bank must in principle refund you quickly. Tell it as soon as you notice, and no later than 13 months after the payment.
-- **You made the transfer yourself because you were deceived:** protection is weaker in most countries. The UK is a clear exception. For transfers between UK bank accounts, banks must reimburse most victims, up to £85,000 per claim. Claim within 13 months of the last payment. An excess of up to £100 may apply, and international and crypto payments are not covered. In the EU, rules approved by the European Parliament in December 2026 will require refunds when the scammer posed as your own bank and you report it to the police and the bank, but they do not apply yet. Ask your bank anyway: some countries and banks already go further than the legal minimum.
+- **You didn't authorize the payment** (someone used your card or got into your account): in the EU and the UK, your bank must in principle refund you quickly. Tell it as soon as you notice, and no later than 13 months after the payment.
+- **You made the transfer yourself because someone tricked you:** you're less protected in most countries. The UK is a clear exception. For transfers between UK bank accounts, banks must reimburse most victims, up to £85,000 per claim. Claim within 13 months of the last payment. An excess of up to £100 may apply, and international and crypto payments aren't covered. In the EU, rules approved by the European Parliament in December 2026 will require refunds when the scammer posed as your own bank and you report it to the police and the bank, but they don't apply yet. Ask your bank anyway: some countries and banks already go further than the legal minimum.
 - **Before you pay:** banks in the euro area must now tell you, free of charge, whether the name you typed matches the account number. If you see "no match", stop.
 
 Rules differ by country and change over time. This is general information, not legal advice.
@@ -234,7 +234,7 @@ Rules differ by country and change over time. This is general information, not l
 | **Australia** | Police through ReportCyber (cyber.gov.au) | Scamwatch (scamwatch.gov.au) |
 | **Turkey** | The police cybercrime unit or the public prosecutor | The company being impersonated |
 
-If you are in immediate danger, call your emergency number: 112 across the EU and in Turkey, 999 in the UK, 911 in the US and Canada, 000 in Australia. Type reporting addresses into your browser yourself. Scammers build fake reporting sites too.
+If you're in immediate danger, call your emergency number: 112 across the EU and in Turkey, 999 in the UK, 911 in the US and Canada, 000 in Australia. Type reporting addresses into your browser yourself. Scammers build fake reporting sites too.
 
 {{< checklist title="Scam Victim Checklist" >}}
 - Call your bank, block the card and stop or recall the payment
@@ -249,18 +249,18 @@ If you are in immediate danger, call your emergency number: 112 across the EU an
 {{< /checklist >}}
 
 {{< scenario >}}
-A message from an unknown number on WhatsApp: "Hi, it's Lena. Are we still on for Thursday?" You reply that she has the wrong number. She apologizes, she is friendly, and you start to chat. After a few weeks she mentions how well her crypto investments are doing. She shows you an app, and you put in €200. It grows. "There's a very good opportunity right now. If you put in €10,000, you'll double it." You do. When you try to withdraw, the app demands a 20% tax first. You refuse, and both Lena and the app disappear. The wrong number was no accident. It was the first line of an investment scam.
+A message from an unknown number on WhatsApp: "Hi, it's Lena. Are we still on for Thursday?" You reply that she has the wrong number. She says sorry, she's friendly, and you start to chat. After a few weeks she mentions how well her crypto is doing. She shows you an app, and you put in €200. It grows. "There's a very good opportunity right now. If you put in €10,000, you'll double it." You do. When you try to withdraw, the app demands a 20% tax first. You refuse, and both Lena and the app disappear. The wrong number was no accident. It was the first line of an investment scam.
 {{< /scenario >}}
 
 ## 4.12 CEO and Supplier Fraud (BEC)
 
-Business email compromise (BEC) is one of the most expensive forms of fraud in the business world. Losses reported to the FBI's complaint center, IC3, came to about $3 billion in 2025. It often needs no technical exploit at all, because it runs on social engineering.
+This one is for anyone who pays bills at work, even in a small shop. Someone pretends to be your boss or your supplier and gets you to send money to the wrong account. It's called business email compromise (BEC), and few scams cost businesses more. Losses reported to the FBI's complaint center, IC3, came to about $3 billion in 2025. Often nobody has to hack anything. They only have to convince you.
 
-**Scenario 1: The urgent transfer from the CEO.** The accounts team gets an email from the "CEO": "We're closing a major deal. Send €450,000 to this account immediately, I'll explain later." The pressure is on, the signature is perfect, and the tone is right. The money goes out and does not come back.
+**Scenario 1: The urgent transfer from the CEO.** The accounts team gets an email from the "CEO": "We're closing a major deal. Send €450,000 to this account immediately, I'll explain later." It's urgent, the signature is perfect, and it sounds just like the boss. The money goes out and doesn't come back.
 
 **Scenario 2: The supplier's new bank details.** An email from "our supplier": "We've changed banks. Please don't use the old account." The new account belongs to the attacker. The company sends its next payment there and finds out weeks later, when the real supplier asks where the money is.
 
-**Scenario 3: The lawyer.** An email from a "law firm": "This matter is strictly confidential. If the settlement isn't paid today, the case is lost." Urgency, authority and fear together lead to human error.
+**Scenario 3: The lawyer.** An email from a "law firm": "This matter is strictly confidential. If the settlement isn't paid today, the case is lost." Urgency, authority and fear together, and people make mistakes.
 
 **Scenario 4: The video call.** An employee has doubts about an email from the finance director. Then comes an invitation to a video call, and there she is, with two colleagues. All of them are deepfakes.
 
@@ -274,15 +274,15 @@ Business email compromise (BEC) is one of the most expensive forms of fraud in t
 
 **Protection:**
 
-- **Dual authorization:** two people must approve transfers above a set amount
-- **Voice verification:** for new bank details, urgent transfers or unusual requests, call the person on a number you already have, never on the one in the email
+- **Two people say yes:** above an amount you choose, two people have to approve a transfer
+- **Pick up the phone:** for new bank details, urgent transfers or unusual requests, call the person on a number you already have, never on the one in the email
 - **New account alerts:** an automatic warning and a manual approval step for the first payment to any new account
 - **Staff training:** a BEC simulation every quarter, and a clear promise that nobody gets into trouble for double-checking a request from the boss
 - **SPF, DKIM and DMARC:** without them, faking your company's address is much easier. For details, see [Email Infrastructure Security](/en/email-infrastructure-security/).
 
 **If the money has already gone:** call your bank immediately and ask for a recall, then report it to the police. In the US, file a complaint at ic3.gov at once, because the FBI's Recovery Asset Team can sometimes help freeze a transfer if it hears about it quickly.
 
-Software alone can't stop BEC. It takes people, process and technology together. The rule is simple: **urgent + money + new details = verify by phone.**
+Software alone can't stop this. You need people who ask, rules that everyone follows, and technology, all together. The rule is simple: **urgent + money + new details = verify by phone.**
 
 ## Related Chapters
 

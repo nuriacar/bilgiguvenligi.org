@@ -7,13 +7,13 @@ hero: '/img/hero/secim-gunu.webp'
 
 {{< alert level="critical" >}}Don't photograph a marked ballot or post it online unless you are certain that the law where you vote allows it. In many places cameras and phones are banned in the voting booth. Even if you delete a post, someone may already have a screenshot. Check the rules with your election authority before election day.{{< /alert >}}
 
-It is half past six in the morning. You are waiting outside the school where you will be observing today. Your family group is full of messages: "Where do we vote?", "Did our polling place change?", "Have you seen this news?" In the corridor, someone asks "Is there Wi-Fi?" Leaflets with QR codes are being handed out at the gate. A person you don't know holds out a USB stick: "The voter list is on here, could you take a look?"
+It's half past six in the morning. You're waiting outside the school where you'll be observing today. Your family group is full of messages: "Where do we vote?", "Did our polling place change?", "Have you seen this news?" In the corridor, someone asks "Is there Wi-Fi?" Leaflets with QR codes are being handed out at the gate. A person you don't know holds out a USB stick: "The voter list is on here, could you take a look?"
 
-In this kind of chaos, a mistake is only a matter of time. Election day is the most hectic day of any campaign. The phone never leaves your hand, messages pour in and everything is urgent. That is exactly why it is such a good day for digital attackers.
+In this kind of chaos, a mistake is only a matter of time. Election day is the most hectic day of any campaign. The phone never leaves your hand, messages pour in and everything is urgent. That's exactly why it is such a good day for digital attackers.
 
-Election day is about more than casting a vote. Whether you are an observer, a campaign volunteer, a poll worker or simply a voter, you also have something to protect in the digital world that day.
+Election day is about more than casting a vote. Maybe you're an observer, a campaign volunteer or a poll worker. Maybe you're just going to vote. Either way, there's something on your phone worth protecting that day.
 
-**Through the attacker's eyes:** Election day means chaos, and chaos means opportunity. Everyone is in a hurry, people join any open network and phones are forgotten on tables. One mistake is enough. The attacker isn't smarter than you. They are waiting for you to be distracted. Stopping to think for 3 seconds under stress is the best security measure you have.
+**Through the attacker's eyes:** Election day means chaos, and chaos means opportunity. Everyone is in a hurry, people join any open network and phones are forgotten on tables. One mistake is enough. The attacker isn't smarter than you. They're waiting for you to be distracted. When you're stressed, stop and think for 3 seconds. You have no better protection than that.
 
 ## 17.1 No Open Wi-Fi
 
@@ -24,7 +24,7 @@ Election day is about more than casting a vote. Whether you are an observer, a c
 
 1. An attacker sets up a fake wireless network with a convincing name, such as "Polling_Station_WiFi."
 2. You connect. Everything seems normal. Pages open.
-3. But all your traffic is passing through the attacker's device. They can see which sites you visit and can try to redirect you to fake sign-in pages.
+3. But everything you do online is passing through the attacker's device. They can see which sites you visit and can try to redirect you to fake sign-in pages.
 4. If you type your password into the fake page, or click past your browser's security warning, the attacker can get into your account.
 
 This attack doesn't take special skills. It can be set up in minutes with free tools.
@@ -35,7 +35,7 @@ This attack doesn't take special skills. It can be set up in minutes with free t
 - **Don't:** Assume that a password makes a network safe. If everyone in the café has the password, treat the network as open.
 
 {{< accordion question="I've run out of mobile data. What should I do?" id="faq-mobile-data" >}}
-Turn on data saver mode. Stop apps from using data in the background. Don't watch video. Keep what is left for messages. Your battery can run out too, so carry a power bank. Don't fall back on open Wi-Fi. A hotspot from a trusted teammate's phone is a better choice. If something can wait, wait until you are on a safe network.
+Turn on data saver mode. Stop apps from using data in the background. Don't watch video. Keep what is left for messages. Your battery can run out too, so carry a power bank. Still, don't join open Wi-Fi. Ask someone you trust to share the connection from their phone (a hotspot). If something can wait, let it wait until you're on a safe network.
 {{< /accordion >}}
 
 ## 17.2 Never Leave Your Phone Unattended
@@ -48,9 +48,9 @@ Counting can take hours. Take your phone with you when you go to the restroom or
 
 ## 17.3 Photos and Video: Think First
 
-- **Rule:** Other people's faces, ballots and ID documents must not be visible in photos taken near a polling place.
+- **Rule:** If you take photos near a polling place, keep other people's faces, ballots and ID documents out of them.
 - **Don't:** Post a photo of a marked ballot unless you know that it is legal where you vote.
-- **Why:** A photo of a ballot proves how someone voted. That makes it useful for buying votes and for putting pressure on people. The secret ballot exists to protect you from exactly that. In some places the photo is also an offense.
+- **Why:** A photo of a ballot proves how someone voted. That makes it useful for buying votes and for putting pressure on people. The secret ballot exists to protect you from exactly that. In some places, taking that photo is also against the law.
 
 If you need to take a picture and it is allowed, show only the general scene. Keep faces, ballots and documents out of the frame. Check the background too.
 
@@ -62,7 +62,7 @@ If you need to take a picture and it is allowed, show only the general scene. Ke
 
 **What should you do?**
 
-- **Rule:** Don't scan a QR code if you aren't sure where it comes from. A fake one can take you to a phishing page or to a malicious download.
+- **Rule:** Don't scan a QR code if you aren't sure where it comes from. A fake one can take you to a copycat page that steals your password, or get you to download something harmful.
 - **Do:** Read the address before you open it. Most phone cameras show it first. If you don't recognize it, don't go there. Look for a sticker placed over the original code.
 - **Don't:** Enter a password, card number or ID number on a page you reached through a QR code. Don't install an app from one either.
 
@@ -77,7 +77,7 @@ To find your polling place, type your election authority's address yourself.
 
 A keylogger is software or a small device that secretly records every key you press. You see dots on the screen when you type your password, but the keylogger records the actual keys. It runs in the background and is very hard to notice.
 
-Keyloggers aren't the only risk. Shared computers may also have malicious browser extensions or screen capture tools.
+Keyloggers aren't the only problem. A shared computer may also have harmful browser extensions, or tools that take pictures of your screen.
 
 - **Exception:** If you have no choice, use a private window, never tick "Remember password," sign out when you finish and clear the browsing data. Then change your password from your own device as soon as you can and sign out of all sessions.
 - **Don't:** Open your email, bank or social media on a shared computer. Use it only for general searches.
@@ -87,19 +87,19 @@ Keyloggers aren't the only risk. Shared computers may also have malicious browse
 
 - **Rule:** Every message, photo and video you share in a group or on social media can become evidence. Someone may have taken a screenshot before you delete it.
 - **Do:** Ask yourself before you share: "Would I be comfortable if a judge or a journalist read this?"
-- **Don't:** Use the "Forward" button on something you haven't verified. You become part of the distribution chain.
+- **Don't:** Use the "Forward" button on something you haven't verified. If it's false, you've just helped it spread.
 
 **Real event:** Around the 2016 US presidential election, Russian-backed groups ran a wide disinformation campaign on social media. Along with divisive content, some posts tried to discourage particular groups from voting or gave them false information about how to vote. An unverified message in your WhatsApp group on election day could be part of a similar effort.
 
 ## 17.7 Digital Security at the Polling Station
 
-If you are at the polling station as an observer, poll watcher or party representative, you carry extra responsibility. Your rights depend on the country and on your accreditation, so read your official handbook before the day.
+If you're at the polling station as an observer, poll watcher or party representative, more is expected of you. Your rights depend on the country and on your accreditation, so read your official handbook before the day.
 
 ### Know Your Role
 
-- **Get accredited:** In most systems you need an accreditation or appointment to stay inside. Carry the document and your ID.
+- **Get your papers in order:** In most places you need official permission (an accreditation or appointment) to stay inside. Carry the document and your ID.
 - **Watch, don't interfere:** You observe the work of the officials. You don't handle ballots, give orders or advise voters.
-- **Record problems properly:** If you see an irregularity, tell the official in charge and ask for it to be entered in the official record. Find out beforehand what the procedure is called and which form is used.
+- **Get problems on record:** If you see something wrong, tell the official in charge and ask them to write it into the official record. Find out beforehand what this is called and which form they use.
 - **Ask about the result sheet:** In many countries the result of each polling station is posted or a copy is given to observers. Find out whether you may get a copy or take a photo.
 
 International standards can help you prepare. The Declaration of Principles for International Election Observation (2005) and the Declaration of Global Principles for citizen observers (2012) both include a code of conduct. Their common points: be impartial, respect the law and the authorities, don't obstruct the process, protect the secrecy of the ballot and report accurately, including what went well. The OSCE's election office, ODIHR, publishes a free Election Observation Handbook. Its own observers must sign a code of conduct, and a serious breach costs them their accreditation.
@@ -128,7 +128,7 @@ For more on what the rules can look like, see [Election Violations](/en/election
 
 ## 17.8 An Election Day Communication Plan
 
-Your communication network is vital on election day. Make a plan in advance, so that your tools are ready if something goes wrong.
+On election day you need to be able to reach each other. Make a plan in advance, so that everything is ready if something goes wrong.
 
 ### Group Message Security
 
@@ -164,9 +164,9 @@ Your communication network is vital on election day. Make a plan in advance, so 
 - Don't press "Forward" without verifying
 {{< /dodont >}}
 
-**Attack chain:** Digital attacks on election day often have three stages. First, a fake SMS or WhatsApp message spreads false information such as "Your polling place has moved." Next, voters who believe it can't find the right place, panic and post about it. Finally, bot accounts amplify those posts and people begin to doubt the election itself. You can break the chain: check everything with the official source, and don't share what you haven't verified.
+**Attack chain:** Digital attacks on election day often have three stages. First, a fake SMS or WhatsApp message goes around, such as "Your polling place has moved." Next, voters who believe it can't find the right place, panic and post about it. Finally, bot accounts push those posts everywhere, and people begin to doubt the election itself. You can break the chain: check everything with the official source, and don't share what you haven't verified.
 
-**Think of it this way:** Digital security on election day is like protecting your wallet in a crowded market. The bigger the crowd, the more pickpockets. Take care, and they will move on. That day, think of your phone the way you think of your wallet.
+**Think of it this way:** Digital security on election day is like protecting your wallet in a crowded market. The bigger the crowd, the more pickpockets. Take care, and they'll look for someone else. That day, think of your phone the way you think of your wallet.
 
 {{< checklist title="Election Day Bag" >}}
 - Power bank, fully charged

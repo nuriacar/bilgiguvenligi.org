@@ -5,7 +5,7 @@ slug: 'injection-attacks'
 hero: '/img/hero/virus-ve-kotu-amacli-yazilimlar.webp'
 ---
 
-One morning, your site's user table is gone. There is a single odd line in the logs: `admin@app.com'; DROP TABLE users; --`. Someone typed that into the login form. The code passed it to the database exactly as it was, and the database obediently deleted every user.
+One morning, your site's user table is gone. There's a single odd line in the logs: `admin@app.com'; DROP TABLE users; --`. Someone typed that into the login form. The code passed it to the database exactly as it was, and the database obediently deleted every user.
 
 **Rule of thumb:** Never mix data from outside with your program's commands. Data stays data, commands stay commands.
 
@@ -15,7 +15,7 @@ Injection is fifth in the 2025 edition of the Top 10 from OWASP, the Open Worldw
 
 ## 56.1 SQL Injection
 
-In SQL injection, an attacker slips SQL code into the queries your application sends to its database. It is one of the most destructive flaws in the history of the web, and it still turns up in new code.
+In SQL injection, an attacker slips SQL code into the queries your application sends to its database. It's one of the most destructive flaws in the history of the web, and it still turns up in new code.
 
 ### Bad Code (Vulnerable)
 
@@ -146,7 +146,7 @@ def ping_host(host):
     )
 ```
 
-With `shell=False`, each argument reaches the operating system as a separate list item. Whatever the `host` variable contains, it is one argument and can't run as a separate command. That alone is not enough, though: a value that starts with a hyphen, such as `-f`, is an option for `ping` (argument injection). So validate the input as well.
+With `shell=False`, each argument reaches the operating system as a separate list item. Whatever the `host` variable contains, it is one argument and can't run as a separate command. That alone isn't enough, though: a value that starts with a hyphen, such as `-f`, is an option for `ping` (argument injection). So validate the input as well.
 
 {{< alert level="warning" >}}
 `os.system()` is almost impossible to use safely with outside input. When you see it in modern Python code, treat it as a security smell. Always use `subprocess.run(shell=False)` instead.
@@ -259,10 +259,10 @@ element.innerHTML = DOMPurify.sanitize(userInput)
 + Use subprocess.run(shell=False)
 + Keep your template engine's automatic escaping on
 + Validate input against an allowlist
-- Write user data with innerHTML
-- Use os.system() or shell=True
-- Build SQL queries with f-strings
-- Run user data through eval() or exec()
+- Don't write user data with innerHTML
+- Don't use os.system() or shell=True
+- Don't build SQL queries with f-strings
+- Don't run user data through eval() or exec()
 {{< /dodont >}}
 
 ## 56.4 CSRF (Cross-Site Request Forgery)
@@ -443,7 +443,7 @@ An online store lets customers write product reviews. An attacker writes this in
 - Every form that changes something has a CSRF token
 - GET requests never change data
 - Cookies have SameSite=Lax or Strict
-- eval() and exec() are not used
+- eval() and exec() aren't used
 - Input validation follows an allowlist approach
 - Output encoding matches the target context
 {{< /checklist >}}

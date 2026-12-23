@@ -33,7 +33,7 @@ Bilgiye ve sistemlere ihtiyaç duyulduğunda erişilebilmesidir. Sunucuların ç
 Örnek: Bir web sitesine erişemediğinde bu bir erişilebilirlik sorunudur. Hizmet reddi saldırıları (DDoS) erişilebilirliği hedef alır.
 
 {{< alert level="tip" >}}
-CIA üçgenini şöyle hatırla: Bilgim gizli kalsın (Gizlilik), bilgim değişmesin (Bütünlük), bilgime her zaman ulaşabileyim (Erişilebilirlik).
+CIA (Gizlilik, Bütünlük, Erişilebilirlik, İng. Confidentiality, Integrity, Availability) üçgenini şöyle hatırla: Bilgim gizli kalsın (Gizlilik), bilgim değişmesin (Bütünlük), bilgime her zaman ulaşabileyim (Erişilebilirlik).
 {{< /alert >}}
 
 **Saldırgan gözüyle:** Saldırgan olsan ne yapardın? Cevap basit: üçünden en zayıf olanı seçerdin. Kilitli bir kapıyı zorlamazsın, açık pencere ararsın. İnsanların en zayıf olduğu nokta genelde alışkanlıklarıdır (güncelleme erteleme, Bluetooth açık unutma). Güvenlik önlemleri ne kadar sağlamsa, saldırgan o kadar emek harcar. Amacın saldırganın işini zorlaştırmak, imkansız değil.
@@ -47,7 +47,7 @@ Bilgi güvenliği hakkında yaygın ama yanlış inanışlar seni tehlikeye atar
 {{< /alert >}}
 
 {{< alert level="tip" >}}
-**Yanlış:** "Ücretsiz Wi-Fi kullanmak güvenlidir." **Doğru:** Açık Wi-Fi ağlarında trafiğin dinlenebilir. Bankacılık veya parola girişi yapma. VPN kullan veya mobil verini tercih et.
+**Yanlış:** "Ücretsiz Wi-Fi kullanmak güvenlidir." **Doğru:** Açık Wi-Fi ağlarında trafiğin dinlenebilir. Bankacılık veya parola girişi yapma. VPN (Sanal Özel Ağ, İng. Virtual Private Network) kullan veya mobil verini tercih et.
 {{< /alert >}}
 
 {{< alert level="tip" >}}
@@ -55,7 +55,7 @@ Bilgi güvenliği hakkında yaygın ama yanlış inanışlar seni tehlikeye atar
 {{< /alert >}}
 
 {{< alert level="tip" >}}
-**Yanlış:** "Parolam çok uzun, kimse bulamaz." **Doğru:** Saldırganlar parolayı tahmin etmez, çalar. Oltalama, veri sızıntısı ve klavye kaydedici ile parolan ne kadar uzun olursa olsun ele geçirilebilir. İki adımlı doğrulama kullan.
+**Yanlış:** "Parolam çok uzun, kimse bulamaz." **Doğru:** Saldırganlar parolayı tahmin etmez, çalar. Oltalama, veri sızıntısı ve klavye kaydedici (keylogger) ile parolan ne kadar uzun olursa olsun ele geçirilebilir. İki adımlı doğrulama (two-factor authentication, 2FA) kullan.
 {{< /alert >}}
 
 {{< alert level="tip" >}}
@@ -75,7 +75,7 @@ Tehdit, bir sistemi veya bilgiyi tehlikeye atabilecek herhangi bir olay, kişi v
 {{< /accordion >}}
 
 {{< accordion question="Zafiyet nedir?" id="zafiyet" >}}
-Zafiyet, bir sistemdeki zayıf nokta veya açıktır. Güncellenmemiş bir yazılım, zayıf bir parola, kısıtlamasız Bluetooth veya eksik güvenlik ayarı birer zafiyettir. Saldırganlar bu zayıf noktaları kullanarak sisteme sızar. Zafiyetleri kapatmak, güvenliğin en temel adımıdır.
+Zafiyet (vulnerability), bir sistemdeki zayıf nokta veya açıktır. Güncellenmemiş bir yazılım, zayıf bir parola, kısıtlamasız Bluetooth veya eksik güvenlik ayarı birer zafiyettir. Saldırganlar bu zayıf noktaları kullanarak sisteme sızar. Zafiyetleri kapatmak, güvenliğin en temel adımıdır.
 {{< /accordion >}}
 
 {{< accordion question="Risk nedir?" id="risk" >}}
@@ -83,7 +83,7 @@ Risk, bir tehdidin zafiyeti kullanarak yaratacağı olası zararın büyüklüğ
 {{< /accordion >}}
 
 {{< accordion question="Saldırı vektörü nedir?" id="saldiri-vektor" >}}
-Saldırı vektörü, bir saldırganın hedefine ulaşmak için kullandığı yöntem veya yoldur. Oltalama e-postası, sahte web sitesi, kötü amaçlı dosya eki, açık Wi-Fi ağı veya fiziksel erişim birer saldırı vektörüdür. Her vektörün kendine göre savunma yöntemi vardır. Vektörleri tanımak, korunmanın ilk koşuludur.
+Saldırı vektörü (attack vector), bir saldırganın hedefine ulaşmak için kullandığı yöntem veya yoldur. Oltalama e-postası, sahte web sitesi, kötü amaçlı dosya eki, açık Wi-Fi ağı veya fiziksel erişim birer saldırı vektörüdür. Her vektörün kendine göre savunma yöntemi vardır. Vektörleri tanımak, korunmanın ilk koşuludur.
 {{< /accordion >}}
 
 {{< accordion question="Oltalama (phishing) nedir?" id="oltalama" >}}
@@ -91,7 +91,7 @@ Oltalama, saldırganın güvenilir bir kaynaktan geliyormuş gibi görünerek se
 {{< /accordion >}}
 
 {{< accordion question="Fidye yazılımı (ransomware) nedir?" id="fidye-yazilim" >}}
-Fidye yazılımı, cihazındaki dosyaları şifreleyip seni kilitleyen ve karşılığında para talep eden kötü amaçlı yazılımdır. Dosyalarını geri almak için genellikle kripto para istenir. Ödeme yapsan bile dosyaların açılacağı garanti değildir. Düzenli yedekleme yapmak fidye yazılımına karşı en etkili savunmadır.
+Fidye yazılımı, cihazındaki dosyaları şifreleyip seni kilitleyen ve karşılığında para talep eden kötü amaçlı yazılımdır (malware). Dosyalarını geri almak için genellikle kripto para istenir. Ödeme yapsan bile dosyaların açılacağı garanti değildir. Düzenli yedekleme yapmak fidye yazılımına karşı en etkili savunmadır.
 {{< /accordion >}}
 
 {{< accordion question="Casus yazılım (spyware) nedir?" id="casus-yazilim" >}}

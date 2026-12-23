@@ -12,7 +12,7 @@ Tedarik zinciri güvenliği, yazılımınızın yaşam döngüsü boyunca bütü
 
 ### 1. Dependency Saldırısı (Third-Party Library)
 
-En yaygın tedarik zinciri saldırısı. Bağımlı olduğunuz kütüphane tehlikeye girer.
+En yaygın tedarik zinciri saldırısı (supply chain attack). Bağımlı olduğunuz kütüphane tehlikeye girer.
 
 **event-stream olayı (2018):** Popüler npm kütüphanesi `event-stream`, yardım teklif eden bir gönüllüye devredildi. Bakımcı onu tanımıyordu. Yeni bakımcı, `flatmap-stream` adlı dependency ekledi. Bu dependency, BTC cüzdanı Copay'i hedefleyen kötü amaçlı kod içeriyordu. Haftalarca kimse fark etmedi. Milyonlarca indirme.
 
@@ -97,7 +97,7 @@ Bir yazılımın "içindekiler etiketi." Hangi dependency, hangi sürüm, hangi 
 
 **Formatlar:**
 - **SPDX** — Linux Foundation
-- **CycloneDX** — OWASP
+- **CycloneDX** — OWASP (Open Worldwide Application Security Project)
 
 ```bash
 # SBOM üretimi (Syft ile)
@@ -111,7 +111,7 @@ grype sbom:./sbom.json
 
 ## 64.5 Package Manager Güvenliği
 
-Her dilin farklı package manager'ı ve farklı tehdit modeli.
+Her dilin farklı package manager'ı ve farklı tehdit modeli (threat model).
 
 | Dil | Package Manager | Lock File | Bütünlük kontrolü |
 |-----|-----------------|-----------|-------------------|

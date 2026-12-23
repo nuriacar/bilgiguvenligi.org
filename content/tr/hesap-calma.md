@@ -15,7 +15,7 @@ Sosyal medya, e-posta veya e-Devlet hesabının çalındığını fark edersen:
 ## 28.1 İlk 5 Dakika (0-5 dakika)
 
 1. **Telefonunu kontrol et:** SMS ile gelen "parolan değiştirildi" veya "yeni cihazdan giriş yapıldı" bildirimi var mı?
-2. **Hesaba girmeyi dene:** Hâlâ erişebiliyorsan derhal parolayı değiştir, tüm oturumları kapat, kurtarma e-postanı ve telefonunu kontrol et, iki adımlı doğrulamayı aç. Telefonunda zararlı yazılım olduğundan şüpheleniyorsan bunları başka bir cihazdan yap.
+2. **Hesaba girmeyi dene:** Hâlâ erişebiliyorsan derhal parolayı değiştir, tüm oturumları kapat, kurtarma e-postanı ve telefonunu kontrol et, iki adımlı doğrulamayı (two-factor authentication, 2FA) aç. Telefonunda zararlı yazılım (malware) olduğundan şüpheleniyorsan bunları başka bir cihazdan yap.
 3. **Erişemiyorsan:** Platformun resmî kurtarma akışını kullan (aşağıdaki tabloya bak). "Parolamı unuttum" dersen ve e-postana erişimin varsa sıfırlama linki gelir.
 4. **Banka hesabın bağlıysa:** Bankanı ara, İnternet bankacılığını geçici olarak kapattır.
 

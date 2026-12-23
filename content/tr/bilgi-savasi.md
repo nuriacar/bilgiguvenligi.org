@@ -14,7 +14,7 @@ Telefonuna bir bildirim düşüyor: "Sandığın taşındı, yeni yerini öğren
 
 Eskiden savaş, tanklar ve uçaklarla yapılırdı. Bugün bir ülkeyi ele geçirmek için asker göndermeye gerek yok. Bir halkın algısını manipüle edebilirsen, o halk kendi adına karar verir sanırken senin istediğini seçer.
 
-Buna **hibrit harp** (melez savaş) deniyor: askeri güç yerine ekonomik baskı, siber saldırı, medya manipülasyonu ve dezenformasyon kullanarak sonuç almak.
+Buna **hibrit harp** (melez savaş) deniyor: askeri güç yerine ekonomik baskı, siber saldırı, medya manipülasyonu ve dezenformasyon (disinformation) kullanarak sonuç almak.
 
 **Dışarıdan da içeriden de gelir.** Hibrit harp yalnızca yabancı bir devletin saldırısı anlamına gelmez. Bir ülkede iktidar, muhalefet, derin devlet yapıları, iş dünyası veya başka organize güçler de aynı yöntemleri kullanabilir. Amaç her zaman aynıdır: Halkın algısını yönetmek ve kararlarını kendi lehine şekillendirmek. Saldırı kaynağı veya etki kaynağı kim olursa olsun, savunma aracı aynıdır: Akıl, şüphe, doğrulama ve eleştirel düşünce.
 

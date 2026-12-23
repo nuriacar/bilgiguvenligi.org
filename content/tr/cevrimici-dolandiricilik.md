@@ -42,7 +42,7 @@ Yalnızlık, en pahalıya mal olan duygudur. Saldırgan, sahte bir profil oluşt
 **Tanıma işaretleri:**
 - Yüz yüze görüşmeyi sürekli erteleme (farklı ülke, askeri görev vb.)
 - Hızlı "seni seviyorum" deme
-- Fotoğrafların tersine görsel aramada başka isimlerle çıkması (hiç çıkmaması da güvence değildir)
+- Fotoğrafların tersine görsel aramada (reverse image search) başka isimlerle çıkması (hiç çıkmaması da güvence değildir)
 - Kısa sürede finansal yardım isteme
 - Sürekli talihsizlik hikayeleri (soygun, hastane, haciz)
 
@@ -140,7 +140,7 @@ Bir dolandırıcılık mağduru olduğunu fark ettiğinde panikleme. Atacağın 
 2. **Delilleri topla:** Tüm mesajları, e-postaları, ekran görüntülerini kaydet. İşlem tarihlerini, tutarları ve karşı taraf bilgilerini not al.
 3. **Savcılığa başvur:** En yakın cumhuriyet başsavcılığına suç duyurusunda bulun. Delilleri ekle.
 4. **Kolluğa bildir:** En yakın karakola veya Siber Suçlarla Mücadele Şubesi'ne git. Acil durumda 112'yi ara. Bilgi için: egm.gov.tr/siber
-5. **KVKK başvurusu:** Verilerin bir şirket veya kurumdan sızdıysa önce o kuruma yazılı başvur. Yanıt alamazsan veya yanıt yetersizse kvkk.gov.tr üzerinden Kurul'a şikayet et.
+5. **KVKK (Kişisel Verilerin Korunması Kanunu) başvurusu:** Verilerin bir şirket veya kurumdan sızdıysa önce o kuruma yazılı başvur. Yanıt alamazsan veya yanıt yetersizse kvkk.gov.tr üzerinden Kurul'a şikayet et.
 6. **İlgili platforma bildir:** Dolandırıcılığın gerçekleştiği platforma (Instagram, Facebook, sahte site) durumu bildir.
 
 {{< checklist title="Dolandırıcılık Mağduru Kontrol Listesi" >}}
@@ -160,7 +160,7 @@ WhatsApp'tan tanımadığın bir numara: "Merhaba, ben Ahmet. Kardeşin Ali'den 
 
 ## 4.9 CEO ve Tedarikçi Dolandırıcılığı (BEC)
 
-BEC (Business Email Compromise), iş dünyasında en büyük mali kayıplara yol açan dolandırıcılık türlerinden biri. FBI'ın şikayet merkezi IC3'e 2025'te bildirilen kayıp yaklaşık 3 milyar dolardı. Çoğu zaman teknik bir açık gerekmez; saldırı sosyal mühendisliğe dayanır.
+BEC (Business Email Compromise), iş dünyasında en büyük mali kayıplara yol açan dolandırıcılık türlerinden biri. FBI'ın şikayet merkezi IC3'e (FBI'ın İnternet Suçları Şikayet Merkezi, İng. Internet Crime Complaint Center) 2025'te bildirilen kayıp yaklaşık 3 milyar dolardı. Çoğu zaman teknik bir açık gerekmez; saldırı sosyal mühendisliğe (social engineering) dayanır.
 
 **Senaryo 1 — CEO'dan acil transfer:** Muhasebe ekibine "CEO"dan mail gelir. "Büyük bir anlaşma var, hemen 450.000 EUR'yu şu IBAN'a gönderin, detayları sonra konuşuruz." Aciliyet baskısı, imza birebir, üslup doğru. Para gider; geri gelmez.
 

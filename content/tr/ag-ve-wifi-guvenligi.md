@@ -46,8 +46,8 @@ Komşunla veya arkadaşınla Wi-Fi parolanı paylaşma. Aynı ağdan çıktıkla
 
 ## 6.3 Misafir Ağı
 
-- **Kural:** Evine gelen misafirler için ayrı bir misafir ağı oluştur. Misafir ağı, ana ağındaki cihazlara erişemez.
-- **Neden:** Misafirinin telefonunda casus yazılım olabilir, o farkında olmasa bile. Misafirini değil, misafirinin telefonundaki riski düşün.
+- **Kural:** Evine gelen misafirler için ayrı bir misafir ağı (guest network) oluştur. Misafir ağı, ana ağındaki cihazlara erişemez.
+- **Neden:** Misafirinin telefonunda casus yazılım (spyware) olabilir, o farkında olmasa bile. Misafirini değil, misafirinin telefonundaki riski düşün.
 - **Yap:** Modem arayüzünden "Misafir Ağı" özelliğini aç. Ayrı bir parola belirle.
 - **Akıllı ev cihazları (IoT):** Akıllı lamba, kamera, termostat, kahve makinesi gibi İnternete bağlı cihazları da misafir ağına bağla. Bu cihazların güvenliği genelde zayıftır. Saldırgan önce akıllı lambanı ele geçirip ordan bilgisayarına sızmaya çalışır.
 
@@ -58,7 +58,7 @@ Komşunla veya arkadaşınla Wi-Fi parolanı paylaşma. Aynı ağdan çıktıkla
 - **Kural:** Kafe, havalimanı, otel, AVM, otobüs gibi yerlerdeki açık Wi-Fi ağlarına bağlanırken çok dikkatli ol.
 - **Neden:** Saldırgan aynı ağdaysa, şifrelenmemiş trafiğini okuyabilir veya seni sahte giriş sayfalarına yönlendirebilir.
 - **Saldırı yöntemi - "Sahte Ağ" (Evil Twin):** Saldırgan, kafenin Wi-Fi'si ile aynı isimde sahte bir açık ağ kurar. Sen "Hangi ağa bağlansam?" diye düşünürken ikisini ayırt edemezsin. Yanlış olanı seçersen, tüm İnternet trafiğin saldırganın üzerinden geçer. Seni sahte bir giriş sayfasına yönlendirirse, oraya girdiğin parola ve banka bilgileri eline geçer. Sertifika uyarısı görürsen asla devam etme.
-- **Yap:** Mobil verini kullan. VPN'in yoksa kamuya açık Wi-Fi'ye bağlanma.
+- **Yap:** Mobil verini kullan. VPN'in (Sanal Özel Ağ, İng. Virtual Private Network) yoksa kamuya açık Wi-Fi'ye bağlanma.
 - **Yap:** VPN kullan. VPN, trafiğini aynı ağdaki kişilerden gizler. (bkz. Cihaz Güvenliği bölümü 5.7)
 - **Yap:** Bağlandığın kamuya açık ağı işin bitince telefondan sil ("Bu ağı unut"). Silmezsen telefon bir sonraki seferde otomatik bağlanır ve saldırgan aynı isimle sahte ağ kurduğunda farkına varmazsın.
 
@@ -119,7 +119,7 @@ Akıllı lambalar, kameralar, termostatlar, kapı zilleri, sesli asistanlar, ak�
 
 - **Varsayılan parolalar:** Üretici "admin/admin" bırakır, kullanıcı değiştirmez
 - **Güncelleme yok:** Çoğu IoT cihazına firmware güncellemesi gelmez
-- **Açık portlar:** UPnP ile İnternete otomatik açılan portlar
+- **Açık portlar:** UPnP (cihazların modemde kendiliğinden kapı açması, İng. Universal Plug and Play) ile İnternete otomatik açılan portlar
 - **Zayıf veya hiç olmayan şifreleme:** Bazıları hâlâ kırılmış WEP'i ya da hiç şifrelemeyen Telnet'i kullanıyor
 - **Sabit (hardcoded) parola:** Cihaza gömülü parola, değiştirilemiyor
 

@@ -4,13 +4,13 @@ description: 'STRIDE metodolojisinin altı tehdit kategorisi, PASTA yedi adıml�
 hero: '/img/hero/tehdit-santaj.webp'
 ---
 
-STRIDE ve PASTA, tehdit modellemenin iki ana çerçevesidir. STRIDE model odaklıdır; "neyi koruyorum ve ne yanlış gidebilir?" sorusuna cevap arar. PASTA risk odaklıdır; "saldırgan nasıl saldırır ve işimi nasıl etkiler?" sorusuna. İkisini birlikte kullanmak en kapsamlı sonucu verir.
+STRIDE ve PASTA, tehdit modellemenin (threat modeling) iki ana çerçevesidir. STRIDE model odaklıdır; "neyi koruyorum ve ne yanlış gidebilir?" sorusuna cevap arar. PASTA risk odaklıdır; "saldırgan nasıl saldırır ve işimi nasıl etkiler?" sorusuna. İkisini birlikte kullanmak en kapsamlı sonucu verir.
 
 **Özlü kural:** STRIDE ile tehditleri bul, PASTA ile önceliklendir ve savun.
 
 ## 49.1 STRIDE
 
-STRIDE, her harfi bir tehdit kategorisini temsil eder. Her kategori, korumak istediğin bir özelliğin tersidir. Bunların üçü CIA üçlüsüdür (Gizlilik, Bütünlük, Erişilebilirlik), diğer üçü kimlik doğrulama, reddedilemezlik ve yetkilendirmedir. OWASP gibi güvenlik standartları STRIDE'ı referans gösterir.
+STRIDE, her harfi bir tehdit kategorisini temsil eder. Her kategori, korumak istediğin bir özelliğin tersidir. Bunların üçü CIA üçlüsüdür (Gizlilik, Bütünlük, Erişilebilirlik), diğer üçü kimlik doğrulama (authentication), reddedilemezlik ve yetkilendirmedir. OWASP (Open Worldwide Application Security Project) gibi güvenlik standartları STRIDE'ı referans gösterir.
 
 | Harf | Kategori | Neyi İhlal Eder |
 |------|----------|-----------------|
@@ -23,13 +23,13 @@ STRIDE, her harfi bir tehdit kategorisini temsil eder. Her kategori, korumak ist
 
 **Spoofing:** Bir saldırganın meşru bir kullanıcının kimliğine bürünmesi. Sahte e-posta gönderme, sahte web sitesi kurma.
 
-**Tampering:** Verinin yetkisiz bir kişi tarafından değiştirilmesi. API manipülasyonu, veritabanına müdahale.
+**Tampering:** Verinin yetkisiz bir kişi tarafından değiştirilmesi. API (Uygulama Programlama Arayüzü, İng. Application Programming Interface) manipülasyonu, veritabanına müdahale.
 
 **Repudiation:** Birinin yaptığı işi inkar edebilmesi, çünkü onun yaptığını gösteren kanıt yok. Eksik veya silinmiş log kayıtları, shared account kullanımı.
 
 **Information Disclosure:** Bilginin yetkisiz kişilere sızdırılması. API yanıtında fazla veri dönme, loglarda şifresiz kart bilgisi.
 
-**Denial of Service:** Bir kaynağın tükenmesi sonucu hizmete erişilememesi. DDoS saldırıları, kaynak tüketimi.
+**Denial of Service:** Bir kaynağın tükenmesi sonucu hizmete erişilememesi. DDoS (Dağıtık Hizmet Engelleme, İng. Distributed Denial of Service) saldırıları, kaynak tüketimi.
 
 **Elevation of Privilege:** Sıradan bir kullanıcının daha yüksek yetkiler elde etmesi. Yönetici hesabını ele geçirme, SUID suistimali.
 
@@ -39,9 +39,9 @@ PASTA (Process for Attack Simulation and Threat Analysis), risk odaklı yedi ad�
 
 1. **Hedeflerin tanımlanması:** İş hedefleri ve uyumluluk gereksinimleri belirlenir.
 2. **Teknik kapsamın tanımlanması:** Yazılım, donanım ve bağımlılıklar haritalanır.
-3. **Ayrıştırma ve analiz:** Kullanım senaryoları, aktörler, veri akışları ve güven sınırları belirlenir.
-4. **Tehdit analizi:** Tehdit istihbaratına dayanarak duyarlı noktalar tespit edilir.
-5. **Zafiyet analizi:** Tehditler güvenlik açıklarıyla eşleştirilir ve puanlanır.
+3. **Ayrıştırma ve analiz:** Kullanım senaryoları, aktörler, veri akışları ve güven sınırları (trust boundary) belirlenir.
+4. **Tehdit analizi:** Tehdit istihbaratına (threat intelligence) dayanarak duyarlı noktalar tespit edilir.
+5. **Zafiyet (vulnerability) analizi:** Tehditler güvenlik açıklarıyla eşleştirilir ve puanlanır.
 6. **Saldırı modelleme:** Tehdit ve saldırı ağaçları oluşturulur, savunma mekanizmaları tasarlanır.
 7. **Risk ve etki analizi:** Tüm veriler toplanır, varlıkların ve işin ne ölçüde etkileneceği hesaplanır.
 
@@ -71,7 +71,7 @@ Tehdit ağacı ile saldırı ağacı farklı şeylerdir. Tehdit ağacı strateji
 
 **Denial of Service:** Bayram kampanyasında anlık trafik artışı sistemi çökertiyor; müşteriler işlem yapamıyor.
 
-**Elevation of Privilege:** Oltalama ile başlayan saldırı, domain admin haklarına ulaşıyor.
+**Elevation of Privilege:** Oltalama (phishing) ile başlayan saldırı, domain admin haklarına ulaşıyor.
 
 {{< /scenario >}}
 
@@ -81,7 +81,7 @@ Tehdit ağacı ile saldırı ağacı farklı şeylerdir. Tehdit ağacı strateji
 
 **Adım 3-4:** Müşteri girişi sırasında kimlik doğrulama zayıf; oltalama ve brute-force tehditleri tespit edildi.
 
-**Adım 5-7:** MFA eksikliği bir zafiyet olarak puanlandı. Risk = yüksek (mali kayıp + itibar). Çözüm = MFA zorunlu hale getirildi, anormal giriş denemelerinde hesap kilitlenmesi eklendi.
+**Adım 5-7:** MFA (Çok Faktörlü Doğrulama, İng. Multi-Factor Authentication) eksikliği bir zafiyet olarak puanlandı. Risk = yüksek (mali kayıp + itibar). Çözüm = MFA zorunlu hale getirildi, anormal giriş denemelerinde hesap kilitlenmesi eklendi.
 
 {{< /scenario >}}
 

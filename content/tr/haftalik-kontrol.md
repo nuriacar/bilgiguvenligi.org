@@ -8,7 +8,7 @@ hero: '/img/hero/haftalik-kontrol.webp'
 
 Haftalık kontrol, dijital güvenliğin temel taşıdır. Neden haftada bir? Çünkü saldırganlar haftalar içinde yavaşça sızar. Bir casus yazılımı pazartesi yüklenip cumaya kadar veri toplamış olabilir. Ayda bir yapılan kontrol, bu tür bir saldırıyı ancak 30 gün sonra fark eder. Bu süre zarfında parolalar, mesajlar, fotoğraflar çoktan ele geçirilmiş olur. Hiç kontrol yapmamak ise kendini korumasız bir evde, açık kapıyla yaşamak gibidir.
 
-Dijital tehditler sabit kalmaz. Her hafta yeni bir güvenlik açığı keşfedilir, yeni bir oltalama yöntemi ortaya çıkar. Haftalık kontrol, bu değişen tehdit ortamında güvende kalmanın en pratik yoludur. Beş dakika süren bir kontrol, haftalarca süren bir temizlik sürecinden kurtulmanı sağlar. Düzenli kontrol alışkanlığı, farkındalığını da artırır. Neyin normal, neyin şüpheli olduğunu her hafta gözden geçirdikçe algılama yeteneğin keskinleşir.
+Dijital tehditler sabit kalmaz. Her hafta yeni bir güvenlik açığı keşfedilir, yeni bir oltalama (phishing) yöntemi ortaya çıkar. Haftalık kontrol, bu değişen tehdit ortamında güvende kalmanın en pratik yoludur. Beş dakika süren bir kontrol, haftalarca süren bir temizlik sürecinden kurtulmanı sağlar. Düzenli kontrol alışkanlığı, farkındalığını da artırır. Neyin normal, neyin şüpheli olduğunu her hafta gözden geçirdikçe algılama yeteneğin keskinleşir.
 
 **Hızlı ipucu:** 5 dakikanı ayır. Telefonunu al ve şu üç yere bak:
 
@@ -47,13 +47,13 @@ Dijital tehditler sabit kalmaz. Her hafta yeni bir güvenlik açığı keşfedil
 - Google: myaccount.google.com > Güvenlik > Cihazlar
 - iCloud: account.apple.com > Cihazlar
 - Sen İstanbul'dayken İzmir'den veya yurtdışından biri giriş yapmış mı?
-- Tanımadığın bir giriş varsa: Parolayı derhal değiştir, iki adımlı doğrulama aç, tüm cihazlardan çıkış yap.
+- Tanımadığın bir giriş varsa: Parolayı derhal değiştir, iki adımlı doğrulama (two-factor authentication, 2FA) aç, tüm cihazlardan çıkış yap.
 
 ## 16.5 Uygulama Listesi Kontrolü
 
 - Ayarlar > Uygulamalar listesine göz at.
 - Tanımadığın, yüklemediğini hatırlamadığın bir uygulama var mı?
-- Varsa: Adını İnternette araştır, ekran görüntüsünü al, sonra sil. Hedef alındığını düşünüyorsan silmeden önce uzmana sor. Casus yazılımlar kendini "Sistem Servisi", "Güncelleme" gibi isimlerle gizleyebilir.
+- Varsa: Adını İnternette araştır, ekran görüntüsünü al, sonra sil. Hedef alındığını düşünüyorsan silmeden önce uzmana sor. Casus yazılımlar (spyware) kendini "Sistem Servisi", "Güncelleme" gibi isimlerle gizleyebilir.
 
 ## 16.6 Konum ve Hareket Geçmişi
 
@@ -62,7 +62,7 @@ Dijital tehditler sabit kalmaz. Her hafta yeni bir güvenlik açığı keşfedil
 
 ## 16.7 Parola Gözden Geçirme Takvimi
 
-- **Kural:** Parolayı takvimle değil, sebep olunca değiştir: sızıntı, şüpheli giriş, zayıf veya tekrar kullanılan parola. Sık zorunlu değişim insanı tahmin edilebilir parolalara iter; NIST de artık önermiyor.
+- **Kural:** Parolayı takvimle değil, sebep olunca değiştir: sızıntı, şüpheli giriş, zayıf veya tekrar kullanılan parola. Sık zorunlu değişim insanı tahmin edilebilir parolalara iter; NIST (ABD Ulusal Standartlar ve Teknoloji Enstitüsü, İng. National Institute of Standards and Technology) de artık önermiyor.
 - **Yap:** 90 günde bir kritik hesaplarını gözden geçir: parola benzersiz mi, sızıntı listesinde mi, iki adımlı doğrulama açık mı?
 - **Kural:** Herhangi bir şüpheli durumda (bilinmeyen giriş, tuhaf mesaj, cihaz tuhaflığı) beklemeden ilgili parolaları temiz bir cihazdan değiştir.
 

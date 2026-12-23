@@ -61,7 +61,7 @@ Fotoğraf çekmen gerekiyorsa, yalnızca genel ortamı çek. Yüzler, pusulalar,
 
 **Bu senaryolarda ne yapmalısın?**
 
-- **Kural:** Kaynağından emin olmadığın hiçbir karekod (QR kod) tarama. Sahte karekodlar seni oltalama (phishing) sayfasına veya casus yazılım indirme linkine yönlendirebilir.
+- **Kural:** Kaynağından emin olmadığın hiçbir karekod (QR kod) tarama. Sahte karekodlar seni oltalama (phishing) sayfasına veya casus yazılım (spyware) indirme linkine yönlendirebilir.
 - **Yap:** Karekod taradığında açılan İnternet adresini oku. Tanıdık bir adres değilse girme.
 - **Yapma:** Telefonun kamerası otomatik link açıyorsa, ayarlardan "Otomatik aç" özelliğini kapat. Önce adresi gör, sonra karar ver.
 
@@ -87,7 +87,7 @@ Ortak bilgisayarlarda risk sadece klavye kaydedici ile sınırlı değildir. Tar
 - **Yap:** Paylaşmadan önce düşün: "Bu mesaj bir savcı tarafından okunursa sorun olur mu?"
 - **Yapma:** "Yönlendir / İlet" düğmesiyle doğrulamadan içerik yayma. Sen de yayıcı (vasıta) olursun.
 
-**Gerçek olay:** 2016 ABD başkanlık seçimlerinde Rusya destekli gruplar, sosyal medyada kapsamlı bir dezenformasyon kampanyası yürüttü. Seçim günü ve öncesinde sahte haberler, kafa karıştıran mesajlar ve kutuplaştırıcı içerikler milyonlarca seçmene ulaştı. Amaç seçmenleri korkutup sandığa gitmemelerini sağlamak veya yanlış bilgilendirerek yanlış karar vermelerine yol açmaktı. Seçim günü WhatsApp gruplarında veya sosyal medyada gördüğün doğrulanmamış bilgiler, benzer bir manipülasyonun parçası olabilir.
+**Gerçek olay:** 2016 ABD başkanlık seçimlerinde Rusya destekli gruplar, sosyal medyada kapsamlı bir dezenformasyon (disinformation) kampanyası yürüttü. Seçim günü ve öncesinde sahte haberler, kafa karıştıran mesajlar ve kutuplaştırıcı içerikler milyonlarca seçmene ulaştı. Amaç seçmenleri korkutup sandığa gitmemelerini sağlamak veya yanlış bilgilendirerek yanlış karar vermelerine yol açmaktı. Seçim günü WhatsApp gruplarında veya sosyal medyada gördüğün doğrulanmamış bilgiler, benzer bir manipülasyonun parçası olabilir.
 
 ## 17.7 Sandık Başında Dijital Güvenlik
 
@@ -105,7 +105,7 @@ Sandık başında müşahit olarak bulunduğunda dijital güvenlik açısından 
 - Telefonla, fotoğraf veya film makinesiyle oy verme kabinine girmek yasaktır (298 sayılı Kanun, madde 92).
 - Sandık çevresinde çekim yaparak oyun gizliliğini veya sandık düzenini bozma. Kanun, haber amacıyla görüntü almayı medya mensuplarına açıkça tanır (madde 82).
 - Sandık çevresinde düzeni sandık kurulu başkanı sağlar. Uyarısına uy. Haksız buluyorsan tartışma, itirazını tutanağa yazdır.
-- Her seçimden önce YSK'nın o seçim için yayımladığı genelgeyi oku. Çekim kuralları orada ayrıntılı olabilir.
+- Her seçimden önce YSK'nın (Yüksek Seçim Kurulu) o seçim için yayımladığı genelgeyi oku. Çekim kuralları orada ayrıntılı olabilir.
 
 ### Canlı Yayın Riskleri
 

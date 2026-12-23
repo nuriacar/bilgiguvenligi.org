@@ -45,7 +45,7 @@ Telefonunda bir uygulama kullanıyorsun. O uygulama, senin kim olduğunu, nerede
 - **Arama motoru değiştir:** Google yerine DuckDuckGo kullan. DuckDuckGo aramalarını kaydetmez, seni profillemez.
 - **Tarayıcı değiştir:** Firefox veya Brave kullan. Bunlar varsayılan olarak takip kodlarını engeller.
 - **Sosyal medya ayarları:** Profillerini gizli yap. Paylaşımlarını sadece tanıdıkların görsün.
-- **Çerezleri temizle:** Tarayıcı ayarlarından çerezleri düzenli sil. Haftada bir yap.
+- **Çerezleri (cookie) temizle:** Tarayıcı ayarlarından çerezleri düzenli sil. Haftada bir yap.
 - **Gereksiz uygulamaları sil:** Kullanmadığın uygulamaları telefonundan sil. Her uygulama bir veri toplama noktasıdır.
 - **Konum paylaşımını kapat:** Fotoğraf çekerken konum eklemeyi kapat. Sosyal medyada konum etiketi kullanma.
 - **Sanal kart kullan:** Alışverişlerinde banka kartın yerine sanal kart kullan. Her siteye gerçek kart bilgini verme.
@@ -75,7 +75,7 @@ Telefonunda bir uygulama kullanıyorsun. O uygulama, senin kim olduğunu, nerede
 - **Yapma:** Çocuğunun okulunu, adresini, günlük rutinini paylaşma.
 - **Yap:** Çocuğunun fotoğraflarını paylaşırken yüzünü kapat veya siluet kullan. (bkz. [Aile Üyelerinin Hedef Alınması](/aile-guvenlik/), 33.7)
 
-**Benzetme:** Dijital ayak izin, kumsalda yürürken bıraktığın ayak izlerine benzer. Gelgit geldiğinde çoğu iz silinir ama bazıları kalıcı olur. İnternette de bıraktığın izlerin çoğu kalıcıdır. O yüzden kumsalda yürür gibi dikkatli adım at.
+**Benzetme:** Dijital ayak izin (digital footprint), kumsalda yürürken bıraktığın ayak izlerine benzer. Gelgit geldiğinde çoğu iz silinir ama bazıları kalıcı olur. İnternette de bıraktığın izlerin çoğu kalıcıdır. O yüzden kumsalda yürür gibi dikkatli adım at.
 
 {{< scenario label="Senaryo: Hedefli Reklam" >}}
 Bir gün bir mağazada dolaşırken telefonuna o mağazanın reklamı geldi. "Telefonum beni dinliyor" diye düşündün. Aslında telefonun seni dinlemiyordu. Yaptığı şuydu: GPS verin o mağazaya yakın olduğunu gösterdi. Daha önce benzer mağazalarda geçirdiğin zaman ve İnternet aramaların bir profil oluşturdu. Algoritma "bu kişi bu tür mağazalara ilgi duyuyor" dedi ve reklamı gösterdi. Dijital ayak izin senin yerini belirledi, alışveriş alışkanlıklarını tahmin etti. Sen konuşmadın ama izlerin seni ele verdi.
@@ -86,7 +86,7 @@ Adını ve soyadını tırnak içinde ara: "Ad Soyad". Sonuçlarda ne çıkıyor
 {{< /accordion >}}
 
 {{< accordion question="Gizli mod (incognito) beni gizler mi?" id="incognito" >}}
-Hayır. Gizli mod sadece tarayıcı geçmişini senin bilgisayarında kaydetmez. Ama gittiğin siteler, İnternet sağlayıcın ve ağ yöneticisi hâlâ ne yaptığını görüyor. Gizli mod bir tül perde gibidir; seni görünmez yapmaz, sadece yerel izlerini siler. İzlerini azaltmak için güvenilir bir VPN, gizli arama motoru (DuckDuckGo) ve gizlilik odaklı tarayıcı (Brave veya Firefox) kullan. Hesabına giriş yaptığın site seni yine tanır.
+Hayır. Gizli mod sadece tarayıcı geçmişini senin bilgisayarında kaydetmez. Ama gittiğin siteler, İnternet sağlayıcın ve ağ yöneticisi hâlâ ne yaptığını görüyor. Gizli mod bir tül perde gibidir; seni görünmez yapmaz, sadece yerel izlerini siler. İzlerini azaltmak için güvenilir bir VPN (Sanal Özel Ağ, İng. Virtual Private Network), gizli arama motoru (DuckDuckGo) ve gizlilik odaklı tarayıcı (Brave veya Firefox) kullan. Hesabına giriş yaptığın site seni yine tanır.
 {{< /accordion >}}
 
 {{< accordion question="Verilerim daha önce sızdırılmış mı?" id="haveibeenpwned" >}}

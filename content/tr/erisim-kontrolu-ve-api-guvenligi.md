@@ -109,7 +109,7 @@ def get_order(order_id):
 ```
 
 {{< alert level="warning" >}}
-IDOR en yaygın API güvenlik açığıdır. OWASP API Security Top 10'un birinci sırasındadır. Çünkü geliştirici "kimlik doğrulama yaptım, yetki kontrolü gerekmez" yanılgısına düşer. Her kaynağa erişimde: "bu kullanıcı bu kaynağa erişebilir mi?" sorusu ZORUNLU'dur.
+IDOR en yaygın API (Uygulama Programlama Arayüzü, İng. Application Programming Interface) güvenlik açığıdır. OWASP API Security Top 10'un birinci sırasındadır. Çünkü geliştirici "kimlik doğrulama yaptım, yetki kontrolü gerekmez" yanılgısına düşer. Her kaynağa erişimde: "bu kullanıcı bu kaynağa erişebilir mi?" sorusu ZORUNLU'dur.
 {{< /alert >}}
 
 **UUID kullanımı:** Artan sayısal ID'ler (1, 2, 3...) saldırgana tahmin etmesi kolay hedefler verir. UUID kullanmak, IDOR'u "kapatmaz" ama sömürülmeyi zorlaştırır:
@@ -187,7 +187,7 @@ def download_file(filename):
 
 ## 58.4 CORS Güvenliği
 
-CORS (Cross-Origin Resource Sharing), bir tarayıcının başka bir alan adından API'ye istek göndermesine izin veren mekanizmadır. Varsayılan olarak tarayıcı, "same-origin policy" uygular: `app.com` sitesi sadece `app.com` API'sinin yanıtlarını okuyabilir. `evil.com` sitesindeki JavaScript, `app.com` API'sinin yanıtını okuyamaz. Dikkat: basit istekler (örneğin form POST) yine de sunucuya ulaşır, bu yüzden CORS CSRF koruması değildir.
+CORS (Cross-Origin Resource Sharing), bir tarayıcının başka bir alan adından API'ye istek göndermesine izin veren mekanizmadır. Varsayılan olarak tarayıcı, "same-origin policy" uygular: `app.com` sitesi sadece `app.com` API'sinin yanıtlarını okuyabilir. `evil.com` sitesindeki JavaScript, `app.com` API'sinin yanıtını okuyamaz. Dikkat: basit istekler (örneğin form POST) yine de sunucuya ulaşır, bu yüzden CORS CSRF (Siteler Arası İstek Sahteciliği, İng. Cross-Site Request Forgery) koruması değildir.
 
 CORS bu kuralı gevşetir. Ama yanlış yapılandırılırsa, her site API'ye erişebilir.
 
@@ -241,7 +241,7 @@ CORS, tarayıcı güvenlik mekanizmasıdır. Tarayıcı olmayan istemciler (curl
 
 ## 58.5 API Rate Limiting ve Güvenliği
 
-Rate limiting, bir kullanıcının (veya IP'nin) belirli süre içinde yapabileceği istek sayısını sınırlar. Brute force, credential stuffing (kimlik bilgisi doldurma) ve DDoS saldırılarına karşı ilk savunma hattıdır.
+Rate limiting, bir kullanıcının (veya IP'nin) belirli süre içinde yapabileceği istek sayısını sınırlar. Brute force, credential stuffing (kimlik bilgisi doldurma) ve DDoS (Dağıtık Hizmet Engelleme, İng. Distributed Denial of Service) saldırılarına karşı ilk savunma hattıdır.
 
 ```python
 import time
@@ -307,7 +307,7 @@ API gateway (Kong, AWS API Gateway, NGINX), tüm API isteklerinin tek noktadan g
 {{< /accordion >}}
 
 {{< scenario label="Senaryo: IDOR ile Veri Sızıntısı" >}}
-Bir fintech uygulamasında kullanıcılar kendi hesap hareketlerini görebiliyor. URL: `/api/transactions/12345`. Geliştirici authentication yapmış ama authorization'ı unutmuş. Bir kullanıcı, URL'deki ID'yi değiştirerek başka kullanıcıların hesap hareketlerini görmeye başlıyor. 1'den 100.000'e kadar tüm transaction ID'lerini tarıyor. 50.000 kullanıcının finansal verisi sızıyor. KVKK gereği 72 saat içinde bildirim zorunluluğu doğuyor. Çözüm tek satır: `if transaction.user_id != current_user.id: return 404`. Authentication yetmez, authorization şarttır.
+Bir fintech uygulamasında kullanıcılar kendi hesap hareketlerini görebiliyor. URL: `/api/transactions/12345`. Geliştirici authentication yapmış ama authorization'ı unutmuş. Bir kullanıcı, URL'deki ID'yi değiştirerek başka kullanıcıların hesap hareketlerini görmeye başlıyor. 1'den 100.000'e kadar tüm transaction ID'lerini tarıyor. 50.000 kullanıcının finansal verisi sızıyor. KVKK (Kişisel Verilerin Korunması Kanunu) gereği 72 saat içinde bildirim zorunluluğu doğuyor. Çözüm tek satır: `if transaction.user_id != current_user.id: return 404`. Authentication yetmez, authorization şarttır.
 {{< /scenario >}}
 
 {{< checklist title="Erişim Kontrolü ve API Güvenliği Kontrol Listesi" >}}

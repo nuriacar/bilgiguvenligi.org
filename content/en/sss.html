@@ -16,19 +16,19 @@ plain: true
     <h2 class="i-h2-section-title">General Questions</h2>
 
     {{< accordion question="Who is this guide for?" id="general-1" >}}
-      <p>Everyone. People who want to protect themselves and their families, companies and institutions that want to train their staff, and software teams. Election security is one of the topics too: there are separate chapters for election observers, politicians and their teams.</p>
+      <p>Everyone. You, your parents, your kids, your neighbor who runs a shop. It also works for companies that want to teach their staff, and for software teams. Election security is one of the topics too: there are separate chapters for election observers, politicians and their teams.</p>
     {{< /accordion >}}
 
     {{< accordion question="I'm not technical. Can I still follow it?" id="general-2" >}}
-      <p>Yes. The advice is written step by step, in a "do this / don't do this" format. Technical terms are explained, and you can look them up in the <a href="/en/glossary/" class="link">Glossary</a>.</p>
+      <p>Yes. We go step by step: do this, don't do that. When a technical word comes up, we explain it, and you can also look it up in the <a href="/en/glossary/" class="link">Glossary</a>.</p>
     {{< /accordion >}}
 
     {{< accordion question="Which chapter should I start with?" id="general-3" >}}
-      <p>Start with <a href="/en/core-concepts/" class="link">Core Concepts</a>. The other steps make much more sense once you know the basics and your own threat model.</p>
+      <p>Start with <a href="/en/core-concepts/" class="link">Core Concepts</a>. The other steps make much more sense once you know the basics and your own threat model (what you need to protect, and from whom).</p>
     {{< /accordion >}}
 
     {{< accordion question="Does the advice apply in my country?" id="general-4" >}}
-      <p>The security advice does. The law is another matter: rules on evidence, privacy, recording and elections differ by country. Nothing here is legal advice, so check your local rules or ask a lawyer. <a href="/en/legal-rights-and-reporting/" class="link">Legal Rights and Where to Report</a> shows you where to start.</p>
+      <p>The security advice does. The law is a different story: rules on evidence, privacy, recording and elections differ by country. Nothing here is legal advice, so check your local rules or ask a lawyer. <a href="/en/legal-rights-and-reporting/" class="link">Legal Rights and Where to Report</a> shows you where to start.</p>
     {{< /accordion >}}
   </section>
 
@@ -44,7 +44,7 @@ plain: true
     {{< /accordion >}}
 
     {{< accordion question="What is BadUSB and why is it dangerous?" id="device-3" >}}
-      <p>It is a device that looks like an ordinary USB stick but attacks your computer the moment you plug it in, for example by posing as a keyboard and typing commands. Never plug in a USB stick if you don't know where it came from.</p>
+      <p>It looks like an ordinary USB stick, but it attacks your computer the moment you plug it in, for example by pretending to be a keyboard and typing commands. Never plug in a USB stick if you don't know where it came from.</p>
     {{< /accordion >}}
   </section>
 
@@ -60,7 +60,7 @@ plain: true
     {{< /accordion >}}
 
     {{< accordion question="Can I give my assistant the password to my government services or tax account?" id="password-3" >}}
-      <p>No. Check whether the service lets you authorize someone else to act for you under their own login. If you truly have no other choice, change the password the moment the job is done.</p>
+      <p>No. Check whether the service lets you give someone else permission to do things for you with their own login. If you really have no other choice, change the password the moment the job is done.</p>
     {{< /accordion >}}
   </section>
 
@@ -72,11 +72,11 @@ plain: true
     {{< /accordion >}}
 
     {{< accordion question=`Someone messaged me: "I sent you a code by mistake, can you forward it?" What do I do?` id="messaging-2" >}}
-      <p>Never share the code. Your friend's account may have been hacked, and the code opens yours. Whoever hands over the code hands over their own account.</p>
+      <p>Never share the code. Your friend's account may have been hacked, and the code opens yours. If you hand over the code, you hand over your own account.</p>
     {{< /accordion >}}
 
     {{< accordion question="Why isn't Telegram secure?" id="messaging-3" >}}
-      <p>Regular chats are not end-to-end encrypted: your messages sit on Telegram's servers and the company could technically access them. You have to start a "Secret Chat" yourself.</p>
+      <p>Regular chats aren't end-to-end encrypted: your messages sit on Telegram's servers, and technically the company could get into them. You have to start a "Secret Chat" yourself.</p>
     {{< /accordion >}}
   </section>
 
@@ -84,7 +84,7 @@ plain: true
     <h2 class="i-h2-section-title">Election Day</h2>
 
     {{< accordion question="Can I take photos at a polling station?" id="election-1" >}}
-      <p>Rules differ by country, and in some places even by state, so check with your election authority first. If you are not sure, keep your phone away inside the polling station and especially in the voting booth. Where photos are allowed, keep other people's faces, ballots and ID documents out of the picture. Don't post a photo of a ballot on social media.</p>
+      <p>Rules differ by country, and in some places even by state, so check with your election authority first. If you're not sure, keep your phone away inside the polling station and especially in the voting booth. Where photos are allowed, keep other people's faces, ballots and ID documents out of the picture. Don't post a photo of a ballot on social media.</p>
     {{< /accordion >}}
 
     {{< accordion question="Should I connect to the Wi-Fi at the campaign office?" id="election-2" >}}
@@ -96,10 +96,10 @@ plain: true
     <h2 class="i-h2-section-title">Spyware</h2>
 
     {{< accordion question="What is Pegasus, and does it affect me?" id="spyware-1" >}}
-      <p>Government-grade spyware made by the company NSO Group. Ordinary antivirus software doesn't see it. Its targets are people such as politicians, journalists and activists. The risk to most people is low, but the basic precautions are still worth taking.</p>
+      <p>It's spyware made for governments by a company called NSO Group. Ordinary antivirus software doesn't see it. It's used against people like politicians, journalists and activists. For most people the risk is low, but it's still worth doing the basics.</p>
     {{< /accordion >}}
 
-    {{< accordion question="How do I spot strange behavior on my phone?" id="spyware-2" >}}
+    {{< accordion question="How do I know if something is wrong with my phone?" id="spyware-2" >}}
       <p>Six signs:</p>
       <ul>
         <li>It gets unusually hot</li>
@@ -142,7 +142,7 @@ plain: true
     <h2 class="i-h2-section-title">Information Warfare</h2>
 
     {{< accordion question="What is a deepfake, and how do I spot one?" id="info-1" >}}
-      <p>Fake video or audio made with artificial intelligence. Unnatural lip movements, a metallic voice and blurry facial edges can be clues, but you can't spot a well-made fake by eye. The most reliable method is to verify the content through another channel.</p>
+      <p>Fake video or audio made with artificial intelligence. Unnatural lip movements, a metallic voice and blurry facial edges can be clues, but you can't spot a well-made fake by eye. The safest way is to check it somewhere else.</p>
     {{< /accordion >}}
 
     {{< accordion question="How do I check whether a news story is true?" id="info-2" >}}

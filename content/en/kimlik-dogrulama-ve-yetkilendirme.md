@@ -13,7 +13,7 @@ In 2009, the social app company RockYou lost the passwords of 32 million users. 
 
 ## 57.1 Password Storage
 
-There is one right way to store passwords: a slow, salted hash function with an adjustable cost. Fast algorithms (MD5, SHA-1, SHA-256) are WRONG for passwords. Why? Because they let an attacker try billions of guesses per second. A single high-end graphics card can compute more than 100 billion MD5 hashes per second. At that speed, every possible eight-character password made of letters and digits is tried in under an hour. Add symbols and it still takes less than a day.
+There's one right way to store passwords: a slow, salted hash function with an adjustable cost. Fast algorithms (MD5, SHA-1, SHA-256) are WRONG for passwords. Why? Because they let an attacker try billions of guesses per second. A single high-end graphics card can compute more than 100 billion MD5 hashes per second. At that speed, every possible eight-character password made of letters and digits is tried in under an hour. Add symbols and it still takes less than a day.
 
 ### Bad Approaches
 
@@ -40,7 +40,7 @@ def save_password_bad_v3(password):
     # No salt, so the same password always gives the same hash
 ```
 
-All three are wrong, and even the hashed ones fail because they are FAST. You don't want speed when you hash passwords. You want the opposite. If each guess takes the attacker a third of a second instead of a billionth, trying every random eight-character password stops being realistic. A password like "123456" will still fall at once, because it is among the first guesses. That is why you should also reject passwords that appear on lists of leaked ones.
+All three are wrong, and even the hashed ones fail because they are FAST. You don't want speed when you hash passwords. You want the opposite. If each guess takes the attacker a third of a second instead of a billionth, trying every random eight-character password stops being realistic. A password like "123456" will still fall at once, because it is among the first guesses. That's why you should also reject passwords that appear on lists of leaked ones.
 
 ### The Right Approach: bcrypt
 
@@ -161,15 +161,15 @@ def verify_with_pepper(password: str, hashed: bytes) -> bool:
 + Use a separate salt for each user
 + Keep the pepper in an environment variable or a secret manager
 + Review the cost factor every year and raise it if needed
-- Hash passwords with MD5, SHA-1 or SHA-256
-- Use the same salt for all users
-- Log passwords or put them in error messages
-- Write your own hash function
+- Don't hash passwords with MD5, SHA-1 or SHA-256
+- Don't use the same salt for all users
+- Don't log passwords or put them in error messages
+- Don't write your own hash function
 {{< /dodont >}}
 
 ## 57.2 Session Management
 
-The user has signed in. Now you have to answer "is this user still signed in?" on every request. That is what session management does.
+The user has signed in. Now you have to answer "is this user still signed in?" on every request. That's what session management does.
 
 ### Generating a Secure Session ID
 
@@ -320,7 +320,7 @@ A JWT can't be revoked on its own. Once issued, it is valid until it expires. Wh
 
 ## 57.4 OAuth 2.0 and OIDC
 
-OAuth 2.0 is an authorization protocol that lets one application act on a user's behalf in another. Think of the screen that asks "Do you allow this app to post to your account?" OIDC (OpenID Connect) is an authentication layer built on top of OAuth 2.0. It is what sits behind most "Sign in with ..." buttons.
+OAuth 2.0 is an authorization protocol that lets one application act on a user's behalf in another. Think of the screen that asks "Do you allow this app to post to your account?" OIDC (OpenID Connect) is an authentication layer built on top of OAuth 2.0. It's what sits behind most "Sign in with ..." buttons.
 
 The most common flow is the Authorization Code Flow with PKCE:
 
@@ -376,7 +376,7 @@ access_token = response.json()["access_token"]
 **PKCE (Proof Key for Code Exchange):** Mobile and single-page applications can't keep a client_secret safe. PKCE generates a fresh secret for each authorization request instead. RFC 9700, the OAuth security guide published in January 2025, requires PKCE for public clients such as mobile and single-page apps and recommends it for confidential clients on the server side. Use it for all of them.
 
 {{< accordion question="Why is the implicit flow no longer recommended?" id="implicit-flow" >}}
-Older OAuth 2.0 applications used the "implicit flow", which sends the access token straight back in the URL fragment (`#access_token=...`). The problem: the token can stay in the browser history, leak to other scripts on the page and end up in logs. Modern applications use the authorization code flow with PKCE instead. The token never travels in the URL. It is fetched with a separate POST request.
+Older OAuth 2.0 applications used the "implicit flow", which sends the access token straight back in the URL fragment (`#access_token=...`). The problem: the token can stay in the browser history, leak to other scripts on the page and end up in logs. Modern applications use the authorization code flow with PKCE instead. The token never travels in the URL. It's fetched with a separate POST request.
 {{< /accordion >}}
 
 ## 57.5 MFA (Multi-Factor Authentication) Architecture
@@ -449,14 +449,14 @@ Codes sent by SMS are open to SIM swapping. The attacker tricks the mobile carri
 - Session IDs are generated with secrets.token_urlsafe
 - Cookies have the HttpOnly + Secure + SameSite flags
 - A new session ID is generated at sign-in (fixation protection)
-- The algorithms parameter is always set for JWT, alg:none is not accepted
-- There is no sensitive data in the JWT payload
+- The algorithms parameter is always set for JWT, alg:none isn't accepted
+- There's no sensitive data in the JWT payload
 - Access tokens are short-lived (15 min), refresh tokens are in the database
 - MFA is available (passkey or TOTP) and rate limiting is on
 - Backup codes are generated and work only once
 {{< /checklist >}}
 
-**Real incident:** LinkedIn was breached in 2012, and at first about 6.5 million password hashes appeared online. In 2016 it turned out that more than 160 million accounts were affected. The passwords had been hashed with SHA-1, without a salt, so attackers cracked them by the million. The data was sold on underground markets, and people who had reused the same password were exposed on other sites as well. The lesson: a hash alone is not enough. You need a salt and a slow algorithm.
+**Real incident:** LinkedIn was breached in 2012, and at first about 6.5 million password hashes appeared online. In 2016 it turned out that more than 160 million accounts were affected. The passwords had been hashed with SHA-1, without a salt, so attackers cracked them by the million. The data was sold on underground markets, and people who had reused the same password were exposed on other sites as well. The lesson: a hash alone isn't enough. You need a salt and a slow algorithm.
 
 **Analogy:** Authentication is the guard at the door of a building. You prove who you are and the guard lets you in. Session management is the attendant inside who checks your badge number against a list: "is this badge still valid?" A JWT is a badge with the expiry time printed and stamped on it. Nobody inside looks at a list, they only check the stamp. If someone steals your badge, they walk around in your place until the time on it runs out.
 
@@ -478,9 +478,9 @@ When you sign in:
 
 **Advantages:**
 
-- **Resistant to phishing:** A passkey is bound to its domain. A Google passkey does not work on the fake site `g00gle.com`.
+- **Resistant to phishing:** A passkey is bound to its domain. A Google passkey doesn't work on the fake site `g00gle.com`.
 - **Little to steal in a breach:** The server holds only the public key, which is useless to a thief.
-- **Easy to use:** There is no password to remember, and signing in takes seconds.
+- **Easy to use:** There's no password to remember, and signing in takes seconds.
 - **Synced:** Apple's iCloud Keychain, Google Password Manager and many other password managers sync passkeys between your devices. A passkey on a hardware security key stays on that key.
 - **Works across platforms:** You can use the passkey on your phone to sign in on a computer from another maker by scanning a QR code.
 
@@ -530,7 +530,7 @@ const assertion = await navigator.credentials.get({
 
 **Migration strategy:**
 
-Offer passkeys as an extra option next to your existing passwords, and let users switch when they are ready. Force everyone at once and you will lose users. Google, Apple and Microsoft also ran both side by side. Offer the passkey at a good moment, such as right after a successful sign-in.
+Offer passkeys as an extra option next to your existing passwords, and let users switch when they are ready. Force everyone at once and you'll lose users. Google, Apple and Microsoft also ran both side by side. Offer the passkey at a good moment, such as right after a successful sign-in.
 
 **In organizations:**
 

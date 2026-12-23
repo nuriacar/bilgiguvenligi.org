@@ -15,7 +15,7 @@ ABD Ulusal Standartlar ve Teknoloji Enstitüsü'nün (NIST) güncel rehberi **NI
 - **Yönet, Tanımla, Koru:** Olaydan önceki hazırlık
 - **Tespit Et, Müdahale Et, Kurtar:** Olay müdahalesinin kendisi
 
-Günlük pratikte ise SANS'ın altı adımlı modeli (PICERL) kullanışlıdır: Hazırlık, Tespit, İzolasyon, Temizlik, Kurtarma, Dersler. İki yaklaşım çelişmez; NIST çerçeveyi, SANS iş sırasını verir. Aşağıda bu altı adımı, iç içe geçen üçünü tek başlıkta toplayarak anlatıyoruz. KVKK ve ISO 27001 belirli bir modeli şart koşmaz ama ikisi de ihlale hazırlıklı olmanı bekler.
+Günlük pratikte ise SANS'ın altı adımlı modeli (PICERL) kullanışlıdır: Hazırlık, Tespit, İzolasyon, Temizlik, Kurtarma, Dersler. İki yaklaşım çelişmez; NIST (ABD Ulusal Standartlar ve Teknoloji Enstitüsü, İng. National Institute of Standards and Technology) çerçeveyi, SANS iş sırasını verir. Aşağıda bu altı adımı, iç içe geçen üçünü tek başlıkta toplayarak anlatıyoruz. KVKK (Kişisel Verilerin Korunması Kanunu) ve ISO 27001 belirli bir modeli şart koşmaz ama ikisi de ihlale hazırlıklı olmanı bekler.
 
 ### 1. Hazırlık (Preparation)
 
@@ -23,7 +23,7 @@ Olay olmadan önce yapılması gerekenler. Bu olmadan diğer aşamalar çöker.
 
 - **IR ekibi tanımla:** Kim ne yapacak? (Teknik lider, iletişim sorumlusu, hukuk, yönetim)
 - **İletişim planı:** Kriz anında kim, hangi sırayla, hangi kanaldan haberdar edilecek? (Telefon, e-posta, sinyal)
-- **Araçlar hazır:** Forensik disk imaging, log toplama, sandbox, MDR platformu
+- **Araçlar hazır:** Forensik disk imaging, log toplama, sandbox, MDR (Yönetilen Tespit ve Yanıt, İng. Managed Detection and Response) platformu
 - **Yetkilendirme:** Ekip neyi yapmaya yetkili? (Sistemi kapatma, hesap dondurma, dış müdahale)
 - **Eğitim ve tatbikat:** Yılda en az 2 tabletop egzersiz
 
@@ -36,7 +36,7 @@ KVKK Madde 12'deki ihlal bildirimi yükümlülüğü, IR planının bir parças�
 Olayın fark edilmesi ve kapsamının belirlenmesi.
 
 - **Kaynaklar:** SIEM (Güvenlik Bilgi ve Olay Yönetimi, İng. Security Information and Event Management) uyarıları, EDR (Uç Nokta Tehdit Tespiti ve Yanıtı, İng. Endpoint Detection and Response) bildirimleri, kullanıcı şikayetleri, dış ihbar (araştırmacı, medya)
-- **İlk triyaj:** Gerçek pozitif mi, yanlış alarm mı?
+- **İlk triyaj:** Gerçek pozitif mi, yanlış alarm (false positive) mı?
 - **Kapsam:** Hangi sistemler, hangi hesaplar, hangi veriler etkilendi?
 - **Önceliklendirme:** İş sürekliliği etkisi, KVKK kapsamı, finansal kayıp riski
 
@@ -50,7 +50,7 @@ Bu üç aşama pratikte iç içe geçer.
 - Saldırganın C2 sunucusuna giden trafiği engelle
 
 **Temizlik (Eradication):** Saldırganın geri dönüş yollarını yok et.
-- Kötü amaçlı yazılımı temizle
+- Kötü amaçlı yazılımı (malware) temizle
 - Açıkları yama
 - Saldırganın oluşturduğu hesapları sil
 - Sızdırılan parolaları sıfırla
@@ -115,7 +115,7 @@ Sporcu gibi, IR ekibi de maça çıkmadan antrenman yapmalı. Tabletop egzersizi
 
 **Senaryo örneği:** "Salı sabahı, müşterilerden 'sisteme giremiyoruz' çağrıları geliyor. Ağınızda bilinmeyen cihazlar var. Bir fidye yazılımı çetesi 50 milyon TL fidye talep ediyor. Kim ne yapar?"
 
-Her çeyrekte bir senaryo: fidye yazılımı, içeriden sızma, tedarikçi ihlali, veri sızıntısı, DDoS.
+Her çeyrekte bir senaryo: fidye yazılımı, içeriden sızma, tedarikçi ihlali, veri sızıntısı, DDoS (Dağıtık Hizmet Engelleme, İng. Distributed Denial of Service).
 
 ## 47.5 Forensik Zincir ve Delil Yönetimi
 
@@ -173,7 +173,7 @@ SOAR (Security Orchestration, Automation and Response), tekrarlayan müdahale ad
 - [Kurumsal Kontrol Kartları →](/kurumsal-kontrol-kartlari/)
 
 {{< accordion question="Fidye yazılımına yakalandık, fidyeyi ödemeli miyiz?" id="ir-fidye" >}}
-Ödeme son çaredir, çünkü: (1) Veriyi geri alacağınız garanti değil. (2) İkinci şantaj ("double extortion") gelebilir. (3) Ödeme suçu teşvik eder ve bazı ülkelerde yasadışı olabilir. (4) OFAC yaptırım listesindeki gruplara ödeme ABD'de suç. Önce: çevrimdışı yedek kontrolü, forensik analiz, özel kurtarma araçları (NoMoreRansom.org), IR firmasıyla görüşme. Şirket iflas riski altındaysa ve son çareyse, uzman müzakereciyle çalış.
+Ödeme son çaredir, çünkü: (1) Veriyi geri alacağınız garanti değil. (2) İkinci şantaj ("double extortion") gelebilir. (3) Ödeme suçu teşvik eder ve bazı ülkelerde yasadışı olabilir. (4) OFAC (ABD Hazinesi yaptırım dairesi, İng. Office of Foreign Assets Control) yaptırım listesindeki gruplara ödeme ABD'de suç. Önce: çevrimdışı yedek kontrolü, forensik analiz, özel kurtarma araçları (NoMoreRansom.org), IR firmasıyla görüşme. Şirket iflas riski altındaysa ve son çareyse, uzman müzakereciyle çalış.
 {{< /accordion >}}
 
 {{< accordion question="KVKK'ya ihlali 72 saat içinde bildirmek tam olarak ne gerektirir?" id="ir-kvkk-72" >}}

@@ -23,9 +23,9 @@ Bu yalnızca siyasetçiler için geçerli değil. Bir hakimin, bir polis müdür
 ## 33.2 Aileyi Korumak İçin Kurallar
 
 - **Kural:** Siyasetçinin ailesi de en az siyasetçi kadar dijital güvenlik kurallarını uygulamalıdır:
-  - Güçlü parola ve iki adımlı doğrulama.
+  - Güçlü parola ve iki adımlı doğrulama (two-factor authentication, 2FA).
   - Cihaz güncellemeleri.
-  - Oltalama (phishing) ve sosyal mühendislik farkındalığı.
+  - Oltalama (phishing) ve sosyal mühendislik (social engineering) farkındalığı.
   - WhatsApp Web ve bağlı cihaz kontrolü.
 - **Kural:** Aile üyeleri siyasetçinin programını, konumunu ve özel hayatını sosyal medyada paylaşmamalıdır.
 - **Kural:** Aile üyelerine tanınmayan kişilerden gelen "Siyasetçinin adına" telefon, mesaj veya e-postalara itibar edilmemeli. Doğrulama siyasetçinin kendisinden yapılmalı.
@@ -38,7 +38,7 @@ Bu yalnızca siyasetçiler için geçerli değil. Bir hakimin, bir polis müdür
 
 ## 33.4 Hizmetliler ve Ev Çalışanları
 
-- **Kural:** Siyasetçinin evinde çalışan temizlik personeli, bakıcı, aşçı gibi kişilere ayrı bir misafir Wi-Fi ağı ver ve kuralları baştan yazılı konuş: evde fotoğraf çekilmez, aile hakkında paylaşım yapılmaz, çalışma odasına telefonla girilmez. Kişisel telefonlarını karıştırma, bu onların özel hayatıdır.
+- **Kural:** Siyasetçinin evinde çalışan temizlik personeli, bakıcı, aşçı gibi kişilere ayrı bir misafir Wi-Fi ağı (guest network) ver ve kuralları baştan yazılı konuş: evde fotoğraf çekilmez, aile hakkında paylaşım yapılmaz, çalışma odasına telefonla girilmez. Kişisel telefonlarını karıştırma, bu onların özel hayatıdır.
 - **Kural:** Evdeki kablosuz ağ (Wi-Fi) güçlü bir parolayla korunmalı, WPA2 veya WPA3 kullanmalıdır. Ağın adını gizlemek güvenlik sağlamaz. Misafir ve hizmetliler için ayrı bir "misafir ağı" oluşturulmalıdır.
 - **Kural:** Evdeki akıllı cihazlar (kamera sistemleri, sesli asistan, akıllı TV) güvenli parola ile korunmalı ve varsayılan parolalar değiştirilmelidir. İnternete bağlı bir akıllı kamera, zayıf parolayla saldırgana evin içini gösterebilir.
 
@@ -66,7 +66,7 @@ Bu yalnızca siyasetçiler için geçerli değil. Bir hakimin, bir polis müdür
 {{< /checklist >}}
 
 {{< scenario label="Senaryo: Çocuğun Telefonunda Casus Yazılım" >}}
-Çocuğunun telefonunda son günlerde pil hızla bitiyor, veri kullanımı artmış ve telefondan anlık bildirim sesleri geliyor ama mesaj yok. Çocuğunun "arkadaşından" gelen şüpheli bir mesajla telefona bir bağlantıya tıklamış olabilir. Bu bağlantı casus yazılım yüklemiş olabilir. Saldırgan artık çocuğunun mikrofonunu, kamerasını ve konumunu izliyor olabilir. Bu yolla saldırgan siyasetçinin ev içi konuşmalarını, konumunu ve programını elde edebilir. Ne yaparsın?
+Çocuğunun telefonunda son günlerde pil hızla bitiyor, veri kullanımı artmış ve telefondan anlık bildirim sesleri geliyor ama mesaj yok. Çocuğunun "arkadaşından" gelen şüpheli bir mesajla telefona bir bağlantıya tıklamış olabilir. Bu bağlantı casus yazılım (spyware) yüklemiş olabilir. Saldırgan artık çocuğunun mikrofonunu, kamerasını ve konumunu izliyor olabilir. Bu yolla saldırgan siyasetçinin ev içi konuşmalarını, konumunu ve programını elde edebilir. Ne yaparsın?
 {{< /scenario >}}
 
 ## 33.5 Yaşlı Aile Üyelerinin Dijital Güvenliği
@@ -140,7 +140,7 @@ Aşağıdaki kuralları büyük puntoyla yazıp telefonun arkasına veya mutfak 
 
 Evdeki İnternete bağlı cihazlar saldırganlar için kolay hedeflerdir. Akıllı kapı zili, güvenlik kamerası, sesli asistan (Google Home, Amazon Alexa), akıllı TV ve hatta akıllı buzdolabı, güvenlik açığı barındırabilir.
 
-**Temel IoT güvenlik kuralları:**
+**Temel IoT (Nesnelerin İnterneti, İng. Internet of Things) güvenlik kuralları:**
 
 - **Varsayılan parolayı değiştir.** Akıllı cihazlar fabrika parolasıyla ("admin", "1234", "0000") gelir. Bu parolalar İnternetten bulunabilir. Cihazı kurar kurmaz güçlü bir parola belirle.
 - **Güncellemeleri aç.** Cihaz üreticisi yazılım güncellemesi yayınladığında otomatik güncelleme yapılsın. Güncellenmemiş cihazlar bilinen güvenlik açıklarını barındırır.
@@ -156,9 +156,9 @@ Evdeki İnternete bağlı cihazlar saldırganlar için kolay hedeflerdir. Akıll
 
 **Gençler (13-17):**
 - 15 yaşından küçükse sosyal medya hesabı açma: sosyal ağların bu yaşa hizmet vermesi yasak. Daha büyükse gizlilik ayarlarını birlikte gözden geçir
-- Siber zorbalık belirtilerini tanı: okumak istemeyen çocuk, ani ruh hali değişimleri, okul başarısında düşüş
+- Siber zorbalık (cyberbullying) belirtilerini tanı: okumak istemeyen çocuk, ani ruh hali değişimleri, okul başarısında düşüş
 - Yabancılardan gelen mesajlara karşı farkındalık kazandırın
-- Gönderdikleri fotoğrafların dijital ayak izi bıraktığını açıklayın
+- Gönderdikleri fotoğrafların dijital ayak izi (digital footprint) bıraktığını açıklayın
 
 **Yaşlılar (65+):**
 - Oltalama (phishing) farkındalığı eğitimi ver: "Bedava telefon kazandın", "Hesabın kilitlendi" gibi mesajlara kanmayın

@@ -5,40 +5,40 @@ slug: 'risk-responses-and-monitoring'
 hero: '/img/hero/sss.webp'
 ---
 
-You have identified your risks and assessed them. Now what? This is the moment to decide how you will meet each one. You have four options, and choosing the right one for each risk is how you get the most out of limited resources.
+You've found your risks and worked out how serious they are. Now what? Now you decide what to do about each one. You have four options, and if you pick the right one each time, your money goes a lot further.
 
-**Rule of thumb:** If you answer every risk the same way, you waste resources. Without a sense of proportion you either spend too much or stay too exposed.
+**Rule of thumb:** If you treat every risk the same way, you waste money. You either spend too much or leave yourself wide open.
 
 ## 46.1 The Four Risk Responses
 
 There are four things you can do when you face a risk:
 
 - **Avoid:** Remove the source of the risk. Drain the swamp instead of swatting mosquitoes. For example, decide not to use a cloud service at all because it is too risky from a security or regulatory point of view.
-- **Accept:** Take no action on a risk with a low score. You need to know, and record, that you are accepting the consequences if it happens.
-- **Mitigate:** Reduce the impact or the likelihood. Regular security training for all staff and penetration tests are examples.
-- **Transfer:** Pass part of the risk to a third party. Buying insurance or outsourcing security to a specialist firm are examples.
+- **Accept:** The score is low, so you do nothing. But know what you're agreeing to, and write it down: if it happens, you live with it.
+- **Mitigate:** Make it less likely, or make it hurt less. For example, train everyone regularly and have someone test your systems by trying to break in.
+- **Transfer:** Pass part of the risk to someone else. For example, buy insurance or hire a specialist firm to look after your security.
 
 {{< alert level="info" >}}
-Names differ slightly between standards. You may also see reduce, retain or share a risk. "Sharing" is a good word to remember: you can transfer the cost, but accountability to your customers and to regulators stays with you.
+Names differ slightly between standards. You may also see reduce, retain or share a risk. "Sharing" is a good word to remember: someone else can pay the bill, but you're still the one who answers to your customers and to regulators.
 {{< /alert >}}
 
-You don't have to pick just one. Mitigate first, insure what is left (transfer), and accept the smallest remainder. This is a combined risk response. For example, to deal with flood risk in a data center: install the equipment above floor level (mitigate), insure the remaining damage (transfer) and live with the tiny probability that is left (accept).
+You don't have to pick just one. Mitigate first, insure what is left (transfer), and accept the smallest remainder. This is a combined risk response. Say your computers could be flooded: put them up off the floor (mitigate), insure the damage that could still happen (transfer) and live with the tiny chance that is left (accept).
 
 ## 46.2 Residual Risk
 
-When you mitigate or transfer a risk, it doesn't disappear completely. What remains is called **residual risk**.
+When you mitigate or transfer a risk, it doesn't go away completely. What's left over is called **residual risk**.
 
 **Residual Risk = Initial Risk - Effect of Your Risk Response**
 
 {{< alert level="warning" >}}
-Don't assume a risk is gone because you took a precaution. There is always residual risk. What matters is that it stays at an acceptable level and that someone with the authority to do so has accepted it.
+Don't assume a risk is gone because you took a precaution. There's always something left. What matters is that you can live with it, and that someone who has the right to decide has said yes to it.
 {{< /alert >}}
 
 ## 46.3 The Risk Register
 
-A risk register is the place where all risks, their status and the countermeasures are recorded. You don't need special software; a spreadsheet is enough to start.
+A risk register is a list of all your risks, where each one stands and what you're doing about it. You don't need special software. A spreadsheet is enough to start, and in a small shop so is a notebook.
 
-The register keeps the information in one place. It brings together knowledge scattered across teams. It gives the board a single table instead of email reports nobody reads. It lets you see the whole picture on one screen.
+The list keeps everything in one place, instead of in five different heads. If you have a board, it gets one table instead of email reports nobody reads. And you see the whole picture at a glance.
 
 A good risk register contains:
 
@@ -68,18 +68,18 @@ Protect the register itself. A list of your unresolved weaknesses is exactly wha
 
 ## 46.4 Monitoring and Control
 
-Adding a risk to the register is not enough. You need monitoring and control. There are two basic approaches:
+Writing a risk down isn't enough. You also have to keep an eye on it. There are two ways to do that, and in a small business a fixed date in your calendar may be all you need:
 
 **Ongoing monitoring**
 
-- Part of routine business operations
+- Part of your normal working day
 - Staff meetings, operational reviews
 - Risk committee meetings (monthly or quarterly)
-- Tracking key risk indicators (KRIs)
+- Watching a few warning signs, called key risk indicators (KRIs)
 
 **Separate evaluation**
 
-- Done at set times or when the structure changes
+- Done at set times or when something big changes
 - External review (third-party audit)
 - Internal review (by your own team)
 - Peer review (internal and external teams together)
@@ -92,33 +92,33 @@ Adding a risk to the register is not enough. You need monitoring and control. Th
 
 ## 46.5 Why Does It Fail?
 
-Risk management can fail even when it is well designed. The most common reasons:
+You can set everything up well and it can still fail. The most common reasons:
 
 - **No risk culture:** If people get into trouble for reporting a risk rather than for hiding one, they stay silent.
-- **People who resist:** The "we have always done it this way" mindset. It can block you before you have a plan. Resistance of this kind is a risk in its own right, so put it in the register.
-- **Indifferent leadership:** If the board doesn't care about cybersecurity, budget and resources never arrive. After the incident, the same board pays three times as much in three days.
-- **Lack of communication:** If the risk management plan isn't shared, every department goes its own way.
-- **Not part of the strategy:** If risk management sits off to the side as a separate process, it never merges with business strategy. New risks keep forming.
+- **People who resist:** The "we have always done it this way" mindset. It can stop you before you even have a plan. That's a risk too, so put it on the list.
+- **A boss who doesn't care:** If the people at the top don't care about cybersecurity, there's never any money for it. After something happens, the same people pay three times as much in three days.
+- **Nobody was told:** If you don't share the plan, everyone does things their own way.
+- **Not part of the big decisions:** If risk is something you only think about on the side, it never comes up when you make plans for the business. And new risks keep appearing.
 
 {{< alert level="info" >}}
-Many organizations start risk management and never carry it through. Those that keep the process running enter a crisis better prepared and come out ahead of their competitors.
+Many businesses start this and never finish it. The ones that keep going are better prepared when a crisis comes, and they come out ahead of their competitors.
 {{< /alert >}}
 
 {{< dodont >}}
 + Update the risk register regularly and follow up with the owners
 + Know your residual risk and keep it within acceptable limits
-+ Make senior management part of the risk culture
++ Get the people at the top to take part
 - Don't write the risk register once and forget it
-- Don't rely on technical measures alone and skip processes and people
-- Don't leave precautions until after the incident
+- Don't trust technology alone and forget the people and the way they work
+- Don't wait until something has happened
 {{< /dodont >}}
 
 {{< scenario label="Scenario: An Insider and a Missing Response" >}}
-An employee who is about to leave copies the customer database to a personal cloud account. By the time you notice, the risk has already become an issue. You open the risk register: "Insider threat, data exfiltration" is listed, but the response column is empty. The department head never revised the employee's access rights. Now you are managing a crisis: legal proceedings, a breach notification to the data protection authority, letters to customers. With the right response in place, access would have been closed on the last working day (mitigation) and bulk downloads would have raised an alert (monitoring). There is always residual risk, but choosing the right response prevents many crises before they start.
+An employee who is about to leave copies the customer database to a personal cloud account. By the time you notice, the risk has already become an issue. You open the risk register: "Insider threat, data exfiltration" is listed, but the response column is empty. The department head never revised the employee's access rights. Now you are managing a crisis: legal proceedings, a breach notification to the data protection authority, letters to customers. With the right response in place, access would have been closed on the last working day (mitigation) and bulk downloads would have raised an alert (monitoring). There's always residual risk, but choosing the right response prevents many crises before they start.
 {{< /scenario >}}
 
 {{< scenario label="Scenario: Accept or Mitigate?" >}}
-Your organization runs an old HR system. Support has ended and it no longer gets updates. The vulnerability assessment finds critical flaws. The quantitative view: the system holds the records of 5,000 employees, a single incident would cost €200,000 and the yearly likelihood is 30%. ALE = €60,000. The fix, moving to a supported system, costs €150,000 once. Is accepting the risk cheaper? In the first two years, on paper, yes. But the fine and the claims that follow a personal data breach can go far beyond this figure. Under the GDPR, failing to secure personal data can cost up to €10 million or 2% of worldwide annual turnover, whichever is higher. KVKK in Turkey has its own administrative fines. A decision to accept a risk must look at the legal and reputational impact as well as the price tag.
+Your organization runs an old HR system. Support has ended and it no longer gets updates. The vulnerability assessment finds critical flaws. The quantitative view: the system holds the records of 5,000 employees, a single incident would cost €200,000 and the yearly likelihood is 30%. ALE = €60,000. The fix, moving to a supported system, costs €150,000 once. Is accepting the risk cheaper? In the first two years, on paper, yes. But the fine and the claims that follow a personal data breach can go far beyond this figure. Under the GDPR, failing to secure personal data can cost up to €10 million or 2% of worldwide annual turnover, whichever is higher. KVKK in Turkey has its own administrative fines. So before you accept a risk, look past the price tag. Think about the law and about your name too.
 {{< /scenario >}}
 
 ## 46.6 Knowledge Check
@@ -139,20 +139,20 @@ b. Installing a smoke detector
 c. Leaving a spare key with a trusted neighbor  
 d. Turning on MFA for all employees
 
-Insurance transfers the cost of a risk. It does not make the event less likely or less harmful. The other three reduce likelihood or impact.
+Insurance transfers the cost of a risk. It doesn't make the event less likely or less harmful. The other three reduce likelihood or impact.
 
 {{< /accordion >}}
 
 ## 46.7 Cyber Insurance and Risk Transfer
 
-"Transferring" a risk means shifting the financial burden to a third party. The most common tool is **cyber insurance**. Cover, exclusions and conditions differ a great deal between insurers and countries, so read the policy itself and not the brochure.
+When you "transfer" a risk, someone else pays, or pays part of it. The most common way is **cyber insurance**. Cover, exclusions and conditions differ a great deal between insurers and countries, so read the policy itself and not the brochure.
 
 **What does cyber insurance cover?**
 
 **First-party (your own losses):**
 
-- Response costs after a breach (incident response firm, forensics)
-- Loss from business interruption
+- The cost of dealing with a break-in (the specialists who help you, the investigation)
+- The money you lose while your business stands still
 - Cost of restoring data
 - Cost of notifying customers, where the law requires it (for example under the GDPR or KVKK)
 
@@ -172,22 +172,22 @@ Insurance transfers the cost of a risk. It does not make the event less likely o
 
 **The underwriting process:**
 
-Before issuing a policy, the insurer assesses your security maturity. If it is weak, the policy is expensive or refused. If it is strong, the premium is lower and the cover is wider. Typical questions:
+Before the insurer says yes, it checks how good your security is (this is what underwriting means). If it's weak, you pay a lot or they turn you down. If it's strong, you pay less and get more cover. Typical questions:
 
-- Is MFA mandatory?
-- Are backups kept offline?
-- Do you have an incident response plan?
-- Is staff training regular?
-- Are EDR and SIEM in place?
+- Does everyone have to use a second step at sign-in (MFA)?
+- Do you keep backups offline?
+- Do you have a plan for when something goes wrong?
+- Do you train your staff regularly?
+- Do you have tools that spot attacks and collect logs (EDR and SIEM)?
 
-Answer truthfully. If you claim a control you don't have, the insurer may refuse to pay when it matters. In this sense the insurance application doubles as a security audit: a good grade requires good security.
+Answer truthfully. If you claim a control you don't have, the insurer may refuse to pay when it matters. Filling in the application is a bit like taking a security exam: you only get a good grade if your security is good.
 
 **When a breach happens:**
 
-You may have to work with the incident response firm named in the policy. Notify the insurer immediately, because costs that were not approved in advance may not be reimbursed. Keep all communication in writing and record any delays. If your email may be compromised, use another channel.
+You may have to work with the incident response firm named in the policy. Tell the insurer right away, because they may not pay for things they didn't approve first. Keep everything in writing and note down any delays. If your email may be compromised, use another channel.
 
 {{< alert level="info" >}}
-Cyber insurance is not security. It limits the financial damage. It is not enough on its own and belongs alongside an incident response plan, backups and training. An insurer may refuse to pay on the grounds that you were negligent, which is why good documentation is essential.
+Cyber insurance doesn't protect you from an attack. It only softens the bill. It isn't enough on its own: you still need an incident response plan, backups and training. An insurer may refuse to pay and say you were careless, so keep good records of what you did.
 {{< /alert >}}
 
 ## Related Chapters

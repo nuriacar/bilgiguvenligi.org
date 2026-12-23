@@ -17,10 +17,10 @@ Zero trust: "Even after coming through the door, you prove who you are at every 
 
 In practice, this philosophy rests on the following assumptions:
 
-1. **The network is not trusted:** The internal network can be as dangerous as the external one. Being on the "corporate network" earns you nothing.
+1. **The network isn't trusted:** The internal network can be as dangerous as the external one. Being on the "corporate network" earns you nothing.
 2. **Every device is verified:** Company device or personal device? Up to date or infected? This is checked at every access.
 3. **Every user is verified:** The CEO goes through the same process as the intern. Job titles don't grant access; need and context do.
-4. **Verification is continuous:** Signing in once is not enough. When the context changes (location, device, behavior), access is reassessed.
+4. **Verification is continuous:** Signing in once isn't enough. When the context changes (location, device, behavior), access is reassessed.
 5. **Least privilege:** A user reaches only the resource needed for the task. Not "all servers" but "only the finance database, read only, for one hour."
 
 ## 52.2 Three Pillars of Zero Trust
@@ -90,12 +90,12 @@ Zero trust is a transformation, not a project with an end date. It happens in st
 **Stage 6: Continuous monitoring.** Anomaly detection, UEBA (user and entity behavior analytics), risk scoring.
 
 {{< alert level="info" >}}
-Zero trust is not a product, and you can't buy it off the shelf, whatever the brochure says. It is an architectural philosophy in which several solutions work together across identity, devices and network.
+Zero trust isn't a product, and you can't buy it off the shelf, whatever the brochure says. It's an architectural philosophy in which several solutions work together across identity, devices and network.
 {{< /alert >}}
 
 ## 52.5 ZTNA Solutions
 
-There is a broad choice of ZTNA products that can replace a VPN. These are examples, not recommendations:
+There's a broad choice of ZTNA products that can replace a VPN. These are examples, not recommendations:
 
 - **Commercial:** Zscaler, Cloudflare Access, Akamai, Netskope, Cisco
 - **Open source building blocks:** Pomerium, Ory Oathkeeper, Keycloak, SPIRE
@@ -104,7 +104,7 @@ There is a broad choice of ZTNA products that can replace a VPN. These are examp
 What ZTNA does better than a VPN:
 
 - It breaks the pattern of "one stolen account = the whole network"
-- It is easier on users (no wrestling with a VPN client)
+- It's easier on users (no wrestling with a VPN client)
 - It allows fine-grained access policies (role + context + device health)
 - It produces richer access logs (who used which application, and when)
 
@@ -139,9 +139,9 @@ It pays off when something goes wrong, too. If you can show in a breach notifica
 - Microsegmentation covers at least the three most critical segments
 - At least one application has moved from the VPN to ZTNA
 - Access logs are collected in the SIEM and anomaly alerts are on
-- There is an mTLS or SPIRE pilot between services
+- There's an mTLS or SPIRE pilot between services
 - Policies are based on role, device, location and time
-- There is a monthly access review
+- There's a monthly access review
 - No policy still relies on the assumption that "the internal network is safe"
 - Full network access through the VPN has been removed or limited to a small, segmented area
 {{< /checklist >}}

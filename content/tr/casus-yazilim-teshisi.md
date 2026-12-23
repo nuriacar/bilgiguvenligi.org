@@ -46,19 +46,19 @@ Devlet düzeyinde ticari casus yazılımlar, özel şirketler tarafından geliş
 <tr>
   <td><strong>Galileo (RCSI)</strong></td>
   <td>Hacking Team (İtalya)</td>
-  <td>Oltalama linkleri ve sahte güncelleme bildirimleri.</td>
+  <td>Oltalama (phishing) linkleri ve sahte güncelleme bildirimleri.</td>
   <td>2015 yılında şirketin kendisi hacklendi; tüm müşteri listeleri ve kaynak kodları İnternete sızdırıldı.</td>
 </tr>
 <tr>
   <td><strong>Subzero / Knotweed</strong></td>
   <td>DSIRF (Avusturya)</td>
-  <td>Windows sıfırıncı gün açıklarını kullanarak kurumlara sızar.</td>
+  <td>Windows sıfırıncı gün (zero-day) açıklarını kullanarak kurumlara sızar.</td>
   <td>Sadece telefonları değil, Windows işletim sistemli bilgisayarları da hedef alır. Kurumsal belge hırsızlığı yapar.</td>
 </tr>
 </tbody>
 </table>
 
-**Gerçek olay:** NSO Group'un Pegasus casus yazılımı dünya genelinde gazeteci, aktivist ve siyasetçileri hedef aldı. 2021'de 50.000'den fazla telefon numarasını içeren bir listenin sızdırılmasıyla skandal büyüdü. Listede olmak, telefona casus yazılım bulaştığı anlamına gelmez. Pegasus, kurban hiçbir yere tıklamadan (sıfır tıklama) telefona bulaşabiliyor. 2018'de Amazon kurucusu Jeff Bezos'un telefonuna, Suudi Arabistan veliaht prensi Mohammed bin Salman'ın WhatsApp üzerinden gönderdiği bir video dosyası aracılığıyla casus yazılım bulaştığı iddia edildi. İnceleme telefonda zararlı yazılımın kendisini bulamadı, NSO Group ve Suudi yetkililer iddiayı reddetti. Yine de ders aynı: tanıdığın birinden gelen dosya da risk taşıyabilir.
+**Gerçek olay:** NSO Group'un Pegasus casus yazılımı dünya genelinde gazeteci, aktivist ve siyasetçileri hedef aldı. 2021'de 50.000'den fazla telefon numarasını içeren bir listenin sızdırılmasıyla skandal büyüdü. Listede olmak, telefona casus yazılım bulaştığı anlamına gelmez. Pegasus, kurban hiçbir yere tıklamadan (sıfır tıklama) telefona bulaşabiliyor. 2018'de Amazon kurucusu Jeff Bezos'un telefonuna, Suudi Arabistan veliaht prensi Mohammed bin Salman'ın WhatsApp üzerinden gönderdiği bir video dosyası aracılığıyla casus yazılım bulaştığı iddia edildi. İnceleme telefonda zararlı yazılımın (malware) kendisini bulamadı, NSO Group ve Suudi yetkililer iddiayı reddetti. Yine de ders aynı: tanıdığın birinden gelen dosya da risk taşıyabilir.
 
 ## 27.3 Türkiye'den Bilinen Vakalar
 
@@ -96,7 +96,7 @@ Devlet düzeyinde ticari casus yazılımlar, özel şirketler tarafından geliş
   - `kavkazcenter.com` (haber ajansı) yerine `kavkazcentr.info`
   - `osce.org` (AGİT) yerine `login-osce.org`
   - Bu taktik, adres çubuğuna hızlıca göz atan kurbanı kandırmak için tasarlanmıştır. Giriş yapmadan önce adresi harf harf kontrol et.
-- **Sanal özel ağ (VPN) seçimine dikkat:** Bazı exploitler, GSM operatörü aradaki adam saldırısı (MitM), DNS ele geçirme (hijack) veya HTTP sitelerde gezinirken bulaştırılır. VPN bunlardan korur ama her VPN güvenli değildir:
+- **Sanal özel ağ (VPN, İng. Virtual Private Network) seçimine dikkat:** Bazı exploitler, GSM operatörü aradaki adam saldırısı (MitM), DNS (Alan Adı Sistemi, İng. Domain Name System) ele geçirme (hijack) veya HTTP sitelerde gezinirken bulaştırılır. VPN bunlardan korur ama her VPN güvenli değildir:
   - Ücretsiz VPN kullanılmamalı
   - Kripto varlıklarla ödeme kabul eden, kayıt bilgisi gerektirmeyen VPN'ler tercih edilmeli
   - VPN uygulaması yerine WireGuard veya OpenVPN gibi açık kaynaklı araçlarla VPN profili kullanılmalı
@@ -127,7 +127,7 @@ Devlet düzeyinde ticari casus yazılımlar, özel şirketler tarafından geliş
 
 1. **O telefonda hassas konuşma ve işlem yapmayı bırak.** Telefonu hassas ortamlardan uzak tut.
 2. **Kanıtı koru.** Uygulama silme, güncelleme yapma, fabrika ayarlarına dönme.
-3. **Temiz, başka bir cihazdan uzmana ulaş.** Gazeteci veya sivil toplum çalışanıysan [Access Now Dijital Güvenlik Yardım Hattı](https://www.accessnow.org/help/)'na (İngilizce yazabilirsin), değilsen güvenilir bir adli bilişim uzmanına başvur. Suç duyurusu için Cumhuriyet Başsavcılığına git.
+3. **Temiz, başka bir cihazdan uzmana ulaş.** Gazeteci veya sivil toplum çalışanıysan [Access Now Dijital Güvenlik Yardım Hattı](https://www.accessnow.org/help/)'na (İngilizce yazabilirsin), değilsen güvenilir bir adli bilişim (digital forensics) uzmanına başvur. Suç duyurusu için Cumhuriyet Başsavcılığına git.
 4. **Kapatma, yeniden başlatma ve yedek alma kararını uzmanla birlikte ver.** İnceleme için telefonun yedeği gerekebilir; kapatmak ise kanıt silebilir.
 5. **Parolalarını temiz cihazdan değiştir,** tüm oturumları kapat.
 6. **İnceleme bittikten sonra** uzmanın önerisiyle telefonu sıfırla veya değiştir. Eski yedekten uygulama ve ayar geri yükleme.

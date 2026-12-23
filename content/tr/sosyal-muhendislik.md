@@ -12,7 +12,7 @@ Telefonuna bir mesaj geliyor: "Annen kaza geçirdi, hastanedeyim. Acil bu numara
 
 ## 3.1 Sosyal Mühendislik Nedir?
 
-Sosyal mühendislik, saldırganın teknik araçlar yerine insan psikolojisini kullanarak bilgi çalması, erişim elde etmesi veya hedefi istenen eyleme yönlendirmesidir. Kilit kırmak yerine sana kilidi kendin açtırır. Parolanı tahmin etmek yerine sana kendin söylerler. Bilgisayarına sızmak yerine sana dosyayı kendin indirtirler.
+Sosyal mühendislik (social engineering), saldırganın teknik araçlar yerine insan psikolojisini kullanarak bilgi çalması, erişim elde etmesi veya hedefi istenen eyleme yönlendirmesidir. Kilit kırmak yerine sana kilidi kendin açtırır. Parolanı tahmin etmek yerine sana kendin söylerler. Bilgisayarına sızmak yerine sana dosyayı kendin indirtirler.
 
 En tehlikeli yönü budur: Teknik bilgi gerektirmez, yalnızca ikna becerisi yeterlidir. Bir yazılım açığı zamanla kapatılır ama insan doğası değişmez. Bu yüzden sosyal mühendislik, en yaygın saldırı yöntemlerinden biridir.
 
@@ -82,7 +82,7 @@ Fiziksel bir güvenlik tekniğidir. Saldırgan, yetkili birinin arkasına takıl
 
 Saldırgan, hedefin sık kullandığı bir web sitesini zehirler. Hedef o siteye gittiğinde otomatik olarak zararlı yazılım bulaşır. Doğrudan hedefe gitmek yerine hedefin yolunun üzerinde pusu kurar.
 
-**Örnek senaryo:** Belirli bir sektördeki çalışanların sık kullandığı bir mesleki foruma zararlı kod yerleştirilir. Forumu ziyaret eden herkesin bilgisayarına otomatik olarak casus yazılım yüklenir. Saldırgan kimi hedeflediğini bilir, o kişilerin yolunu tahmin eder.
+**Örnek senaryo:** Belirli bir sektördeki çalışanların sık kullandığı bir mesleki foruma zararlı kod yerleştirilir. Forumu ziyaret eden herkesin bilgisayarına otomatik olarak casus yazılım (spyware) yüklenir. Saldırgan kimi hedeflediğini bilir, o kişilerin yolunu tahmin eder.
 
 ### 8. Omuz Sörfü (Shoulder Surfing)
 

@@ -40,7 +40,7 @@ Güvenli SDLC'nin en bilinen çerçevesi Microsoft SDL'dir. [Tehdit Modelleme Ç
 **Saldırgan gözüyle:** Saldırgan, kodundaki açığı aramaz. Senin "daha sonra düzeltiriz" diye ertelediğin teknik borcu arar. Bir TODO yorumu, bir `// FIXME`, bir kapalı Jira bileti: hepsi saldırgana "burada bir açık var" der.
 
 {{< scenario label="Senaryo: Hatalı Hızlı Yayınlama" >}}
-Ekip, yeni bir ödeme sayfasını iki haftada yayınlamak (shipping) zorunda. Tasarım aşamasında tehdit modellemesi atlandı. Kod yazıldı, test edildi, üretime alındı. İki ay sonra bir siber güvenlik araştırmacısı, ödeme sayfasında SQL injection (SQL enjeksiyonu) açığı buldu. Şirketin veri ihlali maliyeti: 500.000 TL. Tehdit modellemesi yapsalardı 2 saat sürecek, maliyet 0 TL olacaktı. Şimdi açığı kapatmak, müşterilere bildirim göndermek, KVKK cezası ödemek ve itibar onarımıyla uğraşmak zorundalar.
+Ekip, yeni bir ödeme sayfasını iki haftada yayınlamak (shipping) zorunda. Tasarım aşamasında tehdit modellemesi (threat modeling) atlandı. Kod yazıldı, test edildi, üretime alındı. İki ay sonra bir siber güvenlik araştırmacısı, ödeme sayfasında SQL injection (SQL enjeksiyonu) açığı buldu. Şirketin veri ihlali maliyeti: 500.000 TL. Tehdit modellemesi yapsalardı 2 saat sürecek, maliyet 0 TL olacaktı. Şimdi açığı kapatmak, müşterilere bildirim göndermek, KVKK (Kişisel Verilerin Korunması Kanunu) cezası ödemek ve itibar onarımıyla uğraşmak zorundalar.
 {{< /scenario >}}
 
 ## 55.2 Sola Kaydırma (Shift-Left) Felsefesi
@@ -72,7 +72,7 @@ Saltzer ve Schroeder'in 1975'te yazdığı sekiz tasarım ilkesi bugün hâlâ g
 
 **1. En Az Yetki (Least Privilege):** Bir kullanıcı, işlem veya program, görevini yerine getirmek için yalnızca gereken en düşük yetkiye sahip olmalıdır. Bir raporlama servisinin veritabanına yazma yetkisi olmamalıdır. Sadece okuma yeterlidir.
 
-**2. Derinlemesine Savunma (Defense in Depth):** Tek bir savunma hattına güvenme. Bir saldırgan güvenlik duvarını geçerse, kimlik doğrulama durdurmalı. Kimlik doğrulamayı geçerse, erişim kontrolü durdurmalı. Erişim kontrolünü geçerse, veri şifreli olmalı. Katmanlar çoğaldıkça saldırganın işi zorlaşır.
+**2. Derinlemesine Savunma (Defense in Depth):** Tek bir savunma hattına güvenme. Bir saldırgan güvenlik duvarını (firewall) geçerse, kimlik doğrulama durdurmalı. Kimlik doğrulamayı geçerse, erişim kontrolü durdurmalı. Erişim kontrolünü geçerse, veri şifreli olmalı. Katmanlar çoğaldıkça saldırganın işi zorlaşır.
 
 **3. Güvenli Varsayılanlar (Fail-Safe Defaults):** Bir şeyler ters gittiğinde sistem en güvenli duruma düşmelidir. Erişim kararsız kalırsa, varsayılan "reddet" olmalıdır. Bir hata durumunda "izin ver" değil "izin reddet" davranışı benimsenmelidir.
 
@@ -106,7 +106,7 @@ Kod inceleme (code review), başka bir geliştiricinin (veya güvenlik uzmanın�
 1. **Girdi doğrulama (input validation):** Dışarıdan gelen her veri doğrulanıyor mu? Tip, uzunluk, format kontrolü var mı?
 2. **Çıktı kodlama (output encoding):** Veri ekrana basılmadan önce kodlanıyor mu? (XSS savunması)
 3. **Kimlik doğrulama (authentication):** Doğru uygulanmış mı? Parola hash (özet)'leniyor mu?
-4. **Yetkilendirme (authorization):** Her istekte yetki kontrolü yapılıyor mu? IDOR açığı var mı?
+4. **Yetkilendirme (authorization):** Her istekte yetki kontrolü yapılıyor mu? IDOR (Güvensiz Doğrudan Nesne Erişimi, İng. Insecure Direct Object Reference) açığı var mı?
 5. **Gizli anahtar yönetimi (secret management):** Kodda, commit mesajında, loglarda gizli anahtar (secret) var mı?
 6. **Hata yönetimi (error handling):** Hata mesajları hassas bilgi sızdırıyor mu? Yığın izi (stack trace) kullanıcıya gösteriliyor mu?
 7. **Bağımlılıklar (dependencies):** Yeni eklenen kütüphane bilinen bir açığa sahip mi?
@@ -141,7 +141,7 @@ SBOM (Yazılım Bileşen Listesi), bir yazılımın kullandığı tüm bileşenl
 {{< /accordion >}}
 
 {{< accordion question="STRIDE ile OWASP Top 10 farkı nedir?" id="stride-owasp" >}}
-STRIDE bir tehdit modelleme çerçevesidir: "sisteme kim, nasıl saldırabilir?" sorusuna sistematik cevap arar. OWASP Top 10 ise bir risk listesidir: "web uygulamalarında en kritik 10 sorun nedir?" STRIDE tasarım aşamasında mimariyi analiz etmek için, OWASP ise geliştirme aşamasında kodun kalitesini ölçmek için kullanılır. İkisi birbirini tamamlar.
+STRIDE (Spoofing, Tampering, Repudiation, Information Disclosure, Denial of Service, Elevation of Privilege) bir tehdit modelleme çerçevesidir: "sisteme kim, nasıl saldırabilir?" sorusuna sistematik cevap arar. OWASP Top 10 ise bir risk listesidir: "web uygulamalarında en kritik 10 sorun nedir?" STRIDE tasarım aşamasında mimariyi analiz etmek için, OWASP ise geliştirme aşamasında kodun kalitesini ölçmek için kullanılır. İkisi birbirini tamamlar.
 {{< /accordion >}}
 
 {{< scenario label="Senaryo: CVE Önceliklendirme" >}}

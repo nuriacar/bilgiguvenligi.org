@@ -54,7 +54,7 @@ Kişisel veri güvenliğinin takibi, ihlallerin tespit edilmesi için zorunludur
 - Sistem loglarını merkezi olarak topla (SIEM)
 - Şüpheli erişim girişimlerini izle ve uyarı ver
 - Log kayıtlarını değiştirilemez şekilde sakla
-- Zafiyet taramaları ve sızma testleri yap
+- Zafiyet (vulnerability) taramaları ve sızma testleri (penetration test) yap
 
 {{< scenario label="Senaryo: Log Sayesinde" >}}
 Kurum veritabanına yapılan şüpheli bir sorgu log sistemi tarafından tespit edildi. Erişim, hafta sonu normal olmayan saatlerde, farklı bir lokasyondan yapılmıştı. İhlal, veri sızmadan önce engellendi. Log olmasaydı, ihlal aylar sonra fark edilebilirdi.
@@ -62,7 +62,7 @@ Kurum veritabanına yapılan şüpheli bir sorgu log sistemi tarafından tespit 
 
 ## 42.4 Bulut Güvenliği
 
-Kişisel verilerin bulutta depolanması, KVKK kapsamında özel dikkat gerektirir.
+Kişisel verilerin bulutta depolanması, KVKK (Kişisel Verilerin Korunması Kanunu) kapsamında özel dikkat gerektirir.
 
 - Bulut hizmet sağlayıcısı ile **işleme sözleşmesi** imzala
 - Verinin bulutta **nerede** saklandığını (data residency) bil
@@ -108,7 +108,7 @@ Yedekleme, veri kaybına karşı son savunma hattıdır.
 - Yedekleri de **şifrele**
 - Yedekleri **ağ dışında tut** (sadece sistem yöneticisi erişebilmeli)
 - **Fidye yazılımına karşı:** Ransomware (fidye yazılımı) hem canlı veriyi hem ağda duran yedekleri şifreleyebilir. Yedeklerin ağ dışında (offline) olması, son savunma hattıdır
-- **Olay müdahale planı:** İhlal durumunda kim, ne yapacak? Zaman çizelgesi net olmalı
+- **Olay müdahale (incident response) planı:** İhlal durumunda kim, ne yapacak? Zaman çizelgesi net olmalı
 - **İhlal bildirimi:** İhlali öğrendiğin andan itibaren en geç 72 saat içinde Kurula bildir. Etkilenen kişilere de makul olan en kısa sürede haber ver
 
 {{< dodont >}}
@@ -128,7 +128,7 @@ DLP, kişisel verinin kurum dışına izinsiz çıkmasını engellemeye yarar am
 {{< /accordion >}}
 
 {{< accordion question="Yama yönetimi (patch management) KVKK açısından neden kritik?" id="yama-yonetimi" >}}
-Bilinen bir zafiyetin yaması çıktıktan sonra kapatılmaması, "gerekli teknik tedbirin alınmaması" olarak değerlendirilebilir. 2017'deki Equifax ihlali, yaması Mart'ta çıkmış bir zafiyetin aylarca kapatılmamasından kaynaklandı. Kritiklik sırasına göre yama SLA'sı tanımla, uygulanmayı test et, doğrula. Yama yapılmadığı belgelendirilemezse, ihlal anında "elimizden gelmiyordu" savunması geçersizdir.
+Bilinen bir zafiyetin yaması çıktıktan sonra kapatılmaması, "gerekli teknik tedbirin alınmaması" olarak değerlendirilebilir. 2017'deki Equifax ihlali, yaması Mart'ta çıkmış bir zafiyetin aylarca kapatılmamasından kaynaklandı. Kritiklik sırasına göre yama SLA'sı (Hizmet Seviyesi Anlaşması, İng. Service Level Agreement) tanımla, uygulanmayı test et, doğrula. Yama yapılmadığı belgelendirilemezse, ihlal anında "elimizden gelmiyordu" savunması geçersizdir.
 {{< /accordion >}}
 
 ## İlgili Bölümler

@@ -6,7 +6,7 @@ hero: '/img/hero/siber-zorbalik-ve-dijital-siddet.webp'
 
 Telefonuna bir mesaj geldi. Tanımadığın birinden. Önce kötü bir şey değil, belki selam verdi. Sonra daha sert konuşmaya başladı. Hakaret ediyor, seni tehdit ediyor, özel bilgilerini yayınlamakla korkutuyor. Midene bir ağrı saplanıyor. Telefonu eline almak istemiyorsun. Ama her açtığında aynı şey. İşte bu, dijital şiddettir.
 
-Siber zorbalık, İnternet üzerinden birine kasıtlı ve sürekli olarak zarar vermektir. Sosyal medyada, mesajlaşma uygulamalarında, oyunlarda, forumlarda olabilir. Çocuk, yetişkin, herkesin başına gelebilir. Özellikle seçim dönemlerinde, bir aday veya adayın destekçisi olarak hedef haline gelebilirsin.
+Siber zorbalık (cyberbullying), İnternet üzerinden birine kasıtlı ve sürekli olarak zarar vermektir. Sosyal medyada, mesajlaşma uygulamalarında, oyunlarda, forumlarda olabilir. Çocuk, yetişkin, herkesin başına gelebilir. Özellikle seçim dönemlerinde, bir aday veya adayın destekçisi olarak hedef haline gelebilirsin.
 
 **Özlü kural:** Ekranın arkasındaki kişi de gerçektir. Verdiğin zarar da.
 
@@ -86,7 +86,7 @@ Türkiye'de dijital şiddet suçtur. Başvurabileceğin yasalar:
 - **TCK 125:** Hakaret - 3 aydan 2 yıla kadar hapis veya adli para cezası
 - **TCK 134:** Özel hayatın gizliliğini ihlal - 1 yıldan 3 yıla kadar hapis. Özel görüntü veya sesleri ifşa etmek 2 yıldan 5 yıla kadar hapis
 - **TCK 136:** Kişisel verileri hukuka aykırı yayma - 2 yıldan 4 yıla kadar hapis
-- **KVKK:** Bir şirket veya kurum kişisel verilerini izinsiz kullandıysa önce ona yazılı başvur, sonuç alamazsan Kişisel Verileri Koruma Kurulu'na şikayet et
+- **KVKK (Kişisel Verilerin Korunması Kanunu):** Bir şirket veya kurum kişisel verilerini izinsiz kullandıysa önce ona yazılı başvur, sonuç alamazsan Kişisel Verileri Koruma Kurulu'na şikayet et
 
 {{< alert level="warning" >}}
 Hakaret, ısrarlı takip ve özel hayatın gizliliğini ihlal kural olarak şikayete bağlıdır. Süre, olayı ve failin kim olduğunu öğrendiğin günden itibaren 6 aydır. Bekleme. Ayrıntı: [Yasal Haklar ve Başvuru Yolları](/yasal-haklar/)

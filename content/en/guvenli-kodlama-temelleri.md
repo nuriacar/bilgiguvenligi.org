@@ -7,7 +7,7 @@ hero: '/img/hero/lisans.webp'
 
 In 2017, Equifax, one of the largest credit reporting companies in the world, lost the data of about 147 million people. The cause? A known vulnerability in the Apache Struts library (CVE-2017-5638). The patch had been out for two months, and nobody had applied it. The result: a settlement of at least 575 million dollars and a CEO who stepped down. The stolen data included names, dates of birth, more than 145 million US Social Security numbers and about 209,000 payment cards.
 
-**Rule of thumb:** Security is a process, not a feature. You don't bolt it on as a module at the end. It is in the way every line is written.
+**Rule of thumb:** Security is a process, not a feature. You don't bolt it on as a module at the end. It's in the way every line is written.
 
 **Quick tip:** Run `grep -ri "os.system\|eval(\|innerHTML" .` in your code repository. Every line it prints is a potential vulnerability and deserves a look.
 
@@ -81,9 +81,9 @@ Saltzer and Schroeder published eight design principles in 1975, and they still 
 
 **5. Economy of Mechanism:** The simpler the design, the fewer the flaws. In a complex system you won't find the hole, but an attacker will. In security design, simple beats complex.
 
-**6. Open Design:** Security must come from sound design, not from keeping the design secret. "Security by obscurity" does not hold up. Algorithms such as AES and RSA are public, everyone can study them, and with proper key sizes and correct use there is still no practical way to break them with today's computers.
+**6. Open Design:** Security must come from sound design, not from keeping the design secret. "Security by obscurity" doesn't hold up. Algorithms such as AES and RSA are public, everyone can study them, and with proper key sizes and correct use there is still no practical way to break them with today's computers.
 
-**7. Separation of Duties:** A critical operation should not depend on one person's approval. Money transfers, data deletion and granting admin rights should need two people. That way a single insider can't bring the system down.
+**7. Separation of Duties:** A critical operation shouldn't depend on one person's approval. Money transfers, data deletion and granting admin rights should need two people. That way a single insider can't bring the system down.
 
 **8. Psychological Acceptability:** When security makes work difficult, people work around it. A system that asks for a complex password ten times a day ends up with passwords on sticky notes. Balance security with ease of use.
 
@@ -92,10 +92,10 @@ Saltzer and Schroeder published eight design principles in 1975, and they still 
 + Plan security at the design stage
 + Make the system fall into its safest state on error
 + Spread your defenses over more than one layer
-- Rely on obscurity for security
-- Mistake a complex architecture for a "more secure" one
-- Leave security to the testing phase
-- Tell developers to "write it securely" without training them
+- Don't rely on obscurity for security
+- Don't mistake a complex architecture for a "more secure" one
+- Don't leave security to the testing phase
+- Don't tell developers to "write it securely" without training them
 {{< /dodont >}}
 
 ## 55.4 A Culture of Code Review
@@ -121,7 +121,7 @@ Treat code review as an attacker simulation. For every pull request, ask one que
 
 The security world uses a set of standards so that everyone speaks the same language:
 
-**CWE (Common Weakness Enumeration):** A catalog of types of software weakness. Each type gets a CWE ID. For example, CWE-89 is SQL injection, CWE-79 is XSS and CWE-78 is OS command injection. It is maintained by the MITRE Corporation. CWE answers "what is this kind of mistake called?"
+**CWE (Common Weakness Enumeration):** A catalog of types of software weakness. Each type gets a CWE ID. For example, CWE-89 is SQL injection, CWE-79 is XSS and CWE-78 is OS command injection. It's maintained by the MITRE Corporation. CWE answers "what is this kind of mistake called?"
 
 **CVE (Common Vulnerabilities and Exposures):** A record of specific, publicly known vulnerabilities. Each one gets a CVE ID, such as CVE-2021-44228 for Log4Shell. It answers "which product, in which version, has which vulnerability?" You can search the records at cve.org, in the US National Vulnerability Database (NVD) and in the European Vulnerability Database (EUVD) run by ENISA.
 
@@ -149,7 +149,7 @@ STRIDE is a threat modeling framework: a systematic way to ask "who could attack
 Monday morning, an email arrives: "Critical vulnerability in Log4j 2.14.1 (CVE-2021-44228, CVSS 10.0)." Someone on the team panics: "Should we shut everything down?" The right approach: check the SBOM first and find out which systems use Log4j. Then prioritize them, with internet-facing systems at the top. Patch, test, deploy. While you wait for the patch, apply the vendor's temporary mitigations and look for signs that someone already got in. CVSS 10.0 means "critical". It doesn't mean "panic". Working through a list is always faster than running in circles.
 {{< /scenario >}}
 
-**Real incident:** Go back to Equifax for a moment. The security team did order the patch. Nobody checked that it had actually been applied. That missing check cost the company at least 575 million dollars in a settlement with US authorities, cost the CEO his job and cost about 147 million people their privacy. Ordering a patch is not patching. Verify it.
+**Real incident:** Go back to Equifax for a moment. The security team did order the patch. Nobody checked that it had actually been applied. That missing check cost the company at least 575 million dollars in a settlement with US authorities, cost the CEO his job and cost about 147 million people their privacy. Ordering a patch isn't patching. Verify it.
 
 {{< checklist title="Secure Coding Fundamentals Checklist" >}}
 - Security requirements were collected at the start of the project

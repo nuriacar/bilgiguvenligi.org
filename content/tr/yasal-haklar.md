@@ -4,7 +4,7 @@ description: 'KVKK, siber suçlar ve şantaj konusunda yasal hakların ve başvu
 hero: '/img/hero/yasal-haklar.webp'
 ---
 
-Siber saldırıya uğradın. Telefonunda casus yazılım var, hesapların çalındı ya da şantaj yapılıyor. İlk içgüdün her şeyi silmek, telefonu fabrika ayarlarına döndürmek, her şeyden kurtulmak. Ama dur. Silmeden önce bir dakika düşün: o deliller, senin en büyük hukuki silahın. Onları silersen, saldırganın sana neler yaptığını kanıtlayamazsın. Dijital saldırıya uğradığında ilk yapman gereken şey teknik değil, hukukidir.
+Siber saldırıya uğradın. Telefonunda casus yazılım (spyware) var, hesapların çalındı ya da şantaj yapılıyor. İlk içgüdün her şeyi silmek, telefonu fabrika ayarlarına döndürmek, her şeyden kurtulmak. Ama dur. Silmeden önce bir dakika düşün: o deliller, senin en büyük hukuki silahın. Onları silersen, saldırganın sana neler yaptığını kanıtlayamazsın. Dijital saldırıya uğradığında ilk yapman gereken şey teknik değil, hukukidir.
 
 **Özlü kural:** Dijital saldırıya uğradığında yapman gereken ilk şey teknik değil hukukidir. Delili koru, savcılığa git, konuş.
 
@@ -41,7 +41,7 @@ Kişiler arasındaki haberleşmenin gizliliğini ihlal eden kişi cezalandırıl
 {{< /accordion >}}
 
 {{< accordion question="KVKK 6698: Kişisel Verilerin Korunması Kanunu" id="kvkk6698" >}}
-Kişisel verilerin işlenmesinde kişinin temel hak ve özgürlüklerini korumak amacıyla çıkarılmıştır. Veri sorumlusu, kişisel verileri hukuka uygun, doğru ve gerektiğinde güncel olarak işlemek zorundadır. Kişisel verilerinin hukuka aykırı işlenmesine karşı başvuru hakkın vardır. Sıra önemlidir:
+Kişisel verilerin işlenmesinde kişinin temel hak ve özgürlüklerini korumak amacıyla çıkarılmıştır. Veri sorumlusu (data controller), kişisel verileri hukuka uygun, doğru ve gerektiğinde güncel olarak işlemek zorundadır. Kişisel verilerinin hukuka aykırı işlenmesine karşı başvuru hakkın vardır. Sıra önemlidir:
 
 1. Önce veri sorumlusuna (veriyi işleyen şirkete veya kuruma) yazılı başvur. En geç 30 gün içinde ücretsiz cevap vermek zorundadır.
 2. Başvurun reddedilirse, cevap yetersizse veya süresinde cevap gelmezse Kişisel Verileri Koruma Kurulu'na şikayet et. Süren, cevabı öğrendiğin günden itibaren 30 gün, her durumda başvuru tarihinden itibaren 60 gündür.
@@ -49,7 +49,7 @@ Kişisel verilerin işlenmesinde kişinin temel hak ve özgürlüklerini korumak
 Önce veri sorumlusuna başvurmadan yapılan şikayeti Kurul incelemez. 2026 yılında idari para cezaları, ihlalin türüne göre 85.437 TL ile 17.092.242 TL arasındadır. Tutarlar her yıl 1 Ocak'ta yeniden belirlenir, güncelini kvkk.gov.tr'den kontrol et.
 {{< /accordion >}}
 
-{{< alert level="warning" >}}**Şikayet süresini kaçırma.** Hakaret, ısrarlı takip, haberleşmenin gizliliğini ihlal ve özel hayatın gizliliğini ihlal kural olarak şikayete bağlıdır. Süre, fiili ve failin kim olduğunu öğrendiğin günden itibaren 6 aydır (TCK 73). Hakarette şikayet hakkı, olayın üzerinden 2 yıl geçince her durumda biter. Emin değilsen bekleme, hemen başvur.{{< /alert >}}
+{{< alert level="warning" >}}**Şikayet süresini kaçırma.** Hakaret, ısrarlı takip (stalking), haberleşmenin gizliliğini ihlal ve özel hayatın gizliliğini ihlal kural olarak şikayete bağlıdır. Süre, fiili ve failin kim olduğunu öğrendiğin günden itibaren 6 aydır (TCK 73). Hakarette şikayet hakkı, olayın üzerinden 2 yıl geçince her durumda biter. Emin değilsen bekleme, hemen başvur.{{< /alert >}}
 
 ## 31.2 KVKK İdari Tedbirler
 
@@ -61,9 +61,9 @@ KVKK, veri sorumlularından hem idari hem teknik tedbirler almasını bekler. İ
 
 **Politika ve prosedürler:** Kişisel verilerin işlenmesi, saklanması, silinmesi ve aktarılması için yazılı politikalar hazırla. Politikaları tüm çalışanlara bildir ve imzalat.
 
-**Kişisel verilerin mümkün olduğunca azaltılması:** Gerekmediği sürece kişisel veri toplama. Toplanan verileri amaca uygun olarak sınırlandır. İşlem tamamlandığında verileri sil veya anonimleştir.
+**Kişisel verilerin mümkün olduğunca azaltılması:** Gerekmediği sürece kişisel veri toplama. Toplanan verileri amaca uygun olarak sınırlandır. İşlem tamamlandığında verileri sil veya anonimleştir (anonymization).
 
-**Veri işleyenler ile ilişkilerin yönetimi:** Verilerini işleyen üçüncü taraflarla sözleşme yap. Sözleşmede KVKK uyumluluğunu, veri güvenliğini ve ihlal bildirim yükümlülüğünü açıkça belirt.
+**Veri işleyenler (data processor) ile ilişkilerin yönetimi:** Verilerini işleyen üçüncü taraflarla sözleşme yap. Sözleşmede KVKK uyumluluğunu, veri güvenliğini ve ihlal bildirim yükümlülüğünü açıkça belirt.
 
 ## 31.3 KVKK Teknik Tedbirler
 
@@ -98,7 +98,7 @@ Her kurum farklı konularda yetkilidir. Doğru kuruma başvurmak süreci hızlan
 <tbody>
 <tr>
   <td><strong>Savcılık ve Siber Suçlarla Mücadele Şubesi</strong></td>
-  <td>Hesap çalınması, şantaj, dijital dolandırıcılık, kimlik hırsızlığı</td>
+  <td>Hesap çalınması, şantaj, dijital dolandırıcılık, kimlik hırsızlığı (identity theft)</td>
   <td>Cumhuriyet Başsavcılığına, en yakın karakola veya ilindeki Siber Suçlarla Mücadele Şubesi'ne dilekçe ile. Acil durumda 112. Bilgi: egm.gov.tr/siber</td>
   <td>Soruşturma numarası verilir. Deliller toplanır. Süre dosyaya göre değişir.</td>
 </tr>
@@ -111,7 +111,7 @@ Her kurum farklı konularda yetkilidir. Doğru kuruma başvurmak süreci hızlan
 <tr>
   <td><strong>Siber Güvenlik Başkanlığı</strong></td>
   <td>Özel hayatının gizliliğini ihlal eden İnternet içeriği (5651 sayılı Kanun, madde 9/A)</td>
-  <td>İçeriğin tam adresini (URL), neden ihlal olduğunu ve kimlik bilgini yazarak doğrudan başvur. Bu yetki Temmuz 2026'da BTK'dan devredildi</td>
+  <td>İçeriğin tam adresini (URL), neden ihlal olduğunu ve kimlik bilgini yazarak doğrudan başvur. Bu yetki Temmuz 2026'da BTK'dan (Bilgi Teknolojileri ve İletişim Kurumu) devredildi</td>
   <td>Uygun bulunursa içeriğe erişim engellenir. Sen de talebini 24 saat içinde sulh ceza hakimine sunmak zorundasın, bu yüzden bir avukattan destek al.</td>
 </tr>
 <tr>

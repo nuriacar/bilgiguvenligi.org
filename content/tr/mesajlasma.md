@@ -8,7 +8,7 @@ Kahvaltı masasında çayını yudumlarken telefonuna bir mesaj düşüyor. "PTT
 
 Bu kadar mı kolay? Evet. Her gün binlerce kişi bu bir saniyelik tereddütü atlayıp tıklıyor. Çünkü mesaj tanıdık bir markanın adını taşıyor, telaş yaratıyor ve düşünmeye zaman bırakmıyor.
 
-**Saldırı zinciri:** Mesajlaşma uygulamaları, saldırganların en sevdiği hedeftir. Bir mesajla "Bunu gördün mü?" linki gönderilir. Link tıklanınca sahte bir giriş sayfası açılır. Parolanı girersin. Saldırgan elindeki parolayla gerçek hesabına girer. Artık tüm mesaj geçmişin, rehberin ve medyan saldırganın elindedir. Bu üç adımlık zincir mesajlaşma güvenliğinin en yaygın ihlalidir. Koruması basit: linklere tıklamadan önce kaynağı doğrula, iki adımlı doğrulama kullan.
+**Saldırı zinciri:** Mesajlaşma uygulamaları, saldırganların en sevdiği hedeftir. Bir mesajla "Bunu gördün mü?" linki gönderilir. Link tıklanınca sahte bir giriş sayfası açılır. Parolanı girersin. Saldırgan elindeki parolayla gerçek hesabına girer. Artık tüm mesaj geçmişin, rehberin ve medyan saldırganın elindedir. Bu üç adımlık zincir mesajlaşma güvenliğinin en yaygın ihlalidir. Koruması basit: linklere tıklamadan önce kaynağı doğrula, iki adımlı doğrulama (two-factor authentication, 2FA) kullan.
 
 **Hızlı ipucu:** 5 saniyede yap: WhatsApp Ayarları > Gizlilik > "Profil fotoğrafım" ve "Hakkımda" sadece rehberindekilere görünsün.
 
@@ -44,7 +44,7 @@ Bu kadar mı kolay? Evet. Her gün binlerce kişi bu bir saniyelik tereddütü a
 ## 9.4 Bilinmeyen Bağlantılar
 
 - **Kural:** WhatsApp, SMS veya e-posta ile gelen "Şok haber", "Seni böyle görüntülediler", "Hakkında çıkan haber" gibi linklere tıklama.
-- **Sonuç:** Bu linkler hesabını çalmak veya telefonuna casus yazılım bulaştırmak için kurulmuş tuzaktır.
+- **Sonuç:** Bu linkler hesabını çalmak veya telefonuna casus yazılım (spyware) bulaştırmak için kurulmuş tuzaktır.
 
 ## 9.5 Sosyal Mühendislik ve Telefonla Dolandırıcılık
 
@@ -58,7 +58,7 @@ Bu bölümdeki saldırı türlerinin detaylı analizi ve korunma yöntemleri iç
 - **Yap:** Telefonu kapat. İlgili kurumu kendin resmi numaradan ara ve durumu teyit et.
 - **Yapma:** Panikle, arayan kişiye hiçbir bilgi verme. Zaten gerçek bir durum olsa bile resmi kanaldan geri dönerler.
 
-**Örnek senaryo:** Türkiye'de sık görülen oltalama türleri PTT kargo SMS'i, e-Devlet giriş sayfası klonu ve sosyal yardım başvurusu dolandırıcılığıdır. Kötü niyetli kişiler, devlet kurumlarının veya bilinen markaların adını kullanarak sahte SMS'ler ve sahte web siteleri hazırlar. Kişi linke tıklayıp banka kartı veya parola bilgilerini girdiğinde parası çalınır. SMS ile gelen ödeme linkine tıklama; borcunu veya kargonu kurumun resmi sitesinden kendin kontrol et.
+**Örnek senaryo:** Türkiye'de sık görülen oltalama (phishing) türleri PTT kargo SMS'i, e-Devlet giriş sayfası klonu ve sosyal yardım başvurusu dolandırıcılığıdır. Kötü niyetli kişiler, devlet kurumlarının veya bilinen markaların adını kullanarak sahte SMS'ler ve sahte web siteleri hazırlar. Kişi linke tıklayıp banka kartı veya parola bilgilerini girdiğinde parası çalınır. SMS ile gelen ödeme linkine tıklama; borcunu veya kargonu kurumun resmi sitesinden kendin kontrol et.
 
 {{< scenario label="Senaryo: PTT Kargo SMS Dolandırıcılığı" >}}
 Telefonuna bir SMS gelir: "PTT Kargo: Paketin teslim edilemedi, teslimat ücreti ödemen gerekiyor. Ödeme için tıkla: ptt-kargo-odeme.com" Link gerçek bir PTT sayfası gibi görünür ama sahte. Tıkladığında banka kart bilgilerini isterler. SMS ile gelen ödeme linkine güvenme. Şüphelendiğinde kargo takip numarasını resmi siteden kontrol et.
@@ -188,7 +188,7 @@ Tails, bir USB belleğe kurulan ve bilgisayarında hiçbir iz bırakmayan bir i�
 ProtonMail, şifreli e-posta hizmetidir. Normal e-posta (Gmail, Yahoo, Hotmail) sağlayıcıları e-postalarına teknik olarak erişebilir. ProtonMail ise kutundaki mesajları şifreler. Karşı taraf da ProtonMail kullanıyorsa mesajı sadece sen ve alıcı okuyabilir.
 
 - **Ne işe yarar:** Kutunda saklanan e-postaların içeriğini hizmet sağlayıcı bile okuyamaz. İsviçre merkezlidir, sıkı gizlilik yasalarıyla korunur.
-- **Nasıl kullanılır:** proton.me adresinden ücretsiz hesap aç. Normal e-posta gibi kullan. İki ProtonMail kullanıcısı arasında mesajlar otomatik olarak uçtan uca şifrelenir. Gmail gibi başka bir adrese yazarsan, parola korumalı e-posta seçmedikçe uçtan uca şifreleme olmaz.
+- **Nasıl kullanılır:** proton.me adresinden ücretsiz hesap aç. Normal e-posta gibi kullan. İki ProtonMail kullanıcısı arasında mesajlar otomatik olarak uçtan uca şifrelenir (end-to-end encryption). Gmail gibi başka bir adrese yazarsan, parola korumalı e-posta seçmedikçe uçtan uca şifreleme olmaz.
 - **Önemli:** ProtonMail ücretsizdir ama sınırlı depolama sunar. Gelişmiş özellikler için ücretli plan gerekir.
 
 {{< alert level="tip" >}}

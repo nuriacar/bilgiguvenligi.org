@@ -4,7 +4,7 @@ description: 'Ücretsiz tehdit modelleme araçları, 5 kişilik ekiple 2 saatlik
 hero: '/img/hero/kontrol-kartlari.webp'
 ---
 
-Teoriyi öğrendin: STRIDE, PASTA, SDL. Peki bunu yarın nasıl uygulayacaksın? Tehdit modelleme yapmak için pahalı araçlar veya aylar sürecek projeler gerekmez. Beş kişi, iki saat, bir oda ve kağıt kalem. Bu kadar.
+Teoriyi öğrendin: STRIDE, PASTA, SDL (Güvenli Geliştirme Yaşam Döngüsü, İng. Security Development Lifecycle). Peki bunu yarın nasıl uygulayacaksın? Tehdit modelleme yapmak için pahalı araçlar veya aylar sürecek projeler gerekmez. Beş kişi, iki saat, bir oda ve kağıt kalem. Bu kadar.
 
 **Özlü kural:** Hiç yapmamaktansa kağıt-kalemle sade bir başlangıç bile muhteşemdir. Önemli olan başlamak.
 
@@ -75,7 +75,7 @@ Dört kural, oturumun başarısını belirler:
 {{< /dodont >}}
 
 {{< scenario label="Senaryo: İlk Oturum" >}}
-Beş kişilik ekip toplantı odasında toplandı. Hedef: müşteri kimlik doğrulama sisteminin tehdit modelini çıkarmak. İlk 15 dakikada herkes "bizi en çok ne korkutuyor" sorusuna cevap aradı. Sistem mimarı tahtaya veri akışını çizdi; yazılımcı hangi noktalarda dışarıdan girdi alındığını işaretledi. STRIDE analizinde, kimlik doğrulama uç noktasına yönelik sahtekarlık (spoofing) ve hizmet dışı bırakma riski ortaya çıktı. Oturum sonunda iki kritik tehdit için sorumlu ve iki haftalık teslim tarihi atandı. İlk oturum mükemmel değildi ama artık bir başlangıç noktası, çizilmiş bir diyagram ve sahiplenilmiş eylemler vardı.
+Beş kişilik ekip toplantı odasında toplandı. Hedef: müşteri kimlik doğrulama sisteminin tehdit modelini çıkarmak. İlk 15 dakikada herkes "bizi en çok ne korkutuyor" sorusuna cevap aradı. Sistem mimarı tahtaya veri akışını çizdi; yazılımcı hangi noktalarda dışarıdan girdi alındığını işaretledi. STRIDE (Spoofing, Tampering, Repudiation, Information Disclosure, Denial of Service, Elevation of Privilege) analizinde, kimlik doğrulama uç noktasına yönelik sahtekarlık (spoofing) ve hizmet dışı bırakma riski ortaya çıktı. Oturum sonunda iki kritik tehdit için sorumlu ve iki haftalık teslim tarihi atandı. İlk oturum mükemmel değildi ama artık bir başlangıç noktası, çizilmiş bir diyagram ve sahiplenilmiş eylemler vardı.
 {{< /scenario >}}
 
 {{< accordion question="Tehdit modellemesini ne sıklıkla tekrarlamalıyım?" id="tm-siklik" >}}

@@ -71,7 +71,7 @@ def get_user(email):
 Parameterized query'de veritabanı motoru SQL metnini önce derler, sonra parametreleri yerleştirir. Parametre asla SQL kodu olarak yorumlanmaz. `email` değişkeni ne içerirse içersin, sadece bir veri olarak kabul edilir.
 
 {{< alert level="critical" >}}
-Python'da string formatlama (f-string, .format(), %) SQL sorgularında ASLA kullanılmamalıdır. Hepsi injection açığı oluşturur. String birleştirme (+) de aynı şekilde yasaktır. Veritabanı sürücüsünün parameterized query API'sini kullan.
+Python'da string formatlama (f-string, .format(), %) SQL sorgularında ASLA kullanılmamalıdır. Hepsi injection açığı oluşturur. String birleştirme (+) de aynı şekilde yasaktır. Veritabanı sürücüsünün parameterized query API'sini (Uygulama Programlama Arayüzü, İng. Application Programming Interface) kullan.
 {{< /alert >}}
 
 **PostgreSQL örneği (psycopg2):**
@@ -177,7 +177,7 @@ XSS, saldırganın web sayfasına JavaScript kodu enjekte etmesidir. Kullanıcı
 
 **Stored XSS:** Saldırganın girdiği veri veritabanına kaydedilir ve her ziyaretçiye gösterilir. Yorum alanına JavaScript yazmak gibi. En tehlikeli türdür çünkü herkesi etkiler.
 
-**DOM-based XSS:** Sunucu değil, tarayıcıdaki JavaScript kodu kullanıcının verisini DOM'a yazar.
+**DOM-based XSS:** Sunucu değil, tarayıcıdaki JavaScript kodu kullanıcının verisini DOM'a (sayfanın tarayıcıdaki yapısı, İng. Document Object Model) yazar.
 
 ### Kötü Kod (Kırılgan)
 
@@ -348,7 +348,7 @@ Django, CSRF korumasını yeni projelerde açık getirir. Flask'ta Flask-WTF kur
 
 ## 56.5 Input Validation ve Output Encoding
 
-Tüm enjeksiyon türlerinin kök nedeni aynıdır: program, veriyi komuttan ayıramaz. Bu sorunu iki katmanda çözersin:
+Tüm enjeksiyon türlerinin kök nedeni (root cause) aynıdır: program, veriyi komuttan ayıramaz. Bu sorunu iki katmanda çözersin:
 
 ### Input Validation (Giriş Doğrulama)
 
@@ -441,7 +441,7 @@ Bir e-ticaret sitesinde ürün yorumları var. Kullanıcılar yorum yazabiliyor.
 - Çıktı kodlama (output encoding) hedef bağlama göre doğru yapılıyor
 {{< /checklist >}}
 
-**Gerçek olay:** Ekim 2015'te saldırganlar, İngiliz telekom şirketi TalkTalk'ın yıllar önce satın aldığı bir işletmeden kalan eski web sayfalarına SQL injection ile sızdı. 156.959 müşterinin kişisel verisine ulaştılar, bunların 15.656'sında banka hesap bilgisi de vardı. İngiltere veri koruma kurumu ICO 400.000 sterlin ceza kesti ve bu saldırının önleminin yıllardır bilindiğini vurguladı. Ders: unutulan sayfa da saldırı yüzeyidir. İnternette neyin açık olduğunu bil, hepsini test et.
+**Gerçek olay:** Ekim 2015'te saldırganlar, İngiliz telekom şirketi TalkTalk'ın yıllar önce satın aldığı bir işletmeden kalan eski web sayfalarına SQL injection ile sızdı. 156.959 müşterinin kişisel verisine ulaştılar, bunların 15.656'sında banka hesap bilgisi de vardı. İngiltere veri koruma kurumu ICO 400.000 sterlin ceza kesti ve bu saldırının önleminin yıllardır bilindiğini vurguladı. Ders: unutulan sayfa da saldırı yüzeyidir (attack surface). İnternette neyin açık olduğunu bil, hepsini test et.
 
 **Benzetme:** Enjeksiyon, bir garsona sipariş verirken "ayrıca kasaya gidip bana 1000 TL ver" cümlesini siparişin içine gizlemektir. Garson iki talimatı tek bir sipariş sanar ve ikisini de uygular. Parametreli sorgu, garsona "bu kelimeler sipariş değil, sadece not" diye ayrı bir kağıda yazmayı öğretmektir.
 

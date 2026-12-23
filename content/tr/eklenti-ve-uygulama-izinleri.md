@@ -14,7 +14,7 @@ Uygulama izinleri, cihazının kapılarıdır. Her uygulamaya tüm kapıları a�
 
 - **Ne demek:** Uygulama izni, bir uygulamanın telefonunun belirli bir özelliğine erişmesine izin vermektir. Kamera, mikrofon, konum, rehber, fotoğraflar, SMS, arama kaydı...
 - **Neden önemli:** Zararsız görünen bir uygulama, gizlice kameranı açıp seni izleyebilir, konumunu takip edebilir, rehberindeki herkesi toplayabilir.
-- **Kural:** En az yetki ilkesi: bir uygulama ne kadar az yetkiye sahipse o kadar güvenli.
+- **Kural:** En az yetki (least privilege) ilkesi: bir uygulama ne kadar az yetkiye sahipse o kadar güvenli.
 
 ## 10.2 Android Uygulama İzinleri
 
@@ -68,7 +68,7 @@ Bir uygulama sürekli arka planda konumunu takip ediyorsa bu şüphelidir. Ayarl
 
 - **Kural:** Sadece resmi uygulama mağazalarından (App Store, Google Play) uygulama indir.
 - **Neden:** Resmi mağazalar uygulamaları güvenlik taramasından geçirir. Dışarıdan indirilen uygulamalar denetlenmez.
-- **Android:** "Bilinmeyen kaynaklar" ayarını kapalı tut. Bir uygulamayı APK dosyası olarak indirip kurmak çok risklidir.
+- **Android:** "Bilinmeyen kaynaklar" ayarını kapalı tut. Bir uygulamayı APK (Android kurulum dosyası, İng. Android Package) dosyası olarak indirip kurmak çok risklidir.
 - **iPhone:** Sadece App Store'dan indir. "Kurumsal Uygulama" profillerine dikkat et; biri seni bilmediğin bir profili yüklemeye ikna ediyorsa bu bir saldırı olabilir.
 
 ## 10.6 Tarayıcı Eklentileri (Uzantılar) İzinleri

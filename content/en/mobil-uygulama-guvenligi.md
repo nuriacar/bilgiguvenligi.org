@@ -5,7 +5,7 @@ slug: 'mobile-app-security'
 hero: '/img/hero/cihaz-guvenligi.webp'
 ---
 
-Your banking app is live in the App Store. An attacker tricks a customer into installing a malicious root certificate. The customer opens the app and types a password. If the app does not use certificate pinning, the attacker may be able to route the traffic through a proxy and steal that password. If the app has no screen capture protection, the screen can be recorded. If it never notices that the phone is jailbroken or rooted, it keeps handling sensitive data on a device whose protections are gone. Mobile has a different attack surface from the web, and desktop thinking does not carry over.
+Your banking app is live in the App Store. An attacker tricks a customer into installing a malicious root certificate. The customer opens the app and types a password. If the app doesn't use certificate pinning, the attacker may be able to route the traffic through a proxy and steal that password. If the app has no screen capture protection, the screen can be recorded. If it never notices that the phone is jailbroken or rooted, it keeps handling sensitive data on a device whose protections are gone. Mobile has a different attack surface from the web, and desktop thinking doesn't carry over.
 
 Mobile app security has two sides. (1) Network: use certificate pinning to stop man-in-the-middle (MITM) attacks. (2) Device: protect data with secure storage, and use jailbreak and root detection to handle risky devices. OWASP MASVS (Mobile Application Security Verification Standard) is the industry standard.
 
@@ -33,9 +33,9 @@ A mobile app talks to its server over TLS. But if an attacker can get their own 
 - A company MDM profile may route traffic through a proxy
 - A firewall on the network may be doing TLS inspection
 
-Android already helps here: apps that target Android 7.0 (API level 24) or later do not trust user-installed certificate authorities by default. Pinning adds protection for the cases this does not cover, such as a rooted device or a compromised authority.
+Android already helps here: apps that target Android 7.0 (API level 24) or later don't trust user-installed certificate authorities by default. Pinning adds protection for the cases this doesn't cover, such as a rooted device or a compromised authority.
 
-Pinning does not protect against spyware that has fully taken over the device. In that case, the app itself can be watched.
+Pinning doesn't protect against spyware that has fully taken over the device. In that case, the app itself can be watched.
 
 On iOS 14 and later, you don't need to write code for pinning. Add the pins to your `Info.plist` file, and the system checks them on top of the normal certificate validation (expiry, domain name, chain):
 
@@ -84,12 +84,12 @@ val client = OkHttpClient.Builder()
 ```
 
 {{< alert level="warning" >}}
-Always include a backup pin. If the server's key changes, the main pin stops matching. Without a backup pin, the app cannot connect and you have to ship an emergency update. Generate the backup key in advance and store it somewhere safe, away from the server.
+Always include a backup pin. If the server's key changes, the main pin stops matching. Without a backup pin, the app can't connect and you have to ship an emergency update. Generate the backup key in advance and store it somewhere safe, away from the server.
 {{< /alert >}}
 
 ## 61.3 Secure Storage
 
-There are several ways to store data on a mobile device, and they are not equally safe.
+There are several ways to store data on a mobile device, and they aren't equally safe.
 
 ### iOS: Keychain
 
@@ -156,7 +156,7 @@ fun decrypt(iv: ByteArray, data: ByteArray): String {
 
 `EncryptedSharedPreferences` (Jetpack Security), which older guides recommend, was deprecated in 2025. Google now suggests using the Android Keystore directly.
 
-The Keystore can hold AES keys on API 23 and above. On most modern devices the key is hardware-backed and cannot be extracted.
+The Keystore can hold AES keys on API 23 and above. On most modern devices the key is hardware-backed and can't be extracted.
 
 ## 61.4 Jailbreak and Root Detection
 
@@ -264,12 +264,12 @@ apktool d bankapp.apk
 - **ProGuard / R8** (Android): code shrinking and obfuscation, built into the toolchain
 - **Guardsquare DexGuard:** stronger than R8, with anti-tampering
 - **iOS:** code obfuscation, plus detection of debuggers and tools such as Frida
-- **String encryption:** slows down reverse engineering but is not enough to protect a secret. Any value inside the app can eventually be extracted
+- **String encryption:** slows down reverse engineering but isn't enough to protect a secret. Any value inside the app can eventually be extracted
 - **Root and jailbreak detection** (see above)
 - **Play Integrity API** (Android): checks whether the device and app are trustworthy (it replaced SafetyNet Attestation)
 
 {{< scenario label="Example Scenario: Reverse Engineering a Banking App" >}}
-A penetration tester downloads a bank's app from Google Play, unpacks it with `apktool d` and reads the Smali code. There is a hardcoded API key: `a1b2c3d4...`. This key opens the bank's backend. The tester writes a separate client and uses the key to send sign-in and password reset requests to the backend, trying millions of leaked username and password pairs (credential stuffing) without hitting the rate limit of the normal app. The bank notices nothing. The fix: no hardcoded secrets, per-user authorization and rate limiting on the server, and app verification with App Attest and Play Integrity. Code obfuscation and RASP (Runtime Application Self-Protection) are extra layers.
+A penetration tester downloads a bank's app from Google Play, unpacks it with `apktool d` and reads the Smali code. There's a hardcoded API key: `a1b2c3d4...`. This key opens the bank's backend. The tester writes a separate client and uses the key to send sign-in and password reset requests to the backend, trying millions of leaked username and password pairs (credential stuffing) without hitting the rate limit of the normal app. The bank notices nothing. The fix: no hardcoded secrets, per-user authorization and rate limiting on the server, and app verification with App Attest and Play Integrity. Code obfuscation and RASP (Runtime Application Self-Protection) are extra layers.
 {{< /scenario >}}
 
 {{< dodont >}}
@@ -282,7 +282,7 @@ A penetration tester downloads a bank's app from Google Play, unpacks it with `a
 + **MAS-L2 profile:** For banking, health and critical infrastructure
 + **Hardened WebView:** Restrict the bridge between JavaScript and native code
 - **Don't embed secrets in code:** Keys, passwords and tokens can be extracted from the app
-- **Don't keep tokens or personal data in plain SharedPreferences or UserDefaults:** The content is not encrypted
+- **Don't keep tokens or personal data in plain SharedPreferences or UserDefaults:** The content isn't encrypted
 - **Don't turn off TLS validation:** A certificate error can be the sign of a real attack
 - **Don't export components without a reason:** exported="true" opens the door to every app
 - **Don't write a TrustManager that trusts all certificates:** It makes TLS worthless
@@ -301,11 +301,11 @@ A penetration tester downloads a bank's app from Google Play, unpacks it with `a
 - Deep links are verified (App Links / Universal Links) and their parameters are checked
 - Only the components that need it are exported
 - HTTPS only, plain HTTP disabled (Android: usesCleartextTraffic=false)
-- Certificate validation is not disabled in any build
+- Certificate validation isn't disabled in any build
 - No tokens or passwords in production logs
 {{< /checklist >}}
 
-**Example scenario:** A penetration tester finds hardcoded AWS credentials in a banking app. All it took was decompiling the Android APK: the access key was sitting in the code. With these credentials, the tester can open the bank's S3 bucket and see customers' KYC documents (ID cards, utility bills). No jailbreak or root was needed. The bank replaces the credentials at once, but it may never know who else found them first. And because those are identity documents, it may also face a breach notification duty under data protection law. Code in a mobile app is not like code on your server. Anyone can take it apart.
+**Example scenario:** A penetration tester finds hardcoded AWS credentials in a banking app. All it took was decompiling the Android APK: the access key was sitting in the code. With these credentials, the tester can open the bank's S3 bucket and see customers' KYC documents (ID cards, utility bills). No jailbreak or root was needed. The bank replaces the credentials at once, but it may never know who else found them first. And because those are identity documents, it may also face a breach notification duty under data protection law. Code in a mobile app isn't like code on your server. Anyone can take it apart.
 
 **Analogy:** If the website is the bank branch, the mobile app is closer to an ATM: it works out in the world, on a device outside your control. For that ATM:
 
@@ -334,5 +334,5 @@ Four precautions: (1) **Backup pin:** Always define at least 2 pins, one active 
 {{< /accordion >}}
 
 {{< accordion question="Our banking app uses biometric authentication. Is that enough?" id="mobile-biometric" >}}
-Biometrics alone are not enough. (1) **A biometric check is not a key,** it only answers "yes" or "no". Tie it to a cryptographic key (setUserAuthenticationRequired in the Keystore). (2) **Biometric binding:** If the fingerprints enrolled on the device change (a new finger is added), ask for the password again. (3) **Liveness detection:** If you run your own face recognition, for example when a customer opens an account remotely, it helps against photos, masks and deepfakes. (4) **Fallback:** Password or PIN if biometrics fail. (5) **Server-side validation:** Don't rely on the device alone. The backend should verify a signature made with the key that the biometric check unlocked.
+Biometrics alone aren't enough. (1) **A biometric check isn't a key,** it only answers "yes" or "no". Tie it to a cryptographic key (setUserAuthenticationRequired in the Keystore). (2) **Biometric binding:** If the fingerprints enrolled on the device change (a new finger is added), ask for the password again. (3) **Liveness detection:** If you run your own face recognition, for example when a customer opens an account remotely, it helps against photos, masks and deepfakes. (4) **Fallback:** Password or PIN if biometrics fail. (5) **Server-side validation:** Don't rely on the device alone. The backend should verify a signature made with the key that the biometric check unlocked.
 {{< /accordion >}}

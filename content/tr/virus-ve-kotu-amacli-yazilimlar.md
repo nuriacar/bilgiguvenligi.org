@@ -26,7 +26,7 @@ Bilgisayardaki dosyalara bulaşır, onları değiştirir ve kendini kopyalar. Ge
 Kendini faydalı bir uygulama gibi gösterir ama içinde zehir taşır. "Ücretsiz oyun", "Hızlı indir", "Video player" gibi şeylere dikkat et.
 
 ### Rootkit
-İşletim sisteminin en derin seviyesine yerleşir. Antivirüs programları tarafından bile tespit edilmesi çok zordur. Genelde devlet düzeyinde casus yazılımlarla birlikte kullanılır.
+İşletim sisteminin en derin seviyesine yerleşir. Antivirüs programları tarafından bile tespit edilmesi çok zordur. Genelde devlet düzeyinde casus yazılımlarla (spyware) birlikte kullanılır.
 
 ### Reklam Yazılımı (Adware)
 Çok sık rastlanır. Sürekli reklam açar, tarayıcını yönlendirir, bilgisayarını yavaşlatır. Can sıkıcıdır ama genelde veri toplamak içindir.

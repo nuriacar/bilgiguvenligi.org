@@ -5,15 +5,15 @@ slug: 'deepfakes'
 hero: '/img/hero/obje-maske.webp'
 ---
 
-Your phone rings. It is the voice of someone you love. "It's urgent, I'm in trouble, send money now." The voice is so real that you don't hesitate. But it isn't theirs. With a short recording of someone speaking, AI can now copy a voice convincingly. An interview, a phone call, a video on social media: all of it can be raw material. Deepfakes are no longer science fiction. They are an everyday tool of manipulation.
+Your phone rings. It's the voice of someone you love. "It's urgent, I'm in trouble, send money now." The voice is so real that you don't hesitate. But it isn't theirs. All AI needs now is a short recording of someone speaking, and it can copy the voice so well that you believe it. An interview, a phone call, a video on social media: any of these will do. Deepfakes aren't science fiction anymore. People use them every day to fool others.
 
 {{< alert level="tip" >}}Agree on a secret safe word with your family and close colleagues. When an urgent request comes by phone, ask for it. If the caller doesn't know the word, hang up and call the person back on a number you already have.{{< /alert >}}
 
-**Through the attacker's eyes:** A short sample of your voice is enough. Your videos, your voice messages, an interview: everything is material. If a friend calls and says "send money, it's urgent," don't trust your feelings. Trust the safe word you agreed on.
+**Through the attacker's eyes:** A short sample of your voice is enough. Your videos, your voice messages, an interview: they can use all of it. If a friend calls and says "send money, it's urgent," don't trust your feelings. Trust the safe word you agreed on.
 
 ## 40.1 What Is It?
 
-A deepfake is a fake video, audio recording or image made with artificial intelligence that imitates a real person's face, voice or movements. The technology has improved so much in recent years that someone without technical knowledge can produce convincing fake content in minutes.
+A deepfake is a fake video, audio recording or image made with artificial intelligence that imitates a real person's face, voice or movements. It has become so good in recent years that someone with no technical knowledge can make a believable fake in minutes.
 
 ## 40.2 Real Cases
 
@@ -21,31 +21,31 @@ A deepfake is a fake video, audio recording or image made with artificial intell
 
 In the first weeks of Russia's full-scale invasion of Ukraine, a video appeared that seemed to show President Volodymyr Zelenskyy telling his soldiers to lay down their arms. It was placed on the hacked website of the TV channel Ukraine 24 and spread on social media.
 
-It was exposed quickly. The head movements looked unnatural and the voice wasn't right. Zelenskyy answered with a video of his own on Telegram, and Meta removed the fake from its platforms. Ukrainian authorities had warned the public earlier that month that a fake of this kind might come, and that preparation helped.
+People saw through it quickly. The head movements looked unnatural and the voice wasn't right. Zelenskyy answered with a video of his own on Telegram, and Meta removed the fake from its platforms. Ukrainian authorities had warned the public earlier that month that a fake of this kind might come, and that warning helped.
 
 This one was crude. Later ones have been much better.
 
 **The Biden Robocall (January 2024)**
 
-Two days before the New Hampshire presidential primary in the United States, thousands of voters received a call in what sounded like President Joe Biden's voice, discouraging them from voting in the primary. The voice had been generated with AI. A political consultant admitted that he had ordered the calls and said he wanted to warn people about the dangers of AI. In February 2024, the US communications regulator, the FCC, confirmed that AI-generated voices in robocalls fall under existing restrictions, so they are illegal without the consent of the person called. In September 2024, it fined the consultant 6 million dollars. A New Hampshire jury acquitted him of the criminal charges in 2025.
+Two days before the New Hampshire presidential primary in the United States, thousands of voters received a call in what sounded like President Joe Biden's voice, discouraging them from voting in the primary. AI had made the voice. A political consultant admitted that he had ordered the calls and said he wanted to warn people about the dangers of AI. In February 2024, the US communications regulator, the FCC, confirmed that AI-generated voices in robocalls fall under existing restrictions, so they are illegal without the consent of the person called. In September 2024, it fined the consultant 6 million dollars. A New Hampshire jury acquitted him of the criminal charges in 2025.
 
 **The Slovak Election Recording (September 2023)**
 
-Two days before Slovakia's parliamentary election, a recording appeared that seemed to capture party leader Michal Šimečka and journalist Monika Tódová talking about rigging the election. Both denied it at once. But it came out during the 48-hour silence period before the vote, when media and politicians are supposed to hold back. That made it harder to correct. Whether it changed the result is disputed.
+Two days before Slovakia's parliamentary election, a recording appeared. In it, you seemed to hear party leader Michal Šimečka and journalist Monika Tódová talking about rigging the election. Both denied it at once. But it came out during the 48-hour silence period before the vote, when media and politicians are supposed to hold back. That made it harder to correct. Whether it changed the result is disputed.
 
 **The Voice of the Boss (2019)**
 
-The head of a British energy company got a call from his superior, the chief executive of the German parent company. The voice, the slight accent and the melody were right. He transferred 220,000 euros. The company's insurer said that the voice had been imitated with AI software.
+The head of a British energy company got a call from his superior, the chief executive of the German parent company. The voice, the slight accent, the way he spoke: all of it was right. He transferred 220,000 euros. The company's insurer said that the voice had been imitated with AI software.
 
 **The Fake Video Meeting (2024)**
 
-An employee of the engineering company Arup in Hong Kong joined a video call with the chief financial officer and several colleagues. All of them were fakes. After the call, the employee made 15 transfers worth 200 million Hong Kong dollars, about 25 million US dollars. Seeing a face on a screen is no longer proof.
+An employee of the engineering company Arup in Hong Kong joined a video call with the chief financial officer and several colleagues. All of them were fakes. After the call, the employee made 15 transfers worth 200 million Hong Kong dollars, about 25 million US dollars. Seeing a face on a screen doesn't prove anything anymore.
 
 **India's 2024 Election**
 
-Parties and supporters used AI-generated content widely in India's general election. Some of it "brought back" politicians who had died to address voters, in some cases with their own party's approval. Not every synthetic video is a secret attack, but voters have a right to know what they are watching.
+Parties and supporters used AI-generated content widely in India's general election. Some of it "brought back" politicians who had died to address voters, in some cases with their own party's approval. Not every AI video is a secret attack, but voters have a right to know what they are watching.
 
-**Example scenario:** The day before an election, a short voice message in a party leader's voice lands in campaign groups: "Don't go to the polls tomorrow, we are going to challenge the election." The voice has been cloned. Attacks like this can mislead voters, give teams false instructions or start a crisis.
+**Example scenario:** The day before an election, a short voice message in a party leader's voice lands in campaign groups: "Don't go to the polls tomorrow, we are going to challenge the election." The voice is a copy made with AI. A message like this can mislead voters, send teams the wrong way or start a crisis.
 
 ## 40.3 How Can It Affect You?
 
@@ -60,7 +60,7 @@ Parties and supporters used AI-generated content widely in India's general elect
 <tbody>
 <tr>
   <td><strong>Voice cloning</strong></td>
-  <td>The caller sounds like a politician, your boss or a family member. In fact the voice was cloned with AI. They say "Send money urgently" or "Give me this information."</td>
+  <td>The caller sounds like a politician, your boss or a family member. But AI copied that voice. They say "Send money urgently" or "Give me this information."</td>
 </tr>
 <tr>
   <td><strong>Video manipulation</strong></td>
@@ -90,13 +90,13 @@ Parties and supporters used AI-generated content widely in India's general elect
 
 **Check through another channel:**
 - If someone asks for something by phone, hang up and contact them another way: call their saved number, write on Signal or ask face to face.
-- Be suspicious of every call that rushes you.
-- At work, never approve a payment or a change of bank details on the basis of one call or one video meeting. Require a second person and a second channel.
+- If a call tries to rush you, be suspicious.
+- At work, never approve a payment or a change of bank details on the basis of one call or one video meeting. Always have a second person check it, and check it a second way.
 
 **Signs in audio:**
 - Unnatural pauses or a very flat tone.
 - Wrong pronunciation of names, foreign words or rare terms.
-- Electronic artifacts: with good headphones, you may hear a metallic sound.
+- Strange electronic sounds: with good headphones, you may hear something metallic.
 
 **Signs in video:**
 - A small delay between the lips and the sound.
@@ -104,11 +104,11 @@ Parties and supporters used AI-generated content widely in India's general elect
 - Light and shadow that don't match.
 - Blinking far more or far less than normal.
 
-{{< alert level="warning" >}}These signs only help in one direction. If you find them, be suspicious. If you don't find them, that proves nothing, because good deepfakes no longer show them. The context, the source and a second channel tell you more than your eyes and ears.{{< /alert >}}
+{{< alert level="warning" >}}These signs only help in one direction. If you find them, be suspicious. If you don't find them, that proves nothing, because good deepfakes no longer show them. Ask where it came from, whether it makes sense, and check it another way. That tells you more than your eyes and ears.{{< /alert >}}
 
 **For organizations and public figures:**
-- Decide in advance which channels you use for important statements, and tell the public. People should be able to confirm any statement there.
-- When a fake appears, compare it quickly with your original recordings, deny it without delay and ask the platforms to remove it.
+- Decide ahead of time where you'll post important statements, and tell people. Then they always know where to check.
+- When a fake appears, compare it quickly with your original recordings, say right away that it's fake and ask the platforms to remove it.
 - Get legal advice. Depending on the country, laws on personality rights, defamation, elections, privacy or synthetic media may apply.
 
 {{< dodont >}}
@@ -117,7 +117,7 @@ Parties and supporters used AI-generated content widely in India's general elect
 + Check lip sync and facial movements in videos
 + [best] Use verification channels announced in advance for important statements
 - Don't immediately believe a call that rushes you
-- Don't trust information that comes from a single channel
+- Don't trust something you've only heard from one place
 - Don't assume something is real because the sound or picture is good
 - Don't stay silent when a fake video about you is spreading
 {{< /dodont >}}
@@ -142,20 +142,20 @@ Your country is in a crisis. A video of the president appears on the website of 
 
 **2. Voice cloning:** AI copies a person's voice and makes it say anything. Even a short sample can give good results. Example: the Biden robocall.
 
-**3. Puppet master:** One person's movements and expressions are transferred to another person's image. You see them speak and move, but it is synthetic.
+**3. Puppet master:** AI takes one person's movements and expressions and puts them onto a picture of someone else. You see that person speak and move, but none of it is real.
 
-**4. Text to video:** AI models create a realistic video from a written description alone. The quality is improving fast.
+**4. Text to video:** You type what you want to see, and AI makes a realistic video of it. It's getting better fast.
 {{< /accordion >}}
 
 **Attack chain:** A deepfake attack has three steps:
 
 1. **Step one:** The attacker collects enough audio, video or photos of the target, usually from open social media profiles.
 2. **Step two:** They use this material with an AI tool to create convincing fake content.
-3. **Step three:** They spread it, or send it privately. A reputation is damaged, voters are misled or someone is blackmailed.
+3. **Step three:** They spread it, or send it privately. It ruins someone's name, misleads voters or is used for blackmail.
 
-The most frightening thing about deepfakes is that a completely innocent person can become a victim. To lower the risk:
+The scariest thing about deepfakes is that it can happen to someone who has done nothing at all. You can make it less likely:
 
-- Keep your digital footprint small
+- Leave as little of yourself online as you can (your digital footprint)
 - Don't share your photos and voice recordings publicly without a reason
 - Check suspicious videos and images with a reverse image search
 

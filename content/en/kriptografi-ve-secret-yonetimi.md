@@ -101,7 +101,7 @@ national_id = decrypt_national_id(row['national_id_encrypted'])
 **What is Fernet?** A high-level encryption API in the Python `cryptography` library, built on AES-128-CBC + HMAC-SHA256. It handles encryption and integrity checking in one step. The IV and timestamp are generated for you, and one call creates a suitable key. That leaves very little room for mistakes.
 
 {{< alert level="info" >}}
-**What data protection law says:** The GDPR names encryption and pseudonymization as examples of suitable security measures (Article 32). If a breach happens, you may not have to inform the affected people when the data was unintelligible to the attacker, for example because it was encrypted (Article 34). That only helps if the key did not leak too. Turkey's KVKK requires "all necessary technical and organizational measures" (Article 12), without naming encryption in that article. The two regimes are separate, and other countries have their own rules. This is general information, not legal advice.
+**What data protection law says:** The GDPR names encryption and pseudonymization as examples of suitable security measures (Article 32). If a breach happens, you may not have to inform the affected people when the data was unintelligible to the attacker, for example because it was encrypted (Article 34). That only helps if the key didn't leak too. Turkey's KVKK requires "all necessary technical and organizational measures" (Article 12), without naming encryption in that article. The two regimes are separate, and other countries have their own rules. This is general information, not legal advice.
 {{< /alert >}}
 
 ### Finer Control with AES-GCM
@@ -188,7 +188,7 @@ JWT_SECRET=32-byte-random-string-here
 
 ### Better: Vault Solutions
 
-Environment variables can leak too (process listings, crash dumps, logs). It is safer to keep secrets in a central vault:
+Environment variables can leak too (process listings, crash dumps, logs). It's safer to keep secrets in a central vault:
 
 ```python
 # HashiCorp Vault example
@@ -209,7 +209,7 @@ db_password = secret['data']['data']['password']
 ```
 
 What Vault gives you:
-- Secrets are not logged in plain text (only access to them is)
+- Secrets aren't logged in plain text (only access to them is)
 - Dynamic secrets (short-lived passwords, from engines that support them, such as the database engine)
 - Automatic rotation (changes the password at the interval you set)
 - An audit trail (who accessed which secret, and when)
@@ -249,12 +249,12 @@ unique_id = secrets.token_hex(16)
 ```
 
 {{< alert level="warning" >}}
-Do NOT use Python's `random` module for cryptography. `random` relies on a pseudorandom number generator called the Mersenne Twister. If someone works out its internal state, they can predict every "random" number that follows. For cryptography, always use the `secrets` module, which draws on the operating system's secure random source.
+Don't use Python's `random` module for cryptography. `random` relies on a pseudorandom number generator called the Mersenne Twister. If someone works out its internal state, they can predict every "random" number that follows. For cryptography, always use the `secrets` module, which draws on the operating system's secure random source.
 {{< /alert >}}
 
 ### Key Rotation
 
-A key should not live forever. Even if you don't suspect a leak, rotate it regularly:
+A key shouldn't live forever. Even if you don't suspect a leak, rotate it regularly:
 
 ```python
 # Key rotation strategy
@@ -283,7 +283,7 @@ def decrypt_data(version: str, ciphertext: bytes) -> bytes:
 
 ### HSM (Hardware Security Module)
 
-An HSM offers the highest level of key protection. It is a hardware device that physically protects keys. The key is used inside the HSM and is not exposed in plain text outside it. HSMs are used in banking, government and military systems.
+An HSM offers the highest level of key protection. It's a hardware device that physically protects keys. The key is used inside the HSM and isn't exposed in plain text outside it. HSMs are used in banking, government and military systems.
 
 Managed and software alternatives:
 - AWS KMS (Key Management Service)
@@ -345,7 +345,7 @@ A developer leaves an AWS access key in the code and pushes it to a public GitHu
 {{< /scenario >}}
 
 {{< checklist title="Cryptography and Secrets Management Checklist" >}}
-- MD5, SHA-1, DES, RC4 and ECB mode are not in use
+- MD5, SHA-1, DES, RC4 and ECB mode aren't in use
 - Data at rest is encrypted with AES-256-GCM or Fernet
 - Data in transit uses TLS, with no verify=False
 - No hardcoded secrets in code
@@ -356,7 +356,7 @@ A developer leaves an AWS access key in the code and pushes it to a public GitHu
 - The secrets module is used for cryptographic randomness
 {{< /checklist >}}
 
-**Real incident:** In 2020, the e-commerce database of Ledger, a maker of hardware wallets, was stolen. At the end of the year, the names, postal addresses, phone numbers and orders of about 272,000 customers were published on a hacker forum. The company said that the wallets and the funds were not affected. But the list gave scammers the home addresses of people who owned cryptocurrency, and customers were targeted with phishing messages. The lesson: your product's cryptography can be solid, but if you don't protect the customer database next to it, people get hurt. Encrypt sensitive fields, keep the key somewhere else, and delete the data you don't need.
+**Real incident:** In 2020, the e-commerce database of Ledger, a maker of hardware wallets, was stolen. At the end of the year, the names, postal addresses, phone numbers and orders of about 272,000 customers were published on a hacker forum. The company said that the wallets and the funds weren't affected. But the list gave scammers the home addresses of people who owned cryptocurrency, and customers were targeted with phishing messages. The lesson: your product's cryptography can be solid, but if you don't protect the customer database next to it, people get hurt. Encrypt sensitive fields, keep the key somewhere else, and delete the data you don't need.
 
 **Analogy:** Cryptography is a safe. How strong it is depends on the maker (AES, RSA), so don't try to build your own. Key management is about where you keep the key to that safe. Taping it to the door (hardcoding it) is far riskier than keeping it in a secure key cabinet (a vault).
 

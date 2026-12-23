@@ -27,7 +27,7 @@ Bazı algoritmalar kırılmıştır ve artık güvenli değildir. Üretimde kull
 | ECB mode | Mod | **Güvensiz** (desen sızdırır) | GCM veya CBC+HMAC |
 
 {{< alert level="critical" >}}
-ECB (Electronic Codebook) modunda şifrelenen veride desenler görünür. Ünlü "ECB pingvin" örneği: bir pingvin resmi ECB ile şifrelendiğinde, şifreli veride pingvinin silueti hâlâ görülebilir. ECB ASLA kullanılmamalıdır. Her zaman GCM (hem şifreler hem bütünlük sağlar) veya CBC + HMAC kullan.
+ECB (Electronic Codebook) modunda şifrelenen veride desenler görünür. Ünlü "ECB pingvin" örneği: bir pingvin resmi ECB ile şifrelendiğinde, şifreli veride pingvinin silueti hâlâ görülebilir. ECB ASLA kullanılmamalıdır. Her zaman GCM (hem şifreler hem bütünlük sağlar) veya CBC + HMAC (Anahtarlı Özet Doğrulama Kodu, İng. Hash-based Message Authentication Code) kullan.
 {{< /alert >}}
 
 ## 62.2 Veri Şifreleme (Rest vs Transit)
@@ -97,7 +97,7 @@ row = db.execute(
 tc_no = decrypt_tc_no(row['tc_no_encrypted'])
 ```
 
-**Fernet nedir?** Python `cryptography` kütüphanesinin sağladığı, AES-128-CBC + HMAC-SHA256 kullanan yüksek seviyeli bir şifreleme API'sidir. Şifreleme + bütünlük kontrolü tek turda yapar. Anahtar üretimi, IV üretimi, zaman damgası otomatiktir. "Yanlış kullanma" ihtimalini en aza indirir.
+**Fernet nedir?** Python `cryptography` kütüphanesinin sağladığı, AES-128-CBC + HMAC-SHA256 kullanan yüksek seviyeli bir şifreleme API'sidir (Uygulama Programlama Arayüzü, İng. Application Programming Interface). Şifreleme + bütünlük kontrolü tek turda yapar. Anahtar üretimi, IV üretimi, zaman damgası otomatiktir. "Yanlış kullanma" ihtimalini en aza indirir.
 
 ### AES-GCM ile Daha İnce Kontrol
 
@@ -222,7 +222,7 @@ Vault'un avantajları:
 
 ## 62.4 Key Management
 
-Şifreleme anahtarları, şifrelenmiş veriden daha değerlidir. Anahtarınız sızarsa, tüm şifreli veri deşifre olur. Anahtar yönetimi şifrelemeden daha zor ve daha önemlidir.
+Şifreleme anahtarları (encryption key), şifrelenmiş veriden daha değerlidir. Anahtarınız sızarsa, tüm şifreli veri deşifre olur. Anahtar yönetimi şifrelemeden daha zor ve daha önemlidir.
 
 ### Anahtar Üretimi
 

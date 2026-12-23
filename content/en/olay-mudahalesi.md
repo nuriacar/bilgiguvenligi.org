@@ -27,7 +27,7 @@ Everything you need to do before an incident. Without it, the other phases colla
 - **Define the IR team:** Who does what? (Technical lead, communications, legal, management, data protection officer)
 - **Communication plan:** Who is informed in a crisis, in what order, over which channel? Include a channel that doesn't depend on your own network, such as phone calls or Signal
 - **Tools at the ready:** Forensic disk imaging, log collection, sandbox, a managed detection and response (MDR) platform
-- **Authority:** What is the team allowed to do? (Shut down a system, freeze an account, bring in outside help)
+- **Authority:** What's the team allowed to do? (Shut down a system, freeze an account, bring in outside help)
 - **Training and drills:** At least two tabletop exercises a year
 
 {{< alert level="info" >}}
@@ -48,14 +48,14 @@ Noticing the incident and working out its scope.
 
 In practice these three phases overlap.
 
-**Containment:** Stop the bleeding. Coordinate it, and don't tip off the attacker by discussing the plan over email or chat they may be reading. Sometimes the team watches for a short time first in order to see how far the attacker has spread. That is a deliberate decision for experienced people, not an excuse to wait.
+**Containment:** Stop the bleeding. Coordinate it, and don't tip off the attacker by discussing the plan over email or chat they may be reading. Sometimes the team watches for a short time first in order to see how far the attacker has spread. That's a deliberate decision for experienced people, not an excuse to wait.
 
 - Freeze compromised accounts (reset passwords, end sessions, revoke tokens)
 - Disconnect affected devices from the network, but DON'T POWER THEM OFF, because evidence in memory is lost
 - Block traffic to the attacker's command and control (C2) server
 
 {{< alert level="warning" >}}
-There is one exception to "don't power off." If you cannot disconnect a device from the network in any other way and the ransomware is still spreading, shut it down. CISA, the US cybersecurity agency, gives the same advice: powering down is the fallback, because it destroys evidence held in memory.
+There's one exception to "don't power off." If you can't disconnect a device from the network in any other way and the ransomware is still spreading, shut it down. CISA, the US cybersecurity agency, gives the same advice: powering down is the fallback, because it destroys evidence held in memory.
 {{< /alert >}}
 
 **Eradication:** Remove every way back in. Preserve the evidence first (see 47.6).
@@ -83,7 +83,7 @@ A post-mortem meeting after the breach. The focus is on learning, not on blame.
 - **Updated IR plan:** Write the lessons from this incident into the plan
 
 {{< scenario label="A Ransomware Incident Hour by Hour" >}}
-**Hour 0 (Monday 03:00):** The attacker uses credentials phished from an accounting employee to enter that employee's computer. **Hour 4 (07:00):** Lateral movement: the attacker has reached 50 systems. **Hour 48 (Wednesday 03:00):** Encryption begins. **Hour 49 (04:00):** The SOC confirms the alert and the IR team assembles. It is clear that personal data is affected, so the organization is now aware of the breach and the 72-hour clock starts. **Hour 50:** The affected segment is isolated and the compromised account is frozen. **Hour 52 (07:00):** Crisis communication: management, legal, data protection officer, insurer. **Hour 53 (08:00):** Employees arrive to locked screens and receive a prepared notice. **Hour 60:** Forensic images are taken, then restoration from clean backups begins. **Hour 72 (Thursday 03:00):** The first notification goes to the data protection authority. The deadline was hour 121 (49 + 72), but the team didn't wait. Missing details will follow in a second report. **Day 7:** Critical systems are back online. **Day 30:** Post-mortem report.
+**Hour 0 (Monday 03:00):** The attacker uses credentials phished from an accounting employee to enter that employee's computer. **Hour 4 (07:00):** Lateral movement: the attacker has reached 50 systems. **Hour 48 (Wednesday 03:00):** Encryption begins. **Hour 49 (04:00):** The SOC confirms the alert and the IR team assembles. It's clear that personal data is affected, so the organization is now aware of the breach and the 72-hour clock starts. **Hour 50:** The affected segment is isolated and the compromised account is frozen. **Hour 52 (07:00):** Crisis communication: management, legal, data protection officer, insurer. **Hour 53 (08:00):** Employees arrive to locked screens and receive a prepared notice. **Hour 60:** Forensic images are taken, then restoration from clean backups begins. **Hour 72 (Thursday 03:00):** The first notification goes to the data protection authority. The deadline was hour 121 (49 + 72), but the team didn't wait. Missing details will follow in a second report. **Day 7:** Critical systems are back online. **Day 30:** Post-mortem report.
 {{< /scenario >}}
 
 ## 47.2 Ransomware Playbook
@@ -91,15 +91,15 @@ A post-mortem meeting after the breach. The focus is on learning, not on blame.
 Ransomware is among the most destructive threats an organization faces. It deserves its own playbook.
 
 {{< dodont >}}
-+ **Isolate the backups:** Make sure you have offline or immutable backups the attacker cannot reach
++ **Isolate the backups:** Make sure you have offline or immutable backups the attacker can't reach
 + **Take forensic images:** Capture memory and disk before cleanup and restoration, as evidence and to find the root cause
 + **Record all contact with the attacker:** Negotiation is sometimes necessary; do it with a specialist
 + **Verify segmentation:** Cut off the attacker's route for spreading (Active Directory, SMB)
 + **Make the legal notifications:** Data protection authority, sector regulator, national CSIRT and affected people, as the law requires (section 47.3)
 + **Report it to the police:** Law enforcement may have decryption keys or intelligence about the group
 - **Don't rush to pay the ransom:** Payment funds crime, the data may not come back and a second round of blackmail may follow
-- **Don't bring every system back at once:** If the attacker left a way back in, they will encrypt again
-- **Don't just delete the malware and move on:** If the hole they came through is still open, they will return
+- **Don't bring every system back at once:** If the attacker left a way back in, they'll encrypt again
+- **Don't just delete the malware and move on:** If the hole they came through is still open, they'll return
 - **Don't make public statements based on unverified information:** A wrong statement destroys trust a second time
 - **Don't keep backups on the same network:** Ransomware encrypts the backups too
 {{< /dodont >}}
@@ -123,18 +123,18 @@ If personal data is involved, the technical incident is also a legal one. The EU
 **If you are a processor.** A cloud or payroll provider that handles data for a client must inform that client without undue delay (GDPR Article 33(2)). Put a concrete number of hours in the contract.
 
 {{< alert level="info" >}}
-Rules change. In November 2025 the European Commission proposed extending the GDPR deadline to 96 hours and limiting notification of the authority to high-risk breaches. A proposal is not law: plan for 72 hours, and check the current text before you rely on it.
+Rules change. In November 2025 the European Commission proposed extending the GDPR deadline to 96 hours and limiting notification of the authority to high-risk breaches. A proposal isn't law: plan for 72 hours, and check the current text before you rely on it.
 {{< /alert >}}
 
 **Other duties may run in parallel:**
 
 - **NIS2 (EU):** Essential and important entities covered by the NIS2 Directive must report *significant* incidents to their national CSIRT or competent authority: an early warning within 24 hours of becoming aware, an incident notification within 72 hours and a final report no later than one month after that notification. This applies even if no personal data is involved. NIS2 is a directive, so look at the national law that implements it.
 - **United Kingdom:** The UK GDPR has its own 72-hour rule, and the authority is the ICO (since September 2026 formally the Information Commission).
-- **United States:** There is no single federal breach law for all sectors. State laws and sector rules apply, each with its own deadline.
+- **United States:** There's no single federal breach law for all sectors. State laws and sector rules apply, each with its own deadline.
 - **Finance, health, energy, telecoms:** Sector regulators often have shorter deadlines of their own.
 - **Contracts:** Customers and insurers may require notice within hours.
 
-This overview is not legal advice. The law differs by country and changes over time. Work out before an incident, with a lawyer, which authorities you must notify, and put the list in the IR plan.
+This overview isn't legal advice. The law differs by country and changes over time. Work out before an incident, with a lawyer, which authorities you must notify, and put the list in the IR plan.
 
 ## 47.4 Communication Plan
 
@@ -152,7 +152,7 @@ During an incident, communication can be harder than the technical response.
 - **The public** (controlled, approved by legal)
 
 {{< alert level="warning" >}}
-Inform, don't speculate. Instead of "The attacker took over system X," say "We have detected a security incident and are responding to it." Have every sentence approved by legal. Careful does not mean misleading, though: never deny or play down something you know to be true. When you write to affected people, use plain language and tell them what they can do to protect themselves.
+Inform, don't speculate. Instead of "The attacker took over system X," say "We have detected a security incident and are responding to it." Have every sentence approved by legal. Careful doesn't mean misleading, though: never deny or play down something you know to be true. When you write to affected people, use plain language and tell them what they can do to protect themselves.
 {{< /alert >}}
 
 ## 47.5 Tabletop Exercises
@@ -195,7 +195,7 @@ We covered this under risk transfer in [Risk Responses and Monitoring](/en/risk-
 - May oblige you to work with an IR firm approved by the insurer
 
 {{< checklist title="IR Readiness Checklist" >}}
-- There is a written IR plan (six steps, from preparation to lessons learned)
+- There's a written IR plan (six steps, from preparation to lessons learned)
 - The IR team is defined (technical, communications, legal, management)
 - The communication plan is written (internal and external, with the 72-hour deadlines)
 - A contact list is available offline, on paper or on a device outside the network
@@ -223,7 +223,7 @@ We covered this under risk transfer in [Risk Responses and Monitoring](/en/risk-
 - [Enterprise Control Cards](/en/enterprise-control-cards/)
 
 {{< accordion question="We have been hit by ransomware. Should we pay?" id="ir-ransom" >}}
-Payment is a last resort, because: (1) There is no guarantee you will get your data back. (2) A second demand may follow, for example a threat to publish the stolen data ("double extortion"). (3) Payment funds crime. (4) It may be illegal. Paying a sanctioned group can breach sanctions law. In the US, the Treasury's Office of Foreign Assets Control (OFAC) can impose civil penalties even if you didn't know the recipient was sanctioned, and other countries have sanctions rules of their own. First: check your offline backups, run a forensic analysis, look for a free decryption tool (nomoreransom.org), contact the police and talk to an IR firm. If the survival of the company is at stake and nothing else is left, work with a specialist negotiator and a lawyer.
+Payment is a last resort, because: (1) There is no guarantee you'll get your data back. (2) A second demand may follow, for example a threat to publish the stolen data ("double extortion"). (3) Payment funds crime. (4) It may be illegal. Paying a sanctioned group can breach sanctions law. In the US, the Treasury's Office of Foreign Assets Control (OFAC) can impose civil penalties even if you didn't know the recipient was sanctioned, and other countries have sanctions rules of their own. First: check your offline backups, run a forensic analysis, look for a free decryption tool (nomoreransom.org), contact the police and talk to an IR firm. If the survival of the company is at stake and nothing else is left, work with a specialist negotiator and a lawyer.
 {{< /accordion >}}
 
 {{< accordion question="What exactly does the 72-hour notification involve?" id="ir-72-hours" >}}

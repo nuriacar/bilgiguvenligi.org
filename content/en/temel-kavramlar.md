@@ -9,42 +9,42 @@ hero: '/img/hero/temel-kavramlar.webp'
 
 Information security means protecting what is yours. The photos on your phone, your chats, your game accounts, your email: all of it is your information. This page explains how to keep it out of the hands of people who would misuse it.
 
-**So what is a hacker?** Anyone who makes something do what it was never designed to do. If you ever opened a locked bathroom door with a coin, that was a hack. Someone who plants spyware on your phone is doing the same kind of thing. One does it out of curiosity, the other to cause harm. As you read on, you will see how simple most hacking really is. Attackers are not wizards. They are opportunists.
+**So what is a hacker?** Anyone who makes something do what it was never designed to do. If you ever opened a locked bathroom door with a coin, that was a hack. Someone who plants spyware on your phone is doing the same kind of thing. One of you was curious, the other wants to do harm. As you read on, you'll see how simple most hacking really is. Attackers aren't wizards. They're opportunists.
 
 ## 1.2 The CIA Triad
 
-Information security rests on three pillars. Together they are called the "CIA triad", after their initials (nothing to do with the intelligence agency). Every security measure protects at least one of them.
+Information security stands on three legs. Together they're called the "CIA triad", after their first letters (nothing to do with the intelligence agency). Everything you do to stay safe protects at least one of them.
 
 ### Confidentiality
 
-Only authorized people can access the information. Passwords, screen locks, encrypted messaging and access controls all protect confidentiality. When it fails, personal data, trade secrets or state secrets can end up in the wrong hands.
+Only the people who are allowed to see something can see it. Passwords, screen locks, encrypted messaging and limits on who can open what all protect confidentiality. When it breaks down, personal data, trade secrets or state secrets can end up in the wrong hands.
 
 Example: if your phone has no screen lock, anyone who finds it can open your messages, your photos and your email.
 
 ### Integrity
 
-You can be sure the information has not been altered. When you send a document, the recipient should be able to confirm that it is the same version you sent. When integrity fails, someone can send messages in your name, quietly change a document or delete a transaction record.
+Nobody has changed the information behind your back. When you send someone a document, they should be able to check that it's the same one you sent. When integrity breaks down, someone can send messages in your name, quietly change a document or delete the record of a payment.
 
-Example: you email an invoice, and the account number on it is still the one you typed when it arrives. That is integrity.
+Example: you email an invoice, and the account number on it's still the one you typed when it arrives. That's integrity.
 
 ### Availability
 
-Information and systems can be reached when they are needed. Servers that stay up, regular backups and disaster recovery plans all protect availability. When it fails, systems become unusable and services stop.
+You can get to your information when you need it. Servers that stay up, regular backups and a plan for when things go badly wrong all protect availability. When it breaks down, nothing works and services stop.
 
-Example: a website you cannot reach has an availability problem. Distributed denial-of-service (DDoS) attacks target availability.
+Example: a website that won't open has an availability problem. Distributed denial-of-service (DDoS) attacks go after exactly this: they flood a site with so much traffic that nobody else can get in.
 
 {{< alert level="tip" >}}
 An easy way to remember the triad: my information stays private (confidentiality), my information stays correct (integrity), my information is there when I need it (availability).
 {{< /alert >}}
 
-**Through the attacker's eyes:** What would you do if you were the attacker? Simple: you would pick the weakest of the three. You don't force a locked door, you look for an open window. People are usually weakest in their habits, such as putting off updates or approving a prompt without reading it. The stronger your defenses, the more effort an attacker has to spend. Your goal is to make the job hard. Nobody can make it impossible.
+**Through the attacker's eyes:** What would you do if you were the attacker? Simple: you'd pick the weakest of the three. You don't force a locked door, you look for an open window. For most people, that window is a habit, like putting off updates or tapping "OK" without reading. The better protected you are, the harder an attacker has to work. Your goal is to make the job hard. Nobody can make it impossible.
 
 ## 1.3 Common Myths
 
-Some beliefs about security are widespread, wrong and dangerous. Here are the five you will hear most often.
+Some things people believe about security are wrong, and believing them puts you in danger. Here are the five you'll hear most often.
 
 {{< alert level="tip" >}}
-**Myth:** "Nobody would hack my phone, I'm not important." **Fact:** Most attackers don't pick their victims by name. Automated tools scan and message millions of devices and accounts at once. Yours are on the list too.
+**Myth:** "Nobody would hack my phone, I'm not important." **Fact:** Most attackers don't pick their victims by name. Their tools scan and message millions of devices and accounts at once, all by themselves. Yours are on the list too.
 {{< /alert >}}
 
 {{< alert level="tip" >}}
@@ -52,73 +52,73 @@ Some beliefs about security are widespread, wrong and dangerous. Here are the fi
 {{< /alert >}}
 
 {{< alert level="tip" >}}
-**Myth:** "I installed security software, so I'm safe." **Fact:** No software gives complete protection, and none can replace your attention. Security software is one layer. On its own it is not enough.
+**Myth:** "I installed security software, so I'm safe." **Fact:** No software protects you from everything, and none of it can pay attention for you. Security software is one layer. On its own it isn't enough.
 {{< /alert >}}
 
 {{< alert level="tip" >}}
-**Myth:** "My password is so long that nobody will ever guess it." **Fact:** Attackers rarely guess passwords. They steal them. Phishing, data breaches and keyloggers work however long your password is. Turn on two-factor authentication (2FA).
+**Myth:** "My password is so long that nobody will ever guess it." **Fact:** Attackers rarely guess passwords. They steal them. Phishing (fake messages and pages), data breaches and keyloggers (programs that record what you type) work however long your password is. Turn on two-factor authentication (2FA), a second check after your password.
 {{< /alert >}}
 
 {{< alert level="tip" >}}
-**Myth:** "I don't need updates, my phone works fine." **Fact:** Updates close security holes as well as adding features. Every day you wait, you are exposed to a flaw that attackers already know about.
+**Myth:** "I don't need updates, my phone works fine." **Fact:** Updates close security holes as well as adding features. Every day you wait, you're walking around with a hole that attackers already know about.
 {{< /alert >}}
 
-**Rule of thumb:** Security software is like a helmet. It does not prevent the crash, it reduces the damage. You still have to watch the road.
+**Rule of thumb:** Security software is like a helmet. It doesn't prevent the crash, it reduces the damage. You still have to watch the road.
 
 ## 1.4 Key Terms
 
-Knowing the terms that come up again and again is the first step in protecting yourself.
+You'll run into these words again and again. Once you know what they mean, the rest gets much easier.
 
-**Quick win:** One of the most effective things you can do right now is delete the apps you don't use. Every extra app is an extra door for an attacker.
+**Quick win:** Want to do one useful thing right now? Delete the apps you don't use. Every extra app is an extra door for an attacker.
 
 {{< accordion question="What is a threat?" id="threat" >}}
-A threat is any event, person or force that could put a system or a piece of information in danger. Threats can be deliberate (a hacking attempt, spyware) or accidental (a flood, human error). What matters is judging how likely the threat is and how much damage it would do.
+A threat is anything or anyone that could put your devices or your information in danger. It can be on purpose (a hacking attempt, spyware) or by accident (a flood, someone's mistake). What matters is two questions: how likely is it, and how much damage would it do?
 {{< /accordion >}}
 
 {{< accordion question="What is a vulnerability?" id="vulnerability" >}}
-A vulnerability is a weak spot. Outdated software, a weak password, Bluetooth open to everyone or a missing security setting are all vulnerabilities. Attackers get in through these weak spots. Closing them is the most basic step in security.
+A vulnerability is a weak spot. Software you haven't updated, a weak password, Bluetooth that's open to everyone, a security setting nobody turned on: all vulnerabilities. This is where attackers get in. Closing these gaps is the most basic thing you can do.
 {{< /accordion >}}
 
 {{< accordion question="What is risk?" id="risk" >}}
-Risk is the harm you can expect if a threat exploits a vulnerability. You can think of it as: Risk = Threat x Vulnerability x Impact. Deal with the high risks first. For example, reusing a weak password on your main email account is a high risk, while a photo app that is one version behind may be a medium one.
+Risk is how badly you could get hurt if a threat finds your weak spot. You can think of it as: Risk = Threat x Vulnerability x Impact. Take care of the high risks first. For example, reusing a weak password on your main email account is a high risk, while a photo app that's one version behind may be a medium one.
 {{< /accordion >}}
 
 {{< accordion question="What is an attack vector?" id="attack-vector" >}}
-An attack vector is the route an attacker takes to reach the target. A phishing email, a fake website, a malicious attachment, an open Wi-Fi network and physical access to your device are all attack vectors. Each one has its own defenses. You can only defend a route you know exists.
+An attack vector is the road an attacker takes to get to you. A phishing email, a fake website, a harmful attachment, an open Wi-Fi network, or simply having your device in their hands: all of these are attack vectors. Each one has its own defenses. You can only guard a road you know is there.
 {{< /accordion >}}
 
 {{< accordion question="What is phishing?" id="phishing" >}}
-Phishing is when an attacker poses as someone you trust in order to trick you. A fake message from your bank, an email saying "your account will be closed", or a social media message from someone pretending to be your friend are all phishing. The goal is to get your passwords, personal details or financial data. Always check who really sent the message, and don't tap links you were not expecting.
+Phishing is when an attacker pretends to be someone you trust so they can trick you. A fake message from your bank, an email saying "your account will be closed", or a social media message from someone pretending to be your friend are all phishing. They're after your passwords, your personal details or your bank information. Always check who really sent the message, and don't tap links you weren't expecting.
 {{< /accordion >}}
 
 {{< accordion question="What is ransomware?" id="ransomware" >}}
-Ransomware is malicious software that encrypts your files, locks you out and demands money, usually in cryptocurrency, to give them back. Paying does not guarantee that you will get your files. Regular backups, with at least one copy kept disconnected from your computer, are the most effective defense.
+Ransomware is a harmful program that scrambles (encrypts) your files, locks you out and asks for money, usually in cryptocurrency, to give them back. Even if you pay, there's no guarantee you'll get your files. Your best defense is to back up regularly and keep at least one copy that isn't plugged into your computer.
 {{< /accordion >}}
 
 {{< accordion question="What is spyware?" id="spyware" >}}
-Spyware gets onto your device, watches what you do without your knowledge and sends what it records to the attacker. It may be able to:
+Spyware gets onto your device, watches what you do without you knowing and sends it all to the attacker. It may be able to:
 
 - Take screenshots
 - Record your keystrokes
 - Track your location
 - Turn on your microphone or camera
 
-It usually arrives through a fake app or a malicious link, or is installed by someone who had your phone in their hands. Checking app permissions, not installing apps from unknown sources and keeping your phone locked are the basic protections.
+It usually comes in through a fake app or a bad link, or someone who had your phone in their hands puts it there. To protect yourself, check app permissions, don't install apps from unknown sources and keep your phone locked.
 {{< /accordion >}}
 
 {{< accordion question="Are a password and encryption the same thing?" id="password-vs-encryption" >}}
-No. A **password** is a secret that proves to a system that you are you. It is what you type to sign in to your email. **Encryption** turns data into something unreadable for anyone without the key. The "end-to-end encryption" in a messaging app is not a password. It means that only you and the person you are writing to can read the messages.
+No. A **password** is a secret that proves to a system that you are you. It's what you type to sign in to your email. **Encryption** turns data into something unreadable for anyone without the key. The "end-to-end encryption" in a messaging app isn't a password. It means that only you and the person you're writing to can read the messages.
 
 The two work at different points. A site can have a strong password and still store your data unencrypted, and a chat can be encrypted while anyone holding your unlocked phone can read it. In short, a password controls **who gets in**, and encryption protects **the data itself**. You need both.
 {{< /accordion >}}
 
 ## 1.5 Good Habits
 
-Security is a daily habit, not a one-time task. Here is a basic routine anyone can follow.
+You don't do security once and forget about it. It's a daily habit, like brushing your teeth. Here's a simple routine anyone can follow.
 
-- **Morning:** Check your notifications. If there is an unexpected message or a sign-in alert, look into it right away.
-- **During the day:** Check who sent a link before you tap it. Never share your password. Keep sensitive tasks off public Wi-Fi.
-- **Evening:** Check for app updates. Turn off Bluetooth and location if you are not using them.
+- **Morning:** Check your notifications. If there's an unexpected message or a sign-in alert, look into it right away.
+- **During the day:** Check who sent a link before you tap it. Never share your password. Leave banking and other private things for later if you're on public Wi-Fi.
+- **Evening:** Check for app updates. Turn off Bluetooth and location if you aren't using them.
 - **Once a week:** Review app permissions. Make a backup. Look at the sign-in activity on your accounts.
 - **Once a month:** Review your passwords and replace any that are weak, reused or known to be leaked. Find the accounts where two-factor authentication is still off and turn it on.
 
@@ -126,17 +126,17 @@ Security is a daily habit, not a one-time task. Here is a basic routine anyone c
 
 These are the most common mistakes, and they do real damage:
 
-1. Using the same password for more than one account. When one account leaks, all of them are at risk.
+1. Using the same password for more than one account. When one leaks, they're all at risk.
 2. Not using two-factor authentication (2FA). If your password is stolen, 2FA is often the only thing left in the attacker's way.
 3. Banking or shopping on public Wi-Fi without thinking about it. A fake network can lead you to a fake page.
 4. Tapping links in emails and messages without checking the sender. This is how most phishing works.
-5. Leaving your phone unlocked, or using a passcode that is easy to guess.
+5. Leaving your phone unlocked, or using a passcode that's easy to guess.
 6. Accepting app permissions without reading them. If a flashlight app wants your contacts, something is wrong.
-7. Postponing system and app updates. Once a flaw is public, attackers go looking for devices that have not been fixed.
-8. Installing apps from unknown sources. Apps from outside the official stores carry much more risk.
+7. Putting off system and app updates. Once a flaw is public, attackers go looking for devices that haven't been fixed.
+8. Installing apps from unknown sources. Apps from outside the official stores are much riskier.
 9. Leaving Bluetooth and location on all the time. It gives anyone nearby, and every app that asks, more to work with.
 10. Not making backups. If your device is lost or hit by ransomware, your data goes with it.
-11. Using pirated software and pirate streaming sites. Pirated copies of Windows, cracked apps and free movie sites are full of flashing ads, fake download buttons and gambling banners, and many of them redirect you to malicious pages. Downloading is the biggest danger, but visiting is not harmless either: a flaw in an outdated browser can be enough to infect your device and expose the passwords and card details saved in it.
+11. Using pirated software and pirate streaming sites. Pirated copies of Windows, cracked apps and free movie sites are full of flashing ads, fake download buttons and gambling banners, and many of them redirect you to malicious pages. Downloading is the biggest danger, but visiting isn't harmless either: a flaw in an outdated browser can be enough to infect your device and expose the passwords and card details saved in it.
 
 ## 1.7 Security Habits at a Glance
 
@@ -164,15 +164,15 @@ These are the most common mistakes, and they do real damage:
 - Check for app updates
 {{< /checklist >}}
 
-**Real incident:** The WannaCry ransomware attack of May 2017 showed what happens when the basics fail. Europol put the toll at more than 200,000 victims in at least 150 countries. In the UK, the National Health Service was hit hard: 34% of NHS trusts in England were affected, thousands of appointments and operations were cancelled, and staff could not get into their systems (a failure of availability). Files were encrypted and altered (a failure of integrity). It spread so far because many systems had never been updated, although the patch that closed the hole had been out for about two months. The technical fix existed. People had put it off. Security is a matter of habit and discipline as much as technology.
+**Real incident:** The WannaCry ransomware attack of May 2017 showed what happens when the basics fail. Europol put the toll at more than 200,000 victims in at least 150 countries. In the UK, the National Health Service was hit hard: 34% of NHS trusts in England were affected, thousands of appointments and operations were cancelled, and staff couldn't get into their systems (a failure of availability). Files were encrypted and altered (a failure of integrity). Why did it spread so far? Many systems had never been updated, although the patch (the fix) that closed the hole had been out for about two months. The fix was there. People had put it off. Security is about habits as much as technology.
 
-**The attack chain:** WannaCry worked in three steps. First, it used an exploit called EternalBlue, developed by the US National Security Agency (NSA) and later leaked, which targeted a flaw in the Windows file-sharing protocol. Second, once inside, the ransomware encrypted the files on the computer and went looking for other unpatched machines. Third, it demanded $300 in Bitcoin and threatened to delete the files if the victim did not pay. It also deleted the local backup copies Windows keeps on the same machine. The lesson: install updates promptly, and keep a backup that is not connected to your computer.
+**The attack chain:** WannaCry worked in three steps. First, it used an exploit called EternalBlue, developed by the US National Security Agency (NSA) and later leaked, which targeted a flaw in the Windows file-sharing protocol. Second, once inside, the ransomware encrypted the files on the computer and went looking for other machines that hadn't been updated. Third, it demanded $300 in Bitcoin and threatened to delete the files if the victim didn't pay. It also deleted the local backup copies Windows keeps on the same machine. The lesson: install updates right away, and keep a backup that isn't connected to your computer.
 
 {{< scenario label="Scenario: Putting the concepts to work" >}}
-You are on your way to work. A notification appears on your phone: "New sign-in to your Google Account from an unknown device." What do you do? Someone who knows the core concepts thinks like this: "This is a sign of a threat. The vulnerability: my password may have leaked. The risk: I could lose the account. I'll open my account settings myself instead of tapping the link in the message, change my password, turn on two-factor authentication and check recent sign-ins." This is how security concepts show up in everyday life. If you know them, you know when to act.
+You're on your way to work. A notification appears on your phone: "New sign-in to your Google Account from an unknown device." What do you do? Someone who has read this page thinks like this: "This is a sign of a threat. The vulnerability: my password may have leaked. The risk: I could lose the account. I'll open my account settings myself instead of tapping the link in the message, change my password, turn on two-factor authentication and check recent sign-ins." That's how these words show up in everyday life. If you know them, you know when to act.
 {{< /scenario >}}
 
-**Think of it this way:** Information security is like locking your front door at night. You may live on a quiet street, and it takes two seconds, but you sleep better knowing it is done. The lock keeps out the burglar, and it keeps out the doubt as well.
+**Think of it this way:** Information security is like locking your front door at night. You may live on a quiet street, and it takes two seconds, but you sleep better knowing it's done. The lock keeps out the burglar, and it keeps out the doubt as well.
 
 ## Related Chapters
 

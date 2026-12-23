@@ -14,7 +14,7 @@ Tehdit modellemenin temelleri (dört soru, tehdit aktörleri, kişisel tehdit pr
 
 ## 48.1 Neden Çerçeveye İhtiyacın Var?
 
-Tehdit modelleme yaparken "neye bakmalıyım?" sorusu kritiktir. Çerçeveler bu soruya sistematik cevap verir. Çerçevesiz tehdit modelleme, rastgele beyin fırtınası olur; önemli tehditler gözden kaçar.
+Tehdit modelleme (threat modeling) yaparken "neye bakmalıyım?" sorusu kritiktir. Çerçeveler bu soruya sistematik cevap verir. Çerçevesiz tehdit modelleme, rastgele beyin fırtınası olur; önemli tehditler gözden kaçar.
 
 Başlıca çerçeveler:
 
@@ -31,7 +31,7 @@ SDL (Security Development Lifecycle), geliştirmenin her aşamasında güvenliğ
 
 1. **Tanımla (Define):** Programın güvenlik gereksinimlerini ve kapsamını belirle.
 2. **Diyagramla (Diagram):** Uygulamanın veri akış diyagramını çıkar. Sınırları ve güven seviyelerini netleştir.
-3. **Tespit et (Identify):** Diyagram üzerinden tehditleri tanımla. STRIDE veya PASTA kullan.
+3. **Tespit et (Identify):** Diyagram üzerinden tehditleri tanımla. STRIDE (Spoofing, Tampering, Repudiation, Information Disclosure, Denial of Service, Elevation of Privilege) veya PASTA kullan.
 4. **Azalt (Mitigate):** Tespit edilen tehditler için savunma planı yap.
 5. **Doğrula (Validate):** Tüm önlemlerin uygulandığını ve tehditlerin hafifletildiğini teyit et.
 
@@ -43,13 +43,13 @@ SDL, yeni bir sistem geliştiriyorsan en iyi başlangıçtır. Tasarım aşamas�
 
 ## 48.3 DREAD
 
-DREAD, her tehdidi beş kritere göre puanlayan bir değerlendirme modelidir:
+DREAD (Damage, Reproducibility, Exploitability, Affected Users, Discoverability), her tehdidi beş kritere göre puanlayan bir değerlendirme modelidir:
 
 - **Damage (Zarar):** Saldırı gerçekleşirse ne kadar zarar olur?
 - **Reproducibility (Tekrarlanabilirlik):** Saldırıyı tekrarlamak ne kadar kolay?
 - **Exploitability (Sömürülebilirlik):** Saldırıyı gerçekleştirmek ne kadar teknik bilgi gerektirir?
 - **Affected Users (Etkilenen Kullanıcılar):** Kaç kişi etkilenir?
-- **Discoverability (Keşfedilebilirlik):** Saldırı yüzeyi ne kadar görünür?
+- **Discoverability (Keşfedilebilirlik):** Saldırı yüzeyi (attack surface) ne kadar görünür?
 
 {{< alert level="warning" >}}
 DREAD, 2008'den beri Microsoft tarafından resmi olarak terk edilmiştir. Verdiği risk değerlendirmesi tutarlı ve objektif değildir. Endüstride hala kullanılır, ancak tek başına güvenilir bir ölçüt değildir. STRIDE veya PASTA ile birlikte kullanılması önerilir.
@@ -71,7 +71,7 @@ DREAD, 2008'den beri Microsoft tarafından resmi olarak terk edilmiştir. Verdi�
 {{< /dodont >}}
 
 {{< scenario label="Senaryo: E-Ticaret Sitesi Tehdit Modellemesi" >}}
-Bir e-ticaret sitesi geliştiriyorsun. Ödeme alıyorsun, kullanıcı bilgileri tutuyorsun. SDL'nin beş tehdit modelleme adımı: 1) Tanımla: Korumam gereken veriler ödeme bilgileri ve kişisel bilgiler. 2) Diyagramla: Kullanıcı, Web sunucusu, Veritabanı ve ödeme ağ geçidi. 3) Tespit et: STRIDE ile tehditleri çıkar. Sahtekarlık (kullanıcı taklidi), bilgi açığa çıkma (veritabanı sızması), hizmet dışı bırakma (DDoS). 4) Azalt: İki adımlı doğrulama, şifreli veritabanı, DDoS koruması. 5) Doğrula: Sızma testi ile tüm önlemleri test et. Çerçeveler bu sistematik yaklaşımı sağlar.
+Bir e-ticaret sitesi geliştiriyorsun. Ödeme alıyorsun, kullanıcı bilgileri tutuyorsun. SDL'nin beş tehdit modelleme adımı: 1) Tanımla: Korumam gereken veriler ödeme bilgileri ve kişisel bilgiler. 2) Diyagramla: Kullanıcı, Web sunucusu, Veritabanı ve ödeme ağ geçidi. 3) Tespit et: STRIDE ile tehditleri çıkar. Sahtekarlık (kullanıcı taklidi), bilgi açığa çıkma (veritabanı sızması), hizmet dışı bırakma (DDoS). 4) Azalt: İki adımlı doğrulama (two-factor authentication, 2FA), şifreli veritabanı, DDoS (Dağıtık Hizmet Engelleme, İng. Distributed Denial of Service) koruması. 5) Doğrula: Sızma testi ile tüm önlemleri test et. Çerçeveler bu sistematik yaklaşımı sağlar.
 {{< /scenario >}}
 
 {{< checklist title="Tehdit Modelleme Çerçeve Kontrol Listesi" >}}

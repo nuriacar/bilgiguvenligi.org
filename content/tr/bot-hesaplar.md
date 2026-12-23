@@ -6,7 +6,7 @@ hero: '/img/hero/bot-hesaplar.webp'
 
 Bir hashtag trend topic oluyor. Saat gece 03.00. Binlerce hesap aynı anda, aynı kelimelerle, aynı etiketi kullanıyor. Profil fotoğrafları yapay, isimler rastgele, biyografiler anlamsız. Ama paylaşımları o kadar organize ki, gerçek insanların dikkatini çekiyor. Sabaha karşı bir siyasetçi hakkında başlatılan karalama kampanyası, gün içinde milyonlarca kişiye ulaşıyor. Bunu yapan bir insan değil, binlerce otomatik hesap: botlar.
 
-**Hızlı ipucu:** Bir hesaptan şüphelendiğinde profil fotoğrafını ters görsel aramayla kontrol et. Aynı fotoğraf farklı isimlerle kullanılıyorsa hesap büyük olasılıkla sahtedir.
+**Hızlı ipucu:** Bir hesaptan şüphelendiğinde profil fotoğrafını ters görsel aramayla (reverse image search) kontrol et. Aynı fotoğraf farklı isimlerle kullanılıyorsa hesap büyük olasılıkla sahtedir.
 
 {{< alert level="warning" >}}Aynı saatte, aynı kelimelerle, aynı hashtag ile birden fazla hesap paylaşım yapıyorsa bu koordineli bot saldırısıdır. Paylaşma, engelle ve bildir.{{< /alert >}}
 
@@ -52,7 +52,7 @@ Bot (otomatik hesap), bir yazılım tarafından kontrol edilen sahte sosyal medy
 
 1. **Tespit et:** Aynı saatte, benzer metinle atan hesapları not et. Ekran görüntüsü al.
 2. **Platformlara bildir:** Koordineli sahte hesap ağı olarak toplu bildirim yap (Twitter/X, Facebook, Instagram).
-3. **Resmi kurumlara bildir:** Seçimle ilgiliyse YSK'ya, içerik suç oluşturuyorsa Cumhuriyet Başsavcılığına başvur.
+3. **Resmi kurumlara bildir:** Seçimle ilgiliyse YSK'ya (Yüksek Seçim Kurulu), içerik suç oluşturuyorsa Cumhuriyet Başsavcılığına başvur.
 4. **Engelle ve yayma:** Bot hesapları engelle. Botların paylaştığı içeriği "retweet" veya "beğeni" ile amplifiye etme.
 5. **Kriz iletişimi:** Hedef alındıysan, kriz iletişim danışmanıyla gerçekleri paylaş. Sessiz kalmak algıyı botlara bırakmak demektir.
 
@@ -102,7 +102,7 @@ Seçim dönemine bir hafta kala Twitter/X'te bir hashtag aniden trend topic oluy
 
 **Örnek senaryo:** Bir bot ordusu koordineli bir şekilde bir hashtag'i trend topic yapar ve rakip propagandayı baskılar. Aynı anda rakip hesaplara toplu şikayet gönderilir ve platform kapatana kadar baskı sürer. Amaç, rakibin mesajını ulaştıramamasını sağlamaktır.
 
-**Gerçek olay:** 2016 ABD seçimlerinde Rusya destekli İnternet Araştırma Ajansı (IRA), binlerce sahte hesapla koordineli dezenformasyon yürüttü. Sosyal medya platformları bu tür koordineli saldırıları tespit etmek için özel algoritmalar geliştirdi ancak botlar da gelişmeye devam ediyor.
+**Gerçek olay:** 2016 ABD seçimlerinde Rusya destekli İnternet Araştırma Ajansı (IRA), binlerce sahte hesapla koordineli dezenformasyon (disinformation) yürüttü. Sosyal medya platformları bu tür koordineli saldırıları tespit etmek için özel algoritmalar geliştirdi ancak botlar da gelişmeye devam ediyor.
 
 **Benzetme:** Bot saldırıları, bir stadyumda aynı anda tezahürat yapmaya başlayan görünmez bir kalabalık gibidir. Onları göremezsin ama seslerini duyarsın. O sese kapılıp gidenler, aslında var olmayan bir kalabalığın parçası olur.
 

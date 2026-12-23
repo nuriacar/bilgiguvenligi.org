@@ -5,15 +5,15 @@ slug: 'disinformation'
 hero: '/img/hero/dezenformasyon.webp'
 ---
 
-You wake up to hundreds of notifications. A story, a video, a screenshot. Everyone is sharing the same thing. "You won't believe what happened." A voice inside you says "this can't be true." But everyone is sharing it, and everyone seems to believe it. You hesitate, and then you share it too. This is how disinformation spreads: people believe it because of the crowd, not because it is true.
+You wake up to hundreds of notifications. A story, a video, a screenshot. Everyone is sharing the same thing. "You won't believe what happened." A voice inside you says "this can't be true." But everyone is sharing it, and everyone seems to believe it. You hesitate, and then you share it too. That's how disinformation spreads. People don't believe it because it's true. They believe it because of the crowd.
 
-**Rule of thumb:** If a story makes you say "Oh my God!", verify first and share later. Doubt is your strongest weapon.
+**Rule of thumb:** If a story makes you say "Oh my God!", check it first and share it later. Doubt is your strongest weapon.
 
-{{< alert level="warning" >}}Stop before you press "Forward." If a story gives you a very strong emotional reaction (anger, fear, extreme joy), manipulation may be the whole point. Verify before you share.{{< /alert >}}
+{{< alert level="warning" >}}Stop before you press "Forward." If a story gives you a very strong emotional reaction (anger, fear, extreme joy), someone may be playing with your feelings on purpose. Check before you share.{{< /alert >}}
 
 ## 37.1 What Is Disinformation?
 
-Disinformation is false or distorted information that is spread on purpose. When people pass on false information by mistake, it is called misinformation. The difference matters: one is deliberate, the other is not. But around an election, both can do the same damage.
+Disinformation is false or twisted information that someone spreads on purpose. When your aunt passes on something false by mistake, that's called misinformation. The difference matters: one is a lie, the other is an accident. But around an election, both can do the same damage.
 
 ## 37.2 Common Manipulation Tactics Around Elections
 
@@ -32,19 +32,19 @@ Disinformation is false or distorted information that is spread on purpose. When
 </tr>
 <tr>
   <td><strong>Last-minute scandal</strong></td>
-  <td>A forged document or video about a candidate is leaked hours before the vote. There is no time left to disprove it.</td>
+  <td>A forged document or video about a candidate is leaked hours before the vote. There's no time left to disprove it.</td>
 </tr>
 <tr>
   <td><strong>Emotional manipulation</strong></td>
-  <td>Content that provokes anger, fear or excessive hope blocks clear thinking.</td>
+  <td>Posts that make you angry, scared or wildly hopeful, so that you stop thinking clearly.</td>
 </tr>
 <tr>
   <td><strong>Sowing doubt</strong></td>
-  <td>Even genuine evidence is dismissed with "that's probably a deepfake."</td>
+  <td>Even real evidence gets brushed aside with "that's probably a deepfake."</td>
 </tr>
 <tr>
   <td><strong>Herd effect</strong></td>
-  <td>The impression that "everyone is sharing it" makes people join in without thinking.</td>
+  <td>It feels like "everyone is sharing it," so people join in without thinking.</td>
 </tr>
 <tr>
   <td><strong>Local targeting</strong></td>
@@ -67,7 +67,7 @@ Disinformation is false or distorted information that is spread on purpose. When
 - **Old disaster footage presented as new:** Pictures of a flood, fire or earthquake from years ago are shared with a caption blaming a candidate for negligence.
 - **The fake front page:** Someone takes a real newspaper's logo and creates a completely invented headline: "Shocking claim about Candidate X." Checking the newspaper's own website is often enough to expose it.
 
-**Real event:** Around the 2016 US presidential election, a Russian "troll farm" called the Internet Research Agency published content designed to deepen social divisions. Twitter identified 3,814 accounts linked to it, and Facebook estimated that its content may have reached up to 126 million people. According to the US Senate Intelligence Committee, the campaign aimed both to help one candidate and harm another, and to widen existing divisions in society. Operations of this kind have since been documented in many countries and from many different sources. No country is immune.
+**Real event:** Around the 2016 US presidential election, a Russian "troll farm" called the Internet Research Agency published content designed to deepen social divisions. Twitter identified 3,814 accounts linked to it, and Facebook estimated that its content may have reached up to 126 million people. According to the US Senate Intelligence Committee, the campaign aimed both to help one candidate and harm another, and to widen existing divisions in society. Operations of this kind have since been documented in many countries and from many different sources. It can happen in any country, yours included.
 
 ## 37.3 How to Verify (for Everyone)
 
@@ -101,16 +101,16 @@ Does the photo really belong to the story, or was it taken somewhere else years 
 2. Upload the photo
 3. Sort the results by "Oldest" to see how long the photo has been online
 
-The oldest result is not always the original. It only proves that the photo existed by that date.
+The oldest result isn't always the original. It only proves that the photo existed by that date.
 
 **2. Checking video:**
 
-- **InVID-WeVerify:** A free browser extension for journalists and fact-checkers, developed by AFP's Medialab with European research partners. It breaks a video into key frames and sends them to reverse image search engines.
+- **InVID-WeVerify:** A free browser extension for journalists and fact-checkers, developed by AFP's Medialab with European research partners. It cuts a video into still pictures and searches the web for each one.
 - **Do it by hand:** Pause the video at a clear moment, take a screenshot, and run a reverse image search on it. Try several different scenes.
 
 **3. Checking the source:**
 
-- Who published it? Is it a known, reliable organization?
+- Who published it? Is it someone you know and can rely on?
 - Go to the original. If a story says "according to reports," find that report.
 - Check the web address. Fake news sites use addresses that look like real ones. (See [Social Media Security](/en/social-media-security/) and [Spyware](/en/spyware/))
 
@@ -154,7 +154,7 @@ The oldest result is not always the original. It only proves that the photo exis
 <tr>
   <td><strong>Your election authority</strong></td>
   <td>The place to confirm dates, polling places, ID rules and official results.</td>
-  <td>Type the address yourself. Do not follow a link from a message.</td>
+  <td>Type the address yourself. Don't follow a link from a message.</td>
 </tr>
 </tbody>
 </table>
@@ -163,14 +163,14 @@ Fact-checkers can make mistakes too. A good one shows its evidence and links to 
 
 ## 37.5 The Basic Rule
 
-> **Before you share: stop, think, verify.** If a story gives you a very strong emotional reaction (anger, fear, extreme joy), manipulation may be the whole point. (For more on defending yourself against emotional triggers: [Information Warfare, Influence Operations and Public Defense](/en/information-warfare/))
+> **Before you share: stop, think, verify.** If a story makes you very angry, very scared or overjoyed, that may be exactly what someone wanted. (For more on what to do when a story pushes your buttons: [Information Warfare, Influence Operations and Public Defense](/en/information-warfare/))
 
 {{< dodont >}}
 + [minimum] Look for the story in at least two independent sources
 + [best] Check the photo with a reverse image search
 + [best] Check the web address and how reliable the source is
 + Read the whole story, not only the headline
-- Don't share a story immediately because it triggered your emotions
+- Don't share a story while you're still angry, scared or overjoyed
 - Don't join in without thinking because "everyone is sharing it"
 - Don't trust a story because it carries a newspaper's logo
 - Don't forward unverified "breaking news"
@@ -209,7 +209,7 @@ On election day, an unverified message is going around in WhatsApp groups: "Part
 3. Sort the results by "Oldest" to find the earliest copy
 {{< /accordion >}}
 
-**Attack chain:** Operations that spread false stories usually have four stages. First, the attacker sets up a fake news site or uses a hijacked account. Second, they make the story look credible by borrowing a real media outlet's logo, an expert's photo or an old picture. Third, bot accounts push the story until it trends. Fourth, people take it as fact, and even some media outlets quote it without checking. By then it is very hard to correct, because first impressions stick. Your protection: don't believe the first thing you hear, and don't share what you haven't verified.
+**Attack chain:** False stories usually spread in four stages. First, the attacker sets up a fake news site or uses a hijacked account. Second, they make the story look real by borrowing a real media outlet's logo, an expert's photo or an old picture. Third, bot accounts push the story until it trends. Fourth, people take it as fact, and even some media outlets quote it without checking. By then it is very hard to correct, because first impressions stick. Your protection: don't believe the first thing you hear, and don't share what you haven't verified.
 
 **Think of it this way:** A false story is like a snowflake. Alone it weighs nothing, but thousands of them become an avalanche. Don't be the one who adds the next flake.
 

@@ -99,11 +99,11 @@ Telefonun elinden kaydı, yere düştü. Ekran kırıldı, telefon açılmıyor.
 {{< /checklist >}}
 
 {{< accordion question="Bulut yedek mi, harici disk yedek mi daha güvenli?" id="bulut-vs-disk" >}}
-İkisinin de farklı riskleri var. Bulut kolay ama hesabın ele geçirilirse tüm yedeğin sızar. Harici disk güvenli ama fiziksel olarak çalınabilir veya bozulabilir. En iyisi her ikisi: önemli verilerini hem şifreli harici diske hem de buluta yedekle. Kamu görevlisi veya siyasetçiysen, bulut yerine fiziksel şifreli harici disk öncelikli olsun. Bulut yedeğinde mutlaka iki adımlı doğrulama kullan.
+İkisinin de farklı riskleri var. Bulut kolay ama hesabın ele geçirilirse tüm yedeğin sızar. Harici disk güvenli ama fiziksel olarak çalınabilir veya bozulabilir. En iyisi her ikisi: önemli verilerini hem şifreli harici diske hem de buluta yedekle. Kamu görevlisi veya siyasetçiysen, bulut yerine fiziksel şifreli harici disk öncelikli olsun. Bulut yedeğinde mutlaka iki adımlı doğrulama (two-factor authentication, 2FA) kullan.
 {{< /accordion >}}
 
 {{< accordion question="Fidye yazılımı yedeğimi de şifreler mi?" id="fidye-yedek" >}}
-Yedeklerin aynı bilgisayarda veya sürekli bağlı bir harici diskteyse, evet. Fidye yazılımı bağlı tüm sürücüleri şifreler. Bundan korunmak için: 1) Yedek diskin kullanmadığın zaman bilgisayardan ayrı olsun. 2) Bulut yedeklemeyi de kullan ama farklı bir hesapla. 3) Çevrimdışı yedek her zaman en güvenli seçenektir. Saldırgan ulaşamadığı yedeğe dokunamaz.
+Yedeklerin aynı bilgisayarda veya sürekli bağlı bir harici diskteyse, evet. Fidye yazılımı (ransomware) bağlı tüm sürücüleri şifreler. Bundan korunmak için: 1) Yedek diskin kullanmadığın zaman bilgisayardan ayrı olsun. 2) Bulut yedeklemeyi de kullan ama farklı bir hesapla. 3) Çevrimdışı yedek her zaman en güvenli seçenektir. Saldırgan ulaşamadığı yedeğe dokunamaz.
 {{< /accordion >}}
 
 ## İlgili Bölümler

@@ -37,7 +37,7 @@ Sakin kal. Derin bir nefes al. Ardından aşağıdaki adımları izle.
 
 4. **Savcılığa suç duyurusunda bulun:** Cumhuriyet Başsavcılığına, en yakın karakola veya Siber Suçlarla Mücadele Şubesine başvur. Can güvenliğin tehlikedeyse 112'yi ara. Ekran görüntüleri, mesaj kayıtları, IP bilgileri varsa not et. Suç duyurusunda bulunmak seni korur, şantajcıyı yıldırır.
 
-5. **Hesap ve cihaz güvenliğini derhal gözden geçir:** Şantaj materyali nasıl ele geçirildi? Hangi açıktan sızdı? Kök nedeni bul ve kapat. Eğer bir hesabından sızdıysa [Hesap Çalındığında Acil Protokol](/hesap-calma/) bölümüne git. Parolalarını değiştir, iki adımlı doğrulama aç.
+5. **Hesap ve cihaz güvenliğini derhal gözden geçir:** Şantaj materyali nasıl ele geçirildi? Hangi açıktan sızdı? Kök nedeni (root cause) bul ve kapat. Eğer bir hesabından sızdıysa [Hesap Çalındığında Acil Protokol](/hesap-calma/) bölümüne git. Parolalarını değiştir, iki adımlı doğrulama (two-factor authentication, 2FA) aç.
 
 6. **Medya ve kamuoyu yönetimi:** Gerekirse kriz iletişim danışmanıyla birlikte bir açıklama hazırla. Sessiz kalmak her zaman en iyi strateji olmayabilir. Ancak her durumda avukatın onayı olmadan tek başına açıklama yapma.
 
@@ -73,7 +73,7 @@ Cinsel içerikli şantaj, özellikle son yıllarda hızla artan bir saldırı t�
 - Asla tanımadığın biriyle özel içerik paylaşma
 - Karşı tarafın fotoğrafları sahte veya daha önce çalınmış başka hesaplardan alınmış olabilir
 - Görüntülü konuşma sırasında karşı tarafın kayıt aldığını fark edemeyebilirsin
-- Profilin gerçek olup olmadığını kontrol et: tersine görsel arama yap, arkadaş listesine bak, gönderi geçmişini incele
+- Profilin gerçek olup olmadığını kontrol et: tersine görsel arama (reverse image search) yap, arkadaş listesine bak, gönderi geçmişini incele
 
 {{< scenario label="Senaryo: Tam Sextortion Akışı" >}}
 Seçim bölgeni ziyaret ettin, otele yerleştin. Akşam Instagram'dan "Ayşe" yazdı. Güzel, samimi, sohbet çok akıcı. İki gün yazıştın. Sonra video görüşme teklif etti. Görüştün, samimiyet arttı. Özel içerik paylaştın. Ertesi gün "Para göndermezsen bu görüntüleri ailen ve basına gönderirim" mesajı geldi. Ne yapacaksın?
@@ -100,7 +100,7 @@ Seçim bölgeni ziyaret ettin, otele yerleştin. Akşam Instagram'dan "Ayşe" ya
 
 Bunu tek başına okuyan bir çocuksan: suç sende değil. Bugün güvendiğin bir yetişkine anlat.
 
-**Gerçek olay:** 2020'de yayımlanan bir inceleme raporu, Amazon kurucusu Jeff Bezos'un telefonuna 2018'de Suudi Arabistan veliaht prensi Mohammed bin Salman'ın WhatsApp hesabından gelen bir video dosyasıyla casus yazılım bulaştığını öne sürdü. İnceleme telefonda zararlı yazılımın kendisini bulamadı, Suudi yetkililer iddiayı reddetti. Kesinleşmemiş bir iddia bu, yine de ders açık: tanıdığın bir hesaptan gelen dosya bile özel verilerinin sızmasına yol açabilir.
+**Gerçek olay:** 2020'de yayımlanan bir inceleme raporu, Amazon kurucusu Jeff Bezos'un telefonuna 2018'de Suudi Arabistan veliaht prensi Mohammed bin Salman'ın WhatsApp hesabından gelen bir video dosyasıyla casus yazılım (spyware) bulaştığını öne sürdü. İnceleme telefonda zararlı yazılımın (malware) kendisini bulamadı, Suudi yetkililer iddiayı reddetti. Kesinleşmemiş bir iddia bu, yine de ders açık: tanıdığın bir hesaptan gelen dosya bile özel verilerinin sızmasına yol açabilir.
 
 ## 24.4 Kamu Görevlisi Özel: Medya ve Kriz İletişimi
 

@@ -12,7 +12,7 @@ hero: '/img/hero/yasal-haklar.webp'
 
 ## 41.1 Veri Sorumlusu
 
-Kişisel verilerin işleme amaçlarını ve vasıtalarını belirleyen, veri kayıt sisteminin kurulmasından ve yönetilmesinden sorumlu kişiye **veri sorumlusu** denir. İşleme faaliyetinin "neden" ve "nasıl" yapılacağına o karar verir.
+Kişisel verilerin işleme amaçlarını ve vasıtalarını belirleyen, veri kayıt sisteminin kurulmasından ve yönetilmesinden sorumlu kişiye **veri sorumlusu (data controller)** denir. İşleme faaliyetinin "neden" ve "nasıl" yapılacağına o karar verir.
 
 Veri sorumlusunun temel yükümlülüğü (Madde 12):
 
@@ -65,7 +65,7 @@ Uzun süredir faaliyet gösteren kurumlar çok fazla veri toplar. Zamanla bu ver
 
 ## 41.6 Veri İşleyen Yönetimi
 
-Hizmet aldığın veri işleyen firmalar, en az senin sağladığın güvenlik seviyesini sağlamak zorundadır. Kanun'un 12. maddesi gereği veri işleyenler de veri sorumlusuyla birlikte sorumludur.
+Hizmet aldığın veri işleyen (data processor) firmalar, en az senin sağladığın güvenlik seviyesini sağlamak zorundadır. Kanun'un 12. maddesi gereği veri işleyenler de veri sorumlusuyla birlikte sorumludur.
 
 Yazılı sözleşmede bulunması gerekenler:
 
@@ -118,7 +118,7 @@ Yalnızca Türkiye'de yerleşik olmayan veri sorumluları temsilci atar ve VERB�
 {{< /accordion >}}
 
 {{< accordion question="Kişisel veri envanteri (KVVE) neden bu kadar önemli?" id="kvkk-envanter" >}}
-Envanter, hangi kişisel verinin nerede, nasıl, ne amaçla işlendiğini gösterir. İhlal anında "neyin çalındığını" söyleyebilmenin tek yolu budur. Veri minimizasyonu yapabilmen, saklama sürelerini yönetebilmen, gereksiz veriyi imha edebilmen için önce neyin olduğunu bilmen gerekir. Eksik envanter, eksik güvenlik demektir; denetimde de ilk bakılan belgelerden biridir.
+Envanter, hangi kişisel verinin nerede, nasıl, ne amaçla işlendiğini gösterir. İhlal anında "neyin çalındığını" söyleyebilmenin tek yolu budur. Veri minimizasyonu (data minimization) yapabilmen, saklama sürelerini yönetebilmen, gereksiz veriyi imha edebilmen için önce neyin olduğunu bilmen gerekir. Eksik envanter, eksik güvenlik demektir; denetimde de ilk bakılan belgelerden biridir.
 {{< /accordion >}}
 
 ## İlgili Bölümler

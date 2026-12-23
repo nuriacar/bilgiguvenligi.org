@@ -42,10 +42,10 @@ Güzel bir yanı da var: Çalışanlar kendi çözümlerini bularak daha verimli
 
 ## 51.3 Güvenlik Riskleri
 
-- **Veri ihlali:** Resmi politikalara uymayan uygulamalar hassas verilere kötü niyetli erişim sağlayabilir.
-- **Kötü amaçlı yazılım:** Çalışanın indirdiği crack'li yazılım veya ücretsiz uygulama, kurum ağına kötü amaçlı yazılım bulaştırabilir.
+- **Veri ihlali (data breach):** Resmi politikalara uymayan uygulamalar hassas verilere kötü niyetli erişim sağlayabilir.
+- **Kötü amaçlı yazılım (malware):** Çalışanın indirdiği crack'li yazılım veya ücretsiz uygulama, kurum ağına kötü amaçlı yazılım bulaştırabilir.
 - **Görünürlük kaybı:** BT, hangi verinin nerede olduğunu bilmiyor. Veri nereye gidiyor, kim erişiyor, hangi bulutta duruyor; hiçbiri kontrol altında değil.
-- **Uyumluluk ihlali:** KVKK veya GDPR kapsamındaki veriler, onaylanmamış sistemlerde işleniyor.
+- **Uyumluluk ihlali:** KVKK (Kişisel Verilerin Korunması Kanunu) veya GDPR (AB Genel Veri Koruma Tüzüğü, İng. General Data Protection Regulation) kapsamındaki veriler, onaylanmamış sistemlerde işleniyor.
 
 ## 51.4 BYOD İlişkisi
 
@@ -79,7 +79,7 @@ Günlük hayatta sık görülen türden örnekler:
 - Satış temsilcisi müşteri listesini (telefon, e-posta, satın alma geçmişi) yapıştırıp e-posta şablonu yazdırıyor
 - Proje yöneticisi henüz duyurulmamış ürün planını AI'ye verip roadmap çıkartıyor
 - Muhasebeci vergi beyannamesini ve şirket kredi bilgilerini AI'ye kontrol ettiriyor
-- Çalışan hata log'unu yapıştırıyor; log'un içinde API anahtarı ve token duruyor
+- Çalışan hata log'unu yapıştırıyor; log'un içinde API (Uygulama Programlama Arayüzü, İng. Application Programming Interface) anahtarı ve token duruyor
 - Çevirmen gizli dahili belgeyi "çevir" diye yapıştırıyor, belgede ne var okumadan
 - Müdür ayrılmak isteyen kritik personelin dosyasını AI'ye verip "nasıl ikna ederim" diye soruyor
 - Stajyer şirket wiki'sinden kopyaladığı sayfayı yapıştırıyor; sayfada gizli proje detayları var
@@ -127,7 +127,7 @@ Bunları neden yapıyorlar? Niyetleri kötü olduğu için değil:
 - **Eğitim verisi:** Bazı AI araçları, özellikle bireysel planlarda, girdileri eğitimde kullanabilir. Verin, bir başkasının sorgusunun cevabı olarak geri dönebilir. Ayarı ve sözleşmeyi kontrol et.
 - **IP sızıntısı:** Kaynak kodu, tasarım dosyası, tescilli algoritma yapıştırıldığı an sızar.
 - **Geri alınamaz:** Veri bir kez girdikten sonra tamamen geri çektiğinden emin olamazsın.
-- **Sınır ötesi veri transferi:** KVKK kapsamındaki veriler yurt dışındaki sunuculara izinsiz gönderilir. KVKK Madde 9'a göre aktarım için yeterlilik kararı ya da standart sözleşme gibi uygun bir güvence gerekir; açık rıza yalnızca arızi (istisnai) durumlarda dayanak olur. Ama kimsenin haberi yok.
+- **Sınır ötesi veri transferi:** KVKK kapsamındaki veriler yurt dışındaki sunuculara izinsiz gönderilir. KVKK Madde 9'a göre aktarım için yeterlilik kararı ya da standart sözleşme gibi uygun bir güvence gerekir; açık rıza (explicit consent) yalnızca arızi (istisnai) durumlarda dayanak olur. Ama kimsenin haberi yok.
 - **AI ajanları:** Otonom AI agent'ları şirket sistemlerine bağlanır. Hangi veriyi çekiyor, kime gönderiyor, ne yetkiyle ne yapıyor? Kimse bilmiyor. Çalışan "bir deneyeyim" demiş; agent, okumadığı belgeleri okumaya, erişmediği sistemlere erişmeye başlamış.
 
 {{< alert level="warning" >}}
@@ -137,7 +137,7 @@ Bir çalışan tarayıcı eklentisi şeklindeki AI aracına "şirket e-postalar�
 AI'ye veri göndermeden önce yapılması gerekenler:
 
 - **Veri maskeleme:** PII'yi sahte veriyle değiştir. Gerçek isim yerine "Ahmet Y.", gerçek kimlik no yerine "XXX". AI yine işini yapar; veri korunur.
-- **Veri anonimleştirme:** Kişiyi tanımlayan tüm bilgileri çıkar. İsim, kimlik no, telefon, adres. Geriye sadece içerik kalsın.
+- **Veri anonimleştirme (anonymization):** Kişiyi tanımlayan tüm bilgileri çıkar. İsim, kimlik no, telefon, adres. Geriye sadece içerik kalsın.
 - **Redaksiyon:** Belgedeki hassas kısımları karala, gizle. AI sadece kalan kısmı görsün.
 - **Sanitizasyon:** Veriyi arındır. PII, IP adresi, parola, API anahtarı, token. Hiçbiri kalmasın.
 
@@ -147,21 +147,21 @@ AI'ye göndermeden önce belgeyi bir kez oku. İsim var mı? Kimlik no var mı? 
 
 ## 51.6 STRIDE ile Shadow IT Tehdit Modellemesi
 
-STRIDE çerçevesini Shadow IT'ye uygulayalım:
+STRIDE (Spoofing, Tampering, Repudiation, Information Disclosure, Denial of Service, Elevation of Privilege) çerçevesini Shadow IT'ye uygulayalım:
 
 - **Spoofing (kimlik taklidi):** Çalışanın kurduğu resmi olmayan e-posta sunucusuyla, şirket içine güvenilir görünen sahte e-postalar gönderilir.
 - **Tampering:** Lisansı olmayan personel, crack'li yazılım kurarak farkında olmadan sistemi değiştirir.
 - **Repudiation:** Resmi olmayan mesajlaşma uygulamasında yapılan işlemler, resmi kayıt olmadığı için inkar edilebilir.
 - **Information Disclosure:** Resmi olmayan ekran görüntüsü paylaşım aracıyla hassas bilgiler sızdırılır.
 - **Denial of Service:** Resmi olmayan bir ağ yapılandırması, kurum ağını kilitleyebilir.
-- **Elevation of Privilege:** Resmi olmayan bir araç üzerinden yetki yükseltme yapılabilir.
+- **Elevation of Privilege:** Resmi olmayan bir araç üzerinden yetki yükseltme (privilege escalation) yapılabilir.
 
 ## 51.7 PASTA ile Shadow IT
 
 PASTA'nın adımlarını Shadow IT'ye uygulayalım. Senaryo: Şirkette yöneticilere yönelik bir oltalama (Whaling) saldırısı.
 
 - **Saldırı senaryosu:** Çalışanın kurduğu resmi olmayan e-posta sunucusu üzerinden şirkete sahte e-postalar gönderilir.
-- **Tehdit ağacı:** Oltalama öncelikle yöneticilere (Whaling) yönelir. Yönetici üzerinden bankaya sahte ödeme talebi gönderilir.
+- **Tehdit ağacı (threat tree):** Oltalama öncelikle yöneticilere (Whaling) yönelir. Yönetici üzerinden bankaya sahte ödeme talebi gönderilir.
 - **Saldırı sıralaması:** Whaling en yıkıcı senaryodur. Yönetici talimatı verirse, alt kademe sorgusuz uygular.
 - **Zayıflık:** Yöneticiler "bana saldıramazlar" düşüncesiyle daha çabuk oltaya gelir.
 - **Risk değerlendirmesi:** Sahte ödeme talebi → finansal kayıp + operasyonel aksama + yasal ceza.

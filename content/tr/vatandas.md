@@ -18,7 +18,7 @@ Herkes hedef olabilir. Seçmen, vatandaş, müşahit, kritik kurum çalışanı:
 
 **Vatandaş / Seçmen:**
 - Kimlik avı (phishing) ve dolandırıcılık en yaygın tehdittir.
-- Sahte haber ve dezenformasyon, seçim kararını etkilemeyi hedefler.
+- Sahte haber ve dezenformasyon (disinformation), seçim kararını etkilemeyi hedefler.
 - Sosyal medya hesapların ele geçirilebilir, adına sahte paylaşımlar yapılabilir.
 
 **Müşahit / Sandık Görevlisi:**

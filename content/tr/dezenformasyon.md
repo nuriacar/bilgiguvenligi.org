@@ -12,7 +12,7 @@ Bir sabah uyanıyorsun. Telefonunda yüzlerce bildirim. Bir haber, bir video, bi
 
 ## 37.1 Dezenformasyon Nedir?
 
-Bilerek ve tasarlayarak yayılan yanlış veya çarpıtılmış bilgiye dezenformasyon denir. Yanlışlıkla yayılan yanlış bilgiyse bilgi kirliliğidir (misinformation). İkisinin farkı önemli: Biri kasıtlı, diğeri kasıtsız. Ama seçim döneminde her ikisi de aynı zararı verir.
+Bilerek ve tasarlayarak yayılan yanlış veya çarpıtılmış bilgiye dezenformasyon (disinformation) denir. Yanlışlıkla yayılan yanlış bilgiyse bilgi kirliliğidir (misinformation). İkisinin farkı önemli: Biri kasıtlı, diğeri kasıtsız. Ama seçim döneminde her ikisi de aynı zararı verir.
 
 ## 37.2 Seçim Dönemi Yaygın Manipülasyon Taktikleri
 

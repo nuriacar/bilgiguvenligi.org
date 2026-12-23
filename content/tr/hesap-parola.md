@@ -35,7 +35,7 @@ Kısa bir parola, tüm olası karakter kombinasyonları sırayla denenerek (**de
 
 - **Kural:** E-Devlet parolanı kimseye verme. Sekreter, yardımcı, aile fark etmez.
 - **İstisna:** Vermek zorunda kaldıysan, iş bittiği an hemen parolayı değiştir.
-- **Yap:** E-Devlet üzerinde iki adımlı doğrulama aç. Parolanı bilseler bile telefonuna kod gelmeden giremezler.
+- **Yap:** E-Devlet üzerinde iki adımlı doğrulama (two-factor authentication, 2FA) aç. Parolanı bilseler bile telefonuna kod gelmeden giremezler.
 
 {{< alert level="warning" >}}
 E-Devlet parolanı kimseye verme. Sekreter, yardımcı, aile fark etmez. Vermek zorunda kaldıysan iş bittiği an hemen değiştir.
@@ -84,7 +84,7 @@ E-Devlet parolanı kimseye verme. Sekreter, yardımcı, aile fark etmez. Vermek 
 ## 7.5 Kurtarma Seçenekleri
 
 - **Yap:** Hesaplarına kurtarma telefon numarası ve yedek e-posta ekle.
-- **Yapma:** Kurtarma kodlarını telefonda not olarak tutma.
+- **Yapma:** Kurtarma kodlarını (recovery codes) telefonda not olarak tutma.
 - **Yap:** Kurtarma kodlarını kağıda yaz, kasa gibi güvenli bir yere koy.
 
 {{< scenario label="Senaryo: Parolamı Unuttum Dolandırıcılığı" >}}
@@ -112,7 +112,7 @@ Birisi seni arar: "Ben Google destek ekibinden arıyorum, hesabında şüpheli g
 
 **Ücretli seçenekler:**
 - **1Password:** Kullanıcı dostu arayüz, aile planı var, seyahat modu (hassas verileri geçici olarak gizler).
-- **Dashlane:** VPN ve karanlık web izleme dahil.
+- **Dashlane:** VPN (Sanal Özel Ağ, İng. Virtual Private Network) ve karanlık web izleme dahil.
 
 **Tavsiye:** Ücretsiz başlamak için Bitwarden, bütçe varsa 1Password tercih edilebilir. En büyük risk, hiç parola yöneticisi kullanmamaktır.
 {{< /accordion >}}

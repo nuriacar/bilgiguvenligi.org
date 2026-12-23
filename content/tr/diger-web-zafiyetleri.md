@@ -10,9 +10,9 @@ Bu bölüm, [Enjeksiyon Saldırıları →](/enjeksiyon-saldirilari/) ve [Kimlik
 
 ## 59.1 SSRF (Sunucu Taraflı İstek Sahteciliği, İng. Server-Side Request Forgery)
 
-SSRF, sunucunuzu "vekil" yapar. Saldırgan, sunucudan kendi yerine istek yapmasını ister. Sunucu güvenlik duvarı arkasında olduğu için, saldırganın doğrudan ulaşamayacağı kaynaklara (iç servisler, bulut metadata, yönetim arayüzleri) erişebilir.
+SSRF, sunucunuzu "vekil" yapar. Saldırgan, sunucudan kendi yerine istek yapmasını ister. Sunucu güvenlik duvarı (firewall) arkasında olduğu için, saldırganın doğrudan ulaşamayacağı kaynaklara (iç servisler, bulut metadata, yönetim arayüzleri) erişebilir.
 
-**Senaryo:** Sitenizde "URL'den profil fotoğrafı yükle" özelliği var. Kullanıcı `https://example.com/avatar.jpg` girer, sunucu onu indirir. Saldırgan `http://169.254.169.254/latest/meta-data/iam/security-credentials/` girer. Bu, AWS EC2'nin metadata servisidir — sunucudan erişilebilir. Saldırgan, sunucunun IAM credential'larını alır, tüm AWS hesabını ele geçirir.
+**Senaryo:** Sitenizde "URL'den profil fotoğrafı yükle" özelliği var. Kullanıcı `https://example.com/avatar.jpg` girer, sunucu onu indirir. Saldırgan `http://169.254.169.254/latest/meta-data/iam/security-credentials/` girer. Bu, AWS EC2'nin metadata servisidir — sunucudan erişilebilir. Saldırgan, sunucunun IAM (Kimlik ve Erişim Yönetimi, İng. Identity and Access Management) credential'larını alır, tüm AWS hesabını ele geçirir.
 
 ```python
 # KÖTÜ: SSRF açık — herhangi URL'ye istek
@@ -218,7 +218,7 @@ Yanlış yapılandırma, OWASP Top 10:2025'te ikinci sırada (A02). Konfigürasy
 - **Production'da debug açık:** Django `DEBUG=True`, Flask `app.debug=True` → stack trace sızar
 - **Varsayılan parolalar:** admin/admin, root/root, sa/sa — sadece değiştirilmeyi bekleyen açık kapı
 - **Gereksiz özellikler açık:** Yönetim paneli internete açık, pingback, dizin listeleme
-- **Eksik TLS:** HTTP hâlâ açık, mixed content, zayıf cipher suite
+- **Eksik TLS (Aktarım Katmanı Güvenliği, İng. Transport Layer Security):** HTTP hâlâ açık, mixed content, zayıf cipher suite
 - **Hata mesajları detaylı:** `500 Internal Server Error: psycopg2.errors.UniqueViolation: duplicate key value violates unique constraint "users_email_key"` — DB yapısı sızar
 - **S3 bucket public:** `acl:public-read` — herkes veriyi indirir
 - **Cloud IAM geniş:** `Action: *`, `Resource: *` policy — tek IAM token tüm hesabı ele geçirir
@@ -267,7 +267,7 @@ Dockerfile'da yorum kendi satırında olmalı. `USER appuser  # root değil` yaz
 
 ## 59.5 Frontend Framework Güvenliği
 
-Modern frontend framework'ler (React, Vue, Angular) XSS'e karşı temel koruma sağlar ama "bypass" özellikleri tehlike yaratır.
+Modern frontend framework'ler (React, Vue, Angular) XSS'e (Siteler Arası Betik Çalıştırma, İng. Cross-Site Scripting) karşı temel koruma sağlar ama "bypass" özellikleri tehlike yaratır.
 
 ### React
 
@@ -328,7 +328,7 @@ content = this.userData;
 
 Aşağıdaki numaralar **OWASP Top 10:2025** sürümüne göredir. 2021 sürümünde sıralama farklıydı: örneğin SSRF ayrı bir maddeydi (A10:2021), enjeksiyon ise A03:2021'di. Eski raporları okurken yılına bak.
 
-Bu bölümün kapsadığı OWASP kategorileri:
+Bu bölümün kapsadığı OWASP (Open Worldwide Application Security Project) kategorileri:
 
 - **A01:2025 - Broken Access Control** → Bu bölüm (SSRF) ve [Erişim Kontrolü ve API Güvenliği →](/erisim-kontrolu-ve-api-guvenligi/) (IDOR, yetkilendirme)
 - **A02:2025 - Security Misconfiguration** → Bu bölüm
@@ -356,7 +356,7 @@ Diğer OWASP maddeleri için:
 - Docker: root değil, digest pinned, multi-stage
 {{< /checklist >}}
 
-**Gerçek olay:** 2019'da Capital One, 100 milyondan fazla kişinin verisini sızdırdı. Yanlış yapılandırılmış bir WAF, SSRF'ye izin veriyordu. Saldırgan bu yolla EC2 metadata servisinden IAM credentials çekti ve S3 bucket'larını okudu. Sızma Mart 2019'da oldu, temmuzda fark edildi. Bedeli: 80 milyon dolar düzenleyici para cezası ve toplu davada 190 milyon dolarlık uzlaşma. Tek bir SSRF, geniş yetkili bir IAM rolüyle birleşince büyük bir ihlale dönüştü.
+**Gerçek olay:** 2019'da Capital One, 100 milyondan fazla kişinin verisini sızdırdı. Yanlış yapılandırılmış bir WAF (Web Uygulama Güvenlik Duvarı, İng. Web Application Firewall), SSRF'ye izin veriyordu. Saldırgan bu yolla EC2 metadata servisinden IAM credentials çekti ve S3 bucket'larını okudu. Sızma Mart 2019'da oldu, temmuzda fark edildi. Bedeli: 80 milyon dolar düzenleyici para cezası ve toplu davada 190 milyon dolarlık uzlaşma. Tek bir SSRF, geniş yetkili bir IAM rolüyle birleşince büyük bir ihlale dönüştü.
 
 **Benzetme:** Web uygulaman bir otele benzer. SQL injection, resepsiyonda sır tutmayı beceremeyen bir görevlidir. Bu bölümdeki açıklar ise:
 
@@ -379,11 +379,11 @@ Her açığın çözümü aynı prensibe dayanır: varsayılan olarak güvenme, 
 - [Güvenlik Testi ve DevSecOps →](/guvenlik-testi-ve-devsecops/) — SAST, DAST, fuzzing
 
 {{< accordion question="SSRF açığını tam kapatmak mümkün mü?" id="ssrf-tam" >}}
-Zor ama yüksek oranda azaltılabilir. (1) URL allowlist (sadece ihtiyaç duyulan domainler). (2) IP kontrolü (RFC 1918, link-local, localhost reddet). (3) DNS pinning — DNS lookup bir kez, sonra IP'ye bağlan (DNS rebinding önlemi). (4) AWS IMDSv2 (token gerektiren metadata servisi). (5) Network policy: uygulama sunucusunun outbound trafiği kısıtlı. (6) Proxy katmanı: uygulama direkt dışarı çıkmasın, proxy üzerinden. Hiçbir tek çözüm %100 değil, derinlemesine savunma gerek.
+Zor ama yüksek oranda azaltılabilir. (1) URL allowlist (sadece ihtiyaç duyulan domainler). (2) IP kontrolü (RFC 1918, link-local, localhost reddet). (3) DNS (Alan Adı Sistemi, İng. Domain Name System) pinning — DNS lookup bir kez, sonra IP'ye bağlan (DNS rebinding önlemi). (4) AWS IMDSv2 (token gerektiren metadata servisi). (5) Network policy: uygulama sunucusunun outbound trafiği kısıtlı. (6) Proxy katmanı: uygulama direkt dışarı çıkmasın, proxy üzerinden. Hiçbir tek çözüm %100 değil, derinlemesine savunma gerek.
 {{< /accordion >}}
 
 {{< accordion question="Pickle yerine ne kullanmalıyım?" id="pickle-alt" >}}
-Veri tipine göre: (1) Yapılandırılmış veri → JSON + Pydantic. (2) İkili veri → MessagePack, Protobuf. (3) Konfigürasyon → YAML (`safe_load` ile!). (4) Cache → Redis (JSON serialization). (5) Session → server-side session store veya imzalı cookie. Asla pickle, PHP unserialize, Java ObjectInputStream ile güvenilmeyen veri okuma. Eğer pickle kullanmak zorundaysan (legacy), HMAC imza ile veriyi doğrula, sadece kendi yazdığın pickle'ı oku.
+Veri tipine göre: (1) Yapılandırılmış veri → JSON + Pydantic. (2) İkili veri → MessagePack, Protobuf. (3) Konfigürasyon → YAML (`safe_load` ile!). (4) Cache → Redis (JSON serialization). (5) Session → server-side session store veya imzalı cookie. Asla pickle, PHP unserialize, Java ObjectInputStream ile güvenilmeyen veri okuma. Eğer pickle kullanmak zorundaysan (legacy), HMAC (Anahtarlı Özet Doğrulama Kodu, İng. Hash-based Message Authentication Code) imza ile veriyi doğrula, sadece kendi yazdığın pickle'ı oku.
 {{< /accordion >}}
 
 {{< accordion question="React/Vue/Angular otomatik XSS koruması yapıyor, neden uğraşayım?" id="framework-xss" >}}

@@ -37,7 +37,7 @@ Hesabında 5 Bitcoin var. Instagram'da 50.000 takipçin. E-Devlet parolan. Googl
 - Dijital sanat ve NFT koleksiyonları
 
 {{< accordion question="Dijital varlık envanterimi nerede saklamalıyım?" id="envanter-saklama" >}}
-Envanteri fiziksel ve dijital olarak iki kopya halinde tut. Fiziksel kopya: not defteri veya dosya, kilitli bir çekmecede. Dijital kopya: şifreli bir USB bellek veya parola yöneticisinin güvenli not bölümü. Envanteri yılda bir güncelle. Yeni bir hesap açtığında veya kapattığında listeyi revize et. Envanterin bulunduğu yeri bir güvendiğin kişiye söyle, ama içeriğini değil, sadece "dijital varlık listem şurada" bilgisi yeterli.
+Envanteri fiziksel ve dijital olarak iki kopya halinde tut. Fiziksel kopya: not defteri veya dosya, kilitli bir çekmecede. Dijital kopya: şifreli bir USB bellek veya parola yöneticisinin (password manager) güvenli not bölümü. Envanteri yılda bir güncelle. Yeni bir hesap açtığında veya kapattığında listeyi revize et. Envanterin bulunduğu yeri bir güvendiğin kişiye söyle, ama içeriğini değil, sadece "dijital varlık listem şurada" bilgisi yeterli.
 {{< /accordion >}}
 
 ## 32.2 Hesap Vasiyeti Ayarlama
@@ -71,7 +71,7 @@ En büyük sorun: parolalar. Ölümünden sonra ailen hesaplarına giremezse, di
 Bir parola yöneticisi (Bitwarden, 1Password, Apple Anahtar Zinciri) kullan. Tüm parolalarını burada tut. Ardından parola yöneticisinin "acil durum erişimi" (emergency access) özelliğini aktif et:
 
 - **Bitwarden:** Ayarlar > Acil Durum Erişimi. Güvendiğin birini ekle. Bekleme süresini (en az 1 gün) belirle. Bu süre boyunca sen itiraz edebilirsin (hayatta olduğunu kanıtlamak için). Süre dolunca o kişi parola kasana erişebilir. Bunun için senin ücretli (premium) planda olman gerekir, eklediğin kişiye ücretsiz hesap yeter.
-- **1Password:** Yerleşik bir acil durum erişimi özelliği yok. Bunun yerine Acil Durum Kiti'ni (Emergency Kit) yazdır, kilitli bir kasada veya avukatında sakla. İki adımlı doğrulama açıksa o koda nasıl ulaşılacağını da not et.
+- **1Password:** Yerleşik bir acil durum erişimi özelliği yok. Bunun yerine Acil Durum Kiti'ni (Emergency Kit) yazdır, kilitli bir kasada veya avukatında sakla. İki adımlı doğrulama (two-factor authentication, 2FA) açıksa o koda nasıl ulaşılacağını da not et.
 - **Alternatif:** Parola yöneticisinin ana parolasını kapalı bir zarf içinde bir avukata veya notere bırak.
 
 {{< alert level="critical" >}}Parolalarını kâğıda yazıp çekmecede veya açıkta bırakma. Kâğıt kopya tutacaksan yalnızca ana parolayı yaz ve kilitli bir kasada sakla. Parola yöneticisi kullan, acil durum erişimi kur. Dijital miras planlaması, güvenlikten ödün vermek anlamına gelmez.{{< /alert >}}
@@ -120,7 +120,7 @@ En yaygın üç sorun:
 
 1. **Erişim engeli:** Parola bilinmediği için hesaplara girilemez, bu durumda mahkeme kararı gerekir.
 2. **Platformların özel politikaları:** Apple, Google, Meta gibi şirketlerin kendi miras yönergeleri vardır ve bu yönergeler Türk miras hukukuyla çelişebilir.
-3. **Veri mahremiyeti:** Ölen kişinin verilerine kimin erişebileceği, KVKK kapsamında tartışmalıdır.
+3. **Veri mahremiyeti:** Ölen kişinin verilerine kimin erişebileceği, KVKK (Kişisel Verilerin Korunması Kanunu) kapsamında tartışmalıdır.
 
 Bu sorunların çözümü için mutlaka bir avukata danış.
 {{< /accordion >}}

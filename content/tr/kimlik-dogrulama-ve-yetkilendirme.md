@@ -12,7 +12,7 @@ hero: '/img/hero/hesap-parola.webp'
 
 ## 57.1 Parola Saklama
 
-Parola saklamanın tek doğru yolu vardır: yavaş, tuzlu, parametreli bir hash (özet) fonksiyonu kullanmak. Hızlı algoritmalar (MD5, SHA-1, SHA-256) parola saklamak için YANLIŞ'tır. Neden? Çünkü bu algoritmalar saldırgana saniyede milyarlarca deneme yaptırır. Saldırgan bir GPU ile saniyede 100 milyar MD5 hash üretebilir. Harf ve rakamdan oluşan 8 karakterlik her parola bir saatten kısa sürede denenir.
+Parola saklamanın tek doğru yolu vardır: yavaş, tuzlu, parametreli bir hash (özet) fonksiyonu kullanmak. Hızlı algoritmalar (MD5, SHA-1, SHA-256) parola saklamak için YANLIŞ'tır. Neden? Çünkü bu algoritmalar saldırgana saniyede milyarlarca deneme yaptırır. Saldırgan bir GPU (Ekran Kartı İşlemcisi, İng. Graphics Processing Unit) ile saniyede 100 milyar MD5 hash üretebilir. Harf ve rakamdan oluşan 8 karakterlik her parola bir saatten kısa sürede denenir.
 
 ### Kötü Yaklaşımlar
 
@@ -244,7 +244,7 @@ def login_secure(user_id):
 
 ## 57.3 JWT (JSON Web Token) Güvenliği
 
-JWT (JSON Web Token), oturum bilgilerini JSON olarak taşıyan, dijital imzalı bir tokendır. Tarayıcıdan sunucuya her istekte gönderilir. Oturum bilgisi sunucuda değil, token'ın içinde taşınır (stateless).
+JWT (JSON Web Token), oturum bilgilerini JSON olarak taşıyan, dijital imzalı (digital signature) bir tokendır. Tarayıcıdan sunucuya her istekte gönderilir. Oturum bilgisi sunucuda değil, token'ın içinde taşınır (stateless).
 
 JWT üç bölümden oluşur: `header.payload.signature`
 
@@ -305,7 +305,7 @@ payload = jwt.decode(token, SECRET_KEY, algorithms=['HS256'],
 # algorithms parametresi ZORUNLU, eksik olamaz
 ```
 
-**2. Symmetric vs Asymmetric karışıklığı:** Sunucu RS256 (asymmetric) bekliyor ama algoritmayı token'ın header'ından okuyorsa, saldırgan header'ı HS256 (symmetric) yapar ve token'ı herkese açık public key ile imzalar. Sunucu aynı public key'i HMAC anahtarı sanıp imzayı geçerli bulur. Çözüm: `algorithms` listesine sadece beklediğin tek algoritmayı yaz.
+**2. Symmetric vs Asymmetric karışıklığı:** Sunucu RS256 (asymmetric) bekliyor ama algoritmayı token'ın header'ından okuyorsa, saldırgan header'ı HS256 (symmetric) yapar ve token'ı herkese açık public key ile imzalar. Sunucu aynı public key'i HMAC (Anahtarlı Özet Doğrulama Kodu, İng. Hash-based Message Authentication Code) anahtarı sanıp imzayı geçerli bulur. Çözüm: `algorithms` listesine sadece beklediğin tek algoritmayı yaz.
 
 **3. Hassas veri payload'da:** JWT payload Base64 ile encode edilir, şifrelenmez. "password", "credit_card" gibi verileri payload'a KOYMA. Token herkes tarafından okunabilir.
 
@@ -431,11 +431,11 @@ MFA uygularken rate limiting şarttır. 6 haneli bir TOTP kodunun yalnızca 1.00
 {{< /alert >}}
 
 {{< scenario label="Senaryo: JWT Token Çalındı" >}}
-Bir kullanıcının JWT token'ı XSS açığı ile çalındı. Saldırgan bu token'ı kullanarak API'ye istek gönderiyor. JWT stateless olduğu için sunucu token'ın çalındığını bilemez. Token'ın süresi 1 saat. Bu 1 saat boyunca saldırgan istediği işlemi yapabilir. Çözüm: access token süresini kısa tut (15 dakika). Daha uzun süreli oturum için refresh token kullan ve refresh token'ı veritabanında tut. Çalınma şüphesi olduğunda refresh token'ı veritabanından sil, kullanıcı yeniden giriş yapmak zorunda kalsın.
+Bir kullanıcının JWT token'ı XSS (Siteler Arası Betik Çalıştırma, İng. Cross-Site Scripting) açığı ile çalındı. Saldırgan bu token'ı kullanarak API'ye (Uygulama Programlama Arayüzü, İng. Application Programming Interface) istek gönderiyor. JWT stateless olduğu için sunucu token'ın çalındığını bilemez. Token'ın süresi 1 saat. Bu 1 saat boyunca saldırgan istediği işlemi yapabilir. Çözüm: access token süresini kısa tut (15 dakika). Daha uzun süreli oturum için refresh token kullan ve refresh token'ı veritabanında tut. Çalınma şüphesi olduğunda refresh token'ı veritabanından sil, kullanıcı yeniden giriş yapmak zorunda kalsın.
 {{< /scenario >}}
 
 {{< accordion question="SMS tabanlı MFA neden önerilmiyor?" id="sms-mfa" >}}
-SMS ile gönderilen doğrulama kodu, SIM swap saldırısına açıktır. Saldırgan telefon sağlayıcısını kandırıp kullanıcının numarasını kendi SIM kartına aktarır. Artık doğrulama SMS'leri saldırgana gider. Ayrıca SMS uçtan uca şifreli değildir ve operatörler arası sinyalleşme ağındaki (SS7) açıklarla ele geçirilebilir. NIST, SMS tabanlı MFA'yı "kısıtlı kullanım" kategorisine aldı. TOTP (Google Authenticator) veya hardware token (YubiKey) daha güvenlidir. Kullanıcının başka seçeneği yoksa SMS, hiç MFA olmamasından iyidir.
+SMS ile gönderilen doğrulama kodu, SIM swap saldırısına açıktır. Saldırgan telefon sağlayıcısını kandırıp kullanıcının numarasını kendi SIM kartına aktarır. Artık doğrulama SMS'leri saldırgana gider. Ayrıca SMS uçtan uca şifreli değildir ve operatörler arası sinyalleşme ağındaki (SS7) açıklarla ele geçirilebilir. NIST (ABD Ulusal Standartlar ve Teknoloji Enstitüsü, İng. National Institute of Standards and Technology), SMS tabanlı MFA'yı "kısıtlı kullanım" kategorisine aldı. TOTP (Google Authenticator) veya hardware token (YubiKey) daha güvenlidir. Kullanıcının başka seçeneği yoksa SMS, hiç MFA olmamasından iyidir.
 {{< /accordion >}}
 
 {{< checklist title="Kimlik Doğrulama Güvenlik Kontrol Listesi" >}}
@@ -457,7 +457,7 @@ SMS ile gönderilen doğrulama kodu, SIM swap saldırısına açıktır. Saldır
 
 ## 57.6 Passkeys ve WebAuthn — Parola Sonrası
 
-Parolaların temel sorunu: insanlar kötü seçer, yeniden kullanır, sosyal mühendislik ile verir. Çözüm: **parolayı tamamen kaldır**. Passkeys (Apple, Google, Microsoft tarafından 2022'den beri destekleniyor) bu yaklaşımı temsil eder.
+Parolaların temel sorunu: insanlar kötü seçer, yeniden kullanır, sosyal mühendislik (social engineering) ile verir. Çözüm: **parolayı tamamen kaldır**. Passkeys (Apple, Google, Microsoft tarafından 2022'den beri destekleniyor) bu yaklaşımı temsil eder.
 
 **Passkey nasıl çalışır?**
 
@@ -469,12 +469,12 @@ Giriş yaparken:
 1. Sunucu size bir challenge gönderir
 2. Cihazınız, private key ile challenge'ı imzalar (Face ID, Touch ID, ekran kilidi ile)
 3. Sunucu, public key ile imzayı doğrular
-4. Private key siteye hiçbir zaman gönderilmez. Senkronize passkey'ler cihazların arasında uçtan uca şifreli taşınır, donanım anahtarındaki ise anahtardan çıkmaz
+4. Private key siteye hiçbir zaman gönderilmez. Senkronize passkey'ler cihazların arasında uçtan uca şifreli taşınır, donanım anahtarındaki (hardware security key) ise anahtardan çıkmaz
 
 **Avantajları:**
 
 - **Phishing (oltalama)-proof:** Passkey, domaine bağlıdır. Sahte `g00gle.com` sitesinde Google passkey çalışmaz.
-- **Veri ihlali etkisi yok:** Sunucuda sadece public key var; çalınsa bile işe yaramaz.
+- **Veri ihlali (data breach) etkisi yok:** Sunucuda sadece public key var; çalınsa bile işe yaramaz.
 - **Kullanıcı dostu:** Parola hatırlama yok, Face ID/Touch ID ile saniyeler sürer.
 - **Senkronize:** Apple iCloud Keychain / Google Password Manager ile cihazlar arası senkron.
 - **Çapraz platform:** 2023'ten beri Apple-Android-Google arasında QR ile geçiş.

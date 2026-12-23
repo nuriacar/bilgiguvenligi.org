@@ -14,7 +14,7 @@ Bir riskle karşılaştığında yapabileceğin dört şey vardır:
 
 - **Kaçınma:** Riskin kaynağından kurtulmak. Sineği öldürmek yerine bataklığı kurutmak. Güvenlik veya regülasyon açısından riskli bir bulut hizmetini hiç kullanmamak gibi.
 - **Kabul Etme:** Skoru düşük olan bir risk için aksiyon almamak. Riskin gerçekleşmesi durumunda sonuçlarını kabul ettiğini biliyor olman gerekir.
-- **Hafifletme:** Riskin etkisini veya olasılığını azaltmak. Tüm personele düzenli bilgi güvenliği eğitimi vermek, sızma testleri yaptırmak gibi.
+- **Hafifletme:** Riskin etkisini veya olasılığını azaltmak. Tüm personele düzenli bilgi güvenliği eğitimi vermek, sızma testleri (penetration test) yaptırmak gibi.
 - **Transfer Etme:** Riski üçüncü tarafa aktarmak. Sigorta yaptırmak veya güvenliği dışarıdan uzman bir firmaya devretmek gibi.
 
 {{< alert level="info" >}}
@@ -33,7 +33,7 @@ Bir riski hafiflettiğinde veya transfer ettiğinde, tamamen ortadan kalkmaz. Ge
 
 ## 46.3 Risk Kütüğü
 
-Risk kütüğü (risk register), tüm risklerin, durumlarının ve karşı önlemlerin kaydedildiği bir depodur. Özel bir yazılım gerekmez; bir Excel dosyası başlangıç için yeter.
+Risk kütüğü (risk register), tüm risklerin, durumlarının ve karşı önlemlerin (countermeasure) kaydedildiği bir depodur. Özel bir yazılım gerekmez; bir Excel dosyası başlangıç için yeter.
 
 Risk kütüğü veriyi tek bir yerde tutar. Farklı ekiplerin elindeki dağınık bilgiyi birleştirir. Yönetim kuruluna okunmayacak e-posta raporları yerine tek bir tablo sunar. Tüm risklerin büyük resmini tek panelden görmeni sağlar.
 
@@ -94,11 +94,11 @@ Birçok kurum risk yönetimini başlatır ama sonuna kadar götüremez. Süreci 
 {{< /dodont >}}
 
 {{< scenario label="Senaryo: İç Tehdit ve Eksik İzleme" >}}
-Bir çalışan ayrılma sürecinde, müşteri veritabanını kişisel bulut depolamasına kopyalıyor. Bunu fark ettiğinde risk çoktan sorun olmuş durumda. Risk kütüğüne bakıyorsun: "İç tehdit - veri sızdırma" riski yazılı ama yanıt stratejisi boş. Departman müdürü bu çalışanın erişim yetkilerini revize etmemiş. Şimdi kriz yönetiyorsun: hukuk süreci, KVKK ihlal bildirimi, müşteri bilgilendirmesi. Oysa doğru yanıt stratejisi uygulanmış olsaydı, ayrılan personelin erişimi aynı gün kapatılır (hafifletme), log izleme kurulurdu (izleme). Kalıntı risk her zaman vardır ama doğru yanıt seçimi, krizi baştan önler.
+Bir çalışan ayrılma sürecinde, müşteri veritabanını kişisel bulut depolamasına kopyalıyor. Bunu fark ettiğinde risk çoktan sorun olmuş durumda. Risk kütüğüne bakıyorsun: "İç tehdit - veri sızdırma" riski yazılı ama yanıt stratejisi boş. Departman müdürü bu çalışanın erişim yetkilerini revize etmemiş. Şimdi kriz yönetiyorsun: hukuk süreci, KVKK (Kişisel Verilerin Korunması Kanunu) ihlal bildirimi, müşteri bilgilendirmesi. Oysa doğru yanıt stratejisi uygulanmış olsaydı, ayrılan personelin erişimi aynı gün kapatılır (hafifletme), log izleme kurulurdu (izleme). Kalıntı risk her zaman vardır ama doğru yanıt seçimi, krizi baştan önler.
 {{< /scenario >}}
 
 {{< scenario label="Senaryo: Risk Kabul mu, Azaltma mı?" >}}
-Kurumda eski bir HR sistemi var. Destek süresi doldu, güncelleme almıyor. Zafiyet değerlendirmesinde kritik açıklar çıktı. Niceliksel hesap: sistemde 5.000 çalışan verisi var, tek seferlik kayıp riski 200.000 TL. Yıllık olasılık %30. YKB = 60.000 TL. Çözüm: yama desteği olan yeni sisteme geçiş 150.000 TL (tek seferlik). Riski kabul etmek mi daha ucuz? Kısa vadede evet. Ama KVKK ihlali durumunda idari para cezası bu rakamın çok üstüne çıkabilir. Risk kabul etme kararı sadece maliyete değil, yasal ve itibari etkiye de bakmalı.
+Kurumda eski bir HR sistemi var. Destek süresi doldu, güncelleme almıyor. Zafiyet (vulnerability) değerlendirmesinde kritik açıklar çıktı. Niceliksel hesap: sistemde 5.000 çalışan verisi var, tek seferlik kayıp riski 200.000 TL. Yıllık olasılık %30. YKB = 60.000 TL. Çözüm: yama desteği olan yeni sisteme geçiş 150.000 TL (tek seferlik). Riski kabul etmek mi daha ucuz? Kısa vadede evet. Ama KVKK ihlali durumunda idari para cezası bu rakamın çok üstüne çıkabilir. Risk kabul etme kararı sadece maliyete değil, yasal ve itibari etkiye de bakmalı.
 {{< /scenario >}}
 
 ## 46.6 Bilgi Kontrolü
@@ -148,7 +148,7 @@ Risk "transferi" yanıtı, mali yükü üçüncü tarafa kaydırmaktır. En yayg
 **Underwriting süreci:**
 
 Sigorta şirketi poliçe vermeden önce sizin güvenlik olgunluğunuzu değerlendirir. Zayıfsa: poliçe pahalı veya verilmez. Güçlüyse: prim düşük, kapsam geniş. Tipik sorular:
-- MFA zorunlu mu?
+- MFA (Çok Faktörlü Doğrulama, İng. Multi-Factor Authentication) zorunlu mu?
 - Yedekler çevrimdışı mı?
 - IR planı var mı?
 - Çalışan eğitimi düzenli mi?

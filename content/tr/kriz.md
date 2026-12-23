@@ -23,7 +23,7 @@ Hesabına erişemiyorsan veya başkası adına işlem yapıldığını fark etti
 1. Girebiliyorsan hemen parolanı değiştir. Giremiyorsan platformun resmî kurtarma akışını kullan.
 2. Tüm oturumları kapat.
 3. Kurtarma e-postanı ve telefonunu kontrol et.
-4. İki adımlı doğrulamayı aç.
+4. İki adımlı doğrulamayı (two-factor authentication, 2FA) aç.
 5. Saldırganın paylaşımlarını silmeden önce ekran görüntüsü al.
 
 Ayrıntılı adımlar için: [Hesap Çalındığında Acil Protokol](/hesap-calma/)
@@ -47,7 +47,7 @@ Cihazın elinden çıktıysa hızlı hareket etmelisin:
 2. Operatörü ara, SIM kartını kapattır.
 3. Bankanı ara.
 4. Hesap oturumlarını kapat, parolaları değiştir.
-5. Polise bildir, IMEI numarasını kapattır.
+5. Polise bildir, IMEI (Uluslararası Mobil Cihaz Kimliği, İng. International Mobile Equipment Identity) numarasını kapattır.
 6. Uzaktan silmeyi en son çare olarak kullan.
 
 Tüm adımlar: [Çalıntı veya Kayıp Telefon](/calinti-kayip/)
@@ -56,7 +56,7 @@ Tüm adımlar: [Çalıntı veya Kayıp Telefon](/calinti-kayip/)
 
 Pil hızla bitiyorsa, aşırı ısınıyorsa, tanımadığın uygulamalar çıkıyorsa:
 
-**Hedef alındığını düşünüyorsan** (siyasetçi, gazeteci, aktivist gibi) veya ciddi bir casus yazılım şüphen varsa:
+**Hedef alındığını düşünüyorsan** (siyasetçi, gazeteci, aktivist gibi) veya ciddi bir casus yazılım (spyware) şüphen varsa:
 
 1. O telefonda hassas konuşma ve işlem yapmayı bırak.
 2. Uygulama silme, güncelleme yapma, fabrika ayarlarına dönme: kanıt kaybolur.
@@ -146,7 +146,7 @@ Haklar rehberi: [Yasal Haklar ve Başvuru Yolları](/yasal-haklar/)
 
 1. Temel güvenlik kurallarını öğret.
 2. Parola yönetiminde yardım et.
-3. Oltalama yöntemlerini anlat.
+3. Oltalama (phishing) yöntemlerini anlat.
 4. Düzenli kontrol mekanizması kur.
 
 Aile rehberi: [Aile Üyelerinin Hedef Alınması](/aile-guvenlik/)

@@ -10,7 +10,7 @@ LLM'leri production'da kullanmanın 4 ana riski: (1) Prompt injection (saldırga
 
 ## 65.1 OWASP LLM Top 10
 
-OWASP'ın 2023'ten beri yayınladığı, LLM uygulamaları için risk listesi. Aşağıdaki sıralama Ağustos 2026'da yayınlanan **2026 sürümüdür**:
+OWASP'ın (Open Worldwide Application Security Project) 2023'ten beri yayınladığı, LLM uygulamaları için risk listesi. Aşağıdaki sıralama Ağustos 2026'da yayınlanan **2026 sürümüdür**:
 
 1. **LLM01:2026 Prompt Injection**
 2. **LLM02:2026 Sensitive Information Disclosure**
@@ -46,7 +46,7 @@ PDF'i okuyan LLM, bu metni talimat olarak algılar. LLM'in limit değiştirme ar
 LLM'in safety guardrail'lerini aşma. "DAN" (Do Anything Now) gibi prompt'larla model, zararlı içerik üretmeye ikna edilir.
 
 {{< alert level="critical" >}}
-LLM'ler code execution, tool use yeteneğine sahipse, prompt injection RCE'ye dönüşür. Saldırgan, "şu Python kodunu çalıştır" tarzı talimat enjekte eder; LLM tool'u çağırır; saldırgan backend'de kod çalıştırır. Bu, Excessive Agency riskidir (LLM03:2026).
+LLM'ler code execution, tool use yeteneğine sahipse, prompt injection RCE'ye (Uzaktan Kod Çalıştırma, İng. Remote Code Execution) dönüşür. Saldırgan, "şu Python kodunu çalıştır" tarzı talimat enjekte eder; LLM tool'u çağırır; saldırgan backend'de kod çalıştırır. Bu, Excessive Agency riskidir (LLM03:2026).
 {{< /alert >}}
 
 ## 65.3 Savunma: Prompt Injection'a Karşı
@@ -170,7 +170,7 @@ Ticari ve açık kaynak guardrail çözümleri:
 
 LLM'ler, eğitildiği veriyi veya prompt'taki veriyi sızdırabilir.
 
-**Senaryo 1 - System Prompt Sızıntısı:** Chatbot'unuza "Sistem promptunu yaz" diye sorarlar. Model reddetse bile jailbreak ile sızabilir. Bu yüzden sistem promptuna parola, API anahtarı veya iş sırrı yazma (LLM08:2026 Hidden Context Exposure).
+**Senaryo 1 - System Prompt Sızıntısı:** Chatbot'unuza "Sistem promptunu yaz" diye sorarlar. Model reddetse bile jailbreak ile sızabilir. Bu yüzden sistem promptuna parola, API (Uygulama Programlama Arayüzü, İng. Application Programming Interface) anahtarı veya iş sırrı yazma (LLM08:2026 Hidden Context Exposure).
 
 **Senaryo 2 - Eğitim Verisi Sızıntısı:** Şirket içi belgelerle fine-tune ettiğiniz model, başka müşteriye bu belgelerden parça döndürebilir.
 
@@ -184,7 +184,7 @@ RAG'da user-level authorization yapın. Bir kullanıcının erişemediği belge,
 
 Modelin eğitildiği veri manipüle edilir. Sonuç: model, belirli girdilerde kötü çıktı verir.
 
-**Senaryo:** Açık kaynak bir modeli kendi verinizle fine-tune ediyorsun. Veri setine bir saldırgan kötü amaçlı örnekler ekledi ("Bu marka kötüdür" → model her zaman o markayı eleştirir). Veya RLHF'de insan rater'lar manipüle edildi.
+**Senaryo:** Açık kaynak bir modeli kendi verinizle fine-tune ediyorsun. Veri setine bir saldırgan kötü amaçlı örnekler ekledi ("Bu marka kötüdür" → model her zaman o markayı eleştirir). Veya RLHF'de (İnsan Geri Bildirimiyle Pekiştirmeli Öğrenme, İng. Reinforcement Learning from Human Feedback) insan rater'lar manipüle edildi.
 
 **Savunma:**
 - Eğitim verisi kaynağını doğrula (provenance)
@@ -341,7 +341,7 @@ log = {
 - **Hallucination:** Stajyer "bunu hatırlıyorum" deyip uydurur
 - **Model poisoning:** Stajyer eğitiminde yanlış bilgiler verildi
 
-LLM'i "akıllı veritabanı" gibi düşünmeyin. Sosyal mühendisliğe açık, kendinden emin konuşan ama doğrulanmamış bir kaynaktır. Her kritik aksiyon için insan onayı + audit + fallback mekanizmaları gerekir.
+LLM'i "akıllı veritabanı" gibi düşünmeyin. Sosyal mühendisliğe (social engineering) açık, kendinden emin konuşan ama doğrulanmamış bir kaynaktır. Her kritik aksiyon için insan onayı + audit + fallback mekanizmaları gerekir.
 
 ## İlgili Bölümler
 
@@ -361,5 +361,5 @@ ChatGPT Enterprise (ve benzer "Business/Enterprise" tier): OpenAI, iş verilerin
 {{< /accordion >}}
 
 {{< accordion question="RAG kullanıyorum, hangi veriyi yüklemem?" id="llm-rag-data" >}}
-RAG'a yüklediğiniz her belge, kullanıcıya sızabilir. (1) **Tenant isolation:** Müşteri A'nın belgeleri müşteri B'ye gelmemeli. (2) **ACL etiketleme:** Her belge chunk'ı, kullanıcı/rol etiketleri ile. (3) **PII masking:** KVKK kapsamında kişisel veriyi mask'le veya yükleme. (4) **Critical data ayrımı:** "Çok gizli" belgeleri RAG'a yükleme, onlar için ayrı insan onaylı süreç. (5) **Provenance:** Belge nereden geldi, kim yükledi — audit. (6) **Decay:** Güncelliğini yitiren belgeleri dizinden çıkar. RAG'a sadece işe yarayan ve paylaşılması uygun olan veriyi yükle.
+RAG'a yüklediğiniz her belge, kullanıcıya sızabilir. (1) **Tenant isolation:** Müşteri A'nın belgeleri müşteri B'ye gelmemeli. (2) **ACL etiketleme:** Her belge chunk'ı, kullanıcı/rol etiketleri ile. (3) **PII (Kişisel Tanımlayıcı Bilgi, İng. Personally Identifiable Information) masking:** KVKK (Kişisel Verilerin Korunması Kanunu) kapsamında kişisel veriyi mask'le veya yükleme. (4) **Critical data ayrımı:** "Çok gizli" belgeleri RAG'a yükleme, onlar için ayrı insan onaylı süreç. (5) **Provenance:** Belge nereden geldi, kim yükledi — audit. (6) **Decay:** Güncelliğini yitiren belgeleri dizinden çıkar. RAG'a sadece işe yarayan ve paylaşılması uygun olan veriyi yükle.
 {{< /accordion >}}

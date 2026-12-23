@@ -13,7 +13,7 @@ This chapter gathers the critical web vulnerabilities that [Injection Attacks an
 
 SSRF turns your server into a proxy for the attacker. The attacker asks the server to make a request on their behalf. Because the server sits behind the firewall, it can reach things the attacker can't reach directly: internal services, cloud metadata, admin interfaces.
 
-**Scenario:** Your site has a "load profile photo from URL" feature. A user enters `https://example.com/avatar.jpg` and the server downloads it. An attacker enters `http://169.254.169.254/latest/meta-data/iam/security-credentials/`. That is the AWS EC2 metadata service, which can be reached from the server. The attacker collects the server's IAM credentials and can do everything in your AWS account that the server's role allows. If the role is too broad, that means the whole account.
+**Scenario:** Your site has a "load profile photo from URL" feature. A user enters `https://example.com/avatar.jpg` and the server downloads it. An attacker enters `http://169.254.169.254/latest/meta-data/iam/security-credentials/`. That's the AWS EC2 metadata service, which can be reached from the server. The attacker collects the server's IAM credentials and can do everything in your AWS account that the server's role allows. If the role is too broad, that means the whole account.
 
 ```python
 # BAD: open to SSRF, requests any URL
@@ -145,10 +145,10 @@ class RegisterDTO(BaseModel):
 + **Use the DTO pattern:** Define an input model with Pydantic or a dataclass
 + **Declare field permissions explicitly:** State which fields can be written and which are read-only (`read_only_fields` in Django REST Framework, strong parameters in Rails)
 + **Keep an audit log:** Log permission changes and raise an alert on unusual ones
-- **Assign in bulk:** Unpacking request.json straight into the model is the most dangerous pattern
-- **Trust the ORM's "auto-fill":** A field missing from the form is not a protected field
-- **Assume it is safe because the form doesn't show it:** Attackers write their own requests
-- **Treat mass assignment as a "minor" bug:** Admin rights, free premium accounts and changed email addresses all come from here
+- **Don't assign in bulk:** Unpacking request.json straight into the model is the most dangerous pattern
+- **Don't trust the ORM's "auto-fill":** A field missing from the form isn't a protected field
+- **Don't assume it is safe because the form doesn't show it:** Attackers write their own requests
+- **Don't treat mass assignment as a "minor" bug:** Admin rights, free premium accounts and changed email addresses all come from here
 {{< /dodont >}}
 
 ## 59.3 Insecure Deserialization
@@ -207,7 +207,7 @@ def session_data():
 ```
 
 {{< alert level="critical" >}}
-pickle.loads() with untrusted data means remote code execution. It is one of the easiest ways to hand your server to an attacker. Never read user data with pickle. Use JSON or Protobuf. If the data is kept on the user's side, as in a cookie, always sign it.
+pickle.loads() with untrusted data means remote code execution. It's one of the easiest ways to hand your server to an attacker. Never read user data with pickle. Use JSON or Protobuf. If the data is kept on the user's side, as in a cookie, always sign it.
 {{< /alert >}}
 
 ## 59.4 Security Misconfiguration
@@ -326,7 +326,7 @@ content = this.userData;
 One rule covers all three frameworks: read "bypass" as "danger". `dangerouslySetInnerHTML`, `v-html` and `bypassSecurityTrust*` all create an XSS flaw when the data hasn't been sanitized. Think twice before you use them. Most of the time you don't need to.
 {{< /alert >}}
 
-There is one more trap that automatic escaping doesn't cover: links. If a user can set the target of a link, they can enter an address that starts with `javascript:`. Accept only `https:` (and `mailto:` if you need it).
+There's one more trap that automatic escaping doesn't cover: links. If a user can set the target of a link, they can enter an address that starts with `javascript:`. Accept only `https:` (and `mailto:` if you need it).
 
 ## 59.6 How This Maps to the OWASP Top 10
 
@@ -351,7 +351,7 @@ For the other OWASP categories:
 - SSRF: URL input goes through scheme + domain + IP checks, and the connection goes to the IP that was checked
 - AWS IMDSv2 is required (the metadata service asks for a token)
 - Mass assignment: fields are selected with an allowlist or DTO
-- Untrusted data is not processed with pickle, eval or exec; JSON + a schema is used
+- Untrusted data isn't processed with pickle, eval or exec; JSON + a schema is used
 - DEBUG is off in production
 - Admin panels are closed to the internet (behind a VPN or ZTNA)
 - The frontend has no bypasses such as v-html or dangerouslySetInnerHTML, or the data goes through DOMPurify
@@ -383,7 +383,7 @@ The answer to each of them rests on the same principles: don't trust by default,
 - [Security Testing and DevSecOps](/en/security-testing-and-devsecops/): SAST, DAST, fuzzing
 
 {{< accordion question="Can SSRF be eliminated completely?" id="ssrf-elimination" >}}
-It is hard, but you can reduce the risk a great deal. (1) A URL allowlist with only the domains you need. (2) An IP check that rejects private (RFC 1918), link-local and localhost addresses. (3) DNS pinning: look the name up once, then connect to that IP, which prevents DNS rebinding. (4) AWS IMDSv2, the metadata service that requires a token. (5) A network policy that restricts outbound traffic from the application server. (6) A proxy layer, so that the application never goes out to the internet directly. No single measure is 100% effective. You need defense in depth.
+It's hard, but you can reduce the risk a great deal. (1) A URL allowlist with only the domains you need. (2) An IP check that rejects private (RFC 1918), link-local and localhost addresses. (3) DNS pinning: look the name up once, then connect to that IP, which prevents DNS rebinding. (4) AWS IMDSv2, the metadata service that requires a token. (5) A network policy that restricts outbound traffic from the application server. (6) A proxy layer, so that the application never goes out to the internet directly. No single measure is 100% effective. You need defense in depth.
 {{< /accordion >}}
 
 {{< accordion question="What should I use instead of pickle?" id="pickle-alternatives" >}}
@@ -391,5 +391,5 @@ It depends on the data. (1) Structured data: JSON + Pydantic. (2) Binary data: M
 {{< /accordion >}}
 
 {{< accordion question="React, Vue and Angular already protect against XSS. Why should I bother?" id="framework-xss" >}}
-The frameworks protect text interpolation by escaping it automatically. But when you have to render HTML (a rich text editor, Markdown, user content), you end up using a bypass. At that point: (1) Use a sanitizing library such as DOMPurify. (2) For Markdown, use a marked + DOMPurify pipeline, sanitizing after the conversion. (3) Add a CSP (Content-Security-Policy) as an extra layer. (4) Keep your framework up to date, because new versions fix known bypasses. The framework is your first line of defense, but it is not enough on its own.
+The frameworks protect text interpolation by escaping it automatically. But when you have to render HTML (a rich text editor, Markdown, user content), you end up using a bypass. At that point: (1) Use a sanitizing library such as DOMPurify. (2) For Markdown, use a marked + DOMPurify pipeline, sanitizing after the conversion. (3) Add a CSP (Content-Security-Policy) as an extra layer. (4) Keep your framework up to date, because new versions fix known bypasses. The framework is your first line of defense, but it isn't enough on its own.
 {{< /accordion >}}

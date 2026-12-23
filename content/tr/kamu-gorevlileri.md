@@ -87,7 +87,7 @@ Ekip üyesi olarak görevin sadece kendini değil, kamu görevlisini de korumakt
 
 1. **Verisini cihazında tutma:** Ses kaydını, fotoğrafını veya yazışmasını kişisel cihazlarında saklama. Bu veriler senin cihazından sızarsa kamu görevlisi zarar görür.
 2. **Kozmik oda kuralına uy:** Hassas toplantıya telefonsuz gir. Senin telefonun dinleniyor olabilir.
-3. **Şüpheli durumu hemen bildir:** Oltalama mesajı aldıysan, telefonunda anormal davranış fark ettiysen, güvenlik danışmanına derhal haber ver.
+3. **Şüpheli durumu hemen bildir:** Oltalama (phishing) mesajı aldıysan, telefonunda anormal davranış fark ettiysen, güvenlik danışmanına derhal haber ver.
 4. **Görevin bitince bağlantıyı kes:** İşten ayrıldığında, kampanya bittiğinde veya görevin sona erdiğinde tüm erişimlerini kapat. Hesapların açık kalırsa senden sonra sızdırılabilir.
 
 Detaylı bilgi: [Özel Kalem ve Ekip Güvenliği →](/yakin-calisma-ekibi/)

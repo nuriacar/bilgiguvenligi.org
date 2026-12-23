@@ -54,7 +54,7 @@ Cihaz güvenliği teknik bir konu gibi görünür ama aslında en önemli adım 
 - **Neden:** USB kablosu hem enerji hem veri taşır. Kötü niyetli bir şarj noktası telefonuna sızabilir.
 - **Yap:** Kendi şarj adaptörünü ve kablonu kullan. Ya da "USB veri koruyucu" adı verilen ucuz bir adaptör tak. Bu adaptör sadece enerji geçirir, veri geçmez.
 - **Yapma:** Bilinmeyen bir bilgisayara USB kablosuyla telefonunu bağlama. "Güven" veya "Dosya Aktarımı" seçeneğine asla basma.
-- **Kötü Niyetli USB Aygıtı (BadUSB) Tehdidi:** Sıradan bir USB bellek gibi görünen bir cihaz, içine gizlenmiş kod sayesinde bilgisayara bağlandığı an klavye gibi davranabilir. Saniyede yüzlerce tuş vuruşu yaparak arka planda zararlı yazılım yükleyebilir, dosya çalabilir veya sistemi ele geçirebilir. Masada bulduğun, sana hediye edilen veya kaynağını bilmediğin hiçbir USB cihazını bilgisayarına veya telefonuna bağlama.
+- **Kötü Niyetli USB Aygıtı (BadUSB) Tehdidi:** Sıradan bir USB bellek gibi görünen bir cihaz, içine gizlenmiş kod sayesinde bilgisayara bağlandığı an klavye gibi davranabilir. Saniyede yüzlerce tuş vuruşu yaparak arka planda zararlı yazılım (malware) yükleyebilir, dosya çalabilir veya sistemi ele geçirebilir. Masada bulduğun, sana hediye edilen veya kaynağını bilmediğin hiçbir USB cihazını bilgisayarına veya telefonuna bağlama.
 
 **Gerçek olay:** 2010'da ortaya çıkan Stuxnet solucanı, İran'ın Natanz nükleer tesisindeki santrifüjleri hedef aldı. Saldırının arkasında ABD ve İsrail'in olduğu yaygın olarak kabul edilir, ama iki ülke de bunu resmen üstlenmedi. Solucan USB belleklerle de yayılabiliyordu; İnternete kapalı tesise bu yolla ulaştığı düşünülüyor. Bu olay, USB cihazlarının ne kadar tehlikeli olabileceğinin en bilinen örneğidir.
 
@@ -64,7 +64,7 @@ Halka açık şarj istasyonlarında USB kablosuyla telefonunu şarja takma. USB 
 
 ## 5.7 VPN Kullanımı
 
-- **Kural:** Kamuya açık Wi-Fi ağlarında (kafe, havalimanı, otel, AVM) İnternete çıkarken VPN kullan veya mobil verine geç.
+- **Kural:** Kamuya açık Wi-Fi ağlarında (kafe, havalimanı, otel, AVM) İnternete çıkarken VPN (Sanal Özel Ağ, İng. Virtual Private Network) kullan veya mobil verine geç.
 - **Neden:** Saldırgan, aynı ağdaki cihazlar arasında dinleme yapabilir veya seni sahte sayfalara yönlendirebilir. VPN, cihazınla VPN sunucusu arasındaki trafiği şifreler.
 - **Yap:** Güvenilir bir VPN sağlayıcısı seç. Açık kaynak protokol kullananları tercih et.
 - **Yap:** Güvenmediğin her ağda VPN kullan. Sadece kafe Wi-Fi'sı değil, komşununki, apartman ortak ağı, bir arkadaşının paylaştığı ağ: hepsi aynı riski taşır. VPN yoksa mobil verini kullan.
@@ -122,7 +122,7 @@ Bu rehber ağırlıklı olarak mobil cihazlara odaklansa da, bilgisayarlar da en
 
 ### Parola Yöneticisi (Bitwarden vb.)
 
-İnternetteki her site için aynı parolayı kullanmak en büyük hatalardan biridir. Bir siteye sızıldığında tüm hesapların çalınır. Oysa her site için farklı, güçlü parolalar kullanman gerekir. Bunları aklında tutman imkansızdır. İşte burada parola yöneticisi devreye girer.
+İnternetteki her site için aynı parolayı kullanmak en büyük hatalardan biridir. Bir siteye sızıldığında tüm hesapların çalınır. Oysa her site için farklı, güçlü parolalar kullanman gerekir. Bunları aklında tutman imkansızdır. İşte burada parola yöneticisi (password manager) devreye girer.
 
 - **Ne işe yarar:** Tüm parolalarını tek bir ana parolayla korunan bir kasada tutar. Sen sadece bu tek ana parolayı hatırlarsın. Geri kalan her şeyi uygulama senin yerine halleder: güçlü parolalar üretir, sitelere otomatik doldurur, hangi parolanın ele geçirildiğini bildirir.
 - **Önerilen uygulama:** Bitwarden. Açık kaynak kodludur (bağımsız denetçiler kodunu inceler), ücretsizdir, telefon ve bilgisayar arasında senkronize olur.

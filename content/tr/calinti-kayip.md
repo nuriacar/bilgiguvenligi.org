@@ -22,7 +22,7 @@ Kalabalık bir metro vagondasın. Telefondan mesaj kontrolü yaparken birden cih
 2. **SIM kartı kapattır:** Operatörünü ara, hattı askıya aldır.
 3. **Bankanı ara:** Mobil bankacılığı ve kartlarını geçici olarak kapattır.
 4. **Hesaplardan çıkış yap, parolaları değiştir:** Başka cihazdan e-posta ve sosyal medya hesaplarında "Tüm cihazlardan çıkış yap" de. Sonra e-posta ve banka parolalarını değiştir.
-5. **Bildir:** En yakın karakola git, tutanak tuttur. e-Devlet üzerinden BTK'ya kayıp/çalıntı ihbarı yapıp telefonun IMEI numarasını kapattır.
+5. **Bildir:** En yakın karakola git, tutanak tuttur. e-Devlet üzerinden BTK'ya (Bilgi Teknolojileri ve İletişim Kurumu) kayıp/çalıntı ihbarı yapıp telefonun IMEI (Uluslararası Mobil Cihaz Kimliği, İng. International Mobile Equipment Identity) numarasını kapattır.
 6. **Uzaktan silme en son çare:** Telefonu bulma umudun kalmadığında sil.
 
 {{< dodont >}}
@@ -91,7 +91,7 @@ Telefonun kaybolur, çalınır veya çöker. Cihaz yerine konur, veri yerine kon
 
 **Yedekleme kuralları:**
 - **Düzenli:** Haftada bir otomatik yedekleme ayarla (şifreli).
-- **Şifreli:** Yedek şifresiz kalmamalıdır. Bulut yedekleme kullanılıyorsa hesabın iki adımlı doğrulama ile korunmalı.
+- **Şifreli:** Yedek şifresiz kalmamalıdır. Bulut yedekleme kullanılıyorsa hesabın iki adımlı doğrulama (two-factor authentication, 2FA) ile korunmalı.
 - **Çift kopya:** Bir yedek bulutta, bir yedek fiziksel (şifreli harici disk) olsun.
 - **Test et:** Yedeğin gerçekten çalıştığını ayda bir kontrol et. Bozuk yedek, yedek değildir.
 - **Bulut yedekleme uyarısı:** Özel fotoğraf ve videoların buluta otomatik yüklenmesi güvenlik riski oluşturur. Bulut hesabı ele geçirilirse tüm arşiv sızdırılır. Kamu görevlileri için fiziksel, şifreli harici diske yedekleme tercih edilmelidir (bkz. [Tehdit ve Şantaj](/tehdit-santaj/)).

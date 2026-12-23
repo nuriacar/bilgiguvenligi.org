@@ -79,7 +79,7 @@ Birisi senin adına, fotoğrafınla sahte hesap açar. Arkadaşlarına "Benim, e
 ## 12.6 Fotoğraf ve Video Meta Verisi
 
 - **Kural:** Çektiğin her fotoğraf ve videoda konum, tarih, saat, cihaz bilgisi gibi gizli veriler (üst veri, EXIF) saklanır.
-- **Yap:** Fotoğrafı sosyal medyaya atmadan önce üst verileri temizle. Bazı platformlar bunu otomatik yapar, ama mesajla gönderirken yapmaz.
+- **Yap:** Fotoğrafı sosyal medyaya atmadan önce üst verileri (metadata) temizle. Bazı platformlar bunu otomatik yapar, ama mesajla gönderirken yapmaz.
 - **Dikkat:** WhatsApp'ta fotoğrafı "Belge" olarak gönderirsen konum dahil tüm üst veriler karşı tarafa gider. Normal fotoğraf olarak gönderince çoğu silinir, ama buna güvenme. En sağlamı konum bilgisini göndermeden önce telefonunda kaldırmaktır.
 
 {{< checklist title="Hesap Güvenlik Kontrol Listesi" >}}

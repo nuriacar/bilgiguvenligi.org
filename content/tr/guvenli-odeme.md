@@ -15,7 +15,7 @@ Hızlı bir online alışverişte kredi kartı bilgilerini giriyorsun. Birkaç s
 - **Kart limitini düşük tut:** Günlük kullanım için düşük limit belirle. Yüksek limit yalnızca büyük alışveriş öncesi aç.
 - **Bildirimleri aç:** Her harcamada anlık SMS veya uygulama bildirimi gelsin. Tanımadığın bir işlem görürsen hemen bankanı ara.
 
-{{< alert level="warning" >}}Kredi kartı bilgilerini telefonla, e-postayla veya mesajla asla paylaşma. Bankan asla kart numaranı, CVV'ni veya parolanı istemez.{{< /alert >}}
+{{< alert level="warning" >}}Kredi kartı bilgilerini telefonla, e-postayla veya mesajla asla paylaşma. Bankan asla kart numaranı, CVV'ni (kartın arkasındaki güvenlik kodu, İng. Card Verification Value) veya parolanı istemez.{{< /alert >}}
 
 ## 13.2 Online Alışveriş Güvenliği
 
@@ -54,7 +54,7 @@ Farklı dolandırıcılık türlerini tanı:
 - **Temassız limit:** Küçük ödemeler için parolasız ödeme pratiktir. Büyük limitler için bankandan düzenleme yap.
 - **Mobil ödeme uygulamaları:** Telefonuna yüklediğin ödeme uygulamalarına (Apple Pay, Google Pay) parola veya biyometri ekle.
 - **Kaybolan telefona karşı:** Telefonun çalınırsa kart bilgilerin risk altında. Bankanı hemen ara, mobil ödemeleri geçici durdur.
-- **NFC'yi gereksiz açık tutma:** Telefonla ödemede kilit veya biyometrik onay gerektiği için risk düşüktür, ama kullanmadığında kapatmak iyi bir alışkanlıktır.
+- **NFC'yi (Yakın Alan İletişimi, İng. Near Field Communication) gereksiz açık tutma:** Telefonla ödemede kilit veya biyometrik onay gerektiği için risk düşüktür, ama kullanmadığında kapatmak iyi bir alışkanlıktır.
 
 {{< checklist title="Güvenli Alışveriş Kontrol Listesi" >}}
 - Alışveriş için sanal kart oluştur, limitini tutar kadar belirle

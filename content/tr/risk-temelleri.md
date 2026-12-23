@@ -36,8 +36,8 @@ Sınırsız bütçe yok. Risk yönetimi, korunacak çok şey varken sınırlı k
 Riski anlamak için dört kavram gerekir:
 
 - **Varlık:** Değeri olan her şey. Personel, donanım, yazılım, veri, itibar, fikri mülkiyet.
-- **Tehdit:** Bir varlığa zarar verebilecek şey. Saldırgan, kötü amaçlı yazılım, doğal afet, insan hatası.
-- **Zafiyet:** Bir varlığın sömürülmeye açık yanı. Güncellenmemiş yazılım, zayıf parola, eğitimsiz personel.
+- **Tehdit:** Bir varlığa zarar verebilecek şey. Saldırgan, kötü amaçlı yazılım (malware), doğal afet, insan hatası.
+- **Zafiyet (vulnerability):** Bir varlığın sömürülmeye açık yanı. Güncellenmemiş yazılım, zayıf parola, eğitimsiz personel.
 - **Sömürü:** Zafiyetten faydalanma eylemi. Tehdit, zafiyeti kullanır.
 
 Bir tehdidin bir zafiyeti sömürmesi durumunda oluşabilecek potansiyel kayba risk denir:
@@ -54,8 +54,8 @@ Riskin büyüklüğünü ölçmek için olasılık ve etki devreye girer. Tehdit
 
 Riskleri üç seviyede düşünmek pratik bir yoldur. İçten dışa doğru halkalar hayal et:
 
-- **Risk İştahı:** Organizasyon için optimum, kabul edilebilir risk seviyesi. "Ne kadar risk göze alabiliriz?" sorusunun cevabıdır.
-- **Risk Toleransı:** İştahı aşan ama organizasyon kaynaklarıyla tolere edilebilen riskler. "Kabul edilemez ama yönetebiliriz."
+- **Risk İştahı (risk appetite):** Organizasyon için optimum, kabul edilebilir risk seviyesi. "Ne kadar risk göze alabiliriz?" sorusunun cevabıdır.
+- **Risk Toleransı (risk tolerance):** İştahı aşan ama organizasyon kaynaklarıyla tolere edilebilen riskler. "Kabul edilemez ama yönetebiliriz."
 - **Kritik Riskler:** Toleransı da aşan, derhal müdahale gerektiren riskler.
 
 {{< alert level="info" >}}
@@ -88,11 +88,11 @@ Tehditler üç ana kategoriye ayrılır:
 **Kasıtlı Tehditler**
 - İç tehdit (mutsuz çalışan, sızdırma)
 - Kötü amaçlı yazılım
-- Sosyal mühendislik
+- Sosyal mühendislik (social engineering)
 - Kurumsal casusluk
 - Dış saldırganlar
 
-{{< alert level="warning" >}}İç tehdit, en tehlikelilerden biridir. Güvenlik duvarı iç tehdidi durduramaz; çünkü saldırgan zaten içeridedir ve erişimi vardır.{{< /alert >}}
+{{< alert level="warning" >}}İç tehdit, en tehlikelilerden biridir. Güvenlik duvarı (firewall) iç tehdidi durduramaz; çünkü saldırgan zaten içeridedir ve erişimi vardır.{{< /alert >}}
 
 ## 44.7 BT Güvenlik Açıkları
 
@@ -101,7 +101,7 @@ Genel BT zafiyetleri altı kategoriye ayrılır:
 - **Ağ zafiyetleri:** Yanlış yapılandırılmış güvenlik duvarı, açık portlar, şifresiz protokoller.
 - **İşletim sistemi zafiyetleri:** Güncellenmemiş sistemler, varsayılan ayarlar, gereksiz hizmetler.
 - **Protokol zafiyetleri:** Güvenlik tasarımında eksiklikler (eski protokoller, şifresiz iletişim).
-- **Uygulama zafiyetleri:** Kod hataları, enjeksiyon açıkları, zayıf kimlik doğrulama.
+- **Uygulama zafiyetleri:** Kod hataları, enjeksiyon açıkları, zayıf kimlik doğrulama (authentication).
 - **Şifreleme zafiyetleri:** Zayıf algoritmalar, kısa anahtarlar, hatalı uygulama.
 - **Süreç zafiyetleri:** Erişim politikası eksikliği, denetim kayıtlarının tutulmaması, personel eğitimsizliği.
 

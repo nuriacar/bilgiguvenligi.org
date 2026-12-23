@@ -40,7 +40,7 @@ hero: '/img/hero/internet-tarayici-guvenligi.webp'
 
 ## 8.4 Çerezler ve Takip Koruması
 
-- **Ne demek:** Çerezler, ziyaret ettiğin sitelerin tarayıcına bıraktığı küçük dosyalardır. Seni tanımak ve takip etmek için kullanılır.
+- **Ne demek:** Çerezler (cookie), ziyaret ettiğin sitelerin tarayıcına bıraktığı küçük dosyalardır. Seni tanımak ve takip etmek için kullanılır.
 - **Saldırı yöntemi:** Bir alışveriş sitesine girdin, ürünlere baktın. Sonra başka bir sitede o ürünlerin reklamlarını görmeye başladın. Bu çerezler sayesinde olur. Ama daha kötüsü: saldırgan çerezleri çalarsa, parolan olmadan hesabına girebilir.
 - **Yap:** Tarayıcı ayarlarından "Üçüncü taraf çerezlerini engelle" seçeneğini aç.
 - **Yap:** Tarayıcının "Takip Koruması" özelliğini aç (Firefox, Brave, Safari'de var).
@@ -74,12 +74,12 @@ hero: '/img/hero/internet-tarayici-guvenligi.webp'
 ## 8.7 Otomatik Doldurma ve Parola Yönetimi
 
 - **Kural:** Tarayıcının "Parolaları kaydet" özelliğini kapat. Açık bilgisayarına erişen biri tüm parolalarını görebilir.
-- **Yap:** Bunun yerine Bitwarden gibi bir parola yöneticisi kullan. (bkz. Hesap ve Parola Güvenliği)
+- **Yap:** Bunun yerine Bitwarden gibi bir parola yöneticisi (password manager) kullan. (bkz. Hesap ve Parola Güvenliği)
 - **Yap:** Tarayıcıda kayıtlı eski parolaları temizle.
 - **Yapma:** "Otomatik doldur" ile kredi kartı bilgilerini tarayıcıda saklama.
 
 {{< scenario label="Senaryo: Ortak Bilgisayarda Girilen Hesap" >}}
-Seçim günü sandıkta görevlisin. Sandık sonuçlarını girmek için okuldaki ortak bilgisayarı kullanman gerekiyor. Bilgisayarın tarayıcısında bir sürü kayıtlı parola var, önceki kullanıcılardan kalma. Sen kendi hesabına giriş yapıyorsun, işin bitiyor. Ama tarayıcı "Parolanı kaydedeyim mi?" diye soruyor. "Hayır" de. İşin bitince hem hesabından çıkış yap, hem de tarayıcının geçmişini temizle. Gizli sekme kullan: geçmiş ve çerezler tarayıcıda kalmaz. Ama bilgisayarda casus yazılım varsa gizli sekme seni korumaz. Mümkünse kendi cihazını kullan.
+Seçim günü sandıkta görevlisin. Sandık sonuçlarını girmek için okuldaki ortak bilgisayarı kullanman gerekiyor. Bilgisayarın tarayıcısında bir sürü kayıtlı parola var, önceki kullanıcılardan kalma. Sen kendi hesabına giriş yapıyorsun, işin bitiyor. Ama tarayıcı "Parolanı kaydedeyim mi?" diye soruyor. "Hayır" de. İşin bitince hem hesabından çıkış yap, hem de tarayıcının geçmişini temizle. Gizli sekme kullan: geçmiş ve çerezler tarayıcıda kalmaz. Ama bilgisayarda casus yazılım (spyware) varsa gizli sekme seni korumaz. Mümkünse kendi cihazını kullan.
 {{< /scenario >}}
 
 **Gerçek olay:** 2022'de güvenlik şirketi McAfee, toplam 1,4 milyon kez yüklenmiş beş zararlı Chrome eklentisi buldu. En çok yüklenenler "Netflix Party" adını taşıyordu. Eklentiler masum görünüyordu ama arka planda girilen siteleri izliyor ve alışverişlerden haksız komisyon almak için çerezlere müdahale ediyordu. Ders: Bilinmeyen eklentilere güvenme, eklenti sayısını az tut.
@@ -98,7 +98,7 @@ Seçim günü sandıkta görevlisin. Sandık sonuçlarını girmek için okuldak
 {{< /checklist >}}
 
 {{< accordion question="Gizli sekme beni tamamen gizler mi?" id="gizli-sekme-gizler-mi" >}}
-Hayır. Gizli sekme sadece senin cihazında geçmiş ve çerez kaydetmez. Ama İnternet servis sağlayıcın, bağlandığın Wi-Fi ağı ve ziyaret ettiğin siteler seni yine tanır. VPN, İnternet sağlayıcından ve Wi-Fi ağından gizler; ama giriş yaptığın siteler seni yine tanır. Gizli sekme, ortak bilgisayarda iz bırakmamak için iyidir ama İnternette görünmez olmak için değil.
+Hayır. Gizli sekme sadece senin cihazında geçmiş ve çerez kaydetmez. Ama İnternet servis sağlayıcın, bağlandığın Wi-Fi ağı ve ziyaret ettiğin siteler seni yine tanır. VPN (Sanal Özel Ağ, İng. Virtual Private Network), İnternet sağlayıcından ve Wi-Fi ağından gizler; ama giriş yaptığın siteler seni yine tanır. Gizli sekme, ortak bilgisayarda iz bırakmamak için iyidir ama İnternette görünmez olmak için değil.
 {{< /accordion >}}
 
 {{< accordion question="Tarayıcının parola kaydetme özelliği güvenli mi?" id="tarayici-sifre-kaydetme" >}}

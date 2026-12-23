@@ -10,11 +10,11 @@ Mobil uygulama güvenliği iki boyutlu: (1) Network — SSL pinning ile MITM (or
 
 ## 61.1 OWASP MASVS
 
-OWASP'ın mobil uygulamalar için güvenlik standardı. Güncel sürümde (MASVS v2) 8 kategori var:
+OWASP'ın (Open Worldwide Application Security Project) mobil uygulamalar için güvenlik standardı. Güncel sürümde (MASVS v2) 8 kategori var:
 
 1. **MASVS-STORAGE:** Secure storage (Keychain, Keystore)
 2. **MASVS-CRYPTO:** Kriptografi kullanımı
-3. **MASVS-AUTH:** Kimlik doğrulama ve yetkilendirme
+3. **MASVS-AUTH:** Kimlik doğrulama ve yetkilendirme (authorization)
 4. **MASVS-NETWORK:** Network iletişim güvenliği (TLS, pinning)
 5. **MASVS-PLATFORM:** Platform interaction (deep link, IPC, WebView)
 6. **MASVS-CODE:** Code quality (güncel platform, güvenli bağımlılıklar, girdi doğrulama)
@@ -25,14 +25,14 @@ Eski sürümdeki L1 ve L2 seviyeleri artık ayrı test profilleri olarak tanıml
 
 ## 61.2 Certificate Pinning
 
-Mobil uygulama, sunucuyla TLS konuşur. Ama saldırgan cihaza kendi root certificate'ini yükletebilirse trafiğin arasına girebilir (MITM, man-in-the-middle). Certificate pinning, uygulamanın sadece belirli public key'lere sahip sunucuları kabul etmesini sağlar.
+Mobil uygulama, sunucuyla TLS (Aktarım Katmanı Güvenliği, İng. Transport Layer Security) konuşur. Ama saldırgan cihaza kendi root certificate'ini yükletebilirse trafiğin arasına girebilir (MITM, man-in-the-middle). Certificate pinning, uygulamanın sadece belirli public key'lere sahip sunucuları kabul etmesini sağlar.
 
 **Neden pinning?**
 - Kullanıcıya kötü niyetli root sertifikası yüklenmiş olabilir
-- Kurumsal MDM ile proxy kurulabilir
+- Kurumsal MDM (Mobil Cihaz Yönetimi, İng. Mobile Device Management) ile proxy kurulabilir
 - Ağdaki firewall (güvenlik duvarı) SSL inspection yapıyor olabilir
 
-Pinning, cihazı tamamen ele geçirmiş bir casus yazılıma karşı korumaz: o durumda uygulamanın kendisi izlenebilir.
+Pinning, cihazı tamamen ele geçirmiş bir casus yazılıma (spyware) karşı korumaz: o durumda uygulamanın kendisi izlenebilir.
 
 iOS 14 ve sonrasında pinning için kod yazman gerekmez. Pin'leri `Info.plist` dosyasına ekle; sistem, normal sertifika kontrolünün (süre, alan adı, zincir) üstüne pin kontrolünü de yapar:
 
@@ -153,7 +153,7 @@ fun decrypt(iv: ByteArray, data: ByteArray): String {
 
 Eski rehberlerde önerilen `EncryptedSharedPreferences` (Jetpack Security) 2025'te kullanımdan kaldırıldı. Google, bunun yerine Android Keystore'u doğrudan kullanmanı öneriyor.
 
-Keystore, API 23 ve üzerinde AES anahtarı saklar. Çoğu modern cihazda bu anahtar donanım desteklidir ve uygulama dışına çıkarılamaz.
+Keystore, API 23 ve üzerinde AES (Gelişmiş Şifreleme Standardı, İng. Advanced Encryption Standard) anahtarı saklar. Çoğu modern cihazda bu anahtar donanım desteklidir ve uygulama dışına çıkarılamaz.
 
 ## 61.4 Jailbreak / Root Detection
 
@@ -303,7 +303,7 @@ Sızma testçisi banka app'ini Google Play'den indirir. `apktool d` ile decompil
 - Production log'larında token ve parola yok
 {{< /checklist >}}
 
-**Örnek senaryo:** Bir sızma testçisi, bir bankacılık uygulamasında hardcoded AWS credentials buluyor. App'in Android APK'sını decompile ediyor, kaynak kod içinde access_key gömülü. Bu credentials ile bankanın S3 bucket'ına erişiyor, müşteri KYC belgelerini (kimlik, fatura) görebiliyor. Sadece decompile yetiyor; jailbreak/root gerekmiyor. Banka credentials'ı hemen değiştiriyor ama daha önce kimin indirdiğini bilemiyor. Mobil app = sunucudaki kod değil; reverse engineering'e açık.
+**Örnek senaryo:** Bir sızma testçisi, bir bankacılık uygulamasında hardcoded AWS credentials buluyor. App'in Android APK'sını (Android kurulum dosyası, İng. Android Package) decompile ediyor, kaynak kod içinde access_key gömülü. Bu credentials ile bankanın S3 bucket'ına erişiyor, müşteri KYC (Müşterini Tanı, İng. Know Your Customer) belgelerini (kimlik, fatura) görebiliyor. Sadece decompile yetiyor; jailbreak/root gerekmiyor. Banka credentials'ı hemen değiştiriyor ama daha önce kimin indirdiğini bilemiyor. Mobil app = sunucudaki kod değil; reverse engineering'e açık.
 
 **Benzetme:** Mobil uygulama, bir banka şubesinin "müşteriye açılan kapısı" gibidir. Web sitesi şube binası; mobil app ise ATM'ye benzer — son kullanıcının elinde, kontrolünüz dışında bir cihazda çalışır. ATM'nin:
 
@@ -324,7 +324,7 @@ Her güvenlik katmanı tek başına yeterli değil. Bir banka ATM'sinin fiziksel
 - [Güvenlik Testi ve DevSecOps →](/guvenlik-testi-ve-devsecops/) — MobSF, static analysis
 
 {{< accordion question="Mobil app güvenlik testi nasıl yapılır?" id="mobile-test" >}}
-3 aşama: (1) **Statik analiz** — MobSF (Mobile Security Framework), NowSecure, Fortify ile APK/IPA'yı decompile edip kod analizi. Hardcoded secret, zafiyet, misconfig aranır. (2) **Dinamik analiz** — Çalışan app'i Frida, Objection ile hook'layıp runtime'da test. SSL pinning bypass, jailbreak detection bypass denenir. (3) **Penetration test** — Backend API ile birlikte, mobil app + server'ı uçtan uca test. OWASP MASVS checklist'i kullan. Yıllık olarak dış denetim.
+3 aşama: (1) **Statik analiz** — MobSF (Mobile Security Framework), NowSecure, Fortify ile APK/IPA'yı decompile edip kod analizi. Hardcoded secret, zafiyet (vulnerability), misconfig aranır. (2) **Dinamik analiz** — Çalışan app'i Frida, Objection ile hook'layıp runtime'da test. SSL pinning bypass, jailbreak detection bypass denenir. (3) **Penetration test** — Backend API ile birlikte, mobil app + server'ı uçtan uca test. OWASP MASVS checklist'i kullan. Yıllık olarak dış denetim.
 {{< /accordion >}}
 
 {{< accordion question="SSL pinning yapıyorum ama sertifika yenilendi, app bağlanamıyor." id="mobile-pin-rotate" >}}

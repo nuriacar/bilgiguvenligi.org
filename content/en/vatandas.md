@@ -5,12 +5,12 @@ slug: 'citizens'
 hero: '/img/hero/vatandas.webp'
 ---
 
-A message arrives on your phone: "The voter roll has been updated. Confirm your details." There is a link. You tap it. The page looks official, so you fill in your name, your ID number, your card details and your password. "Thank you," it says. Everything seems normal. But all of it has just gone to a criminal, and you have no idea. This was a phishing attack. Don't think it could never happen to you. It can happen to anyone.
+A message arrives on your phone: "The voter roll has been updated. Confirm your details." There is a link. You tap it. The page looks official, so you fill in your name, your ID number, your card details and your password. "Thank you," it says. Everything seems normal. But a criminal now has all of it, and you have no idea. That was phishing: a fake message that tricks you into handing over your details. Don't think it could never happen to you. It can happen to anyone.
 
 **Rule of thumb:** "Nothing will happen to me" is the quickest way to make sure that something does.
 
 {{< alert level="info" >}}
-This page covers what matters to you as a voter and a citizen. The basic rules are explained in detail in the main chapters. You will find links to them here.
+This page is about what matters to you as a voter and a citizen. The main chapters explain the basic rules in detail, and you'll find links to them here.
 {{< /alert >}}
 
 ## Your Threat Profile
@@ -18,27 +18,27 @@ This page covers what matters to you as a voter and a citizen. The basic rules a
 Anyone can be a target. You don't have to be important.
 
 **Citizens and voters:**
-- Phishing and scams are the most common threats.
-- False stories and disinformation try to influence how you vote, or whether you vote at all.
-- Your social media accounts can be taken over and used to post in your name.
+- Fake messages and scams are what you're most likely to run into.
+- People spread false stories to change how you vote, or to stop you from voting at all.
+- Someone can take over your social media accounts and post in your name.
 
 **Observers and poll workers:**
-- The channels you use to pass on results are a target.
-- The messages and photos on your phone are valuable.
-- Your physical risk goes up on election day.
+- Attackers are interested in how you pass on the results.
+- The messages and photos on your phone are worth something to them.
+- On election day, you also have to think more about your physical safety.
 
 **People in sensitive jobs (civil servants, judges, police officers, diplomats, hospital staff):**
-- You don't need to be a politician. The data you can reach makes you a target.
+- You don't need to be a politician. What you can look up at work makes you a target.
 - Election records, identity registers, health records and case files are worth a great deal to an attacker.
 - The most basic rule: don't use personal apps on work devices.
 
 ## Recognizing Disinformation
 
-False stories, manipulation and bot campaigns increase around elections. To protect yourself:
+Around elections you'll see more false stories, more tricks and more fake accounts run by software (bots). Here's how to protect yourself:
 
 - **Question the source:** Look at who published the story first. If you don't know the site or account, don't assume it is right.
-- **Beware of emotional traps:** Be suspicious of stories that make you angry, afraid or overjoyed. Strong emotions weaken critical thinking.
-- **Make checking a habit:** Look up the claim on an independent fact-checking site.
+- **Beware of emotional traps:** Be suspicious of stories that make you angry, afraid or overjoyed. It's hard to think clearly when you're upset.
+- **Make checking a habit:** See what an independent fact-checking site says about it.
 - **Confirm voting information at the source:** Check dates, polling places and ID rules only with your election authority. Type the address yourself.
 - **Pause before you share:** Take three seconds. Could this be true? Why did it reach me? Who benefits?
 
@@ -50,12 +50,12 @@ More: [Disinformation →](/en/disinformation/), [Bot Accounts →](/en/bot-acco
 - Read the rules of your election authority and your organization on phones, filming and passing on results. They differ from country to country.
 - Charge your phone fully and pack a power bank.
 - Install Signal and find out which channel your team will use.
-- Save the numbers you may need in an emergency (coordination center, legal adviser) and write them on paper.
+- Save the numbers you may need in an emergency (coordination center, legal adviser). Write them on paper too.
 
 **On election day:**
 - Send results only through the encrypted channel you agreed on, and only to the people you agreed on. SMS is a backup for when nothing else works.
 - Keep your phone with you. Don't leave it on the table at the polling station.
-- If you see something wrong, such as interference with a ballot box, tell the official in charge first and ask for your objection to be recorded. Then inform your team. Only film if you are allowed to. Keep faces and ballots out of the picture, and never film the voting booth.
+- If you see something wrong, such as interference with a ballot box, tell the official in charge first and ask them to write down your objection. Then tell your team. Only film if you are allowed to. Keep faces and ballots out of the picture, and never film the voting booth.
 - If an argument breaks out, get yourself to safety first. Report afterwards.
 
 More: [Election Day Field Security →](/en/election-day-field-security/)
@@ -65,8 +65,8 @@ More: [Election Day Field Security →](/en/election-day-field-security/)
 What you know makes you a target, especially around elections. Remember:
 
 - Don't use personal apps on work devices. No games, no personal email, no social media.
-- Stay on official channels. Don't send sensitive data to your personal email or keep it on your personal phone.
-- Be careful with suspicious emails, even if they seem to come from inside your organization. Phishing often imitates a colleague or the IT department. Check through a second channel.
+- Use only the official channels. Don't send sensitive data to your personal email or keep it on your personal phone.
+- Be careful with suspicious emails, even if they seem to come from inside your organization. Scammers often pretend to be a colleague or the IT department. Call the person or walk over and ask.
 - Know your organization's IT rules and follow them. If you don't know them, ask.
 
 {{< dodont >}}
@@ -80,7 +80,7 @@ What you know makes you a target, especially around elections. Remember:
 
 ## Where to Start
 
-Every chapter applies to everyone. For citizens, we suggest this order:
+Every chapter is for everyone. If you don't know where to begin, we suggest this order:
 
 1. **[Core Concepts →](/en/core-concepts/)**: The basics of information security
 2. **[Personal Threat Modeling →](/en/personal-threat-modeling/)**: Build your own threat profile

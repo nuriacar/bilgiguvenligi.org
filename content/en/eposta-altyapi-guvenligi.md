@@ -5,7 +5,7 @@ slug: 'email-infrastructure-security'
 hero: '/img/hero/mesajlasma.webp'
 ---
 
-Email is still one of the main communication tools in business. It is also one of the doors attackers like best. According to Verizon's 2026 Data Breach Investigations Report (DBIR), phishing was the way in for 16% of breaches. An employee makes a mistake, an attacker sends an email that seems to come from the company's own domain, and accounting wires money abroad on instructions "from the CEO." This scenario has a name: business email compromise (BEC). In 2025, the BEC losses reported to the FBI's Internet Crime Complaint Center (IC3) alone came to about $3 billion.
+Email is still one of the main communication tools in business. It's also one of the doors attackers like best. According to Verizon's 2026 Data Breach Investigations Report (DBIR), phishing was the way in for 16% of breaches. An employee makes a mistake, an attacker sends an email that seems to come from the company's own domain, and accounting wires money abroad on instructions "from the CEO." This scenario has a name: business email compromise (BEC). In 2025, the BEC losses reported to the FBI's Internet Crime Complaint Center (IC3) alone came to about $3 billion.
 
 Email infrastructure security removes the uncertainty about who is who. Standards such as SPF (which servers may send mail for us), DKIM (signed mail), DMARC (policy enforcement) and MTA-STS (mandatory TLS) make it hard for anyone else to impersonate your organization's email address. Awareness training comes before the technical setup, and constant monitoring comes after it.
 
@@ -69,7 +69,7 @@ _dmarc.example.com. IN TXT "v=DMARC1; p=quarantine; rua=mailto:dmarc@example.com
 - `p=quarantine`: treat mail that fails DMARC as suspicious, usually by sending it to spam
 - `p=reject`: ask receivers to reject mail that fails DMARC (strongest)
 - `t=y`: test mode; asks the receiver to apply the policy one level more gently (`reject` → `quarantine`, `quarantine` → `none`)
-- `pct`: you will see this in older records. It set the percentage of failing mail the policy applied to. RFC 9989, published in May 2026, removed the tag, so don't use it in new records
+- `pct`: you'll see this in older records. It set the percentage of failing mail the policy applied to. RFC 9989, published in May 2026, removed the tag, so don't use it in new records
 - `rua`: address for aggregate reports
 - `ruf`: address for failure reports on individual messages. They can contain personal data, and many receivers don't send them
 
@@ -187,7 +187,7 @@ Use a separate subdomain such as `mail.example.com`. That protects the reputatio
 - Employees verify "urgent" emails from the CEO by phone before acting
 {{< /checklist >}}
 
-**Real incident:** In August 2019 a European subsidiary of Toyota Boshoku, an automotive parts manufacturer, was tricked by fraudulent payment instructions. The company put the expected loss at a maximum of about 4 billion yen (roughly $37 million). It became clear that the instructions were fake only after the money had been sent. It is far from the only case: in 2025 the FBI's IC3 recorded 24,768 BEC complaints and about $3.05 billion in losses.
+**Real incident:** In August 2019 a European subsidiary of Toyota Boshoku, an automotive parts manufacturer, was tricked by fraudulent payment instructions. The company put the expected loss at a maximum of about 4 billion yen (roughly $37 million). It became clear that the instructions were fake only after the money had been sent. It's far from the only case: in 2025 the FBI's IC3 recorded 24,768 BEC complaints and about $3.05 billion in losses.
 
 **Analogy:** Email works like physical mail. SPF is the statement "our post office uses these vans." DKIM is the seal on every envelope. DMARC is the instruction "turn away anything that comes without a seal or in the wrong van." MTA-STS is the rule "couriers must take the secure road."
 

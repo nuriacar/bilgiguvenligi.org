@@ -44,7 +44,7 @@ example.com. IN TXT "v=spf1 include:_spf.google.com include:mailgun.org include:
 
 ### DKIM (DomainKeys Identified Mail)
 
-Mail, kriptografik imza ile gönderilir. Alıcı taraf, senin DNS'te yayınlanan public key ile imzayı doğrular. Mail yolda değiştirilmişse imza geçersiz olur.
+Mail, kriptografik imza ile gönderilir. Alıcı taraf, senin DNS'te (Alan Adı Sistemi, İng. Domain Name System) yayınlanan public key ile imzayı doğrular. Mail yolda değiştirilmişse imza geçersiz olur.
 
 **DKIM nasıl çalışır:**
 1. Mail sunucunuz her maile özel bir imza ekler (private key ile)
@@ -75,7 +75,7 @@ _dmarc.example.com. IN TXT "v=DMARC1; p=quarantine; rua=mailto:dmarc@example.com
 
 ### MTA-STS ve TLS-RPT
 
-Mail transfer sırasında TLS zorunluluğu:
+Mail transfer sırasında TLS (Aktarım Katmanı Güvenliği, İng. Transport Layer Security) zorunluluğu:
 
 - **MTA-STS (MTA Strict Transport Security):** "Bize mail gönderenler TLS kullanmak zorunda" — downgrade saldırılarına karşı
 - **TLS-RPT (TLS Reporting):** TLS hatalarını raporlayan mekanizma
@@ -107,12 +107,12 @@ Spam filtreleri (Proofpoint, Mimecast, Google Workspace, Microsoft EOP) içeriğ
 
 ### E-posta Şifreleme (İçerik)
 
-Mail içeriğini uçtan uca şifrelemek için:
+Mail içeriğini uçtan uca şifrelemek (end-to-end encryption) için:
 - **PGP/GPG:** Klasik ama kullanıcı dostu değil
 - **S/MIME:** Sertifikaya dayalı, kurumsal
 - **Üçüncü taraf gateway:** Proofpoint, Virtru, Zix — şifreli portal
 
-Özellikle KVKK kapsamında kişisel veri, finansal bilgi, sağlık verisi gönderiyorsan içerik şifrelemeyi varsayılan yap.
+Özellikle KVKK (Kişisel Verilerin Korunması Kanunu) kapsamında kişisel veri, finansal bilgi, sağlık verisi gönderiyorsan içerik şifrelemeyi varsayılan yap.
 
 ## 53.4 BEC Savunması: Teknik + İnsan
 
@@ -134,7 +134,7 @@ E-posta standartları (SPF/DKIM/DMARC) sadece domaininizi taklit edenleri engell
 
 ## 53.5 E-posta Gönderen Sağlayıcıları ve Sertleştirme
 
-SaaS sağlayıcılar (Mailchimp, Sendgrid, AWS SES, Microsoft 365) senin adına mail atabilir. Her birini SPF/DKIM/DMARC kapsamına alın:
+SaaS (Hizmet Olarak Yazılım, İng. Software as a Service) sağlayıcılar (Mailchimp, Sendgrid, AWS SES, Microsoft 365) senin adına mail atabilir. Her birini SPF/DKIM/DMARC kapsamına alın:
 
 **Microsoft 365:**
 ```
@@ -173,7 +173,7 @@ Ayrıca `mail.sirketiniz.com` gibi subdomain kullanın. Ana domain itibarı koru
 - Çalışanlar "CEO acil" maillerini uygulamadan önce telefonla doğruluyor
 {{< /checklist >}}
 
-**Gerçek olay:** Ağustos 2019'da otomotiv parça üreticisi Toyota Boshoku'nun Avrupa'daki bir iştiraki, sahte ödeme talimatıyla kandırıldı. Şirket, beklenen kaybı en fazla yaklaşık 4 milyar yen (37 milyon dolar) olarak açıkladı. Talimatın sahte olduğu, ödeme yapıldıktan sonra anlaşıldı. Bu tek bir örnek: FBI'ın şikayet merkezi IC3, 2025'te 24.768 BEC şikayeti ve yaklaşık 3 milyar dolar kayıp kaydetti.
+**Gerçek olay:** Ağustos 2019'da otomotiv parça üreticisi Toyota Boshoku'nun Avrupa'daki bir iştiraki, sahte ödeme talimatıyla kandırıldı. Şirket, beklenen kaybı en fazla yaklaşık 4 milyar yen (37 milyon dolar) olarak açıkladı. Talimatın sahte olduğu, ödeme yapıldıktan sonra anlaşıldı. Bu tek bir örnek: FBI'ın şikayet merkezi IC3 (FBI'ın İnternet Suçları Şikayet Merkezi, İng. Internet Crime Complaint Center), 2025'te 24.768 BEC şikayeti ve yaklaşık 3 milyar dolar kayıp kaydetti.
 
 **Benzetme:** E-posta, fiziksel posta gibidir. SPF, "bizim postanenin bu arabayı kullandığını" beyan eder. DKIM, her zarfın mühürlenmiş damgasıdır. DMARC, postaneye "damgasız ya da yanlış arabayla geleni kabul etme" emridir. MTA-STS, "kuryeyi, takip edilebilir güvenli yoldan gönder" zorunluluğudur.
 

@@ -52,14 +52,14 @@ With a team of five you can produce a concrete, measurable threat model in two h
 | 105-120 | Solutions | Every critical threat gets a solution, an owner and a date |
 
 {{< alert level="warning" >}}
-At the end of the session, every solution must have an owner and a due date. An action nobody follows up on is not an action. If you can't measure it, it doesn't exist.
+At the end of the session, every solution must have an owner and a due date. An action nobody follows up on isn't an action. If you can't measure it, it doesn't exist.
 {{< /alert >}}
 
 ## 50.3 Ground Rules
 
 Four rules decide whether the session succeeds:
 
-- **Ideas, not criticism:** A brainstorm is not a courtroom. A question that sounds silly can uncover a serious problem that nobody else has thought of.
+- **Ideas, not criticism:** A brainstorm isn't a courtroom. A question that sounds silly can uncover a serious problem that nobody else has thought of.
 - **Human language, not jargon:** Instead of "SQL injection," say "someone could steal the database by typing malicious code into a form." Everyone should understand.
 - **No stress:** Finish each stage five minutes early and use the time for a coffee. Nobody brainstorms well under pressure.
 - **Use the tools actively:** Put Threat Dragon on the shared screen. One person draws, everyone contributes.

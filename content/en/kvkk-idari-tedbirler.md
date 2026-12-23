@@ -9,7 +9,7 @@ If your organization holds names, phone numbers, email addresses or health recor
 
 This chapter puts them side by side. Article 24 and Article 32 of the GDPR and Article 12 of KVKK all require technical and organizational measures. Here we look at the organizational ones: people, processes, contracts and paperwork. The next chapter covers the technical side.
 
-**Rule of thumb:** "We didn't know" is not a defense. The responsibility is yours, and if you took no precautions you may face both a fine and compensation claims.
+**Rule of thumb:** "We didn't know" isn't a defense. The responsibility is yours, and if you took no precautions you may face both a fine and compensation claims.
 
 <a href="https://eur-lex.europa.eu/eli/reg/2016/679/oj" target="_blank" rel="noopener noreferrer" class="i-btn-link">Full text of the GDPR (EUR-Lex) &#8599;</a>
 <a href="https://www.kvkk.gov.tr/Icerik/6649/Personal-Data-Protection-Law" target="_blank" rel="noopener noreferrer" class="i-btn-link">KVKK in English (Personal Data Protection Authority) &#8599;</a>
@@ -34,9 +34,9 @@ The test is who actually makes the decisions, not what the contract calls you. A
 | Legal bases | Six equal bases, consent among them (Article 6) | Explicit consent, or one of the exceptions listed in Article 5(2) |
 | Sensitive data | "Special categories" (Article 9). Criminal records are handled separately (Article 10) | A wider list that includes criminal convictions, appearance and dress, and association membership (Article 6) |
 | Answering a person's request | One month, extendable by two (Article 12) | 30 days at the latest (Article 13) |
-| Breach: telling the authority | Within 72 hours where feasible, unless a risk to people is unlikely (Article 33) | Within 72 hours (Article 12(5) and Board Decision 2019/10). There is no risk threshold in the text |
+| Breach: telling the authority | Within 72 hours where feasible, unless a risk to people is unlikely (Article 33) | Within 72 hours (Article 12(5) and Board Decision 2019/10). There's no risk threshold in the text |
 | Breach: telling the people affected | Without undue delay, if a high risk is likely (Article 34) | As soon as reasonably possible after they are identified |
-| Key person | Data protection officer (DPO) in certain cases (Article 37) | The law does not require a DPO. A contact person is named in VERBIS |
+| Key person | Data protection officer (DPO) in certain cases (Article 37) | The law doesn't require a DPO. A contact person is named in VERBIS |
 | Organizations based abroad | Representative in the EU (Article 27) | Data controller's representative in Turkey |
 | Registration | No general public register. Internal records instead (Article 30) | VERBIS, a public register, before processing starts (Article 16) |
 | Transfers abroad | Adequacy decision, safeguards or narrow exceptions (Articles 44 to 49) | Similar three-step structure since 2024 (Article 9) |
@@ -54,7 +54,7 @@ You need a legal basis for everything you do with personal data. This is where p
 | Legal obligation | Yes | Yes |
 | Protecting someone's life | Yes, "vital interests" | Yes, if the person can't give valid consent |
 | Public task | Yes | Not a separate basis. "Expressly provided for by the laws" often covers it |
-| Legitimate interests | Yes, after weighing them against the person's rights. Not available to public authorities performing their tasks | Yes, if fundamental rights and freedoms are not harmed |
+| Legitimate interests | Yes, after weighing them against the person's rights. Not available to public authorities performing their tasks | Yes, if fundamental rights and freedoms aren't harmed |
 | Data the person made public | Not a basis on its own. It appears only as an exception for special categories in Article 9 | Yes |
 | Establishing or defending a legal right | Not a separate basis, usually handled under legitimate interests | Yes |
 
@@ -82,7 +82,7 @@ Once you know the risks, choose measures that fit. Cost and feasibility count, b
 
 ## 41.3 Training and Awareness
 
-Information security is not a project with an end date. It is a process that includes everyone on the payroll, and one person who has never been told what to do can undo the rest.
+Information security isn't a project with an end date. It's a process that includes everyone on the payroll, and one person who has never been told what to do can undo the rest.
 
 {{< checklist title="Training and Awareness Checklist" >}}
 - Train everyone who handles personal data, when they start and regularly afterwards
@@ -97,7 +97,7 @@ The fifth point deserves attention. If someone sends a spreadsheet to the wrong 
 
 ## 41.4 Policies, Records and the DPO
 
-Policies only work when they match how people actually work. A binder nobody opens does not raise your level of security.
+Policies only work when they match how people actually work. A binder nobody opens doesn't raise your level of security.
 
 - Run regular checks and document them
 - Audit systems that contain personal data. KVKK makes this an explicit duty (Article 12(3)), and the GDPR expects you to test your measures regularly (Article 32(1)(d)) and to be able to prove compliance (Article 5(2))
@@ -106,10 +106,10 @@ Policies only work when they match how people actually work. A binder nobody ope
 
 ### Records of Processing
 
-**Under the GDPR,** Article 30 requires a written record of processing: purposes, categories of data and people, recipients, transfers, retention periods and security measures. There is an exemption for organizations with fewer than 250 employees, but it does not cover processing that is regular, risky or involves special categories, so many small organizations need records anyway.
+**Under the GDPR,** Article 30 requires a written record of processing: purposes, categories of data and people, recipients, transfers, retention periods and security measures. There's an exemption for organizations with fewer than 250 employees, but it doesn't cover processing that is regular, risky or involves special categories, so many small organizations need records anyway.
 
 {{< alert level="warning" >}}
-This rule is changing. On December 11, 2026 the Council of the EU gave final approval to a regulation that exempts organizations with fewer than 1,000 employees. They will only need records for processing that is likely to pose a high risk, and for core activities that require a DPO. The change takes effect 20 days after publication in the Official Journal, and until then the 250-employee rule applies. Check on EUR-Lex whether it is in force before you rely on it. Either way, keep the inventory: you can't answer requests, delete old data or assess a breach without one.
+This rule is changing. On December 11, 2026 the Council of the EU gave final approval to a regulation that exempts organizations with fewer than 1,000 employees. They'll only need records for processing that is likely to pose a high risk, and for core activities that require a DPO. The change takes effect 20 days after publication in the Official Journal, and until then the 250-employee rule applies. Check on EUR-Lex whether it is in force before you rely on it. Either way, keep the inventory: you can't answer requests, delete old data or assess a breach without one.
 {{< /alert >}}
 
 **Under KVKK,** controllers that must register in VERBIS prepare a personal data processing inventory, and the register entry is based on it.
@@ -124,7 +124,7 @@ Under Article 37 of the GDPR you must appoint a DPO if:
 
 National law may add more cases. The DPO advises and monitors, must be able to work independently, and can't be punished for doing the job. Responsibility stays with the controller.
 
-KVKK has no DPO requirement. Two roles in the Turkish system sound similar and are not the same thing:
+KVKK has no DPO requirement. Two roles in the Turkish system sound similar and aren't the same thing:
 
 | Role | Who needs one | What they do |
 |------|---------------|--------------|
@@ -172,14 +172,14 @@ Using a cloud service or giving a support team in another country access to your
 | 3. Exceptions | Specific situations under Article 49, read narrowly | Listed cases, only for incidental transfers |
 | Notification | Standard clauses don't have to be filed | Standard contracts must be notified within five business days. Missing this has its own fine |
 
-The EU's standard contractual clauses do not replace the Turkish standard contract, or the other way round. A company that sends data from both the EU and Turkey to the same provider may need both.
+The EU's standard contractual clauses don't replace the Turkish standard contract, or the other way round. A company that sends data from both the EU and Turkey to the same provider may need both.
 
 ## 41.7 VERBIS Registration
 
 VERBIS is Turkey's online Data Controllers' Registry. Under Article 16 of KVKK, controllers must register **before they start processing**. The GDPR has no counterpart, which is why foreign companies often overlook it.
 
 {{< alert level="warning" >}}
-Registration is not a formality you can catch up on later. Processing without a required registration can be fined. The Board exempts some controllers based on staff numbers, annual balance sheet and main activity. These criteria change, and the exemptions may not cover controllers based abroad. Don't assume you are exempt, check the current list at kvkk.gov.tr. An exemption covers registration only: all your other duties remain.
+Registration isn't a formality you can catch up on later. Processing without a required registration can be fined. The Board exempts some controllers based on staff numbers, annual balance sheet and main activity. These criteria change, and the exemptions may not cover controllers based abroad. Don't assume you are exempt, check the current list at kvkk.gov.tr. An exemption covers registration only: all your other duties remain.
 {{< /alert >}}
 
 ## 41.8 Breach Deadlines and Fines
@@ -199,7 +199,7 @@ Registration is not a formality you can catch up on later. Processing without a 
 The 72 hours are hours, not working days. They keep running over the weekend.
 
 {{< alert level="info" >}}
-In November 2025 the European Commission proposed the "Digital Omnibus", which would extend the GDPR deadline to 96 hours and limit reporting to high-risk breaches. The Council agreed its position in October 2026, but that is not yet law. Check the current status on EUR-Lex, and plan for 72 hours until a change is adopted and in force. In the UK the deadline is also 72 hours, and the report goes to the ICO (since September 30, 2026 formally the Information Commission).
+In November 2025 the European Commission proposed the "Digital Omnibus", which would extend the GDPR deadline to 96 hours and limit reporting to high-risk breaches. The Council agreed its position in October 2026, but that isn't yet law. Check the current status on EUR-Lex, and plan for 72 hours until a change is adopted and in force. In the UK the deadline is also 72 hours, and the report goes to the ICO (since September 30, 2026 formally the Information Commission).
 {{< /alert >}}
 
 Data protection law may not be your only deadline. Rules for critical sectors, banks and telecoms, and many US state laws have their own.
@@ -232,13 +232,13 @@ Check the current amounts at kvkk.gov.tr. In Turkey, some acts are also crimes u
 + Train staff regularly on data protection
 + Sign a written contract with every processor
 + Audit your systems and act on the results
-- Hold on to data you no longer need
-- Grant access on the basis of "allowed unless forbidden"
-- Assume that GDPR compliance automatically covers KVKK, or the reverse
+- Don't hold on to data you no longer need
+- Don't grant access on the basis of "allowed unless forbidden"
+- Don't assume that GDPR compliance automatically covers KVKK, or the reverse
 {{< /dodont >}}
 
 {{< scenario label="GDPR example: The breach that waited until Monday" >}}
-An online shop in the Netherlands finds unusual queries in its database logs on a Friday evening. Names, phone numbers and delivery addresses of 50,000 customers have been copied. The first reaction is "let's wait, maybe we're overreacting". On Monday the data is for sale on a forum. The shop reports to its data protection authority a week later. By then the 72 hours are long over, and "it was the weekend" is not a good reason. The authority looks at two things: the missing security and the late report. The shop should have sent a first notification by Monday evening with what it knew, then added the rest. Because addresses and phone numbers can be used for scams, it also had to consider whether the risk was high enough to tell customers directly.
+An online shop in the Netherlands finds unusual queries in its database logs on a Friday evening. Names, phone numbers and delivery addresses of 50,000 customers have been copied. The first reaction is "let's wait, maybe we're overreacting". On Monday the data is for sale on a forum. The shop reports to its data protection authority a week later. By then the 72 hours are long over, and "it was the weekend" isn't a good reason. The authority looks at two things: the missing security and the late report. The shop should have sent a first notification by Monday evening with what it knew, then added the rest. Because addresses and phone numbers can be used for scams, it also had to consider whether the risk was high enough to tell customers directly.
 {{< /scenario >}}
 
 {{< scenario label="KVKK example: The same breach in Turkey" >}}
@@ -246,7 +246,7 @@ A similar shop in Izmir has the same bad Friday. It must notify the Personal Dat
 {{< /scenario >}}
 
 {{< accordion question="We are outside the EU and outside Turkey. Do we need a representative?" id="representative-required" >}}
-Possibly both. **Under the GDPR,** if you offer goods or services to people in the EU or monitor their behavior and have no establishment there, you must appoint a representative in the EU in writing. The exceptions are public bodies, and processing that is occasional, unlikely to pose a risk and does not involve sensitive data on a large scale. **Under KVKK,** controllers not established in Turkey that have to register do so through a representative, who is either a legal entity established in Turkey or a Turkish citizen. If your company is based in Turkey, you don't appoint a representative. You name a contact person in VERBIS. Neither a representative nor a contact person takes over your legal responsibility.
+Possibly both. **Under the GDPR,** if you offer goods or services to people in the EU or monitor their behavior and have no establishment there, you must appoint a representative in the EU in writing. The exceptions are public bodies, and processing that is occasional, unlikely to pose a risk and doesn't involve sensitive data on a large scale. **Under KVKK,** controllers not established in Turkey that have to register do so through a representative, who is either a legal entity established in Turkey or a Turkish citizen. If your company is based in Turkey, you don't appoint a representative. You name a contact person in VERBIS. Neither a representative nor a contact person takes over your legal responsibility.
 {{< /accordion >}}
 
 {{< accordion question="Why does the data inventory matter so much?" id="data-inventory" >}}

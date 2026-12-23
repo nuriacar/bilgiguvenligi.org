@@ -17,7 +17,7 @@ BT güvenliğine ayrılan bütçenin yetersiz olması. Ucuza kaçılan güvenlik
 {{< /accordion >}}
 
 {{< accordion question="Bilgi güvenliği riskleri" id="kat-bg" >}}
-Sosyal mühendislik, iç tehdit, kurumsal casusluk, dış saldırganlar. En bilinen ama en hafife alınan kategori.
+Sosyal mühendislik (social engineering), iç tehdit, kurumsal casusluk, dış saldırganlar. En bilinen ama en hafife alınan kategori.
 {{< /accordion >}}
 
 {{< accordion question="Operasyonel riskler" id="kat-op" >}}
@@ -25,11 +25,11 @@ Süreçlerin, personelin ve günlük işleyişin yarattığı riskler. Mutsuz bi
 {{< /accordion >}}
 
 {{< accordion question="Organizasyonel riskler" id="kat-org" >}}
-Yapısal değişiklikler, yönetici dönüşümleri, rol belirsizlikleri. Yeni gelen CISO'nun farklı bir iş yapış kültürü getirmesi bile risktir.
+Yapısal değişiklikler, yönetici dönüşümleri, rol belirsizlikleri. Yeni gelen CISO'nun (Bilgi Güvenliği Yöneticisi, İng. Chief Information Security Officer) farklı bir iş yapış kültürü getirmesi bile risktir.
 {{< /accordion >}}
 
 {{< accordion question="Regülasyonel riskler" id="kat-reg" >}}
-KVKK, GDPR gibi düzenlemelere uyum sağlayamama. Mevzuat değiştikçe sistemlerin güncellenmemesi.
+KVKK (Kişisel Verilerin Korunması Kanunu), GDPR (AB Genel Veri Koruma Tüzüğü, İng. General Data Protection Regulation) gibi düzenlemelere uyum sağlayamama. Mevzuat değiştikçe sistemlerin güncellenmemesi.
 {{< /accordion >}}
 
 {{< accordion question="Kaynaksal riskler" id="kaynak" >}}
@@ -56,12 +56,12 @@ Eski altyapılar, modernize edilemeyen sistemler. Sorunsuz çalışan ama günce
 
 Riskleri tespit etmek için kullanılan başlıca yöntemler:
 
-- **Zafiyet değerlendirmesi:** Nessus, OpenVAS gibi araçlarla aktif tarama. Sistemlerdeki açık noktalar belirlenir, bir şey bozulmaz.
-- **Sızma testi:** Bulunan zafiyetlerin gerçekten sömürülebilir olduğunu kanıtlama. Bilgi toplama, tarama, sömürme, raporlama adımlarından oluşur.
-- **Red teaming:** Gerçek bir saldırgan gibi davranarak sisteme sızma. Doğaçlama ve TTP simülasyonu içerir.
+- **Zafiyet (vulnerability) değerlendirmesi:** Nessus, OpenVAS gibi araçlarla aktif tarama. Sistemlerdeki açık noktalar belirlenir, bir şey bozulmaz.
+- **Sızma testi (penetration test):** Bulunan zafiyetlerin gerçekten sömürülebilir olduğunu kanıtlama. Bilgi toplama, tarama, sömürme, raporlama adımlarından oluşur.
+- **Red teaming:** Gerçek bir saldırgan gibi davranarak sisteme sızma. Doğaçlama ve TTP (Taktik, Teknik ve Prosedürler, İng. Tactics, Techniques and Procedures) simülasyonu içerir.
 - **Güvenlik değerlendirmesi:** Tüm kaynaklardan kapsamlı değerlendirme alma.
 - **BT denetimleri:** GRC (Governance, Risk, Compliance) ekiplerince yürütülen denetimler.
-- **SWOT analizi:** Güçlü yanlar, zayıflıklar, fırsatlar, tehditler. İş odaklı stratejik bakış.
+- **SWOT (Güçlü ve Zayıf Yönler, Fırsatlar, Tehditler, İng. Strengths, Weaknesses, Opportunities, Threats) analizi:** Güçlü yanlar, zayıflıklar, fırsatlar, tehditler. İş odaklı stratejik bakış.
 - **İş etkisi analizi:** Bir risk gerçekleşirse iş süreçleri ne kadar etkilenir?
 
 {{< alert level="warning" >}}

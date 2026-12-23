@@ -7,9 +7,9 @@ hero: '/img/hero/obje-el-sikisma.webp'
 
 In 2021, a CI/CD tool called Codecov was hit by a supply chain attack. The attacker modified a Codecov script and stole secrets from the pipelines of companies that used it. Nobody noticed for about 2 months. The lesson: you may have security tests in your pipeline, but the pipeline itself needs protection too.
 
-Writing secure code is not enough. You also need automated checks that keep testing it. DevSecOps makes security a natural part of development: tests run automatically while developers write code, while the CI/CD pipeline runs and while you deploy to production.
+Writing secure code isn't enough. You also need automated checks that keep testing it. DevSecOps makes security a natural part of development: tests run automatically while developers write code, while the CI/CD pipeline runs and while you deploy to production.
 
-**Rule of thumb:** Security testing should not be an inspection that begins when you say "done". Build it into the process from the moment you say "go". Tests should run as soon as a developer pushes code, and a serious finding should stop the deployment.
+**Rule of thumb:** Security testing shouldn't be an inspection that begins when you say "done". Build it into the process from the moment you say "go". Tests should run as soon as a developer pushes code, and a serious finding should stop the deployment.
 
 **Quick tip:** Run `pip install bandit && bandit -r src/` today. Any HIGH severity findings are waiting for you to fix them.
 
@@ -247,9 +247,9 @@ In this pipeline:
 3. `trufflehog` looks for leaked secrets
 4. `trivy` scans the Docker image
 
-A HIGH finding from Bandit, any known vulnerable dependency, a leaked secret or a HIGH/CRITICAL finding from Trivy fails the pipeline, and the code does not reach production. (For this to work, use GitHub branch protection to make these jobs required.)
+A HIGH finding from Bandit, any known vulnerable dependency, a leaked secret or a HIGH/CRITICAL finding from Trivy fails the pipeline, and the code doesn't reach production. (For this to work, use GitHub branch protection to make these jobs required.)
 
-**Why a SHA and not a tag?** In March 2026, attackers compromised the `trivy-action` repository and pointed nearly all version tags older than 0.35.0 at code that stole CI secrets (CVE-2026-33634). Pipelines using a tag such as `@0.20.0` ran the malicious code without a single line of their own changing. A commit SHA cannot be redirected to different code. Use Dependabot or Renovate to keep your SHAs up to date.
+**Why a SHA and not a tag?** In March 2026, attackers compromised the `trivy-action` repository and pointed nearly all version tags older than 0.35.0 at code that stole CI secrets (CVE-2026-33634). Pipelines using a tag such as `@0.20.0` ran the malicious code without a single line of their own changing. A commit SHA can't be redirected to different code. Use Dependabot or Renovate to keep your SHAs up to date.
 
 {{< alert level="tip" >}}
 Roll the pipeline out in stages. For the first week, run it in "report" mode: it warns but doesn't stop the build. Once the team is used to the tools, switch to "enforced" mode and let it stop the build. This softens the "security broke my build" pushback.
@@ -288,7 +288,7 @@ HEALTHCHECK --interval=30s CMD ["python", "-c", "import urllib.request; urllib.r
 CMD ["python", "app.py"]
 ```
 
-In a Dockerfile, put comments on their own line. A `# ...` at the end of a `FROM` or `USER` line is not treated as a comment, and the build fails.
+In a Dockerfile, put comments on their own line. A `# ...` at the end of a `FROM` or `USER` line isn't treated as a comment, and the build fails.
 
 **Scanning containers with Trivy:**
 
@@ -336,7 +336,7 @@ Generate an SBOM on every build and store it as an artifact. Use Syft (for conta
 + Use a slim or distroless base image
 + Generate an SBOM on every build
 - Don't copy the .env file into the Docker image
-- Don't use the latest tag (the version is not fixed)
+- Don't use the latest tag (the version isn't fixed)
 - Don't leave the pipeline in report mode forever
 - Don't dismiss SAST findings as false positives without reviewing them
 {{< /dodont >}}
@@ -361,7 +361,7 @@ A developer adds an old version of an image processing library for a new feature
 
 Regular testing is also a legal expectation. Article 32 of the GDPR lists, among its example security measures, a process for regularly testing and evaluating how well your measures work. Turkey's KVKK puts it differently: Article 12 requires the data controller to carry out, or have carried out, the necessary audits. The EU's Cyber Resilience Act goes further for makers of products with digital elements, and the [Supply Chain Security](/en/supply-chain-security/) chapter covers its dates. Which rules apply depends on your country and your product.
 
-**Real incident:** Back to Codecov. The script that the attacker modified was the Bash Uploader, which customers ran inside their own CI/CD environments. Whatever secrets those environments held (API keys, tokens, credentials in environment variables) could be sent to the attacker's server. It took about 2 months to notice. A CI/CD tool is a target even when its whole purpose is to improve your code. That is why supply chain security is a must.
+**Real incident:** Back to Codecov. The script that the attacker modified was the Bash Uploader, which customers ran inside their own CI/CD environments. Whatever secrets those environments held (API keys, tokens, credentials in environment variables) could be sent to the attacker's server. It took about 2 months to notice. A CI/CD tool is a target even when its whole purpose is to improve your code. That's why supply chain security is a must.
 
 **Analogy:** DevSecOps is like quality control on a car assembly line. As each part (code) is fitted (commit), it is checked (SAST). When the car is assembled (staging), a test driver takes it out (DAST). Before it leaves the factory (deployment), it gets a final inspection (container scan). No step can be skipped. Skip one, and sooner or later the car breaks down on the road.
 

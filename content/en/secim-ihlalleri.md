@@ -5,11 +5,11 @@ slug: 'election-violations'
 hero: '/img/hero/secim-ihlalleri.webp'
 ---
 
-Election day. Your phone is in your hand. You have just seen the first numbers from a polling station and you can't wait to share them. But voting is still going on elsewhere, and in your country publishing results before the polls close may be an offense. A post that takes seconds to write can put you in legal trouble. In many places these rules apply to everyone, not only to journalists. "It's just my personal account" is not a defense.
+Election day. Your phone is in your hand. You have just seen the first numbers from a polling station and you can't wait to share them. But voting is still going on elsewhere, and in your country it may be against the law to publish results before the polls close. A post that takes seconds to write can get you into legal trouble. In many places these rules are for everyone, not only for journalists. "It's just my personal account" isn't a defense.
 
 **Rule of thumb:** Before election day, learn your own country's rules on campaigning, filming and publishing results. Treat every post as public, whatever account it comes from.
 
-{{< alert level="critical" >}}Election law differs from country to country, and sometimes between states or regions of the same country. The examples on this page show how different the rules can be. They are not legal advice and they can change. Always check the current rules with your own election authority.{{< /alert >}}
+{{< alert level="critical" >}}Election rules change from country to country, and sometimes even between states or regions of the same country. The examples on this page show how different they can be. They aren't legal advice and they can change. Always check the current rules with your own election authority.{{< /alert >}}
 
 ## 39.1 Rules That Apply to Your Phone
 
@@ -56,25 +56,25 @@ Four kinds of rules catch people by surprise:
 </tbody>
 </table>
 
-- **Rule:** Assume that a ban on campaigning or publishing also covers social media, until your election authority says otherwise.
+- **Rule:** If campaigning or publishing is banned, act as if social media is included, until your election authority says otherwise.
 - **Rule:** Don't use live streams, photos or videos to campaign in or around a polling place.
 
 ## 39.2 Results
 
-- **Rule:** Share results from the official source: your election authority. Never present unofficial numbers as "final results."
+- **Rule:** Share results from the official source: your election authority. Never call unofficial numbers "final results."
 - **Rule:** If you are an observer or party representative, follow your organization's instructions on who publishes numbers and when.
-- **Rule:** In photos taken near a polling place, make sure that other people's faces, ballots and ID documents can't be seen.
+- **Rule:** If you take photos near a polling place, check that you can't see other people's faces, ballots or ID documents in them.
 
 ## 39.3 What to Share, and What Not To, During a Campaign
 
-- **Don't:** Share content about a candidate's private life (family, health, faith) to humiliate them. It is unethical, and it can also make you legally liable.
+- **Don't:** Share content about a candidate's private life (family, health, faith) to humiliate them. It's wrong, and it can also get you into legal trouble.
 - **Don't:** Spread unverified claims about any candidate or party because they are "breaking news."
-- **Do:** Keep defamation, threats and hate speech out of your posts. Deleting a post doesn't undo it: a screenshot can still be used as evidence.
+- **Do:** Keep insults, false accusations, threats and hate speech out of your posts. Deleting a post doesn't undo it: a screenshot can still be used as evidence.
 - **Do:** Handle voter lists, canvassing notes and survey answers lawfully. In the EU, personal data that reveals political opinions is a special category under GDPR Article 9 and needs extra protection. In Turkey, political opinion is a special category under KVKK Article 6. Similar laws exist elsewhere.
 
 ## 39.4 Which Laws Can Apply?
 
-Names, definitions and penalties differ, but these types of conduct are often covered by law. Look up the rule in your own country before you act or accuse someone.
+The names and penalties are different everywhere, but the law often has something to say about the things in this table. Look up the rule in your own country before you act or accuse someone.
 
 <table>
 <caption>Digital conduct that may break the law</caption>
@@ -104,7 +104,7 @@ Names, definitions and penalties differ, but these types of conduct are often co
 <tr>
   <td><strong>Spreading false news</strong></td>
   <td>Very different by country</td>
-  <td>In some countries it is a crime under certain conditions, in others it is not. Check before you travel or work abroad.</td>
+  <td>In some countries it is a crime under certain conditions, in others it isn't. Check before you travel or work abroad.</td>
 </tr>
 <tr>
   <td><strong>Defamation and false accusations</strong></td>
@@ -141,9 +141,9 @@ Names, definitions and penalties differ, but these types of conduct are often co
 3. **Report it to your election authority:** Use the official complaint channel and keep the reference number. At a polling station, raise the problem with the official in charge first and ask for it to be recorded.
 4. **Go to the police or prosecutor:** Do this for threats, bribery, intimidation, fraud and other crimes. In the United States, for example, voter intimidation can be reported to the Justice Department's Voting Section on 1-800-253-3931 as well as to state or local election officials.
 5. **Use your data protection rights:** If a company, institution or party misused your personal data, write to it first. If that doesn't help, complain to your data protection authority. Under GDPR you can go straight to the authority. Under KVKK you must apply to the data controller first.
-6. **Communicate:** If you are the target, don't stay silent. Publish the facts quickly and clearly.
+6. **Speak up:** If you're the target, don't stay silent. Say what is true, quickly and clearly.
 
-**International observers:** Organizations such as the OSCE Office for Democratic Institutions and Human Rights (ODIHR) send observation missions to elections. They collect information and publish reports with recommendations. They do not replace your national complaint procedure, and complaints often have short deadlines. File your complaint at home first.
+**International observers:** Organizations such as the OSCE Office for Democratic Institutions and Human Rights (ODIHR) send observation missions to elections. They collect information and publish reports with recommendations. They can't handle your complaint for you, and deadlines for complaints are often short. File yours at home first.
 
 {{< dodont >}}
 + Check your election authority's rules before election day
@@ -167,7 +167,7 @@ Names, definitions and penalties differ, but these types of conduct are often co
 {{< /checklist >}}
 
 {{< scenario label="Scenario: The Ballot Photo" >}}
-On election day, a voter takes a photo of a marked ballot and posts it: "I voted for Candidate X!" In the background you can see other voters' faces, and one of their ballots. In some places a photo of your own ballot is legal. In others, taking it is an offense. Showing how somebody else voted breaks the secrecy of the ballot, and publishing strangers' faces can raise privacy issues as well. You see this post. What would you do, and what would you avoid doing?
+On election day, a voter takes a photo of a marked ballot and posts it: "I voted for Candidate X!" In the background you can see other voters' faces, and one of their ballots. In some places a photo of your own ballot is legal. In others, taking it is an offense. Showing how somebody else voted breaks the secrecy of the ballot, and posting strangers' faces can be a privacy problem too. You see this post. What would you do, and what would you avoid doing?
 {{< /scenario >}}
 
 {{< accordion question="Which digital traps are common during elections?" id="election-digital-traps" >}}
@@ -181,7 +181,7 @@ During elections, people with bad intentions count on you not knowing the rules:
 
 **4. The "they're stealing the election" trap:** Baseless footage claims to show fraud at a polling station. The aim is to create doubt about the whole election. If you think you have seen a real violation, report it to the election officials straight away. Social media can't correct a count.
 
-**To avoid these traps:** Never share anything you haven't verified. Don't let "breaking news" rush you. Treat unofficial information as speculation.
+**To avoid these traps:** Never share anything you haven't verified. Don't let "breaking news" rush you. Until it's official, treat it as a rumor.
 {{< /accordion >}}
 
 {{< accordion question="What types of bans should I check before election day?" id="ban-types" >}}
@@ -198,9 +198,9 @@ Look for answers to these questions on your election authority's website:
 **5. Result rules:** When may partial results be published, and by whom? Who announces the final result?
 {{< /accordion >}}
 
-**Example scenario:** During a publication ban, a campaign team posts polling station numbers from its official account under the title "Final results," with percentages for every candidate. Counting is still going on. The post is deleted a few minutes later, but screenshots have already spread. The team loses credibility for spreading false information, and it faces a complaint for breaking the ban.
+**Example scenario:** During a publication ban, a campaign team posts polling station numbers from its official account under the title "Final results," with percentages for every candidate. Counting is still going on. The post is deleted a few minutes later, but screenshots have already spread. People stop trusting the team because it spread false information, and someone files a complaint because it broke the ban.
 
-**Attack chain:** False stories about elections are often spread in a coordinated way. First the attacker creates a fake account or hijacks a real one. Then they produce the story and make it look convincing with a deepfake or a forged document. The account publishes it, and other accounts, many of them bots, amplify it. The longer the chain gets, the harder it becomes to reach the truth.
+**Attack chain:** False stories about elections are often spread in a coordinated way. First the attacker creates a fake account or hijacks a real one. Then they produce the story and make it look convincing with a deepfake or a forged document. The account publishes it, and other accounts, many of them bots, pass it on. The longer the chain gets, the harder it is to find the truth.
 
 **Think of it this way:** Election rules are like the rules of a match. Play without knowing them and you can be sent off. You don't learn them to win. You learn them so that the match stays fair for everyone.
 

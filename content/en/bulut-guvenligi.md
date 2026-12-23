@@ -5,7 +5,7 @@ slug: 'cloud-security'
 hero: '/img/hero/veri-paylasimi.webp'
 ---
 
-In 2019, Capital One had a misconfigured web application firewall (WAF) running on AWS, with an overly broad IAM role attached to it. An attacker used SSRF through the WAF to reach the EC2 metadata service, stole the role's credentials and downloaded the data of more than 100 million people. The price: an $80 million civil penalty, a $190 million settlement and a damaged reputation. The root of the problem was configuration more than code. The cloud asks for a different mindset from traditional infrastructure. "I wrote it securely" is not enough. You also need "I configured it correctly, and I am watching it".
+In 2019, Capital One had a misconfigured web application firewall (WAF) running on AWS, with an overly broad IAM role attached to it. An attacker used SSRF through the WAF to reach the EC2 metadata service, stole the role's credentials and downloaded the data of more than 100 million people. The price: an $80 million civil penalty, a $190 million settlement and a damaged reputation. The root of the problem was configuration more than code. The cloud asks for a different mindset from traditional infrastructure. "I wrote it securely" isn't enough. You also need "I configured it correctly, and I am watching it".
 
 At the heart of cloud security is the shared responsibility principle. AWS, Google Cloud or Azure secures the *underlying infrastructure*. You secure *what you run on it and how you configure it*. Three areas matter most: IAM (who can do what), storage (is that bucket public?) and misconfiguration (exposed admin panels, debug modes, default credentials). CSPM tools scan for these continuously.
 
@@ -28,10 +28,10 @@ Responsibility is split between the cloud provider and the customer. You need to
 - Security groups and firewall rules
 
 {{< alert level="info" >}}
-If you use serverless (Lambda, Cloud Functions) or managed services (S3, DynamoDB), responsibility for the operating system shifts to the provider. "Who can access the data?" and "what does the policy say?" are still yours to answer. Responsibility does not disappear, it moves to another layer.
+If you use serverless (Lambda, Cloud Functions) or managed services (S3, DynamoDB), responsibility for the operating system shifts to the provider. "Who can access the data?" and "what does the policy say?" are still yours to answer. Responsibility doesn't disappear, it moves to another layer.
 {{< /alert >}}
 
-The law draws a similar line. If you handle personal data, your cloud provider's certificates do not discharge your own duties. Under the GDPR (Article 32) and Turkey's KVKK (Article 12), the organization that decides why and how the data is processed must take appropriate technical and organizational measures. The two laws are separate and their details differ, so check the rules in every country where you operate.
+The law draws a similar line. If you handle personal data, your cloud provider's certificates don't discharge your own duties. Under the GDPR (Article 32) and Turkey's KVKK (Article 12), the organization that decides why and how the data is processed must take appropriate technical and organizational measures. The two laws are separate and their details differ, so check the rules in every country where you operate.
 
 ## 60.2 IAM (Identity and Access Management)
 
@@ -73,7 +73,7 @@ IAM is one of the weakest points in cloud security. A single badly written polic
 // One bucket, two actions, one region
 ```
 
-The `//` lines are there to explain. JSON does not allow comments, so delete them before you paste the policy into AWS.
+The `//` lines are there to explain. JSON doesn't allow comments, so delete them before you paste the policy into AWS.
 
 ### IAM Best Practices
 
@@ -141,7 +141,7 @@ Storage buckets are among the most common sources of cloud breaches. If a bucket
 }
 ```
 
-Putting HTTPS in the `Allow` condition is not enough, because another IAM policy could still grant access over HTTP. An explicit `Deny` overrides every permission.
+Putting HTTPS in the `Allow` condition isn't enough, because another IAM policy could still grant access over HTTP. An explicit `Deny` overrides every permission.
 
 ### Block Public Access
 
@@ -179,7 +179,7 @@ A large share of cloud security incidents come from misconfiguration.
 + **Presigned URLs:** Time-limited access links instead of a public bucket
 - **Don't write AWS access keys in code:** A leaked key can be exploited within minutes
 - **Don't commit AWS credentials to GitHub:** Even if you delete them, they stay in the Git history
-- **Don't open management ports to 0.0.0.0/0:** SSH, RDP and database ports should not be visible from the internet
+- **Don't open management ports to 0.0.0.0/0:** SSH, RDP and database ports shouldn't be visible from the internet
 - **Don't make S3 buckets public:** Not even for a static site, put a CDN in front instead
 - **Don't turn off logging:** After a breach, you won't know what happened
 - **Don't use the root user for daily work:** If it is compromised, almost nothing in the account can stop it
@@ -203,7 +203,7 @@ Typical CSPM findings:
 - "Security group allows SSH from 0.0.0.0/0"
 - "CloudTrail logging is disabled"
 - "IAM user has no MFA"
-- "EBS volume is not encrypted"
+- "EBS volume isn't encrypted"
 - "RDS snapshot is public"
 
 Turn these findings into GitLab or Jira tickets and fix them. A CSPM tool only finds problems. People fix them.
@@ -255,7 +255,7 @@ You need root only for a handful of tasks: closing the account, changing the roo
 {{< /accordion >}}
 
 {{< accordion question="If I use Cloudflare or another WAF, is my cloud security covered?" id="cloud-waf" >}}
-No. A WAF is the front line, and the application behind it is still your responsibility. A WAF can be bypassed (by going straight to the origin IP), or its rules can go stale. It cannot protect you from IAM mistakes (overly broad policies), public buckets, default database credentials or blind trust between internal services. WAF + CSPM + IAM hardening + monitoring = defense in depth.
+No. A WAF is the front line, and the application behind it is still your responsibility. A WAF can be bypassed (by going straight to the origin IP), or its rules can go stale. It can't protect you from IAM mistakes (overly broad policies), public buckets, default database credentials or blind trust between internal services. WAF + CSPM + IAM hardening + monitoring = defense in depth.
 {{< /accordion >}}
 
 {{< accordion question="We are multi-cloud (AWS + Google Cloud + Azure). How do we manage security?" id="cloud-multi" >}}

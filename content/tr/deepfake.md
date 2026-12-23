@@ -143,9 +143,9 @@ Rusya-Ukrayna Savaşı'nın en kritik günlerinde, Ukrayna Devlet Başkanı Zele
 
 Deepfake'in en korkutucu yanı, tamamen masum birinin bile saniyeler içinde sahte bir videonun kurbanı olabilmesidir. Korunma yolu:
 
-- Dijital ayak izini minimize etmek
+- Dijital ayak izini (digital footprint) minimize etmek
 - Fotoğraflarını herkese açık paylaşmamak
-- Şüpheli video/görselleri tersine görsel arama ile doğrulamak
+- Şüpheli video/görselleri tersine görsel arama (reverse image search) ile doğrulamak
 
 **Benzetme:** Deepfake, bir kukla tiyatrosuna benzer. Kuklanın ipini kimin oynattığını göremezsin ama kuklanın gerçek olmadığını bilirsin. Önemli olan, kuklaya değil, ipi oynatana bakmaktır.
 

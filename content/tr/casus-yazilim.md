@@ -43,7 +43,7 @@ Telefonda casus yazılım olduğunu gösteren tek bir kesin kanıt yoktur. Ama b
 </tr>
 <tr>
   <td><strong>İnternet kotası hızlı eriyor</strong></td>
-  <td>Casus yazılım topladığı verileri kendi sunucusuna yüklüyor. Veri kullanım ayarlarını kontrol et.</td>
+  <td>Casus yazılım (spyware) topladığı verileri kendi sunucusuna yüklüyor. Veri kullanım ayarlarını kontrol et.</td>
 </tr>
 <tr>
   <td><strong>Telefon yavaşlıyor, takılıyor</strong></td>
@@ -104,8 +104,8 @@ Casus yazılımdan şüphelendiğinde izlemen gereken adımlar:
 1. **Panik yapma, sakin davran.** Casus yazılım senin panik yapmanı bekler. Acele kararlar verirsen yanlış adım atarsın.
 2. **O telefonda hassas iş yapmayı bırak.** Hassas konuşma, yazışma ve bankacılık işlemi yapma. Telefonu toplantı odasından ve hassas ortamlardan uzak tut.
 3. **Kanıtları koru.** Uygulama silme, güncelleme yapma, fabrika ayarlarına dönme. Pil ve veri kullanım ekranlarını, şüpheli uygulama listesini başka bir cihazla fotoğrafla.
-4. **Temiz, başka bir cihazdan uzmana ulaş.** Gazeteci veya sivil toplum çalışanıysan [Access Now Dijital Güvenlik Yardım Hattı](https://www.accessnow.org/help/)'na, değilsen güvenilir bir adli bilişim uzmanına başvur. Telefonu kapatma, yeniden başlatma ve yedek alma kararını uzmanla birlikte ver.
-5. **Parolalarını temiz cihazdan değiştir.** Şüphelendiğin telefondan giriş yapma. Önce e-posta ve banka hesaplarını hallet, tüm oturumları kapat, iki adımlı doğrulamayı aç.
+4. **Temiz, başka bir cihazdan uzmana ulaş.** Gazeteci veya sivil toplum çalışanıysan [Access Now Dijital Güvenlik Yardım Hattı](https://www.accessnow.org/help/)'na, değilsen güvenilir bir adli bilişim (digital forensics) uzmanına başvur. Telefonu kapatma, yeniden başlatma ve yedek alma kararını uzmanla birlikte ver.
+5. **Parolalarını temiz cihazdan değiştir.** Şüphelendiğin telefondan giriş yapma. Önce e-posta ve banka hesaplarını hallet, tüm oturumları kapat, iki adımlı doğrulamayı (two-factor authentication, 2FA) aç.
 6. **Casus Yazılım Teşhis bölümüne geç.** Üst düzey casus yazılım (Pegasus, Predator) şüphesi varsa [Casus Yazılım Teşhis ve Temizlik](/casus-yazilim-teshisi/) bölümündeki "Sızıldığından Şüpheleniyorsan" protokolünü uygula.
 
 {{< dodont >}}
@@ -131,7 +131,7 @@ Casus yazılımdan şüphelendiğinde izlemen gereken adımlar:
 
 **Gerçek olay:** 2016'da Birleşik Arap Emirlikleri'nde yaşayan insan hakları aktivisti Ahmed Mansoor, iPhone'una bağlantı içeren iki SMS aldı. Mesajlar, hapishanelerdeki işkenceyle ilgili "yeni sırlar" vaat ediyordu. Mansoor bağlantıya tıklamadı, mesajları Citizen Lab araştırmacılarına iletti. İncelemede, bağlantının telefona Pegasus casus yazılımını kuracak bir açık zincirine gittiği ortaya çıktı. Apple bu açıkları kapatan bir güncelleme yayımladı. Ders açık: şüpheli bağlantıya tıklama, bir uzmana ilet.
 
-**Nasıl çalışır:** Casus yazılım önce hedefin telefonuna bir şekilde yüklenir: sahte bir uygulama, oltalama linki veya sıfır tıklama açığı ile. Yüklendikten sonra ekran görüntüleri, mesajlar, arama kayıtları, konum verisi ve mikrofon kayıtları sürekli toplanır. Toplanan veriler sıkıştırılarak arka planda saldırganın sunucusuna gönderilir, kurban hiçbir şey fark etmez. Pegasus casus yazılımının veri toplama ve sızdırma süreci tam olarak bu şekilde çalışır: kurban telefonu normal kullanırken tüm veriler sessizce dışarı sızar. Şüphelendiğin anda veri kullanımını kontrol et (bu bölümün başındaki tablodaki "İnternet kotası hızlı eriyor" belirtisi).
+**Nasıl çalışır:** Casus yazılım önce hedefin telefonuna bir şekilde yüklenir: sahte bir uygulama, oltalama (phishing) linki veya sıfır tıklama açığı ile. Yüklendikten sonra ekran görüntüleri, mesajlar, arama kayıtları, konum verisi ve mikrofon kayıtları sürekli toplanır. Toplanan veriler sıkıştırılarak arka planda saldırganın sunucusuna gönderilir, kurban hiçbir şey fark etmez. Pegasus casus yazılımının veri toplama ve sızdırma süreci tam olarak bu şekilde çalışır: kurban telefonu normal kullanırken tüm veriler sessizce dışarı sızar. Şüphelendiğin anda veri kullanımını kontrol et (bu bölümün başındaki tablodaki "İnternet kotası hızlı eriyor" belirtisi).
 
 **Benzetme:** Casus yazılım, evine gizlice giren bir misafir gibidir. Sen evde olduğunu sanırsın ama o, sen yokken gelip gitmiştir. Tek farkı: o misafir hâlâ içeride.
 

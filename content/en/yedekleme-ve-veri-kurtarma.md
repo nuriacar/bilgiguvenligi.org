@@ -5,16 +5,16 @@ slug: 'backup-and-recovery'
 hero: '/img/hero/yedekleme-ve-veri-kurtarma.webp'
 ---
 
-One morning your phone will not turn on. The screen is a black slab. Or your laptop shows a message: "Your files are locked. Send $500 in Bitcoin." Or you dropped your phone, the glass shattered, and it never came back to life. The first thing that goes through your head: "My photos, my messages, my notes, my contacts. Is it all gone?"
+One morning your phone won't turn on. The screen is a black slab. Or your laptop shows a message: "Your files are locked. Send $500 in Bitcoin." Or you dropped your phone, the glass shattered, and it never came back to life. The first thing that goes through your head: "My photos, my messages, my notes, my contacts. Is it all gone?"
 
-It can be. It does not have to be. If you have a good backup, you lose a device and an afternoon, and that is all. A backup is insurance for your digital life. You pay a little attention to it, you forget it is there, and you only learn what it is worth on the day of the accident.
+It can be. It doesn't have to be. With a good backup, you lose a phone and an afternoon, and that's all. A backup is insurance for your digital life. You set it up, you forget it's there, and you only find out what it's worth on the day something goes wrong.
 
 **Rule of thumb:** Data without a backup is data waiting to be lost.
 
 ## 19.1 The 3-2-1 Backup Rule
 
 - **The rule:** 3 copies, on 2 different types of storage, with 1 copy somewhere else.
-- **How it works:** Keep 3 copies of your data (the original plus 2 backups). Keep them on 2 different kinds of storage (your phone and a computer or an external drive, for example). Keep 1 copy in a physically different place (the cloud, or a drive at a relative's home).
+- **How it works:** Keep 3 copies of your data (the original plus 2 backups). Keep them on 2 different kinds of storage (your phone and a computer or an external drive, for example). Keep 1 copy somewhere else entirely (the cloud, or a drive at a relative's home).
 - **Example:** The photos on your phone:
   1. On your phone (the original)
   2. On your computer (backup 1, different storage)
@@ -25,25 +25,25 @@ It can be. It does not have to be. If you have a good backup, you lose a device 
 + Set up an automatic backup at least once a week
 + Check once a month that your backups work
 + Keep backups encrypted and protected by a password
-- Keep your data only on your phone
-- Put it off with "I'll do it someday"
+- Don't keep your data only on your phone
+- Don't put it off with "I'll do it someday"
 {{< /dodont >}}
 
 ## 19.2 Backing Up Your Phone
 
 ### iPhone
 
-- **iCloud Backup:** Settings > [your name] > iCloud > iCloud Backup > turn it on. It runs automatically. It is easy, but it depends on your account: if someone takes over your Apple Account, they may reach the backup too. For stronger protection, look at Advanced Data Protection in the iCloud settings. It end-to-end encrypts your backups and most other iCloud data, so if you lose your recovery methods, Apple cannot help you. It is not offered everywhere: Apple withdrew it for new users in the UK in 2025.
-- **Backup to a computer (Finder or iTunes/Apple Devices):** Connect the phone, select it, choose to back up to this computer, and tick "Encrypt local backup". This is the most private option. Do not lose that password: without it the backup cannot be opened.
+- **iCloud Backup:** Settings > [your name] > iCloud > iCloud Backup > turn it on. It runs automatically. It's easy, but it depends on your account: if someone takes over your Apple Account, they may reach the backup too. For stronger protection, look at Advanced Data Protection in the iCloud settings. It locks your backups and most other iCloud data so that only you can open them. If you lose your recovery methods, not even Apple can help you. It isn't offered everywhere: Apple withdrew it for new users in the UK in 2025.
+- **Backup to a computer (Finder or iTunes/Apple Devices):** Connect the phone, select it, choose to back up to this computer, and tick "Encrypt local backup". This is the most private option. Don't lose that password: without it the backup can't be opened.
 
 ### Android
 
 - **Google backup:** Settings > Google > All services > Backup > turn it on. It covers app data, call history, contacts, settings and messages. Some of this is end-to-end encrypted with your screen lock, which is one more reason to use a strong one.
-- **Google Photos:** Backs up your photos and videos to the cloud automatically. This part is not protected by your screen lock, so the security of your Google Account is what matters.
+- **Google Photos:** Backs up your photos and videos to the cloud automatically. Your screen lock doesn't protect this part, so keep your Google Account well locked.
 - **External drive:** Connect the phone to a computer and copy your files over. If the drive is encrypted, this is the most private option.
 
 {{< alert level="warning" >}}
-Cloud backup is convenient, and it carries a risk: if your account is taken over, the whole backup can leak. If you hold public office, work with confidential sources or have another reason to be targeted, an encrypted external drive is the safer choice for sensitive material.
+Cloud backup is handy, but there's a risk: if someone takes over your account, the whole backup can leak. If you're a public official, work with secret sources or have another reason to be a target, an encrypted external drive is the safer place for sensitive things.
 {{< /alert >}}
 
 ## 19.3 Backup Methods Compared
@@ -70,23 +70,23 @@ Cloud backup is convenient, and it carries a risk: if your account is taken over
 
 ## 19.5 Testing and Restoring
 
-- **Rule:** Thinking you have a backup is not the same as having one. A corrupt backup is worth nothing.
-- **Do:** Once a month, check that the backup really works. Pick a random file and try to restore it.
-- **Don't:** Do not say "backed up, done" and walk away without looking. An empty backup is not a backup.
+- **Rule:** Thinking you have a backup isn't the same as having one. A broken backup won't help you.
+- **Do:** Once a month, check that the backup really works. Pick any file and try to get it back.
+- **Don't:** Don't say "backed up, done" and walk away without looking. An empty backup isn't a backup.
 
 {{< scenario label="Scenario: You Dropped Your Phone and It Won't Turn On" >}}
-Your phone slips out of your hand on the stairs. The screen is shattered and nothing happens when you press the button. On it is a year of photos: the trip you took with your parents, your child's first steps. But you had automatic backups on. You buy a new phone, sign in and restore from iCloud or Google. Over the next hour your photos, contacts and settings come back one after another. You have lost a phone. You have not lost the year.
+Your phone slips out of your hand on the stairs. The screen is shattered and nothing happens when you press the button. On it is a year of photos: the trip you took with your parents, your child's first steps. But you had automatic backups on. You buy a new phone, sign in and restore from iCloud or Google. Over the next hour your photos, contacts and settings come back one after another. You've lost a phone. You haven't lost the year.
 {{< /scenario >}}
 
 ## 19.6 Recovering Deleted Files
 
-- **Deleted files:** Stop using the device straight away. On many drives a deleted file is still there until new data is written over it. On modern phones and SSDs this window can be very short, so do not count on it.
-- **Android:** Look in the trash of Google Photos or your Gallery app first. Recovery apps such as DiskDigger can sometimes find deleted pictures, but without root access they are quite limited.
+- **Deleted files:** Stop using the device straight away. On many drives a deleted file is still there until new data is written over it. On modern phones and SSDs this window can be very short, so don't count on it.
+- **Android:** Look in the trash of Google Photos or your Gallery app first. Recovery apps such as DiskDigger can sometimes find deleted pictures, but on a normal phone (one that isn't "rooted", meaning unlocked for full system access) they can't do much.
 - **iPhone:** Deleted photos stay in the "Recently Deleted" album for 30 days.
-- **Computer:** Check the Recycle Bin or Trash, then the trash folder of your cloud service. After that, Recuva (Windows) or TestDisk and PhotoRec can recover some deleted files. Install the tool on a different drive from the one you are trying to recover.
-- **Rule:** If the data really matters, stop experimenting and go to a professional data recovery company. Ask for a quote first. It can be very expensive.
+- **Computer:** Check the Recycle Bin or Trash, then the trash folder of your cloud service. After that, Recuva (Windows) or TestDisk and PhotoRec can recover some deleted files. Install the tool on a different drive from the one you're trying to recover.
+- **Rule:** If the data really matters, stop trying things yourself and go to a professional data recovery company. Ask for the price first. It can be very expensive.
 
-**Analogy:** A backup is like photocopying a book and keeping the copy somewhere else. If the book burns, gets wet or goes missing, you still have the text. If there is no copy, the book is gone.
+**Analogy:** A backup is like photocopying a book and keeping the copy somewhere else. If the book burns, gets wet or goes missing, you still have the text. If there's no copy, the book is gone.
 
 {{< checklist title="Backup Checklist" >}}
 - Automatic cloud backup is on for my phone
@@ -100,11 +100,11 @@ Your phone slips out of your hand on the stairs. The screen is shattered and not
 {{< /checklist >}}
 
 {{< accordion question="Which is safer: a cloud backup or an external drive?" id="cloud-vs-drive" >}}
-They fail in different ways. The cloud is easy, but if your account is taken over, the whole backup can leak. An external drive is private, but it can be stolen or break. The best answer is both: keep important data on an encrypted external drive and in the cloud. If you are a public official, a journalist or anyone else who may be targeted, make the encrypted drive your main backup for sensitive files. Always use two-factor authentication on the cloud account.
+Each has its own risks. The cloud is easy, but if someone takes over your account, the whole backup can leak. An external drive is private, but it can get stolen or break. Best of all, use both: keep important data on an encrypted external drive and in the cloud. If you're a public official, a journalist or someone else who may be a target, make the encrypted drive your main backup for sensitive files. Always use two-factor authentication on the cloud account.
 {{< /accordion >}}
 
 {{< accordion question="Can ransomware encrypt my backup too?" id="ransomware-backup" >}}
-Yes, if the backup sits on the same computer or on a drive that is always plugged in. Ransomware goes after every drive it can reach. To protect yourself: 1) Unplug the backup drive when you are not using it. 2) Keep a cloud backup as well, under a separate account and with version history turned on. 3) Always have one offline copy. An attacker cannot touch a backup they cannot reach.
+Yes, if the backup sits on the same computer or on a drive that is always plugged in. Ransomware goes after every drive it can reach. To protect yourself: 1) Unplug the backup drive when you aren't using it. 2) Keep a cloud backup as well, under a separate account and with version history turned on (so you can go back to older copies). 3) Always have one copy that isn't connected to anything. An attacker can't touch a backup they can't reach.
 {{< /accordion >}}
 
 ## Related Chapters

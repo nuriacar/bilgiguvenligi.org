@@ -76,13 +76,13 @@ Buradaki `//` satırları açıklama içindir. JSON yorum kabul etmez; policy'yi
 
 - **Service account kullan:** Uygulama, kullanıcı credential'ı değil, IAM role kullanır
 - **Role-based, user-based değil:** "developer-ahmet" değil "dev-role" + "ahmet" ayrı
-- **MFA tüm insan kullanıcılarda:** AWS root dahil
+- **MFA (Çok Faktörlü Doğrulama, İng. Multi-Factor Authentication) tüm insan kullanıcılarda:** AWS root dahil
 - **Policy'leri audit et:** IAM Access Analyzer ile kullanılmayan yetkileri tespit et
 - **Permission boundary:** Kritik role'ler için ikinci sınır
 - **Kısa süreli credential:** IAM user + long-lived access key yerine STS session
 
 {{< scenario label="Örnek Senaryo: Sızma Testinde IAM Sömürüsü" >}}
-Sızma testçisi bir web açığı (SSRF) buluyor. Sunucudan AWS metadata çekiyor: `http://169.254.169.254/latest/meta-data/iam/security-credentials/web-app-role`. Eğer IMDSv1 açıksa, credential doğrudan geliyor. Sızmacı bu credential ile AWS API'sine gidiyor: `aws s3 ls` — tüm bucket'lar. `aws iam list-roles` — tüm role'ler. `aws lambda list-functions` — tüm fonksiyonlar. Eğer `web-app-role` geniş yetkiliyse, sızmacı tüm hesabı dakikalar içinde ele geçirir. IMDSv2 bu saldırıyı büyük ölçüde engeller, least privilege ise başarılı olursa zararı sınırlar.
+Sızma testçisi bir web açığı (SSRF) buluyor. Sunucudan AWS metadata çekiyor: `http://169.254.169.254/latest/meta-data/iam/security-credentials/web-app-role`. Eğer IMDSv1 açıksa, credential doğrudan geliyor. Sızmacı bu credential ile AWS API'sine (Uygulama Programlama Arayüzü, İng. Application Programming Interface) gidiyor: `aws s3 ls` — tüm bucket'lar. `aws iam list-roles` — tüm role'ler. `aws lambda list-functions` — tüm fonksiyonlar. Eğer `web-app-role` geniş yetkiliyse, sızmacı tüm hesabı dakikalar içinde ele geçirir. IMDSv2 bu saldırıyı büyük ölçüde engeller, least privilege ise başarılı olursa zararı sınırlar.
 {{< /scenario >}}
 
 ## 60.3 Storage Güvenliği (S3 / Blob / GCS)
@@ -188,7 +188,7 @@ Bulut güvenlik olaylarının önemli bir bölümü misconfiguration (yanlış y
 CSPM araçları, bulut hesabınızı sürekli tarar ve misconfiguration'ları raporlar.
 
 **Açık kaynak:**
-- **Prowler** (multi-cloud) — CIS benchmark ve yüzlerce kontrol
+- **Prowler** (multi-cloud) — CIS (İnternet Güvenliği Merkezi, İng. Center for Internet Security) benchmark ve yüzlerce kontrol
 - **ScoutSuite** (multi-cloud) — HTML rapor
 - **CloudSploit** (Azure/AWS/GCP)
 
@@ -212,9 +212,9 @@ Bulut için yeniden düşün:
 - **Zero Trust (Sıfır Güven):** Bulutta "iç ağ" kavramı silinir. [Zero Trust Mimarisi →](/zero-trust-mimarisi/) bölümüne bak.
 - **Service mesh:** Servisler arası mTLS, observability (Istio, Linkerd, Consul)
 - **Secret manager:** AWS Secrets Manager, GCP Secret Manager, Azure Key Vault. Environment variable, koda yazmaktan iyidir ama süreç listesi ve loglardan sızabilir; bulutta secret manager'ı tercih et
-- **VPC ve private subnet:** Database'ler private subnet'te, sadece uygulama subnet'i ulaşır
-- **NACL + Security Group:** Savunma derinliği
-- **Cloudflare / CDN:** Uygulama önünde WAF + DDoS koruması
+- **VPC (Sanal Özel Bulut, İng. Virtual Private Cloud) ve private subnet:** Database'ler private subnet'te, sadece uygulama subnet'i ulaşır
+- **NACL (Ağ Erişim Kontrol Listesi, İng. Network Access Control List) + Security Group:** Savunma derinliği
+- **Cloudflare / CDN:** Uygulama önünde WAF (Web Uygulama Güvenlik Duvarı, İng. Web Application Firewall) + DDoS (Dağıtık Hizmet Engelleme, İng. Distributed Denial of Service) koruması
 - **Container registry:** ECR/Artifact Registry/ACR private, image scanning (Trivy, Snyk)
 
 {{< checklist title="Bulut Güvenliği Kontrol Listesi" >}}
@@ -248,7 +248,7 @@ Bulut bir "otel zinciri" gibidir. Otelin fiziksel güvenliğini (bina, kapıcı,
 - [Tedarik Zinciri Güvenliği →](/tedarik-zinciri-guvenligi/) — SBOM, dependency
 
 {{< accordion question="AWS root hesabı hiç kullanmayacak mıyım?" id="cloud-root" >}}
-Root sadece onun yapabildiği birkaç iş için gerekir: hesabı kapatmak, root e-postasını veya parolasını değiştirmek, tek yönetici kendi yetkisini sildiğinde IAM iznini geri vermek, herkesi reddeden bir S3 bucket policy'sini kurtarmak. Tam liste AWS belgelerindedir. Root'un MFA'sı hardware (YubiKey) olmalı, parolası uzun ve rastgele olmalı, parola yöneticisinde saklanmalı. Root'a ait access key olmasın (long-lived). Günlük işler için "admin role" + MFA + STS session kullan.
+Root sadece onun yapabildiği birkaç iş için gerekir: hesabı kapatmak, root e-postasını veya parolasını değiştirmek, tek yönetici kendi yetkisini sildiğinde IAM iznini geri vermek, herkesi reddeden bir S3 bucket policy'sini kurtarmak. Tam liste AWS belgelerindedir. Root'un MFA'sı hardware (YubiKey) olmalı, parolası uzun ve rastgele olmalı, parola yöneticisinde (password manager) saklanmalı. Root'a ait access key olmasın (long-lived). Günlük işler için "admin role" + MFA + STS session kullan.
 {{< /accordion >}}
 
 {{< accordion question="Cloudflare/WAF kullanınca bulut güvenliği tamam mı?" id="cloud-waf" >}}
@@ -256,5 +256,5 @@ Hayır. WAF, ön savunma; arkadaki uygulama hâlâ senin sorumluluğun. WAF bypa
 {{< /accordion >}}
 
 {{< accordion question="Multi-cloud (AWS + GCP + Azure) kullanıyoruz, güvenlik yönetimi nasıl?" id="cloud-multi" >}}
-Multi-cloud güvenlik karmaşıktır, her bulutun farklı SDK'sı, farklı terimleri (IAM vs IAM vs IAM), farklı policy dili. Strateji: (1) Merkezi IAM (Okta/Entra ID → SAML → tüm bulutlar). (2) Multi-cloud CSPM (Wiz, FortiCNAPP, Orca). (3) Infrastructure as Code (Terraform) — tek manifestten tüm bulutlar. (4) Tag policy (cost-allocation + security). (5) Audit'de CIS Benchmark'lar her bulut için. Multi-cloud'un avantajı (vendor lock-in yok) maliyetli — ekip yetkinliği, multi-tool, karmaşıklık.
+Multi-cloud güvenlik karmaşıktır, her bulutun farklı SDK'sı (Yazılım Geliştirme Kiti, İng. Software Development Kit), farklı terimleri (IAM vs IAM vs IAM), farklı policy dili. Strateji: (1) Merkezi IAM (Okta/Entra ID → SAML → tüm bulutlar). (2) Multi-cloud CSPM (Wiz, FortiCNAPP, Orca). (3) Infrastructure as Code (Terraform) — tek manifestten tüm bulutlar. (4) Tag policy (cost-allocation + security). (5) Audit'de CIS Benchmark'lar her bulut için. Multi-cloud'un avantajı (vendor lock-in yok) maliyetli — ekip yetkinliği, multi-tool, karmaşıklık.
 {{< /accordion >}}

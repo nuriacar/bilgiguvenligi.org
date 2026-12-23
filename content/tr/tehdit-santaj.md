@@ -13,10 +13,10 @@ Bir akşam telefonuna tanımadığın bir numaradan mesaj geliyor. Senin adına 
 ## 23.1 Oltalama Bağlantılarına Karşı Sıfır Tolerans
 
 - **Senaryo:** "Sayın Başkan, hakkında böyle bir haber var: [Link]" veya "Parti genel merkezinden acil talimat: [Link]"
-- **Kural:** Kaynağı ne olursa olsun mesajla gelen linklere asla tıklanmaz. Tıklandığı an telefona casus yazılım sızabilir; galeri, mikrofon, kamera saldırganın eline geçer.
+- **Kural:** Kaynağı ne olursa olsun mesajla gelen linklere asla tıklanmaz. Tıklandığı an telefona casus yazılım (spyware) sızabilir; galeri, mikrofon, kamera saldırganın eline geçer.
 - **Uygulama:** Şüpheli mesajlar ekran görüntüsü alınarak güvenlik sorumlusuna iletilir, doğrulama ondan geçmeden hiçbir linke dokunulmaz.
 
-{{< alert level="critical" >}}Oltalama linklerine karşı sıfır tolerans. Kaynağı ne olursa olsun mesajla gelen linklere asla tıklanmaz. Tek bir tıklama casus yazılım bulaşmasına yeter.{{< /alert >}}
+{{< alert level="critical" >}}Oltalama (phishing) linklerine karşı sıfır tolerans. Kaynağı ne olursa olsun mesajla gelen linklere asla tıklanmaz. Tek bir tıklama casus yazılım bulaşmasına yeter.{{< /alert >}}
 
 {{< dodont >}}
 + Şüpheli mesajı ekran görüntüsü ile güvenlik sorumlusuna ilet
@@ -51,7 +51,7 @@ Bir akşam telefonuna tanımadığın bir numaradan mesaj geliyor. Senin adına 
 
 ## 23.5 Konum Geçmişi ve Fiziksel Takip
 
-- **Kural:** Siyasetçinin konumu sürekli izlenebilir. Google Haritalar zaman çizelgesi, fotoğraf üst verileri, sosyal medya yer bildirimleri (check-in), akıllı saat konum kaydı birleştiğinde tam bir hareket haritası çıkar.
+- **Kural:** Siyasetçinin konumu sürekli izlenebilir. Google Haritalar zaman çizelgesi, fotoğraf üst verileri (metadata), sosyal medya yer bildirimleri (check-in), akıllı saat konum kaydı birleştiğinde tam bir hareket haritası çıkar.
 - **Yap:** Google hesabında "Zaman Çizelgesi" (eski adıyla Konum Geçmişi) kapatılır.
 - **Yap:** Fotoğraf makinesi/telefon kamerası için GPS etiketleme (geotagging) kapatılır.
 - **Kural:** Özel toplantı ve görüşme noktalarına giderken navigasyon uygulaması kullanılmaz veya kullanıldıktan sonra geçmiş silinir.

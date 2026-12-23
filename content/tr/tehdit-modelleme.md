@@ -14,7 +14,7 @@ Bu bölüm, seçim dönemlerinde karşılaşabileceğin dijital tehditleri siste
 
 ## 2.1 Tehdit Modelleme Nedir?
 
-Tehdit modelleme, dijital güvenliğe sistemli bir şekilde yaklaşma yöntemidir. "Beni kim hedefleyebilir, hangi yollarla, neyi elde etmek ister?" sorularına önceden cevap arar. Seçim dönemlerinde dijital saldırılar artar. Hazırlıksız yakalanmamak için kendi tehdit modelini oluştur.
+Tehdit modelleme (threat modeling), dijital güvenliğe sistemli bir şekilde yaklaşma yöntemidir. "Beni kim hedefleyebilir, hangi yollarla, neyi elde etmek ister?" sorularına önceden cevap arar. Seçim dönemlerinde dijital saldırılar artar. Hazırlıksız yakalanmamak için kendi tehdit modelini oluştur.
 
 Tehdit modelleme, pahalı bir araç veya teknik bilgi gerektirmez. Kağıt kalem al, aşağıdaki soruları yanıtla ve buna göre hareket et. Amaç, korkmak değil, bilinçli hazırlanmaktır.
 
@@ -24,7 +24,7 @@ Tehdit modelini oluşturmak için şu dört soruyu yanıtla:
 
 1. **Neyi korumak istiyorsun?** Hesapların, mesajların, fotoğrafların, toplu listeler, parti içi iletişim, strateji belgeleri. Önce değerli olanı belirle.
 2. **Kim hedefleyebilir?** Siyasi rakipler, organize suç grupları, devlet destekli aktörler, troll orduları, fırsatçı dolandırıcılar. Senin rollerine göre tehdit aktörleri değişir.
-3. **Nasıl saldırabilirler?** Hesap ele geçirme, kimlik avı, casus yazılım, sosyal mühendislik, deepfake, sızdırılan belgeler, DDoS saldırısı, fiziksel cihaz ele geçirme.
+3. **Nasıl saldırabilirler?** Hesap ele geçirme, kimlik avı, casus yazılım (spyware), sosyal mühendislik, deepfake, sızdırılan belgeler, DDoS (Dağıtık Hizmet Engelleme, İng. Distributed Denial of Service) saldırısı, fiziksel cihaz ele geçirme.
 4. **Saldırı gerçekleşirse sonuç ne olur?** İtibar kaybı, seçim yenilgisi, yargı süreçleri, fiziksel tehlike, ailenin hedef olması, sır niteliğindeki bilgilerin açığa çıkması.
 
 Bu dört soruyu net biçimde yanıtlayan kişi, gereksiz panik yapmadan hedefe yönelik önlemler alır.
@@ -45,11 +45,11 @@ Seçime etki ederek kendi çıkarlarını korumak isteyen yerel ağlar. Siyaset�
 
 Yabancı veya yerel istihbarat birimleri. Gelişmiş casus yazılımlar (Pegasus, Predator gibi) kullanabilir. Hedefleri genelde üst düzey siyasetçiler, gazeteciler ve muhalif isimlerdir. Teknik kapasiteleri yüksektir ama herkesi hedeflemezler.
 
-**Saldırı desenleri:** Gelişmiş saldırganlar iki temel desen kullanır: hızlı saldırı (hemen veri topla ve sızdır) ve uzun vadeli sızma (aylarca sessizce keşif yap, en değerli hedefe ulaşana kadar bekle). İlkinde hedefe oltalama ile girilir, değerli veri varsa hesapta kalıcılık sağlanır, yoksa hemen terk edilir. İkincisinde haftalar boyunca sessizce dolaşılır, diğer cihazlara yayılmaya çalışılır, en değerli bilgiye ulaşılana kadar beklenir.
+**Saldırı desenleri:** Gelişmiş saldırganlar iki temel desen kullanır: hızlı saldırı (hemen veri topla ve sızdır) ve uzun vadeli sızma (aylarca sessizce keşif yap, en değerli hedefe ulaşana kadar bekle). İlkinde hedefe oltalama (phishing) ile girilir, değerli veri varsa hesapta kalıcılık sağlanır, yoksa hemen terk edilir. İkincisinde haftalar boyunca sessizce dolaşılır, diğer cihazlara yayılmaya çalışılır, en değerli bilgiye ulaşılana kadar beklenir.
 
 **Troll Orduları**
 
-Sosyal medyada organize biçimde hareket eden, dezenformasyon yayan, linç kampanyası düzenleyen gruplar. Teknik açıdan basit ama toplumsal etkisi yüksek saldırılar yaparlar. Hedefleri genelde kamuoyunu etkilemek ve sessizliği sağlamaktır.
+Sosyal medyada organize biçimde hareket eden, dezenformasyon (disinformation) yayan, linç kampanyası düzenleyen gruplar. Teknik açıdan basit ama toplumsal etkisi yüksek saldırılar yaparlar. Hedefleri genelde kamuoyunu etkilemek ve sessizliği sağlamaktır.
 
 **Fırsatçı Dolandırıcılar**
 
@@ -68,7 +68,7 @@ Her sayfada rolüne özgü tehditler, korunma yöntemleri ve adım adım rehberl
 
 ## 2.5 STRIDE: Basitleştirilmiş Tehdit Kategorileri
 
-STRIDE, Microsoft tarafından geliştirilmiş bir tehdit sınıflandırma modelidir. Altı kategoride tüm temel tehdit türlerini kapsar. Seçim bağlamında basitleştirilmiş hali aşağıdadır.
+STRIDE (Spoofing, Tampering, Repudiation, Information Disclosure, Denial of Service, Elevation of Privilege), Microsoft tarafından geliştirilmiş bir tehdit sınıflandırma modelidir. Altı kategoride tüm temel tehdit türlerini kapsar. Seçim bağlamında basitleştirilmiş hali aşağıdadır.
 
 {{< accordion question="Sahtekarlık (Spoofing) nedir?" id="stride-spoofing" >}}
 Başkasının kimliğine bürünerek yetkisiz erişim sağlama girişimidir. Seçim bağlamında yaygın örnekleri:
@@ -78,7 +78,7 @@ Başkasının kimliğine bürünerek yetkisiz erişim sağlama girişimidir. Se�
 - SMS ile gelen ve partiden gibi görünen kimlik avı mesajı
 - Deepfake ile ses veya yüz kopyalanarak telefonla talimat verilmesi
 
-**Önlem:** İki adımlı doğrulama aç, gelen mesajların gönderenini doğrula, tanımadığın linklere tıklama.
+**Önlem:** İki adımlı doğrulama (two-factor authentication, 2FA) aç, gelen mesajların gönderenini doğrula, tanımadığın linklere tıklama.
 {{< /accordion >}}
 
 {{< accordion question="Kurcalama (Tampering) nedir?" id="stride-tampering" >}}
@@ -98,7 +98,7 @@ Bir eylemin yapıldığının reddedilmesi veya ispat edilememesidir. Seçim ba�
 - Siyasetçinin gönderdiği mesajın sonra inkar edilmesi
 - Sahte ekran görüntüsü üretilerek bir söylentinin kanıtlanmaya çalışılması
 - Seçim anket sonuçlarının manipüle edildiği iddiasının ispat edilememesi
-- Dijital imza olmayan bir belgenin kaynağının belirsiz kalması
+- Dijital imza (digital signature) olmayan bir belgenin kaynağının belirsiz kalması
 
 **Önlem:** Kritik iletişimlerde dijital imza ve zaman damgası kullan, ekran görüntülerinin doğruluğunu farklı kanallardan teyit et.
 {{< /accordion >}}
@@ -133,7 +133,7 @@ Düşük yetkili bir hesabın yüksek yetki kazanmasıdır. Seçim bağlamında 
 - Sosyal medya hesabının ele geçirilerek reklam yöneticisine ulaşılması
 - E-posta hesabından bulut depolama ve diğer bağlantılı hesaplara sıçrama
 
-**Önlem:** En az yetki ilkesini uygula, her hesaba sadece gerekli izinleri ver, yönetici hesaplarını ayrı tut.
+**Önlem:** En az yetki (least privilege) ilkesini uygula, her hesaba sadece gerekli izinleri ver, yönetici hesaplarını ayrı tut.
 {{< /accordion >}}
 
 ## 2.6 PASTA Yöntemi
@@ -145,8 +145,8 @@ Yedi aşama şöyledir:
 1. **Hedefler:** İş hedeflerini ve güvenlik gereksinimlerini belirle
 2. **Teknik kapsam:** Yazılımı, donanımı ve bağımlılıkları listele
 3. **Uygulama bileşenlerine ayırma:** Sistemin bileşenlerini ve veri akışını çiz
-4. **Tehdit analizi:** Olası tehdit aktörlerini ve saldırı vektörlerini belirle
-5. **Zafiyet analizi:** Sistemdeki zayıf noktaları tespit et
+4. **Tehdit analizi:** Olası tehdit aktörlerini ve saldırı vektörlerini (attack vector) belirle
+5. **Zafiyet (vulnerability) analizi:** Sistemdeki zayıf noktaları tespit et
 6. **Saldırı simülasyonu:** Tehditlerin zafiyetleri nasıl kullanacağını senaryolaştır
 7. **Risk değerlendirmesi:** Her senaryonun olasılığını ve etkisini puanla, önceliklendir
 
@@ -167,7 +167,7 @@ Saldırı ağacı, bir hedefe ulaşmak için izlenebilecek tüm yolları ağaç 
   - Telefonu nöbetteyken çal
   - Şarj aleti görünümlü casus USB tak
 - **Dal 3: Casus yazılım**
-  - Sıfır tıklama açığından yararlan
+  - Sıfır tıklama (zero-click) açığından yararlan
   - Uygulama mağazasındaki sahte uygulamayla bulaştır
 - **Dal 4: Ağ üzerinden**
   - Aynı Wi-Fi ağından ortadaki adam saldırısı yap
@@ -234,7 +234,7 @@ Tehdit modelini oluşturduktan sonra somut bir eylem planı çıkar. Aşağıdak
 ## 2.9 Senaryolar
 
 {{< scenario label="Senaryo: Vatandaş" >}}
-Seçim günü yaklaşıyor. Telefonuna WhatsApp'tan bir mesaj geldi: "Seçmen Listesi güncellendi, bilgilerini doğrula." Mesajda bir link var. Linki tıkladığında telefonuna zararlı yazılım yükleniyor ve tüm kişisel bilgilerin ele geçiriliyor. Bu basit bir kimlik avı saldırısıydı. İki adımlı doğrulaman açık olsaydı ve şüpheli linklere tıklamasaydın bu saldırı işe yaramazdı.
+Seçim günü yaklaşıyor. Telefonuna WhatsApp'tan bir mesaj geldi: "Seçmen Listesi güncellendi, bilgilerini doğrula." Mesajda bir link var. Linki tıkladığında telefonuna zararlı yazılım (malware) yükleniyor ve tüm kişisel bilgilerin ele geçiriliyor. Bu basit bir kimlik avı saldırısıydı. İki adımlı doğrulaman açık olsaydı ve şüpheli linklere tıklamasaydın bu saldırı işe yaramazdı.
 {{< /scenario >}}
 
 {{< scenario label="Senaryo: Müşahit" >}}

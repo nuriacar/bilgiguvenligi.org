@@ -5,7 +5,7 @@ slug: 'childrens-digital-safety'
 hero: '/img/hero/cocuk-dijital-guvenlik.webp'
 ---
 
-Children are the most vulnerable members of the family online. Attackers approach them as a "friend" or with a gift in a game, sometimes to hurt the child and sometimes to reach the whole family. You can't stand next to them all the time. What you can do is set up their devices well and make sure that, when something feels wrong, you are the first person they come to.
+Online, children are the easiest ones in the family to hurt. Attackers come to them as a "friend", or with a gift in a game. Sometimes they're after the child, sometimes they want to get at the whole family. You can't stand next to them all the time. What you can do is set up their devices well and make sure that, when something feels wrong, you are the first person they come to.
 
 **Rule of thumb:** What your child does online affects the safety of the whole family.
 
@@ -14,26 +14,26 @@ Children are the most vulnerable members of the family online. Attackers approac
 ## 34.1 What to Do at Each Age
 
 **Before school (0 to 6):**
-- When you share photos of your child, hide the face or don't share them publicly at all. Strangers can copy and misuse them.
+- When you share photos of your child, hide the face or don't share them publicly at all. Strangers can copy them and misuse them.
 - Don't post your child's full name, date of birth or nursery.
 - Turn on parental controls on tablets and phones. Use apps made for children, such as YouTube Kids, and stay close by.
-- Block app installation and in-app purchases without your approval.
+- Set the device so that nobody can install an app or buy something in one without your OK.
 
 **Primary school (7 to 12):**
 - Explain the basic rules in words your child understands: "If someone you don't know online promises you a gift or asks you to keep a secret, come and tell me."
 - In games such as Roblox, Minecraft and Fortnite, restrict chat to people your child knows in real life. Check the settings again after big updates, because they change.
 - Set up the parental controls built into the device: Family Link on Android, Screen Time on Apple, Family Safety on Windows and Xbox. Consoles have their own.
-- Don't post routines such as when school finishes or which day is football practice. They make it easier to follow a child.
+- Don't post routines such as when school finishes or which day is football practice. They make it easier for someone to follow your child.
 - Don't open social media accounts for your child, and don't enter a false date of birth. Most platforms require users to be at least 13, and some countries now set the limit higher.
 
 **Teenagers (13 to 17):**
 - Talk about privacy: "Whatever you put online can stay there. Even if you delete a photo, someone may have saved it."
-- Check the minimum age in your country before allowing social media (see the box below). Once your child is old enough, go through the settings together: private profile, location off, messages only from people they know.
-- Know the signs of cyberbullying: not wanting to go to school, withdrawal, bad sleep, a sudden drop in grades.
-- Explain sextortion openly: "The person asking for a photo may not be who they say they are. If it ever happens, come to me. You won't be in trouble."
-- Talk about AI too. A normal photo can be turned into a fake nude with an app. Making or sharing such an image of a classmate is not a joke, and it can be a crime.
+- Before you say yes to social media, check the minimum age in your country (see the box below). Once your child is old enough, go through the settings together: private profile, location off, messages only from people they know.
+- Know the signs of cyberbullying: they don't want to go to school, they pull away from everyone, they sleep badly, their grades suddenly drop.
+- Talk openly about sextortion, which is blackmail with intimate pictures: "The person asking for a photo may not be who they say they are. If it ever happens, come to me. You won't be in trouble."
+- Talk about AI too. A normal photo can be turned into a fake nude with an app. Making or sharing such an image of a classmate isn't a joke, and it can be a crime.
 - Turn on two-factor authentication on all accounts and get them used to a password manager.
-- Ask now and then who is on the friends list. Be curious, not like an investigator.
+- Ask now and then who is on the friends list. Ask because you're curious, and don't make it an interrogation.
 
 {{< alert level="info" >}}
 **Age limits are changing.** They differ by country, and more are on the way.
@@ -48,69 +48,69 @@ Look up the current rule where you live.
 
 ## 34.2 How Children Are Attacked
 
-**Phishing inside games:** A message in the game promises free skins, coins or a cheat code. The link leads to a fake sign-in page or to malware.
+**Phishing inside games:** A message in the game promises free skins, coins or a cheat code. The link opens a fake sign-in page that steals the password, or a harmful app.
 
-**Fake friendship and grooming:** Someone pretends to be the same age, listens, gives compliments and builds trust over weeks. Then they ask to move to a private chat, to keep a secret or to send a picture. Some are after family information, others are after the child.
+**Fake friendship and grooming:** Someone pretends to be the same age, listens, says nice things and wins the child's trust over weeks. Then they ask to move to a private chat, to keep a secret or to send a picture. Some want information about the family, others want the child.
 
-**Sextortion:** The attacker obtains an intimate image, or creates one with AI, and demands money or more images. It can move very fast. Teenage boys are often the targets of the version that is about money.
+**Sextortion:** The attacker gets hold of an intimate picture, or makes one with AI, and wants money or more pictures. It can go very fast. When it's about money, they often go after teenage boys.
 
 **Apps that take too much:** Free games ask for access to contacts, camera, microphone and location, and collect more than they need.
 
-**Cyberbullying:** Mass messages, exclusion, humiliating pictures or threats. The children of people in public life can be singled out.
+**Cyberbullying:** Floods of messages, being left out, humiliating pictures or threats. If a parent is in public life, the child can be picked on for it.
 
 ### If Your Child Is Being Blackmailed with an Image
 
-1. **Stay calm and say it out loud:** "You are not in trouble. This is not your fault. We'll sort it out together." Children in this situation can feel hopeless. Don't leave them alone with it.
-2. **Don't pay and don't send anything else.** Paying usually leads to more demands.
+1. **Stay calm and say it out loud:** "You aren't in trouble. This isn't your fault. We'll sort it out together." A child in this situation can feel there's no way out. Don't leave them alone with it.
+2. **Don't pay and don't send anything else.** If you pay, they usually come back for more.
 3. **Stop replying, but don't delete** the chat or the account. Save the username, the profile link and the threats.
-4. **Don't copy or forward the image itself,** not even as evidence. Sexual images of a minor are illegal to possess or share in many countries.
+4. **Don't copy or forward the image itself,** not even as evidence. In many countries it's illegal to have or share sexual images of anyone under 18.
 5. **Report it** to the platform and to the police. In the US use the NCMEC CyberTipline at report.cybertip.org or 1-800-843-5678, in the UK contact CEOP or the police on 101. In an emergency call the emergency number.
-6. **Get the image blocked.** Take It Down (takeitdown.ncmec.org) is free and works internationally on participating platforms. It creates a digital fingerprint on your own device, so nobody has to upload the picture. In the UK, Childline and the Internet Watch Foundation offer Report Remove for under-18s.
+6. **Get the image blocked.** Take It Down (takeitdown.ncmec.org) is free and works internationally on participating platforms. It makes a digital fingerprint of the picture on your own device, so nobody has to upload the picture itself. In the UK, Childline and the Internet Watch Foundation offer Report Remove for under-18s.
 
-If your child talks about not wanting to live or about hurting themselves, treat it as an emergency and get help immediately.
+If your child talks about not wanting to live or about hurting themselves, treat it as an emergency and get help right away.
 
 ## 34.3 Emergency Protocol for a Child's Device
 
-Look into it if you notice any of these:
-- The battery drains quickly or data use suddenly rises
+If you notice any of these, take a closer look:
+- The battery runs down fast or the phone suddenly uses more data
 - Apps appear that nobody installed
 - The screen turns on and off by itself
 - Your child says something like "someone is watching me"
 
-One sign alone proves nothing. An old battery or a badly made game can cause the same symptoms.
+One sign on its own proves nothing. An old battery or a badly made game can do the same.
 
 **What to do:**
 1. Calm your child and listen without blaming.
-2. Identify the suspicious apps and photograph the screen with another device. Don't delete anything yet.
+2. Find the apps that look wrong and take a photo of the screen with another device. Don't delete anything yet.
 3. If it is an ordinary adware or game app, remove it, scan the device and install updates. If that doesn't help, reset it.
 4. Then change your child's passwords from another, safe device and sign out all open sessions.
-5. If you suspect that someone is deliberately watching your child, skip steps 3 and 4 for now. Don't delete anything and don't reset the device: you would lose the evidence, and the person may notice. Have no sensitive conversations near that phone. Use another device to contact the police and a digital forensics specialist or support service.
-6. Think about who has had the device in their hands. Stalkerware is usually installed by someone who knows the family.
+5. If you suspect that someone is deliberately watching your child, skip steps 3 and 4 for now. Don't delete anything and don't reset the device: you would lose the evidence, and the person may notice. Don't talk about anything private near that phone. Use another device to contact the police and a support service or a digital forensics specialist, someone who can examine the phone properly.
+6. Think about who has had the device in their hands. Stalkerware, an app for secretly following someone, is usually put there by someone who knows the family.
 
 {{< dodont >}}
 + Set up parental controls that match your child's age
 + Talk regularly about what they do online, and play a round yourself
 + Restrict chat with strangers in games
 + Build a relationship in which your child can come to you with anything strange
-- Post photos that clearly show your child's face
-- Sign in to your child's tablet with your own account
-- Remove all controls and leave your child alone online
+- Don't post photos that clearly show your child's face
+- Don't sign in to your child's tablet with your own account
+- Don't remove all controls and leave your child alone online
 {{< /dodont >}}
 
 {{< scenario label="Scenario: Free Robux" >}}
-Your son is playing Roblox. Someone writes: "I'll give you free Robux, just tap this link." A page opens that looks like the real sign-in page, and he types in his details. It is the same password he uses for his Google account. Now the attacker has that too: the family photos, the emails, the calendar. Your son realizes that something is wrong, but he is ashamed and says nothing. By the time you notice, weeks have gone by. A unique password would have limited the damage. A sentence would have limited it even more: "If something strange happens, tell me. I won't be angry." That promise is worth more than any filter, as long as you keep it.
+Your son is playing Roblox. Someone writes: "I'll give you free Robux, just tap this link." A page opens that looks like the real sign-in page, and he types in his details. It's the same password he uses for his Google account. Now the attacker has that too: the family photos, the emails, the calendar. Your son realizes that something is wrong, but he is ashamed and says nothing. By the time you notice, weeks have gone by. A unique password would have limited the damage. A sentence would have limited it even more: "If something strange happens, tell me. I won't be angry." That promise is worth more than any filter, as long as you keep it.
 {{< /scenario >}}
 
 {{< accordion question="At what age should my child get a phone?" id="phone-age" >}}
-It depends on your child and your family, and there is no magic number. A smartphone opens the door to the whole world, with everything in it. Don't be rushed by "everyone in my class has one". Talk to other parents, because many are waiting for someone else to say no first. If your child only needs to be reachable, a basic phone may be enough to begin with. When the smartphone comes, agree on the rules together: screen time, no phone in the bedroom at night, parental controls on.
+It depends on your child and your family, and there is no magic number. A smartphone opens the door to the whole world, with everything in it. Don't be rushed by "everyone in my class has one". Talk to other parents, because many are waiting for someone else to say no first. If you only want to be able to call your child, a basic phone may be enough to begin with. When the smartphone comes, agree on the rules together: screen time, no phone in the bedroom at night, parental controls on.
 {{< /accordion >}}
 
 {{< accordion question="Don't parental controls violate my child's privacy?" id="monitoring-and-privacy" >}}
-It is a question of balance. Close supervision makes sense for younger children. Teenagers need more freedom step by step. Be open about it: "These rules are here to protect you" rather than secretly reading along. Secret monitoring usually comes to light, and then the trust is gone, along with your best early warning system. Loosen the controls as your child grows and hand over more responsibility. Be careful with third-party tracking apps as well: they collect a great deal about your child, and some have leaked it.
+You have to find a balance. With younger children it makes sense to watch closely. Teenagers need more freedom, step by step. Be open about it: "These rules are here to protect you" rather than secretly reading along. If you spy on them, they usually find out. Then the trust is gone, and they stop telling you when something is wrong. As your child grows, loosen the controls and let them decide more for themselves. Be careful with third-party tracking apps as well: they collect a great deal about your child, and some have leaked it.
 {{< /accordion >}}
 
 {{< accordion question="My child is being bullied online. What should I do?" id="child-cyberbullying" >}}
-Listen first and don't blame. Save evidence such as screenshots. Talk to the school, even if it happens outside school hours. Report it to the platform. If there are threats, sexual images or stalking, go to the police. Don't take the phone away as a "solution": to your child it feels like punishment and cuts them off from their friends. Say "You didn't deserve this, I'm on your side." You will find more in [Cyberbullying and Digital Abuse](/en/cyberbullying-and-digital-abuse/).
+Listen first and don't blame. Save evidence such as screenshots. Talk to the school, even if it happens outside school hours. Report it to the platform. If there are threats, sexual images or stalking, go to the police. Don't take the phone away as a "solution": to your child it feels like punishment and cuts them off from their friends. Say "You didn't deserve this, I'm on your side." You'll find more in [Cyberbullying and Digital Abuse](/en/cyberbullying-and-digital-abuse/).
 {{< /accordion >}}
 
 {{< accordion question="My child chats with a stranger in a game. What now?" id="chat-with-strangers" >}}
@@ -122,7 +122,7 @@ Don't panic, and don't start with a ban. Ask with interest: "Who is that? How di
 - Chat with strangers is restricted in games
 - No social media account below the minimum age, private profile and known contacts above it
 - Two-factor authentication is on for all of your child's accounts
-- School, clubs and vacation plans are not on social media
+- School, clubs and vacation plans aren't on social media
 - You have talked about grooming, sextortion and AI fakes in words that suit your child's age
 - Your child knows they can come to you without being punished
 {{< /checklist >}}

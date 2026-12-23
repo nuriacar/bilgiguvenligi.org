@@ -5,7 +5,7 @@ slug: 'supply-chain-security'
 hero: '/img/hero/eklenti-ve-uygulama-izinleri.webp'
 ---
 
-In 2020, attackers who had broken into SolarWinds injected code into the build process of its Orion software. By the company's own estimate, up to 18,000 customers may have installed the tampered update. Those affected included the US Departments of Commerce, the Treasury and Homeland Security, as well as Microsoft and FireEye. The attackers entered their victims' networks through a "legitimate" update. They did not attack the customers' code. They exploited the vendor's build pipeline. After this incident, everyone was talking about supply chain attacks. Your software is made of hundreds or thousands of third-party components. Are they all safe? Is your build process safe? This chapter looks for the answers.
+In 2020, attackers who had broken into SolarWinds injected code into the build process of its Orion software. By the company's own estimate, up to 18,000 customers may have installed the tampered update. Those affected included the US Departments of Commerce, the Treasury and Homeland Security, as well as Microsoft and FireEye. The attackers entered their victims' networks through a "legitimate" update. They didn't attack the customers' code. They exploited the vendor's build pipeline. After this incident, everyone was talking about supply chain attacks. Your software is made of hundreds or thousands of third-party components. Are they all safe? Is your build process safe? This chapter looks for the answers.
 
 Supply chain security means protecting the integrity of your software throughout its life cycle, from source code to build, from distribution to the end user. SLSA (Supply-chain Levels for Software Artifacts), Sigstore and SBOMs have become the industry's common tools for this.
 
@@ -45,7 +45,7 @@ Fake packages with names that look like popular libraries. An attacker might reg
 
 ### 4. Build Pipeline Attack
 
-This is what happened to SolarWinds. The attackers got into the build environment and injected malicious code into the build output, the artifact produced from legitimate source code. The source is clean, but the binary that ships is not.
+This is what happened to SolarWinds. The attackers got into the build environment and injected malicious code into the build output, the artifact produced from legitimate source code. The source is clean, but the binary that ships isn't.
 
 This type of attack breaks the assumption that "I trust the code", because you can't see the danger even if you read the source. The **SLSA** (Supply-chain Levels for Software Artifacts) framework was created to deal with this problem.
 
@@ -71,7 +71,7 @@ These levels follow the Build Track of SLSA 1.0 and later. The old 0.1 draft als
 
 ## 64.3 Sigstore and Code Signing
 
-Signing gives your artifacts a cryptographic signature. It is proof that "we produced this binary, and it has not been changed".
+Signing gives your artifacts a cryptographic signature. It's proof that "we produced this binary, and it hasn't been changed".
 
 **The 3 components of Sigstore:**
 1. **Cosign:** The tool that signs container images and files
@@ -156,7 +156,7 @@ npm and PyPI can also show which repository and which workflow a package came fr
 }
 ```
 
-In CI, use `npm ci` instead of `npm install`. It installs exactly what the lock file says and does not pull in newer versions. This is the foundation of reproducibility.
+In CI, use `npm ci` instead of `npm install`. It installs exactly what the lock file says and doesn't pull in newer versions. This is the foundation of reproducibility.
 
 ## 64.7 Hardening the CI/CD Pipeline
 
@@ -251,7 +251,7 @@ In GitHub Actions, use a commit SHA instead of `@v4`. A `@v4` tag can be moved: 
 - Dependencies are audited once a year, with a maintainer check for critical packages
 {{< /checklist >}}
 
-**Real incident:** The SolarWinds attack was discovered in December 2020. A state-backed attacker had entered the build process of the Orion software and added a backdoor to versions released between March and June 2020. SolarWinds said that fewer than 18,000 customers may have installed these versions, and that far fewer were actually targeted. The attackers stayed hidden in some customer networks for months, and the cleanup took months more. If you trust a vendor whose build process is not secure, you are also trusting whoever breaks into that vendor.
+**Real incident:** The SolarWinds attack was discovered in December 2020. A state-backed attacker had entered the build process of the Orion software and added a backdoor to versions released between March and June 2020. SolarWinds said that fewer than 18,000 customers may have installed these versions, and that far fewer were actually targeted. The attackers stayed hidden in some customer networks for months, and the cleanup took months more. If you trust a vendor whose build process isn't secure, you are also trusting whoever breaks into that vendor.
 
 **Analogy:** Building software is like cooking. The recipe (source code) is yours, but the ingredients (dependencies) come from the store.
 
@@ -274,7 +274,7 @@ The SolarWinds incident is like diners getting food poisoning at a restaurant th
 - [Incident Response](/en/incident-response/): after a supply chain breach
 
 {{< accordion question="We have hundreds of dependencies. How can we audit them all?" id="supply-audit" >}}
-A practical approach: (1) **Generate an SBOM** (with Syft). (2) **Scan for vulnerabilities** (Grype, Trivy, Snyk). (3) **Check popularity and maintenance:** Look harder at packages that have not been updated for years or have very few downloads. (4) **Analyze the critical path:** Audit the dependencies behind your core functions in depth. (5) **Check licenses:** Licenses such as the GPL come with obligations, so make sure they fit your commercial product. (6) **Renovate or Dependabot:** Stay up to date with automatic PRs. (7) **Yearly external audit:** Focus it on your most critical dependencies. Auditing everything by hand is impossible, so rely on tools and set priorities.
+A practical approach: (1) **Generate an SBOM** (with Syft). (2) **Scan for vulnerabilities** (Grype, Trivy, Snyk). (3) **Check popularity and maintenance:** Look harder at packages that haven't been updated for years or have very few downloads. (4) **Analyze the critical path:** Audit the dependencies behind your core functions in depth. (5) **Check licenses:** Licenses such as the GPL come with obligations, so make sure they fit your commercial product. (6) **Renovate or Dependabot:** Stay up to date with automatic PRs. (7) **Yearly external audit:** Focus it on your most critical dependencies. Auditing everything by hand is impossible, so rely on tools and set priorities.
 {{< /accordion >}}
 
 {{< accordion question="After Log4Shell we had to scan all our systems, and it took days. How does an SBOM speed this up?" id="supply-sbom-cve" >}}
@@ -282,5 +282,5 @@ If you have SBOMs, it takes one command: `grep -r "log4j" sbom/`. A few seconds 
 {{< /accordion >}}
 
 {{< accordion question="Should I be afraid of using open source libraries?" id="supply-open-source" >}}
-No, but be careful. Open source has security advantages: transparency (anyone can read the code), community review and fast patches. It has weak points too: maintainers are often unpaid volunteers, and a project may have no one committed to it in the long run. A strategy: (1) Support the libraries you depend on most (sponsorship, contributions). (2) Keep your own copy of business-critical dependencies, and be ready to fork them if you must. (3) Maintain your own SBOM. (4) Watch health metrics: last commit, issue closing rate, number of contributors. Avoiding open source is not the answer. Managing it is.
+No, but be careful. Open source has security advantages: transparency (anyone can read the code), community review and fast patches. It has weak points too: maintainers are often unpaid volunteers, and a project may have no one committed to it in the long run. A strategy: (1) Support the libraries you depend on most (sponsorship, contributions). (2) Keep your own copy of business-critical dependencies, and be ready to fork them if you must. (3) Maintain your own SBOM. (4) Watch health metrics: last commit, issue closing rate, number of contributors. Avoiding open source isn't the answer. Managing it is.
 {{< /accordion >}}

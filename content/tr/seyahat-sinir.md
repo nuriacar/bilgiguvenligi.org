@@ -33,7 +33,7 @@ Yurtdışı seyahatlerinde sınır noktasında gümrük veya polis, telefon, diz
 3. Yanındaki cihazda hassas dosya, mesaj ve uygulama bulundurma.
 4. Yolda gerekecek belgeleri şifreli bulut depolamada tut, diğer verilerin evdeki şifreli yedekte kalsın.
 5. Asla sınırda biyometrikle açılan cihaz verme. Parola girerek açılan cihaz kullan.
-6. Reddetmenin sonuçlarını ülkeye göre önceden bil. Kimi ülkede parola vermemek hapis, kiminde sınırdışı, kiminde sadece cihaza el koymadır. Kararını ona göre ver. Cihazı teslim edersen, sana geri verilmeden önce içine kötü amaçlı yazılım yüklenmiş veya adli bilişim kopyası alınmış olabilir. Teslim ettiysen cihazı artık güvenilir kabul etme, hassas işlem için kullanma. Müdahale edildiğinden ciddi olarak şüpheleniyorsan sıfırlamadan önce uzmana incelet. Şüphen yoksa fabrika ayarlarına döndürüp temiz kurulum yap. Çıkışta da aynı işlemlerle karşılaşabilirsin.
+6. Reddetmenin sonuçlarını ülkeye göre önceden bil. Kimi ülkede parola vermemek hapis, kiminde sınırdışı, kiminde sadece cihaza el koymadır. Kararını ona göre ver. Cihazı teslim edersen, sana geri verilmeden önce içine kötü amaçlı yazılım (malware) yüklenmiş veya adli bilişim (digital forensics) kopyası alınmış olabilir. Teslim ettiysen cihazı artık güvenilir kabul etme, hassas işlem için kullanma. Müdahale edildiğinden ciddi olarak şüpheleniyorsan sıfırlamadan önce uzmana incelet. Şüphen yoksa fabrika ayarlarına döndürüp temiz kurulum yap. Çıkışta da aynı işlemlerle karşılaşabilirsin.
 
 ## 21.2 Seyahat Telefonu
 

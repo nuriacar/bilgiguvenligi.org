@@ -72,7 +72,7 @@ Telefonun ekranı bozuldu, tamirciye vereceksin. Önce tüm fotoğraflarını bu
 
 ## 18.4 Telefon Tamircisine Verirken
 
-Telefon tamircisi, cihazına fiziksel ve yazılımsal olarak tam erişim sağlar. Bu erişim, casus yazılım yüklemek, verilerini kopyalamak veya donanıma izleme cihazı yerleştirmek için yeterlidir.
+Telefon tamircisi, cihazına fiziksel ve yazılımsal olarak tam erişim sağlar. Bu erişim, casus yazılım (spyware) yüklemek, verilerini kopyalamak veya donanıma izleme cihazı yerleştirmek için yeterlidir.
 
 {{< scenario label="Senaryo: Ekranın Kırıldı, Tamirciye Vereceksin" >}}
 Telefonunun ekranı kırıldı, tamirciye vermen gerekiyor. Önce tüm fotoğraflarını ve önemli belgelerini bilgisayara yedekle. Google ve Apple ID'den çıkış yap. SIM kartı ve hafıza kartını çıkar. Fabrika ayarlarına döndür. Tamirciye temiz bir cihaz ver. Tamir bittiğinde telefonu geri al ama eski yedeği doğrudan geri yükleme. Yeni bir kurulum yap, uygulamalarını tek tek güncel kaynaklardan yükle. Eski yedekten sadece fotoğrafları seçici olarak aktar.

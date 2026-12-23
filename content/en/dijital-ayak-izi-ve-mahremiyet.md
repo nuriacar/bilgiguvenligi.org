@@ -5,15 +5,15 @@ slug: 'digital-footprint-and-privacy'
 hero: '/img/hero/dijital-ayak-izi-ve-mahremiyet.webp'
 ---
 
-You wake up one morning and see an ad on your phone. It is for something you were talking about with a friend last night. "My phone is listening to me," you think. Perhaps it isn't. But one thing is certain: a great deal of what you click, search for, like, read and watch is recorded. Somewhere there is a file made of those records, and it holds things about you that you may not know yourself.
+You wake up one morning and see an ad on your phone. It's for something you were talking about with a friend last night. "My phone is listening to me," you think. Perhaps it isn't. But one thing is certain: someone is keeping a record of a lot of what you click, search for, like, read and watch. All of that goes into a file about you, and it holds things you may not know about yourself.
 
-This is your digital footprint. Every trace you leave online describes a small piece of you. Over time the pieces come together into a digital copy of you. That copy is worth money, and you are not the one being paid for it.
+This is your digital footprint. Every trace you leave online describes a small piece of you. Over time the pieces come together into a digital copy of you. That copy is worth money, and you're not the one who gets it.
 
 **Rule of thumb:** Every step you take online leaves a trace. Walk knowing that.
 
 ## 14.1 What Is a Digital Footprint?
 
-- **What it means:** The trail left by everything you do online. The sites you visit, your searches, likes, comments, photos and apps. Even your phone's battery level can be a piece of data.
+- **What it means:** The trail you leave behind with everything you do online. The sites you visit, your searches, likes, comments, photos and apps. Even your phone's battery level can be a piece of data.
 - **Active footprint:** The traces you leave on purpose (writing a comment, sharing a photo, creating a profile)
 - **Passive footprint:** The traces you leave without noticing (which site you visited and when, how long you stayed, which ad you clicked)
 - **Rule:** Your passive footprint is larger than your active one. Most people see only the active part.
@@ -22,13 +22,13 @@ This is your digital footprint. Every trace you leave online describes a small p
 
 - **Identity:** Name, date of birth, address, phone number, and sometimes a national ID or social security number
 - **Device:** Which phone you use, its operating system, screen size, language and time zone
-- **Habits:** What times you are online, which sites you visit and how long you stay
+- **Habits:** What times you're online, which sites you visit and how long you stay
 - **Interests:** What you click, like and search for
 - **Social network:** Who you talk to, who you follow and who follows you
 - **Location:** Where you are, where you go and how long you stay there
 
 {{< alert level="warning" >}}
-A single app on your phone may know who you are, where you live, who you meet, when you go to sleep and when you wake up. How much of that you share should be your decision.
+A single app on your phone may know who you are, where you live, who you meet, when you go to sleep and when you wake up. You should be the one who decides how much of that you share.
 {{< /alert >}}
 
 ## 14.3 Who Collects It?
@@ -36,20 +36,20 @@ A single app on your phone may know who you are, where you live, who you meet, w
 - **Social media platforms:** Facebook, Instagram, X (Twitter), LinkedIn, TikTok
 - **Search engines:** Google, Bing, Yandex
 - **Advertising companies:** Google Ads, Meta Ads and hundreds of lesser-known firms
-- **Data brokers:** Companies that buy, combine and sell information about people, most of whom have never heard of them
+- **Data brokers:** Companies that buy, combine and sell information about people. You've probably never heard of them
 - **Apps:** Almost every app you use collects some data
 
-**Real case:** In 2018 the Cambridge Analytica scandal came to light. The data of up to 87 million Facebook users had been collected without proper permission through a personality quiz app. It was used to build psychological profiles and target people with political advertising. Most of those people had never taken the quiz. Their data was collected because a friend had. The affair showed how one simple quiz can turn into an enormous leak.
+**Real case:** In 2018 the Cambridge Analytica scandal came to light. The data of up to 87 million Facebook users had been collected without proper permission through a personality quiz app. It was used to build psychological profiles and target people with political advertising. Most of those people had never taken the quiz. Their data was collected because a friend had. That's how one simple quiz can turn into an enormous leak.
 
 ## 14.4 How to Shrink Your Footprint
 
-- **Change your search engine:** Try DuckDuckGo instead of Google. It says it does not save your search history or build a profile of you.
+- **Change your search engine:** Try DuckDuckGo instead of Google. It says it doesn't save your search history or build a profile of you.
 - **Change your browser:** Use Firefox or Brave. They block many trackers by default.
 - **Tell sites not to sell your data:** Turn on **Global Privacy Control** in your browser's privacy settings. Brave and the DuckDuckGo browser send this signal by default, and Firefox offers it as an option. In California and several other US states, businesses must respect it.
 - **Tighten social media settings:** Make your profiles private, so only people you know see your posts.
 - **Clear cookies:** Delete them regularly in your browser settings. Once a week is a good rhythm.
-- **Delete apps you don't use:** Every app is another collection point. Close the account too, not only the app, because the data stays until you do.
-- **Turn off location:** Stop your camera from adding the location to photos. Don't use location tags on social media.
+- **Delete apps you don't use:** Every app is one more place that collects your data. Close the account too, because your data stays there until you do.
+- **Turn off location:** Tell your camera not to add the location to photos. Don't use location tags on social media.
 - **Use a virtual card and an email alias:** Not every store needs your real card number or your main email address. Apple's Hide My Email and similar services create an address you can switch off later.
 
 {{< dodont >}}
@@ -57,7 +57,7 @@ A single app on your phone may know who you are, where you live, who you meet, w
 + Make your social media profiles private
 + Clear your cookies regularly
 + Delete apps and accounts you don't need
-+ Review your digital footprint regularly
++ Check your digital footprint regularly
 - Don't share your location with everyone
 - Don't give your real details to every site
 - Don't accept all cookies
@@ -66,15 +66,15 @@ A single app on your phone may know who you are, where you live, who you meet, w
 
 ## 14.5 Looking Yourself Up
 
-- **Search for yourself:** Type your name into a search engine. Go through the results. What is there that should not be?
-- **Set up an alert:** Create a Google Alert for your own name, and you will hear about it when something new appears.
+- **Search for yourself:** Type your name into a search engine. Go through the results. What's there that shouldn't be?
+- **Set up an alert:** Create a Google Alert for your own name, and you'll hear about it when something new appears.
 - **Search social media:** Check whether a fake account is using your name.
-- **Ask Google to remove contact details:** Google's "Results about you" tool shows search results that contain your phone number, address or email and lets you request their removal. It is not available everywhere, and it removes the search result, not the page itself. For that you have to contact the website.
+- **Ask Google to remove contact details:** Google's "Results about you" tool shows you search results with your phone number, address or email in them, and you can ask Google to take them out. It isn't available everywhere, and it removes the search result, not the page itself. For that you have to contact the website.
 - **Opt out of data brokers:** People-search sites (such as `whitepages.com`) publish personal details, especially about people in the US. You can ask each of them to take yours down. California residents can send one request to all registered brokers through the state's free DROP platform at privacy.ca.gov.
 
 ## 14.6 Your Legal Rights Over Your Data
 
-In many countries, organizations that hold your data owe you answers. Two laws serve as examples here. The EU's **GDPR** protects people in the EU and applies in the wider European Economic Area. The UK has its own, very similar version. **KVKK** is the common name for Turkey's Personal Data Protection Law No. 6698. The two resemble each other, but they are separate laws, with different articles, deadlines and authorities.
+In many countries, if a company or an office keeps data about you, you can ask about it and they have to answer. Let's look at two laws as examples. The EU's **GDPR** protects people in the EU and applies in the wider European Economic Area. The UK has its own, very similar version. **KVKK** is the common name for Turkey's Personal Data Protection Law No. 6698. The two look alike, but they're separate laws, with different articles, deadlines and authorities.
 
 <table>
 <caption>Your data protection rights: GDPR and KVKK side by side</caption>
@@ -94,30 +94,30 @@ In many countries, organizations that hold your data owe you answers. Two laws s
 </tbody>
 </table>
 
-**KVKK deadlines for a complaint:** You have 30 days from the day you learn of the organization's answer, and in any case 60 days from the day you applied.
+**KVKK deadlines for a complaint:** You have 30 days from the day you get the organization's answer, and in any case 60 days from the day you applied.
 
-**Other countries:** Many have similar laws. In California, for example, you can ask a business that is covered by state law what it knows about you, have your data deleted, and tell it not to sell or share it. Search for "data protection authority" and the name of your country.
+**Other countries:** Many have similar laws. In California, for example, you can ask a business that's covered by state law what it knows about you, have your data deleted, and tell it not to sell or share it. Search for "data protection authority" and the name of your country.
 
 ### How to send a request
 
 1. **Find the address.** Look in the privacy policy for "data protection officer", "privacy" or "your rights".
 2. **Say what you want.** "Under Article 15 of the GDPR, please send me a copy of the personal data you hold about me." You don't have to give a reason for an access request.
 3. **Keep proof.** Write by email or use their form, and note the date.
-4. **Share only what is needed.** They may check your identity, but they should not collect more than that requires. Never send ID documents to an address you have not verified.
-5. **Follow up.** If the deadline passes or the answer is not good enough, complain to the authority.
+4. **Share only what is needed.** They may check who you are, but they shouldn't ask for more than they need for that. Never send ID documents to an address you haven't checked.
+5. **Follow up.** If the deadline passes or the answer isn't good enough, complain to the authority.
 
-These rights have limits. A bank may be legally required to keep your records, and a newspaper is not obliged to delete a true story because you ask. The law differs by country, and this is general information, not legal advice. For the organizational side, see [Data Protection (GDPR and KVKK): Organizational Measures](/en/data-protection-organizational-measures/).
+These rights have limits. The law may make a bank keep your records, and a newspaper doesn't have to delete a true story because you ask. The law differs by country, and this is general information, not legal advice. If you handle other people's data yourself, see [Data Protection (GDPR and KVKK): Organizational Measures](/en/data-protection-organizational-measures/).
 
 ## 14.7 Your Children's Footprint
 
 - **Rule:** Think before you post photos of your child. One day your child may have to live with them.
 - **Don't:** Share your child's school, address or daily routine.
-- **Do:** If you share photos, cover the face or choose a picture taken from behind. Ask your child too, once they are old enough to have an opinion. (See [When Your Family Is Targeted](/en/when-family-is-targeted/).)
+- **Do:** If you share photos, cover the face or choose a picture taken from behind. Ask your child too, once they're old enough to have an opinion. (See [When Your Family Is Targeted](/en/when-family-is-targeted/).)
 
 **Think of it this way:** Your digital footprint is like footprints on a beach, with one difference. On the beach, the tide washes most of them away. Online, many stay for good. Watch where you step.
 
 {{< scenario label="Scenario: The Targeted Ad" >}}
-You are walking through a store when an ad for that very store appears on your phone. "It's listening to me," you think. There is a simpler explanation. Your location showed you were nearby. Your past visits to similar stores and your searches had already built a profile. The system concluded "this person is interested in stores like this" and showed the ad. You didn't have to say a word. Your traces spoke for you.
+You're walking through a store when an ad for that very store appears on your phone. "It's listening to me," you think. There's a simpler explanation. Your location showed you were nearby. Your searches and the times you'd been to similar stores had already built a profile. The system thought "this person likes stores like this" and showed you the ad. You didn't have to say a word. Your traces spoke for you.
 {{< /scenario >}}
 
 {{< accordion question="How do I search for my own name?" id="self-search" >}}
@@ -125,11 +125,11 @@ Put your full name in quotation marks: "First Last". Try it with your city, empl
 {{< /accordion >}}
 
 {{< accordion question="Does incognito mode hide me?" id="incognito" >}}
-No. Incognito only stops your browser from keeping the history on your own device. The sites you visit, your internet provider and the network administrator can still see activity. It is more like a net curtain than a wall. To leave fewer traces, use a trustworthy VPN, a private search engine (DuckDuckGo) and a privacy-minded browser (Brave or Firefox). Any site you sign in to will still recognize you.
+No. Incognito only stops your browser from keeping the history on your own device. The sites you visit, your internet provider and whoever runs the network can still see what you're doing. It's more like a thin curtain than a wall. To leave fewer traces, use a trustworthy VPN, a private search engine (DuckDuckGo) and a privacy-minded browser (Brave or Firefox). Any site you sign in to will still recognize you.
 {{< /accordion >}}
 
 {{< accordion question="Has my data already been leaked?" id="haveibeenpwned" >}}
-Go to haveibeenpwned.com and enter your email address. The site shows which known data breaches included it. If you find yourself on the list, change your password for that service at once, and everywhere else you used the same one. The site is run by Troy Hunt, a respected security researcher. If your address is not listed, that is a good sign but no guarantee: not every breach is known.
+Go to haveibeenpwned.com and enter your email address. The site shows which known data breaches included it. If you find yourself on the list, change your password for that service right away, and everywhere else you used the same one. The site is run by Troy Hunt, a respected security researcher. If your address isn't listed, that's a good sign but no guarantee: not every breach is known.
 {{< /accordion >}}
 
 {{< checklist title="Shrink Your Digital Footprint" >}}

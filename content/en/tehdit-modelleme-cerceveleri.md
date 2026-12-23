@@ -5,7 +5,7 @@ slug: 'threat-modeling-frameworks'
 hero: '/img/hero/tehdit-modelleme.webp'
 ---
 
-Threat modeling is the practice of drawing a system as diagrams so that you can discuss its risks concretely. It is risk management on paper, with the threats made visible. The difference between the two is one of viewpoint: risk management mostly works with scores and abstract figures, while threat modeling works with a picture of the actual system.
+Threat modeling is the practice of drawing a system as diagrams so that you can discuss its risks concretely. It's risk management on paper, with the threats made visible. The difference between the two is one of viewpoint: risk management mostly works with scores and abstract figures, while threat modeling works with a picture of the actual system.
 
 {{< alert level="info" >}}
 For the basics of threat modeling (the four questions, threat actors, your personal threat profile), see <a href="/en/personal-threat-modeling/" class="link">Personal Threat Modeling</a>. This chapter focuses on frameworks for organizations.
@@ -26,7 +26,7 @@ The main frameworks:
 | PASTA | Risk-focused (attacker's view) | Independent (Tony UcedaVélez) |
 | DREAD | Risk scoring | Microsoft (since abandoned) |
 
-These are not four versions of the same thing. SDL is a development process, STRIDE is a way to find threats, PASTA is a full risk analysis method and DREAD is a scoring scheme. That is why they can be combined.
+These aren't four versions of the same thing. SDL is a development process, STRIDE is a way to find threats, PASTA is a full risk analysis method and DREAD is a scoring scheme. That's why they can be combined.
 
 ## 48.2 Microsoft SDL
 
@@ -55,14 +55,14 @@ DREAD is an assessment model that scores each threat on five criteria:
 - **Discoverability:** How easy is the weakness to find?
 
 {{< alert level="warning" >}}
-Microsoft had stopped using DREAD by 2008. Its ratings are neither consistent nor objective: two experts can score the same threat very differently. You will still meet it in the industry, but it is not a reliable measure on its own. If you use it, use it alongside STRIDE or PASTA.
+Microsoft had stopped using DREAD by 2008. Its ratings are neither consistent nor objective: two experts can score the same threat very differently. You'll still meet it in the industry, but it isn't a reliable measure on its own. If you use it, use it alongside STRIDE or PASTA.
 {{< /alert >}}
 
 ## 48.4 Which Framework Should You Choose?
 
 - **If you are building something new:** Start with the SDL. Embed security at the design stage.
-- **If you are reviewing an existing system and are new to threat modeling:** Use STRIDE. It is simple, structured and easy to learn.
-- **If you are reviewing an existing system and have an experienced team:** Use PASTA. It is risk-focused, takes the attacker's view and goes deeper.
+- **If you are reviewing an existing system and are new to threat modeling:** Use STRIDE. It's simple, structured and easy to learn.
+- **If you are reviewing an existing system and have an experienced team:** Use PASTA. It's risk-focused, takes the attacker's view and goes deeper.
 
 {{< dodont >}}
 + Start threat modeling at the design stage; don't put it off
@@ -74,7 +74,7 @@ Microsoft had stopped using DREAD by 2008. Its ratings are neither consistent no
 {{< /dodont >}}
 
 {{< scenario label="Scenario: Threat Modeling an Online Store" >}}
-You are developing an online store. You take payments and hold customer data. The five steps look like this. 1) Define: the data to protect is payment data and personal data. 2) Diagram: customer, web server, database and payment gateway. 3) Identify: use STRIDE to list the threats, such as spoofing (someone impersonates a customer), information disclosure (the database leaks) and denial of service (a DDoS attack on the biggest sales day of the year). 4) Mitigate: MFA, an encrypted database, DDoS protection. 5) Validate: test every measure with a penetration test. The framework is what keeps this systematic.
+You're developing an online store. You take payments and hold customer data. The five steps look like this. 1) Define: the data to protect is payment data and personal data. 2) Diagram: customer, web server, database and payment gateway. 3) Identify: use STRIDE to list the threats, such as spoofing (someone impersonates a customer), information disclosure (the database leaks) and denial of service (a DDoS attack on the biggest sales day of the year). 4) Mitigate: MFA, an encrypted database, DDoS protection. 5) Validate: test every measure with a penetration test. The framework is what keeps this systematic.
 {{< /scenario >}}
 
 {{< checklist title="Threat Modeling Framework Checklist" >}}

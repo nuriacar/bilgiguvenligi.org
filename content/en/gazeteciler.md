@@ -5,31 +5,31 @@ slug: 'journalists'
 hero: '/img/hero/gazeteciler.webp'
 ---
 
-You have a source. You will not print the name, and you are the only one who knows it. On your phone are your interview notes, photos and documents. Now imagine that you lose the phone, or that someone takes it from you. Everything on it is in someone else's hands, and your source may be in danger.
+You have a source. You won't print the name, and you are the only one who knows it. On your phone are your interview notes, photos and documents. Now imagine that you lose the phone, or that someone takes it from you. Everything on it is in someone else's hands, and your source may be in danger.
 
-**Rule of thumb:** For a journalist, digital security protects everyone who trusts you, and you as well.
+**Rule of thumb:** When you're a journalist, you don't lock your phone only for yourself. You lock it for everyone who trusts you.
 
 {{< alert level="info" >}}
-This page covers what is specific to a journalist working in the public interest. The basics (passwords, devices, messaging, crisis response) are explained in detail in the main chapters. You will find links to them here.
+This page is about the things only journalists have to worry about. It's also for you if you run a small local site or a student paper. The basics (passwords, devices, messaging, what to do in a crisis) are explained in the main chapters, and you'll find links to them here.
 {{< /alert >}}
 
 ## Your Threat Profile
 
-Journalists are targeted for what they know, on three fronts:
+People come after journalists because of what they know. It happens in three ways:
 
-**Digital threats:** Spyware such as Pegasus and Predator can infect a phone with one click or no click at all, and expose all your contact with sources. Account takeover and phishing target the channels you use to talk to them. More: [Spyware →](/en/spyware/)
+**Digital threats:** Spyware such as Pegasus and Predator can get into a phone with one click or no click at all, and then everything between you and your sources is out in the open. Others try to steal your accounts or trick you with fake messages (phishing), so they can read what you and your sources write. More: [Spyware →](/en/spyware/)
 
 **Legal threats:** Pressure to reveal sources, court orders for digital records, device searches at borders. Source protection differs greatly between countries. More: [Travel and Border Security →](/en/travel-and-borders/) and [Legal Rights and Where to Report →](/en/legal-rights-and-reporting/)
 
-**Physical threats:** Detention, confiscated devices, newsroom raids. Digital security does not replace physical security. You need both.
+**Physical threats:** Detention, confiscated devices, newsroom raids. Digital security doesn't replace physical security. You need both.
 
 {{< alert level="warning" >}}
-An attacker who targets you wants more than your devices. They want your sources. Protecting sources is the most critical part of a journalist's security, and the part that sets it apart from everyone else's.
+An attacker who targets you wants more than your devices. They want your sources. Protecting them is the most important part of your security, and it's what makes yours different from everyone else's.
 {{< /alert >}}
 
 ## Source Protection Protocol
 
-Sources are a journalist's most valuable asset. If a source is identified, their job, their freedom and even their life may be at risk.
+Nothing you have is worth more than your sources. If someone finds out who they are, their job, their freedom and even their life may be at risk.
 
 ### First Contact
 
@@ -49,15 +49,15 @@ Sources are a journalist's most valuable asset. If a source is identified, their
 
 ### Verifying a Source
 
-- Check that the person contacting you is who they claim to be. Confirm it through a second channel.
-- Check that documents are authentic: look at the metadata (creation date, author, location) and remember that metadata can be forged.
-- Think about the source's motives. "Why are you giving me these documents?"
-- Documents can be a trap. Forged material can be used to destroy your reputation.
+- Check that the person contacting you is who they claim to be. Confirm it some other way, for example with a call to a number you found yourself.
+- Check that documents are real: look at the metadata, the hidden details inside a file (creation date, author, location), and remember that those can be faked too.
+- Ask yourself what the source wants. "Why are you giving me these documents?"
+- Documents can be a trap. Someone may hand you a forgery to ruin your name.
 - Before you publish, remove metadata and look for anything that could identify the source, such as printer marks, unique wording or a version that only a few people received.
 
 ### Lessons From Snowden
 
-The way Edward Snowden passed on documents about the US National Security Agency is a real case study in source protection:
+The way Edward Snowden passed on documents about the US National Security Agency is a true story you can learn from:
 
 - **Encrypted first contact, sensitive matters in person:** Snowden wrote to journalist Glenn Greenwald and asked him to use encrypted email. Greenwald didn't set it up, and contact was delayed. Snowden then reached documentary filmmaker Laura Poitras, who already used encryption. Later they met in person in Hong Kong. The lesson: if your encrypted channel isn't ready, you can lose the source.
 - **Device isolation:** During the meetings, phones were kept away from the conversation.
@@ -66,17 +66,17 @@ The way Edward Snowden passed on documents about the US National Security Agency
 {{< dodont >}}
 + Use Signal with sources and turn on disappearing messages
 + Use code names and keep real names out of digital files
-+ Verify where documents come from and whether they are authentic
++ Check where documents come from and whether they are real
 - Don't store information about sources in ordinary cloud storage (Drive, Dropbox)
 - Don't keep all your sources on one device or in one app
-- Don't publish a document without questioning the source's motives
+- Don't publish a document without asking why the source gave it to you
 {{< /dodont >}}
 
 ## SecureDrop and Anonymous Submission
 
-Use an anonymous submission system so that sources can send you documents safely:
+Your sources need a safe way to send you documents without giving their name:
 
-- **SecureDrop:** A widely used open-source submission system for news organizations, managed by the Freedom of the Press Foundation. It works over the Tor network and is designed so that the newsroom doesn't need to learn who the source is. The Guardian, The New York Times, The Washington Post, the Financial Times and Der Spiegel are among those listed in its directory at securedrop.org.
+- **SecureDrop:** A widely used open-source submission system for news organizations, managed by the Freedom of the Press Foundation. It works over Tor, a network that hides who and where you are, and is designed so that the newsroom doesn't need to learn who the source is. The Guardian, The New York Times, The Washington Post, the Financial Times and Der Spiegel are among those listed in its directory at securedrop.org.
 - **Running your own** SecureDrop takes technical skill and dedicated hardware. If that isn't realistic, ask sources to reach you on Signal, use OnionShare for files, or at least use an encrypted email service such as Proton Mail instead of ordinary email.
 - Sources should open the submission page in Tor Browser, and never from work or from a work device. Using Tor: [Messaging Security →](/en/messaging-security/)
 
@@ -101,7 +101,7 @@ Use an anonymous submission system so that sources can send you documents safely
 
 ## Emergency Protocol for Journalists
 
-If you realize that you are being targeted, take these steps in addition to the standard ones ([Crisis Decision Tree →](/en/crisis-decision-tree/)):
+If you realize that someone is after you, do these things on top of the standard steps ([Crisis Decision Tree →](/en/crisis-decision-tree/)):
 
 **First 10 minutes:**
 1. Stop sensitive conversations and work on that phone, and keep it away from sensitive places. Don't delete apps, don't update, don't reset: you would destroy evidence.
@@ -116,7 +116,7 @@ If you realize that you are being targeted, take these steps in addition to the 
 
 **First week:**
 1. Get advice from a digital security trainer.
-2. Change your communication habits: new channels, new devices, new passwords.
+2. Change how you communicate: new channels, new devices, new passwords.
 3. Work out which stories could put which sources at risk.
 
 ## Where to Start
