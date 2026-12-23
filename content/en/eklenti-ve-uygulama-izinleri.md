@@ -1,6 +1,7 @@
 ---
 title: 'Extensions and App Permissions'
 description: 'App permissions, Android and iPhone privacy settings, extension safety, the risks of sideloading, and how to review what you have allowed.'
+lastmod: 2026-12-23
 slug: 'extensions-and-app-permissions'
 hero: '/img/hero/eklenti-ve-uygulama-izinleri.webp'
 ---

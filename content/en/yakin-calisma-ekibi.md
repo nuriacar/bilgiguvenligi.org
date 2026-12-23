@@ -1,6 +1,7 @@
 ---
 title: 'Inner Team Security'
 description: 'Why nobody on the team should know your passwords, how to manage access by role, and what to do on the day someone leaves.'
+lastmod: 2026-12-23
 slug: 'inner-team-security'
 hero: '/img/hero/yakin-calisma-ekibi.webp'
 ---
@@ -13,7 +14,7 @@ The same is true for a law firm, a newspaper, a charity or a shop where three pe
 
 **Quick tip:** Take 30 seconds and go through your team in your head. Has anyone left? Are their accounts still active? If you aren't sure, that is your first task for today.
 
-## 30.1 Never Hand Over Passwords
+## 31.1 Never Hand Over Passwords
 
 - **Rule:** No aide, adviser or assistant knows the main password of your personal email, your online government account, your bank or your social media.
 - **Exception:** If you had to give someone temporary access in an emergency, change the password as soon as the job is done. There are no exceptions to the exception.
@@ -31,7 +32,7 @@ There are better ways to work together. For email and calendars, use the delegat
 - Don't leave the access of former team members open
 {{< /dodont >}}
 
-## 30.2 Access by Role
+## 31.2 Access by Role
 
 - **Rule:** People who manage your social media don't get the password. Use the official tools of the platforms:
   - **Facebook and Instagram:** Add people to your Meta business portfolio and give them access to the page or account. "Partial access" lets them do specific tasks, such as creating content. "Full control" lets them do everything, including deleting the page, so keep it to a minimum.
@@ -52,7 +53,7 @@ There are better ways to work together. For email and calendars, use the delegat
 Go through the list every three months. The domain name is the one most often forgotten, and it is the one that hurts most: whoever controls it controls the website and the email.
 {{< /accordion >}}
 
-## 30.3 The Team's Devices
+## 31.3 The Team's Devices
 
 - **Rule:** Your team's phones are protected at least as well as your own.
 - **Why:** If someone gets into an adviser's phone, your schedule, location, messages and plans go with it.
@@ -71,7 +72,7 @@ If you can, give the team work devices and manage them centrally. On private pho
 
 {{< alert level="info" >}}**Disappearing messages and the law:** Public bodies in many countries have to keep records of official business, and chats can be part of them. Companies may have to preserve messages when there is a legal dispute. Find out which rules apply to you before you turn on automatic deletion.{{< /alert >}}
 
-## 30.4 When Someone Leaves
+## 31.4 When Someone Leaves
 
 - **Rule:** Whoever leaves, you do all of this on the same day:
   1. Remove their roles on all social media accounts.
@@ -88,7 +89,7 @@ If you can, give the team work devices and manage them centrally. On private pho
 
 Do the same when someone changes roles. The intern who became a speechwriter no longer needs access to the donor list.
 
-## 30.5 How the Team Communicates
+## 31.5 How the Team Communicates
 
 - **Rule:** Everyone knows which channel is used for what:
   - **Urgent:** a phone call from a known number.

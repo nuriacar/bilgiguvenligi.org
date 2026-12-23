@@ -1,6 +1,7 @@
 ---
 title: 'Spyware'
 description: 'How to spot spyware and stalkerware on Android and iPhone, what to check and what not to do when you are suspicious.'
+lastmod: 2026-12-23
 slug: 'spyware'
 hero: '/img/hero/casus-yazilim.webp'
 ---

@@ -1,6 +1,7 @@
 ---
 title: 'Güvenli Kodlama Temelleri'
 description: 'Güvenli yazılım geliştirme yaşam döngüsü, sola kaydırma felsefesi, güvenli tasarım prensipleri, kod inceleme kültürü ve güvenlik standartları.'
+lastmod: 2026-12-23
 hero: '/img/hero/lisans.webp'
 ---
 
@@ -10,7 +11,7 @@ hero: '/img/hero/lisans.webp'
 
 **Hızlı ipucu:** Kod deposunda `grep -ri "os.system\|eval(\|innerHTML" .` komutunu çalıştır. Çıkan her satır, potansiyel bir güvenlik açığıdır.
 
-## 55.1 Güvenli SDLC Nedir?
+## 57.1 Güvenli SDLC Nedir?
 
 SDLC (Yazılım Geliştirme Yaşam Döngüsü), yazılımın doğumundan ölümüne kadar geçen sürecidir. Geleneksel SDLC'de güvenlik, test aşamasının sonuna bırakılır. Ekip geliştirir, test eder ve son güne "siber güvenlik ekibi gelip bir şeyler bulur" diye bekler. Bu yaklaşım artık ölüdür.
 
@@ -43,7 +44,7 @@ Güvenli SDLC'nin en bilinen çerçevesi Microsoft SDL'dir. [Tehdit Modelleme Ç
 Ekip, yeni bir ödeme sayfasını iki haftada yayınlamak (shipping) zorunda. Tasarım aşamasında tehdit modellemesi (threat modeling) atlandı. Kod yazıldı, test edildi, üretime alındı. İki ay sonra bir siber güvenlik araştırmacısı, ödeme sayfasında SQL injection (SQL enjeksiyonu) açığı buldu. Şirketin veri ihlali maliyeti: 500.000 TL. Tehdit modellemesi yapsalardı 2 saat sürecek, maliyet 0 TL olacaktı. Şimdi açığı kapatmak, müşterilere bildirim göndermek, KVKK (Kişisel Verilerin Korunması Kanunu) cezası ödemek ve itibar onarımıyla uğraşmak zorundalar.
 {{< /scenario >}}
 
-## 55.2 Sola Kaydırma (Shift-Left) Felsefesi
+## 57.2 Sola Kaydırma (Shift-Left) Felsefesi
 
 Sola kaydırma (shift-left), güvenliği sürecin soluna, yani en başına çekmektir. Geleneksel süreçte güvenlik sağdadır (en sonda). Sola kaydırma felsefesi şunu söyler: hata ne kadar erken yakalanırsa düzeltme o kadar ucuz olur.
 
@@ -66,7 +67,7 @@ Geliştiricinin sorumluluğu sadece çalışan kod yazmak değildir. Güvenli ko
 Sola kaydırmanın başarısız olduğu en yaygın senaryo: geliştiriciye "güvenli kod yaz" denir ama eğitim verilmez. Geliştirici hangi açıkları nasıl yazdığını bilmiyorsa, farkında olmadan her gün yeni açık üretir. Eğitim şarttır.
 {{< /alert >}}
 
-## 55.3 Güvenli Tasarım Prensipleri
+## 57.3 Güvenli Tasarım Prensipleri
 
 Saltzer ve Schroeder'in 1975'te yazdığı sekiz tasarım ilkesi bugün hâlâ geçerli. Aşağıda bunların yedisi ve sonradan yaygınlaşan Derinlemesine Savunma ilkesi var. Listede olmayan sekizinci ilke, en az ortak mekanizmadır (least common mechanism): kullanıcıların ortaklaşa bağımlı olduğu bileşenleri en aza indir.
 
@@ -97,7 +98,7 @@ Saltzer ve Schroeder'in 1975'te yazdığı sekiz tasarım ilkesi bugün hâlâ g
 - Geliştiriciye güvenli kod eğitimi vermeden "güvenli yaz" deme
 {{< /dodont >}}
 
-## 55.4 Kod İnceleme (Code Review) Kültürü
+## 57.4 Kod İnceleme (Code Review) Kültürü
 
 Kod inceleme (code review), başka bir geliştiricinin (veya güvenlik uzmanının) yazılan kodu güvenlik açısından denetlemesidir. Otomatik araçlar (SAST) birçok hatayı yakalar ama bazı hatalar sadece insan gözüyle tespit edilir. Örneğin: iş mantığı hatası, yetki kontrolünün yanlış yerde yapılması, yarış durumu (race condition).
 
@@ -116,7 +117,7 @@ Kod inceleme (code review), başka bir geliştiricinin (veya güvenlik uzmanın�
 Kod incelemeyi "saldırgan simülasyonu" olarak düşün. Her kod inceleme isteğinde (pull request) soru şu: "Saldırgan bu kodu nasıl sömürür?" Bu düşünce yapısı, en etkin güvenlik inceleme yöntemidir.
 {{< /alert >}}
 
-## 55.5 Güvenlik Standartları ve Sınıflandırmaları
+## 57.5 Güvenlik Standartları ve Sınıflandırmaları
 
 Güvenlik dünyasında ortak bir dil oluşturmak için standartlar geliştirilmiştir:
 

@@ -1,6 +1,7 @@
 ---
 title: 'Risk Temelleri'
 description: 'BT risk yönetiminin temelleri: risk, tehdit ve zafiyet kavramları, risk formülü, tehdit kategorileri ve güvenlik açıkları.'
+lastmod: 2026-12-23
 hero: '/img/hero/home.webp'
 ---
 
@@ -8,7 +9,7 @@ Bir kurumun en kritik sorusu: "Bize nasıl zarar verebilirler?" Cevabı bilen, s
 
 **Özlü kural:** Riski tanımlamayan sorunu yaşar. Sorunu yaşayan kriz yönetir. Kriz yönetimi ise pahalı, yıpratıcı ve utanç vericidir.
 
-## 44.1 Risk ve Sorun
+## 46.1 Risk ve Sorun
 
 **Risk**, gelecekte gerçekleşme ihtimali olan belirsiz bir durumdur. Olabilir de olmayabilir de. Her risk kötü değildir; organizasyonlar kendilerini geliştirmek için bilinçli risk alabilir. Yeni bir teknolojiye geçmek, yeni bir pazar hedeflemek birer pozitif risk örneğidir. Bunlar birer fırsattır.
 
@@ -18,7 +19,7 @@ Bir kurumun en kritik sorusu: "Bize nasıl zarar verebilirler?" Cevabı bilen, s
 Kurumsal domainin yenileme süresi dolmak üzere. Bu bir risktir. Yenilersen risk ortadan kalkar. Ama envanterin yok, domain takibi yapmıyorsun. Süre doldu, fark etmedin. Domain düştü, bir başkası tarafından kaydedildi. Şimdi tüm itibarın o kişinin elinde! Risk, sorun oldu. Şimdi kriz yönetiyorsun.
 {{< /scenario >}}
 
-## 44.2 Risk Yönetimi Nedir?
+## 46.2 Risk Yönetimi Nedir?
 
 Riski tanımlama, değerlendirme, izleme ve kabul edilebilir düzeye çekme sürecine risk yönetimi denir. Bu, dört adımlı bir döngüdür:
 
@@ -31,7 +32,7 @@ Riski tanımlama, değerlendirme, izleme ve kabul edilebilir düzeye çekme sür
 Sınırsız bütçe yok. Risk yönetimi, korunacak çok şey varken sınırlı kaynakları en kritik yerlere harcamayı sağlar.
 {{< /alert >}}
 
-## 44.3 Riskin Formülü
+## 46.3 Riskin Formülü
 
 Riski anlamak için dört kavram gerekir:
 
@@ -50,7 +51,7 @@ Riskin büyüklüğünü ölçmek için olasılık ve etki devreye girer. Tehdit
 
 **Risk Skoru = Olasılık × Etki**
 
-## 44.4 Risk İştahı ve Toleransı
+## 46.4 Risk İştahı ve Toleransı
 
 Riskleri üç seviyede düşünmek pratik bir yoldur. İçten dışa doğru halkalar hayal et:
 
@@ -62,7 +63,7 @@ Riskleri üç seviyede düşünmek pratik bir yoldur. İçten dışa doğru halk
 Sınırsız bütçe ve kaynak yok. Korunacak çok şey var ama her şeyi aynı öncelikle koruyamazsın. Risk iştahını net tanımlamak, kaynakları doğru yerlere harcamayı sağlar.
 {{< /alert >}}
 
-## 44.5 Varlık Türleri
+## 46.5 Varlık Türleri
 
 Varlıklar ikiye ayrılır:
 
@@ -73,7 +74,7 @@ Varlıklar ikiye ayrılır:
 Çoğu kurum fiziki varlıkları korur ama fiziki olmayan varlıkları unutur. Oysa bir müşteri veritabanının veya ticari sırrın değeri, binadaki bilgisayarlardan çok daha yüksektir.
 {{< /alert >}}
 
-## 44.6 Tehdit Kategorileri
+## 46.6 Tehdit Kategorileri
 
 Tehditler üç ana kategoriye ayrılır:
 
@@ -94,7 +95,7 @@ Tehditler üç ana kategoriye ayrılır:
 
 {{< alert level="warning" >}}İç tehdit, en tehlikelilerden biridir. Güvenlik duvarı (firewall) iç tehdidi durduramaz; çünkü saldırgan zaten içeridedir ve erişimi vardır.{{< /alert >}}
 
-## 44.7 BT Güvenlik Açıkları
+## 46.7 BT Güvenlik Açıkları
 
 Genel BT zafiyetleri altı kategoriye ayrılır:
 
@@ -124,7 +125,7 @@ Genel BT zafiyetleri altı kategoriye ayrılır:
 - Riskleri tek bir kütükte topla, sorumluları ata
 {{< /checklist >}}
 
-## 44.8 Bilgi Kontrolü
+## 46.8 Bilgi Kontrolü
 
 {{< accordion question="S1. Risk ve sorunu birbirinden ayıran nedir?" id="test-43-s1" >}}
 

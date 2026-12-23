@@ -32,12 +32,14 @@
     - virus-ve-kotu-amacli-yazilimlar
     - casus-yazilim
     - casus-yazilim-teshisi
+    - takip-edilmek
     - hesap-calma
     - cift-telefon
     - yakin-calisma-ekibi
     - yasal-haklar
     - dijital-miras
     - aile-guvenlik
+    - anne-babana-anlat
     - cocuk-dijital-guvenlik
     - siber-zorbalik-ve-dijital-siddet
     - bilgi-savasi
@@ -73,11 +75,14 @@
     - enjeksiyon-saldirilari
     - kimlik-dogrulama-ve-yetkilendirme
     - erisim-kontrolu-ve-api-guvenligi
+    - hata-log-ve-is-mantigi
     - diger-web-zafiyetleri
+    - dosya-yukleme-ve-dis-veri
     - bulut-guvenligi
     - mobil-uygulama-guvenligi
     - kriptografi-ve-secret-yonetimi
     - guvenlik-testi-ve-devsecops
     - tedarik-zinciri-guvenligi
     - llm-ve-ai-guvenligi
+    - yapay-zekayla-kod-yazma
     - guvenli-kodlama-kontrol-kartlari

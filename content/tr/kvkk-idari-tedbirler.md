@@ -1,6 +1,7 @@
 ---
 title: 'KVKK: İdari Tedbirler'
 description: '6698 sayılı KVKK kapsamında veri sorumlusunun yükümlülükleri ve alınması gereken idari tedbirler. Risk belirleme, çalışan eğitimi, politika ve prosedürler.'
+lastmod: 2026-12-23
 hero: '/img/hero/yasal-haklar.webp'
 ---
 
@@ -10,7 +11,7 @@ hero: '/img/hero/yasal-haklar.webp'
 
 <a href="https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6698&MevzuatTur=1&MevzuatTertip=5" target="_blank" rel="noopener noreferrer" class="i-btn-link">6698 sayılı KVKK Tam Metni (Mevzuat Bilgi Sistemi) &#8599;</a>
 
-## 41.1 Veri Sorumlusu
+## 43.1 Veri Sorumlusu
 
 Kişisel verilerin işleme amaçlarını ve vasıtalarını belirleyen, veri kayıt sisteminin kurulmasından ve yönetilmesinden sorumlu kişiye **veri sorumlusu (data controller)** denir. İşleme faaliyetinin "neden" ve "nasıl" yapılacağına o karar verir.
 
@@ -20,7 +21,7 @@ Veri sorumlusunun temel yükümlülüğü (Madde 12):
 - Kişisel verilere hukuka aykırı erişilmesini önlemek
 - Verilerin muhafazasını sağlamak
 
-## 41.2 Risk Belirleme
+## 43.2 Risk Belirleme
 
 Kişisel verilerin güvenliğini sağlamak için önce riskleri belirlemen gerekir. Dikkate alınması gerekenler:
 
@@ -32,7 +33,7 @@ Kişisel verilerin güvenliğini sağlamak için önce riskleri belirlemen gerek
 Özel nitelikli kişisel veriler (sağlık, biyometrik ve genetik, ırk, etnik köken, siyasi görüş, felsefi inanç, din, mezhep veya diğer inançlar, kılık ve kıyafet, dernek, vakıf veya sendika üyeliği, cinsel hayat, ceza mahkûmiyeti, güvenlik tedbirleri) daha sıkı kurallara tabidir. 7499 sayılı Kanun'la (Mart 2024) bu verilerin işlenme şartları önemli ölçüde değişmiştir. Ayrıca bu verilerin işlenmesinde Kurul tarafından belirlenen **yeterli önlemlerin** alınması şarttır (Madde 6/4). Güncel mevzuatı takip et. Riskler belirlendikten sonra; maliyet, uygulanabilirlik ve yararlılık ilkeleri doğrultusunda teknik ve idari tedbirler planlanır.
 {{< /alert >}}
 
-## 41.3 Çalışan Eğitimi ve Farkındalık
+## 43.3 Çalışan Eğitimi ve Farkındalık
 
 Bilgi güvenliği sabit bir proje değil, tüm personelin dahil olduğu yaşayan bir süreçtir. Zincirin sağlamlığı en zayıf halkası kadardır. En zayıf halka genellikle insandır.
 
@@ -45,7 +46,7 @@ Bilgi güvenliği sabit bir proje değil, tüm personelin dahil olduğu yaşayan
 - Politika değişikliklerini yeni eğitimlerle duyur
 {{< /checklist >}}
 
-## 41.4 Politika ve Prosedürler
+## 43.4 Politika ve Prosedürler
 
 Kişisel veri güvenliğine ilişkin doğru ve tutarlı politika ve prosedürler, çalışma ve işleyişe entegre edilmelidir. Politika hazırlanamadığında veya uygulanamadığında güvenlik seviyesi düşer.
 
@@ -55,7 +56,7 @@ Kişisel veri güvenliğine ilişkin doğru ve tutarlı politika ve prosedürler
 - Her veri kategorisi için risk yönetimi tanımla
 - Olay yönetimi planını önceden hazırla
 
-## 41.5 Veri Minimizasyonu
+## 43.5 Veri Minimizasyonu
 
 Kişisel veriler, gerektiğinde doğru ve güncel olmalı, işlendikleri amaç için gerekli olan süre kadar muhafaza edilmelidir.
 
@@ -63,7 +64,7 @@ Kişisel veriler, gerektiğinde doğru ve güncel olmalı, işlendikleri amaç i
 Uzun süredir faaliyet gösteren kurumlar çok fazla veri toplar. Zamanla bu verilerin bir kısmı güncelliğini yitirir ve hiçbir amaca hizmet etmez. Gereksiz veri, gereksiz risktir. İhtiyaç olmayan verileri güvenli şekilde imha et.
 {{< /alert >}}
 
-## 41.6 Veri İşleyen Yönetimi
+## 43.6 Veri İşleyen Yönetimi
 
 Hizmet aldığın veri işleyen (data processor) firmalar, en az senin sağladığın güvenlik seviyesini sağlamak zorundadır. Kanun'un 12. maddesi gereği veri işleyenler de veri sorumlusuyla birlikte sorumludur.
 
@@ -75,7 +76,7 @@ Yazılı sözleşmede bulunması gerekenler:
 - Herhangi bir ihlalde derhal bildirim zorunluluğu
 - Aktarılan veri kategori ve türlerinin belirtilmesi
 
-## 41.7 VERBİS Kaydı
+## 43.7 VERBİS Kaydı
 
 Veri Sorumluları Sicil Bilgi Sistemi (VERBİS), kişisel veri işleyen kurumların kayıt altına alındığı resmi sistemdir. Kanun'un 16. maddesi gereği veri sorumlusu, **veri işlemeye başlamadan önce** VERBİS'e kaydolmak zorundadır.
 
@@ -83,7 +84,7 @@ Veri Sorumluları Sicil Bilgi Sistemi (VERBİS), kişisel veri işleyen kurumlar
 VERBİS kaydı sonradan düzeltilebilecek bir formalite değildir. Kayıt olmadan veri işlemek, idari para cezasına tabidir. Kurul, çalışan sayısı, mali bilanço ve ana faaliyet konusu gibi ölçütlere göre bazı veri sorumlularını kayıttan istisna tutar. Bu ölçütler değişir. Kapsam dışında olduğunu varsayma, güncel istisnaları kvkk.gov.tr'den kontrol et. İstisna yalnızca kayıt içindir, diğer yükümlülüklerin sürer.
 {{< /alert >}}
 
-## 41.8 İdari Para Cezaları
+## 43.8 İdari Para Cezaları
 
 KVKK ihlalleri, 6698 sayılı Kanun'un 18. maddesi kapsamında idari para cezaları ile yaptırımlandırılır. Cezalar her yıl yeniden değerleme oranında güncellenir.
 

@@ -1,6 +1,7 @@
 ---
 title: 'Hacked Account: Emergency Protocol'
 description: 'What to do first when your social media, email or government account is hacked, and how to get it back and clean it up.'
+lastmod: 2026-12-23
 slug: 'hacked-account-recovery'
 hero: '/img/hero/hesap-calma.webp'
 ---
@@ -13,21 +14,21 @@ You wake up one morning and can't get into Instagram. "Incorrect password." You 
 
 If you notice that your social media, email or government account has been hacked:
 
-## 28.1 The First 5 Minutes (0-5 minutes)
+## 29.1 The First 5 Minutes (0-5 minutes)
 
 1. **Check your messages:** Is there an email or text saying "your password was changed" or "new sign-in from a new device"? Some of these emails contain a link to undo the change. Phishing messages look the same, so check the sender carefully, or go to the site yourself.
 2. **Try to sign in:** If you still have access, change the password immediately, close all sessions, check your recovery email and phone number, and turn on two-factor authentication. If you suspect malware on your phone, do all this from another device.
 3. **If you can't get in:** Use the platform's official recovery process (see the table below). If you still have access to your email, "Forgot password" will send you a reset link.
 4. **If your bank is connected to the account:** Call your bank and ask them to block online banking for now.
 
-## 28.2 From 5 to 30 Minutes
+## 29.2 From 5 to 30 Minutes
 
 1. Check your email: if the attacker changed the address on the account, the old one may have received a notice about it
 2. If you can't get into your email, use your provider's recovery page (Google, Microsoft, Apple, Yahoo). Start with your email, because it opens all the others
 3. If your phone says "No service", it could be a SIM swap attack. Call your carrier immediately
 4. If you have a government or digital ID account (for tax, health or benefits), check it. If someone else has signed in, call the official helpline, tell them and change the password
 
-## 28.3 If the Attacker Has Changed the Email
+## 29.3 If the Attacker Has Changed the Email
 
 If the attacker has replaced the recovery email with their own, the normal way back won't work:
 
@@ -39,7 +40,7 @@ If the attacker has replaced the recovery email with their own, the normal way b
 
 {{< alert level="warning" >}}Beware of "recovery experts". When you post that you've been hacked, strangers will offer to get your account back for money, or say they know someone at the platform. They're scammers going after you a second time. Never pay them and never give them a code.{{< /alert >}}
 
-## 28.4 SIM Swap Attack
+## 29.4 SIM Swap Attack
 
 If your phone suddenly says "No service" in a place where it normally works, someone may have pretended to be you and gotten your carrier to move your number to their own SIM card or eSIM. That's a SIM swap.
 
@@ -49,7 +50,7 @@ If your phone suddenly says "No service" in a place where it normally works, som
 4. Check your bank accounts: a SIM swap can be used to get into those as well
 5. Afterwards, ask your carrier for a PIN or a lock so nobody can move your number again, and switch from text message codes to passkeys or an authenticator app
 
-## 28.5 Cleaning Up Afterwards
+## 29.5 Cleaning Up Afterwards
 
 Once you have the account back:
 
@@ -62,7 +63,7 @@ Once you have the account back:
 - In your email, look for forwarding rules and filters you didn't set up. Attackers use them to keep reading your mail
 - Remove connected apps you don't recognize
 
-## 28.6 Recovery by Platform
+## 29.6 Recovery by Platform
 
 Type these addresses into your browser yourself. Don't use links from messages or ads.
 

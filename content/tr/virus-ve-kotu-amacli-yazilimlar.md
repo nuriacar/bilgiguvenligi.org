@@ -1,6 +1,7 @@
 ---
 title: 'Virüs ve Kötü Amaçlı Yazılımlar'
 description: 'Virüs, trojan, fidye yazılımı, rootkit, malware bulaşma yolları, korunma ve temizlik yöntemleri.'
+lastmod: 2026-12-23
 hero: '/img/hero/virus-ve-kotu-amacli-yazilimlar.webp'
 ---
 

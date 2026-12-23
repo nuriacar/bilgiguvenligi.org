@@ -1,6 +1,7 @@
 ---
 title: 'Messaging Security'
 description: 'Safer messaging apps, end-to-end encryption, scam messages and calls, and how to check who you are really talking to.'
+lastmod: 2026-12-23
 slug: 'messaging-security'
 hero: '/img/hero/mesajlasma.webp'
 ---

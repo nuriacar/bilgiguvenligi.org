@@ -1,6 +1,7 @@
 ---
 title: 'Dijital Ayak İzi ve Mahremiyet'
 description: 'İnternette bıraktığın izler, veri toplama, profilleme, gizlilik ve çevrimiçi mahremiyetini koruma.'
+lastmod: 2026-12-23
 hero: '/img/hero/dijital-ayak-izi-ve-mahremiyet.webp'
 ---
 

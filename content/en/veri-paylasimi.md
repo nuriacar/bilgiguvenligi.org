@@ -1,6 +1,7 @@
 ---
 title: 'Safe Data and File Sharing'
 description: 'Disappearing messages, file protection, VPNs, encrypted file sharing tools and safer ways to pass on sensitive information.'
+lastmod: 2026-12-23
 slug: 'safe-file-sharing'
 hero: '/img/hero/veri-paylasimi.webp'
 ---

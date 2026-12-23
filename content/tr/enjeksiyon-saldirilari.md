@@ -1,6 +1,7 @@
 ---
 title: 'Enjeksiyon Saldırıları ve Savunma'
 description: 'SQL injection, command injection, XSS, CSRF saldırılarının Python kod örnekleriyle analizi ve parametreli sorgu, çıktı kodlama, CSRF token ile savunma yöntemleri.'
+lastmod: 2026-12-23
 hero: '/img/hero/virus-ve-kotu-amacli-yazilimlar.webp'
 ---
 
@@ -12,7 +13,7 @@ Bir sabah, sitenin veritabanı boş. Loglarda tek satır var: `admin@app.com'; D
 
 OWASP (Açık Dünya Geneli Uygulama Güvenliği Projesi, İng. Open Worldwide Application Security Project) Top 10'un 2025 sürümünde enjeksiyon beşinci maddedir (A05:2025). Bu bölümde üç yaygın enjeksiyon türünü ve onlarla birlikte ele alınması gereken CSRF'yi Python kod örnekleriyle inceliyoruz (CSRF, 2025 listesinde A01 Broken Access Control altındadır): SQL enjeksiyonu (SQL injection), komut enjeksiyonu (command injection), XSS (siteler arası betik çalıştırma, İng. Cross-Site Scripting) ve CSRF (siteler arası istek sahteciliği, İng. Cross-Site Request Forgery).
 
-## 56.1 SQL Injection
+## 58.1 SQL Injection
 
 SQL injection, saldırganın veritabanına SQL kodu enjekte etmesidir. Web tarihindeki en yıkıcı açıklardan biridir. Hâlâ OWASP Top 10'dadır ve hâlâ binlerce sitede bulunur.
 
@@ -90,11 +91,33 @@ def get_user(email, conn):
     return cursor.fetchone()
 ```
 
+### Aynı Kural Node.js ve PHP'de
+
+Dil değişir, kural değişmez: sorgu metni ayrı, değer ayrı gider.
+
+```javascript
+// Node.js (pg)
+const { rows } = await pool.query(
+  'SELECT id, email, name FROM users WHERE email = $1',
+  [email]
+);
+```
+
+```php
+<?php
+// PHP (PDO)
+$stmt = $pdo->prepare('SELECT id, email, name FROM users WHERE email = ?');
+$stmt->execute([$email]);
+$user = $stmt->fetch();
+```
+
+Node.js'te gelen değerin türünü de kontrol et (`typeof email === 'string'`). JSON gövdesinde metin yerine nesne gönderilebilir ve bazı kütüphaneler bunu beklenmedik bir sorguya çevirir. Ekrana basarken PHP'de `htmlspecialchars($ad, ENT_QUOTES, 'UTF-8')`, EJS şablonunda `<%- %>` değil `<%= %>` kullan.
+
 {{< accordion question="ORM kullanırsam SQL injection korunur mu?" id="orm-sql" >}}
 Hayır, otomatik olarak değil. Django ORM, SQLAlchemy gibi ORM'ler parameterized query kullanır ve çoğu durumda korur. AMA raw SQL yazdığında (Django'da `raw()`, SQLAlchemy'de `text()`) yine string birleştirme yaparsan injection açığı oluşur. ORM iyi bir varsayılandır ama garanti değildir; raw SQL'de aynı kurallar geçerlidir.
 {{< /accordion >}}
 
-## 56.2 Command Injection
+## 58.2 Command Injection
 
 Command injection (komut enjeksiyonu), saldırganın uygulama üzerinden işletim sistemi komutu çalıştırmasıdır. Uygulama bir sistem komutu çağırıyorsa ve kullanıcı girdisi bu komuta dahil ediliyorsa, saldırgan kendi komutunu enjekte edebilir.
 
@@ -167,7 +190,7 @@ def ping_host(host):
     subprocess.run(["ping", "-c", "1", safe_host], capture_output=True, timeout=5)
 ```
 
-## 56.3 XSS (Cross-Site Scripting)
+## 58.3 XSS (Cross-Site Scripting)
 
 XSS, saldırganın web sayfasına JavaScript kodu enjekte etmesidir. Kullanıcının tarayıcısı o kodu sayfanın parçası sanır ve çalıştırır. Çerezler (cookie) çalınabilir, oturum ele geçirilebilir, tuş vuruşları kaydedilebilir.
 
@@ -262,7 +285,7 @@ element.innerHTML = DOMPurify.sanitize(userInput)
 - eval() veya exec() ile kullanıcı verisi çalıştırma
 {{< /dodont >}}
 
-## 56.4 CSRF (Cross-Site Request Forgery)
+## 58.4 CSRF (Cross-Site Request Forgery)
 
 CSRF, saldırganın kullanıcının haberi olmadan, kullanıcının oturumunu kullanarak sitede işlem yapmasıdır. Kullanıcı siteye giriş yapmıştır, aynı tarayıcıda saldırganın sitesini ziyaret eder. Saldırganın sitesi, kullanıcının tarayıcısından siteye istek gönderir. Tarayıcı çerezleri otomatik ekler ve site bu isteğin kullanıcıdan geldiğini sanar.
 
@@ -346,7 +369,7 @@ response.set_cookie(
 Django, CSRF korumasını yeni projelerde açık getirir. Flask'ta Flask-WTF kur ve `CSRFProtect(app)` ile tüm uygulamada aç. Çerçevenin kendi CSRF korumasını kullan, kendi çözümünü yazma. Önemli olan: framework'ün CSRF korumasını kapatmamak.
 {{< /alert >}}
 
-## 56.5 Input Validation ve Output Encoding
+## 58.5 Input Validation ve Output Encoding
 
 Tüm enjeksiyon türlerinin kök nedeni (root cause) aynıdır: program, veriyi komuttan ayıramaz. Bu sorunu iki katmanda çözersin:
 

@@ -1,6 +1,7 @@
 ---
 title: 'Seyahat ve Sınır Güvenliği'
 description: 'Yurtdışı seyahatlerinde sınır geçişi, otel ve ulaşım güvenliği için alınması gereken önlemler.'
+lastmod: 2026-12-23
 hero: '/img/hero/seyahat-sinir.webp'
 ---
 

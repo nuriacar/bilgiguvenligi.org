@@ -1,6 +1,7 @@
 ---
 title: 'The Two-Phone System'
 description: 'Why people at risk keep work and private life on separate phones, plus rules for secure meetings, cameras, wearables and charging.'
+lastmod: 2026-12-23
 slug: 'two-phone-system'
 hero: '/img/hero/cift-telefon.webp'
 ---
@@ -11,7 +12,7 @@ You don't have to be a politician. If you're a journalist, a lawyer, an activist
 
 **Rule of thumb:** Your work phone belongs to your job, your private phone belongs to you. Mix them, and you risk losing both.
 
-## 29.1 Separating Work and Private Life
+## 30.1 Separating Work and Private Life
 
 - **Rule:** If you're at high risk, use two separate phones.
   - **Private phone:** Family, close friends, sensitive conversations. Nobody else touches it, and very few people know it exists.
@@ -33,7 +34,7 @@ Experts call this **compartmentalization**: keeping things in separate boxes. If
 
 {{< alert level="info" >}}**If your employer owns the work phone:** They may be able to manage, search or wipe it. Don't keep anything private on it. And the other way round: don't do official business on your private phone. In many countries, public officials' messages about their work are official records that must be kept, no matter which device they're on.{{< /alert >}}
 
-## 29.2 The Secure Room Rule
+## 30.2 The Secure Room Rule
 
 - **Rule:** No phones, smartwatches, tablets or laptops go into a room where a critical, confidential meeting is held. This applies to everyone, including your closest aides.
 - **In practice:** Collect all devices before the meeting and keep them outside the room, too far away to hear anything, in a locked box or drawer. If you really can't do without a device, let in only that one, and make sure everyone knows about it.
@@ -41,7 +42,7 @@ Experts call this **compartmentalization**: keeping things in separate boxes. If
 
 {{< alert level="warning" >}}One exception is enough to break the rule. If a single device stays in the room, the content of the meeting can leak. The rule only works if it applies to the boss as well.{{< /alert >}}
 
-## 29.3 Camera Covers
+## 30.3 Camera Covers
 
 - **Rule:** Keep the cameras of your laptops, tablets and phones covered when you aren't using them.
 - **Be careful with laptops:** Use a very thin cover or removable tape. Apple warns that closing a MacBook with a cover over the camera can damage the display, and says that any cover thicker than 0.1 mm must be removed before closing. Some laptops have a built-in shutter, which is the best solution.
@@ -49,13 +50,13 @@ Experts call this **compartmentalization**: keeping things in separate boxes. If
 
 A cover blocks the picture, but not the sound. The microphone can still hear you. That's why the secure room rule matters more than any sticker.
 
-## 29.4 Smartwatches and Wearables
+## 30.4 Smartwatches and Wearables
 
 - **Rule:** Smartwatches, fitness bands, wireless earbuds and smart glasses can carry a microphone, a camera, location data and messages, just like a phone.
 - **Rule:** The secure room rule covers them too. Nobody wears a smartwatch in a confidential meeting. Switching off Bluetooth isn't enough, because many watches have their own mobile connection or can record and sync later. Leave the watch outside.
 - **Rule:** Your watch knows your health, where you've been and what you do every day. Set a passcode on it, and keep your workout routes private. A jogging route that starts at your front door every morning shows where you live.
 
-## 29.5 Charging and Buying Safely
+## 30.5 Charging and Buying Safely
 
 - **Rule:** You're the only one who touches and charges your private phone.
 - **Don't** let a driver, an assistant or anyone else take it away to charge.

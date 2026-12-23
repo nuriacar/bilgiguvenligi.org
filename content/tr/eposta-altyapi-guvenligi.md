@@ -1,6 +1,7 @@
 ---
 title: 'E-posta Altyapı Güvenliği'
 description: 'SPF, DKIM, DMARC, BIMI, BEC savunması, e-posta altyapı sertleştirme, MTA-STS, TLS-RPT ve kurumsal e-posta güvenliği en iyi pratikleri.'
+lastmod: 2026-12-23
 hero: '/img/hero/mesajlasma.webp'
 ---
 
@@ -8,7 +9,7 @@ hero: '/img/hero/mesajlasma.webp'
 
 E-posta altyapı güvenliği, "kimin kim olduğu" belirsizliğini ortadan kaldırır. SPF (hangi IP'ler bizim adımıza mail atabilir), DKIM (imzalı mail), DMARC (politika uygulama), MTA-STS (TLS zorunluluğu) gibi standartlar, kurumunun mail adresini başkasının taklit etmesini zorlaştırır. Teknik kurulumdan önce farkındalık eğitimi; sonra sürekli izleme.
 
-## 53.1 BEC (Business Email Compromise)
+## 55.1 BEC (Business Email Compromise)
 
 E-posta altyapı güvenliğinin neden kritik olduğunu BEC (İş e-postası dolandırıcılığı, İng. Business Email Compromise) senaryoları gösterir.
 
@@ -22,7 +23,7 @@ E-posta altyapı güvenliğinin neden kritik olduğunu BEC (İş e-postası dola
 BEC saldırılarında çoğu zaman teknik zafiyet yok. Saldırgan, oltalama ile gelen kutusunu çaldığı kurumsal hesabı kullanır veya domaininizi taklit eden bir domain ile gönderir. SPF/DKIM/DMARC, domainini birebir taklit eden maillere karşı en güçlü teknik engeldir. Çalınmış hesaba ve benzer domaine karşı ise işe yaramaz.
 {{< /alert >}}
 
-## 53.2 E-posta Kimlik Doğrulama Standartları
+## 55.2 E-posta Kimlik Doğrulama Standartları
 
 ### SPF (Sender Policy Framework)
 
@@ -84,7 +85,7 @@ Mail transfer sırasında TLS (Aktarım Katmanı Güvenliği, İng. Transport La
 
 DMARC pass olan maillerde şirketinin logosu görünür. Marka güveni + inbox'ta öne çıkarma. Gmail, Yahoo, Apple Mail destekliyor. BIMI için DMARC `p=quarantine` veya `p=reject` zorunlu (kaydında hâlâ `pct` varsa 100 olmalı). Gmail ayrıca logon için sertifika ister: VMC (Verified Mark Certificate) veya CMC (Common Mark Certificate).
 
-## 53.3 E-posta Altyapısının Diğer Boyutları
+## 55.3 E-posta Altyapısının Diğer Boyutları
 
 ### Gönderen İtibarı (Sender Reputation)
 
@@ -114,7 +115,7 @@ Mail içeriğini uçtan uca şifrelemek (end-to-end encryption) için:
 
 Özellikle KVKK (Kişisel Verilerin Korunması Kanunu) kapsamında kişisel veri, finansal bilgi, sağlık verisi gönderiyorsan içerik şifrelemeyi varsayılan yap.
 
-## 53.4 BEC Savunması: Teknik + İnsan
+## 55.4 BEC Savunması: Teknik + İnsan
 
 E-posta standartları (SPF/DKIM/DMARC) sadece domaininizi taklit edenleri engeller. Ama saldırgan kurumsal hesabı çalarsa (oltalama ile) veya "lookalike domain" kullanırsa (örn. `şirket.com` yerine `sirket.com`), bu standartlar işe yaramaz. İnsan katmanı şart.
 
@@ -132,7 +133,7 @@ E-posta standartları (SPF/DKIM/DMARC) sadece domaininizi taklit edenleri engell
 - **CEO'dan "acil" mail gelince panikle hareket etme:** Aciliyet = kırmızı bayrak
 {{< /dodont >}}
 
-## 53.5 E-posta Gönderen Sağlayıcıları ve Sertleştirme
+## 55.5 E-posta Gönderen Sağlayıcıları ve Sertleştirme
 
 SaaS (Hizmet Olarak Yazılım, İng. Software as a Service) sağlayıcılar (Mailchimp, Sendgrid, AWS SES, Microsoft 365) senin adına mail atabilir. Her birini SPF/DKIM/DMARC kapsamına alın:
 

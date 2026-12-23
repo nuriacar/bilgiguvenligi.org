@@ -1,6 +1,7 @@
 ---
 title: 'Digital Legacy'
 description: 'What happens to your accounts, photos and crypto when you die: building an inventory, setting up legacy contacts, passing on passwords and the legal position.'
+lastmod: 2026-12-23
 slug: 'digital-legacy'
 hero: '/img/hero/dijital-miras.webp'
 ---
@@ -13,7 +14,7 @@ You have some Bitcoin. You have 50,000 followers on Instagram. You have ten year
 
 It helps while you're alive, too. Say you're in the hospital for two months and someone has to pay your bills.
 
-## 32.1 Make an Inventory
+## 33.1 Make an Inventory
 
 First you need to know what you have. It comes in three groups: money, social and personal. Write it all down, on paper or in a secure digital note.
 
@@ -45,7 +46,7 @@ Mark the accounts that matter most. Your main email is almost always number one,
 Keep two copies, one physical and one digital. The physical copy goes in a folder in a locked drawer or safe. The digital copy goes in the secure notes of your password manager or on an encrypted USB stick. The list says what you have and where it is. It has no passwords in it. Update it once a year and whenever you open or close an important account. Tell one person you trust where it is. They don't need to know what is in it: "my list of digital assets is in the grey folder" is enough.
 {{< /accordion >}}
 
-## 32.2 Set Up Your Accounts Now
+## 33.2 Set Up Your Accounts Now
 
 The big companies let you decide what happens to your account when you're gone. Set this up while you can.
 
@@ -72,7 +73,7 @@ Look for "deceased" or "legacy" in the help pages of the services that matter to
 One morning you learn that a close friend died a week ago. The two of you shared a Google Drive folder with ten years of projects and memories. It belongs to his account. His family can't sign in. They ask Google for the data and are told that it can't be shared without the right legal documents. It takes months. If your friend had set up Inactive Account Manager, the people he chose would have received a link to download the files once the waiting period was over. If he had also written down how to unlock his phone, it might have taken days.
 {{< /scenario >}}
 
-## 32.3 Passing On Passwords Safely
+## 33.3 Passing On Passwords Safely
 
 Passwords are the hardest part. If nobody can sign in, much of what you leave stays locked. But if you write them all on a piece of paper and leave it on your desk, anyone can read it today. You need something in between.
 
@@ -99,7 +100,7 @@ A password manager is an app that keeps all your passwords locked behind one mai
 - Don't keep the keys to your crypto wallet only in your head
 {{< /dodont >}}
 
-## 32.4 Crypto and Other Digital Assets
+## 33.4 Crypto and Other Digital Assets
 
 Crypto is the part where mistakes can't be fixed. If a bank account is forgotten, the bank still has the money and the heirs can claim it. If the keys to your own wallet are gone, nobody can bring the money back.
 
@@ -115,7 +116,7 @@ Make sure at least two people you trust know that a wallet exists. Don't give th
 
 {{< alert level="warning" >}}There's no "forgot my password" for a self-custody wallet. Lose the key and you lose everything. Anyone who offers your family a paid "crypto recovery" service is very likely a scammer.{{< /alert >}}
 
-## 32.5 The Legal Position
+## 33.5 The Legal Position
 
 Few countries have one clear law on this. Usually the normal inheritance rules apply, and then they run into privacy law and the platforms' own terms of use. As a rough guide, things that are worth money go to your heirs like any other property. Getting into accounts and messages is where it gets complicated.
 
@@ -168,7 +169,7 @@ One more thing: signing in with a dead person's password can break the terms of 
 Martin, a retired engineer, buys Bitcoin in 2018. He mentions it now and then at family dinners. When he dies in 2024, his family knows that the Bitcoin exists, but not whether it is on an exchange or in a wallet, which email address he used, or whether there is a recovery phrase. They write to three exchanges and get the same answer: we need documents and account details. While the paperwork drags on, the value multiplies, and nobody can touch it. A year later his daughter finds a small metal plate with 24 words among his tools. She had almost thrown it away. One line in an inventory would have been enough.
 {{< /scenario >}}
 
-## 32.6 If You Have Just Lost Someone
+## 33.6 If You Have Just Lost Someone
 
 If you're reading this because it has already happened, we're sorry. Take it slowly. Most things can wait.
 

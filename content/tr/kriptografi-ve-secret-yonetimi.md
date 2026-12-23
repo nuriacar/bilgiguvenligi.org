@@ -1,6 +1,7 @@
 ---
 title: 'Kriptografi ve Secret Yönetimi'
 description: 'Zayıf şifreleme algoritmaları, AES ve ChaCha20 ile veri şifreleme, secret management, anahtar yönetimi ve secret tarama araçları. Python cryptography kütüphanesi ile pratik örnekler.'
+lastmod: 2026-12-23
 hero: '/img/hero/hesap-parola.webp'
 ---
 
@@ -12,7 +13,7 @@ Kriptografi, veriyi okunamaz hale getirip yalnızca doğru anahtara sahip kişin
 
 **Hızlı ipucu:** Kod tabanında `grep -rinE "md5|sha-?1|\bdes\b|3des|rc4|ecb" .` çalıştır. Çıkan her satırda kırılmış bir algoritma kullanılıyor olabilir.
 
-## 62.1 Zayıf Şifreleme Algoritmaları
+## 66.1 Zayıf Şifreleme Algoritmaları
 
 Bazı algoritmalar kırılmıştır ve artık güvenli değildir. Üretimde kullanılmaları yasaktır.
 
@@ -30,7 +31,7 @@ Bazı algoritmalar kırılmıştır ve artık güvenli değildir. Üretimde kull
 ECB (Electronic Codebook) modunda şifrelenen veride desenler görünür. Ünlü "ECB pingvin" örneği: bir pingvin resmi ECB ile şifrelendiğinde, şifreli veride pingvinin silueti hâlâ görülebilir. ECB ASLA kullanılmamalıdır. Her zaman GCM (hem şifreler hem bütünlük sağlar) veya CBC + HMAC (Anahtarlı Özet Doğrulama Kodu, İng. Hash-based Message Authentication Code) kullan.
 {{< /alert >}}
 
-## 62.2 Veri Şifreleme (Rest vs Transit)
+## 66.2 Veri Şifreleme (Rest vs Transit)
 
 Veriyi iki yerde şifrelemen gerekir: dururken (at rest) ve hareket halindeyken (in transit).
 
@@ -125,7 +126,7 @@ decrypted = aesgcm.decrypt(nonce, ciphertext, associated_data=None)
 Hayır. TDE (Transparent Data Encryption) disk seviyesinde şifreler. Disk fiziksel olarak çalınırsa veri korunur. Ama saldırgan veritabanına SQL injection ile sızarsa, TDE bir işe yaramaz çünkü veritabanı veriyi şifresi çözülmüş halde verir. Uygulama seviyesi şifreleme, veriyi veritabanına yazılmadan önce şifreler. Sızan saldırgan şifreli veriyi görür, anahtarsız okuyamaz. İkisini birlikte kullan: TDE disk için, uygulama şifrelemesi veri için.
 {{< /accordion >}}
 
-## 62.3 Koddaki Secret'lar
+## 66.3 Koddaki Secret'lar
 
 En yaygın ve en tehlikeli güvenlik hatası: API anahtarları, parolalar ve bağlantı string'lerinin koda gömülmesidir.
 
@@ -220,7 +221,7 @@ Vault'un avantajları:
 - Secret'ı loglama, hata mesajında gösterme
 {{< /dodont >}}
 
-## 62.4 Key Management
+## 66.4 Key Management
 
 Şifreleme anahtarları (encryption key), şifrelenmiş veriden daha değerlidir. Anahtarınız sızarsa, tüm şifreli veri deşifre olur. Anahtar yönetimi şifrelemeden daha zor ve daha önemlidir.
 
@@ -286,7 +287,7 @@ Cloud alternatifleri:
 - Azure Key Vault
 - HashiCorp Vault (self-hosted)
 
-## 62.5 Secret Tarama Araçları
+## 66.5 Secret Tarama Araçları
 
 Koda gömülmüş secret'ları otomatik tespit eden araçlar:
 
@@ -330,6 +331,10 @@ repos:
 ```
 
 Bu yapılandırma ile her `git commit` öncesinde otomatik olarak secret taraması yapılır. detect-secrets için önce bir kez `detect-secrets scan > .secrets.baseline` çalıştır. Secret bulunursa commit engellenir. Ama hook geliştiricinin bilgisayarında çalışır ve atlanabilir (`--no-verify`); bu yüzden aynı taramayı CI'da ve GitHub push protection ile de yap.
+
+{{< own-tool >}}
+**[Keyik](https://timurg.org/tr/products/keyik):** Kodda ve Git geçmişinde gizli anahtar arar, editör eklentisi sen yazarken uyarır. İstersen kart numarası, IBAN ve T.C. kimlik numarası gibi kişisel verileri de bulur ve raporda maskeler.
+{{< /own-tool >}}
 
 {{< accordion question="Secret'ı git history'sinden nasıl silerim?" id="git-secret-sil" >}}
 Bir secret'ı commit ettiysen ve sonra sildin, git history'sinde hâlâ durur. `git rm` veya sonraki commit'te silme, history'den kaldırmaz. Çözüm: `git filter-repo` veya `BFG Repo-Cleaner` kullan (git, eski `filter-branch` komutunu artık önermiyor). Ama bu, tüm commit hash (özet)'lerini değiştirir. Herkesin yeniden clone yapması gerekir. İlk ve en önemli adım: secret'ı hemen rotate et (yeni anahtar üret, eskisini iptal et). Eski secret history'de kalsa bile artık işe yaramaz.

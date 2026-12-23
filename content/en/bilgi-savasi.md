@@ -1,6 +1,7 @@
 ---
 title: 'Information Warfare, Influence Operations and Public Defense'
 description: 'How information warfare, influence operations and reflexive control work, which tactics appear around elections, and how to defend yourself.'
+lastmod: 2026-12-23
 slug: 'information-warfare'
 hero: '/img/hero/bilgi-savasi.webp'
 ---
@@ -11,7 +12,7 @@ A message lands on your phone: "Your polling place has moved. Tap to find the ne
 
 {{< alert level="warning" >}}When you share a story without checking its source, you can become a tool in someone else's operation. You're responsible for what you pass on.{{< /alert >}}
 
-## 36.1 War Has Changed
+## 38.1 War Has Changed
 
 War used to mean tanks and aircraft. Today, a country can be weakened without sending a single soldier. If you can bend what people believe, they'll make the choice you want and think it was their own idea.
 
@@ -19,7 +20,7 @@ This is called **hybrid warfare**: getting what you want with a mix of economic 
 
 **It comes from outside and from inside.** Foreign states aren't the only ones who do this. Governments, opposition groups, business interests and other organized groups can use the same tricks at home. The goal is always the same: to steer what people believe and what they decide. Whoever is behind it, your defense doesn't change: use your head, doubt, check, and ask questions.
 
-## 36.2 A True Story: Crimea, 2014
+## 38.2 A True Story: Crimea, 2014
 
 In late February 2014, armed men in uniforms without insignia appeared in Crimea, a region of Ukraine. People called them "little green men." Russian state television presented events as local people choosing to join Russia. The men were in fact Russian soldiers, and the operation had been planned.
 
@@ -27,7 +28,7 @@ Some people believed what they saw on television. By the time the outside world 
 
 One text comes up often in this discussion: a 2013 article by Valery Gerasimov, chief of Russia's General Staff. He wrote that the rules of war had changed and that non-military methods had become more important. Some commentators called this the "Gerasimov Doctrine." Mark Galeotti, the expert who coined the term, later apologized for it and said no such doctrine exists. It's a useful lesson in itself: a catchy label can travel further than the facts.
 
-## 36.3 Reflexive Control: Getting You to Decide Against Yourself
+## 38.3 Reflexive Control: Getting You to Decide Against Yourself
 
 **Reflexive control** is a concept from Soviet and Russian military theory. It means feeding your opponent carefully prepared information, so that they choose, all by themselves, exactly what you wanted. In short: someone gives you false information, and you make a bad decision based on it.
 
@@ -40,7 +41,7 @@ One text comes up often in this discussion: a 2013 article by Valery Gerasimov, 
 - **Divisive message:** A baseless story that "the party is splitting and the founders are leaving" damages trust inside a campaign.
 - **Urgency:** "Share this now or we lose!" pushes you to act before you think. This is one of the most common manipulation tactics of all.
 
-## 36.4 Social Chaos and Polarization as a Weapon
+## 38.4 Social Chaos and Polarization as a Weapon
 
 One of the most effective hybrid tools is turning a society against itself. The aim may not be to support one side at all. It may be to destroy people's trust in each other.
 
@@ -55,13 +56,13 @@ One of the most effective hybrid tools is turning a society against itself. The 
 
 **Real event: lookalike domains.** The hacking group known as APT28, which Western governments attribute to Russian military intelligence, targeted NATO, the OSCE and governments in the Caucasus and Eastern Europe. Investigators found domains built to look like the real thing: nato.nshq.in (the real one was nshq.nato.int), login-osce.org (real: osce.org) and qov.hu.com (real: gov.hu, with the "g" swapped for a "q"). That's how many of these operations work. People believe the fake because it copies someone they already trust.
 
-## 36.5 How Does This Affect Ordinary People?
+## 38.5 How Does This Affect Ordinary People?
 
 - People can no longer tell which news is real. They say "I don't know what to believe" and give up on voting.
 - Others assume that everything they see on social media is true, and spread false information further.
 - Many slide into "they're all the same anyway." That's often the real goal: people who give up and stay home.
 
-## 36.6 What Should You Do?
+## 38.6 What Should You Do?
 
 - **Watch for emotional triggers:** If a story makes you furious, frightened or overjoyed, stop. That reaction may be exactly what it was designed for.
 - **Check the source:** Who is spreading this? A known organization, or a nameless account?

@@ -1,6 +1,7 @@
 ---
 title: 'Risk Kategorileri ve Değerlendirme'
 description: 'BT risk kategorileri, risk tanımlama yöntemleri, niteliksel ve niceliksel risk değerlendirme.'
+lastmod: 2026-12-23
 hero: '/img/hero/acil-durum-karti.webp'
 ---
 
@@ -8,7 +9,7 @@ Riskleri tanımladın. Şimdi sıra onları sıralamada. Her risk aynı önceli�
 
 **Özlü kural:** Kaynak sınırlı, risk sonsuz. Önceliklendirmeyen, her yere yarım dokunur.
 
-## 45.1 Risk Kategorileri
+## 47.1 Risk Kategorileri
 
 BT risklerini kategorize etmek, gözden kaçanı önler. Başlıca kategoriler:
 
@@ -52,7 +53,7 @@ Kurumun hedeflerine ulaşmasını engelleyebilecek yanlış kararlar. Değişen 
 Eski altyapılar, modernize edilemeyen sistemler. Sorunsuz çalışan ama güncellenemez hale gelmiş miras sistemler.
 {{< /accordion >}}
 
-## 45.2 Risk Tanımlama Yöntemleri
+## 47.2 Risk Tanımlama Yöntemleri
 
 Riskleri tespit etmek için kullanılan başlıca yöntemler:
 
@@ -68,7 +69,7 @@ Riskleri tespit etmek için kullanılan başlıca yöntemler:
 Riskler tek başına oluşmaz; bir risk diğerlerini doğurur. Buluta geçiş bir fırsattır ama beraberinde personel eğitimi, kontrol eksikliği, gizlilik ve uyumluluk sorunlarını getirir. Bir riski değerlendirirken "bu hangi riskleri tetikler?" sorusunu sor.
 {{< /alert >}}
 
-## 45.3 Niteliksel ve Niceliksel Değerlendirme
+## 47.3 Niteliksel ve Niceliksel Değerlendirme
 
 İki farklı değerlendirme yöntemi vardır:
 
@@ -124,7 +125,7 @@ Kurumun veri merkezini buluta taşımayı planlıyor. Risk kategorilerini sistem
 - Sonuçları yönetime sundum
 {{< /checklist >}}
 
-## 45.4 Bilgi Kontrolü
+## 47.4 Bilgi Kontrolü
 
 {{< accordion question="S3. Asgari ücretten hallice maaş verdiğiniz personele zam yapmak yerine, lüks otellerde şirket eğlencesi düzenlemek aşağıdaki risk kategorilerinden hangisine girmez?" id="test-44-s3" >}}
 

@@ -1,6 +1,7 @@
 ---
 title: 'İnternet Tarayıcı Güvenliği'
 description: 'Tarayıcı ayarları, eklentiler, çerezler, HTTPS, gizli sekme, reklam engelleyici ve tarama alışkanlıkları.'
+lastmod: 2026-12-23
 hero: '/img/hero/internet-tarayici-guvenligi.webp'
 ---
 

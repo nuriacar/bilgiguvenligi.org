@@ -1,6 +1,7 @@
 ---
 title: 'Yapay Zeka Tehditleri'
 description: 'AI destekli phishing, ses klonlama dolandırıcılığı, ChatGPT veri sızıntısı, yapay zeka ile güçlendirilmiş sosyal mühendislik ve savunma stratejileri.'
+lastmod: 2026-12-23
 hero: '/img/hero/obje-maske.webp'
 ---
 

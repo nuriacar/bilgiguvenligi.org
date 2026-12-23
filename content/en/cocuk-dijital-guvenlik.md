@@ -1,6 +1,7 @@
 ---
 title: 'Children''s Digital Safety'
 description: 'Protecting children online: what to do at each age, the most common attacks, sextortion and an emergency protocol for parents.'
+lastmod: 2026-12-23
 slug: 'childrens-digital-safety'
 hero: '/img/hero/cocuk-dijital-guvenlik.webp'
 ---
@@ -11,7 +12,7 @@ Online, children are the easiest ones in the family to hurt. Attackers come to t
 
 {{< alert level="warning" >}}If a child is in immediate danger, call the emergency number: 112 in the EU, 999 in the UK, 911 in the US and Canada. In many European countries children can call the child helpline free of charge on 116 111. In the UK, Childline is on 0800 1111. For other countries, look at childhelplineinternational.org.{{< /alert >}}
 
-## 34.1 What to Do at Each Age
+## 36.1 What to Do at Each Age
 
 **Before school (0 to 6):**
 - When you share photos of your child, hide the face or don't share them publicly at all. Strangers can copy them and misuse them.
@@ -46,7 +47,7 @@ Online, children are the easiest ones in the family to hurt. Attackers come to t
 Look up the current rule where you live.
 {{< /alert >}}
 
-## 34.2 How Children Are Attacked
+## 36.2 How Children Are Attacked
 
 **Phishing inside games:** A message in the game promises free skins, coins or a cheat code. The link opens a fake sign-in page that steals the password, or a harmful app.
 
@@ -69,7 +70,7 @@ Look up the current rule where you live.
 
 If your child talks about not wanting to live or about hurting themselves, treat it as an emergency and get help right away.
 
-## 34.3 Emergency Protocol for a Child's Device
+## 36.3 Emergency Protocol for a Child's Device
 
 If you notice any of these, take a closer look:
 - The battery runs down fast or the phone suddenly uses more data

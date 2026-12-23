@@ -1,6 +1,7 @@
 ---
 title: 'Other Critical Web Vulnerabilities'
 description: 'SSRF, mass assignment, insecure deserialization, security misconfiguration, frontend framework security (React, Angular, Vue) and the rest of the OWASP Top 10.'
+lastmod: 2026-12-23
 slug: 'other-web-vulnerabilities'
 hero: '/img/hero/internet-tarayici-guvenligi.webp'
 ---
@@ -9,7 +10,7 @@ We covered SQL injection, XSS and CSRF in [Injection Attacks and Defense](/en/in
 
 This chapter gathers the critical web vulnerabilities that [Injection Attacks and Defense](/en/injection-attacks/) and [Authentication and Session Management](/en/authentication-and-sessions/) leave out: SSRF, mass assignment, insecure deserialization, security misconfiguration and frontend framework security. For each one you get a wrong and a right version in code.
 
-## 59.1 SSRF (Server-Side Request Forgery)
+## 62.1 SSRF (Server-Side Request Forgery)
 
 SSRF turns your server into a proxy for the attacker. The attacker asks the server to make a request on their behalf. Because the server sits behind the firewall, it can reach things the attacker can't reach directly: internal services, cloud metadata, admin interfaces.
 
@@ -93,7 +94,7 @@ def fetch_avatar():
 SSRF is critical in cloud environments. If your AWS servers still accept IMDSv1, a single SSRF flaw can hand over the server's credentials. Require IMDSv2, which asks for a token obtained with a PUT request, by setting `HttpTokens=required` for the metadata service. Other cloud providers have metadata services too, so check their settings as well.
 {{< /alert >}}
 
-## 59.2 Mass Assignment (Overposting)
+## 62.2 Mass Assignment (Overposting)
 
 This flaw comes from a framework "convenience": form data is assigned to the model automatically. The attacker adds an extra field to the request, `is_admin=true`. The server processes that field too, and the user becomes an admin.
 
@@ -151,7 +152,7 @@ class RegisterDTO(BaseModel):
 - **Don't treat mass assignment as a "minor" bug:** Admin rights, free premium accounts and changed email addresses all come from here
 {{< /dodont >}}
 
-## 59.3 Insecure Deserialization
+## 62.3 Insecure Deserialization
 
 Serialization turns an object into data you can store or send. Deserialization turns it back into an object. If you deserialize data you can't trust, an attacker may be able to run code on your server.
 
@@ -212,7 +213,7 @@ def session_data():
 pickle.loads() with untrusted data means remote code execution. It's one of the easiest ways to hand your server to an attacker. Never read user data with pickle. Use JSON or Protobuf. If the data is kept on the user's side, as in a cookie, always sign it.
 {{< /alert >}}
 
-## 59.4 Security Misconfiguration
+## 62.4 Security Misconfiguration
 
 Misconfiguration is second in the OWASP Top 10:2025 (A02). Here the code has no flaw, but the system is vulnerable anyway.
 
@@ -237,6 +238,44 @@ app.config['DEBUG'] = False
 app.config['SECRET_KEY'] = os.environ['SECRET_KEY']  # strong, from an env var
 CORS(app, origins=['https://example.com'], supports_credentials=True)
 ```
+
+### Security Headers and CSP
+
+Your server can tell the browser "allow these things on this page and block the rest". It does that with response headers. The strongest one is **CSP** (Content Security Policy). It stops a script that has slipped into your page from running. It's the second door against XSS. The first is still escaping your output.
+
+```python
+import secrets
+from flask import g
+
+@app.before_request
+def create_nonce():
+    g.csp_nonce = secrets.token_urlsafe(16)  # New for every request
+
+@app.after_request
+def security_headers(response):
+    response.headers['Content-Security-Policy'] = (
+        "default-src 'self'; "
+        f"script-src 'self' 'nonce-{g.csp_nonce}'; "
+        "object-src 'none'; base-uri 'self'; form-action 'self'; "
+        "frame-ancestors 'none'"  # No other site can open your page in a frame
+    )
+    response.headers['X-Content-Type-Options'] = 'nosniff'
+    response.headers['Referrer-Policy'] = 'strict-origin-when-cross-origin'
+    response.headers['Strict-Transport-Security'] = 'max-age=31536000'
+    return response
+```
+
+In your template, give your own inline script the same value: `<script nonce="{{ g.csp_nonce }}">`. A script added by an attacker can't know the value, so it doesn't run.
+
+| Header | What it does |
+|--------|--------------|
+| `Content-Security-Policy` | Decides where scripts, images and frames may come from |
+| `frame-ancestors` (part of CSP) | Prevents clickjacking. Add `X-Frame-Options: DENY` for old browsers |
+| `Strict-Transport-Security` | Tells the browser to always use HTTPS for this site. Don't add `includeSubDomains` until your subdomains are ready |
+| `X-Content-Type-Options: nosniff` | Stops the browser from guessing file types |
+| `Referrer-Policy` | Shortens what other sites learn about the page a visitor came from |
+
+**How do you add it to a live site?** Start with the name `Content-Security-Policy-Report-Only`. The browser won't block anything, it only writes to the console. See what would break, fix it, then switch to the real header. If you put `'unsafe-inline'` in `script-src`, you lose most of the protection CSP gives you against XSS.
 
 ### Docker and Container Misconfiguration
 
@@ -268,7 +307,7 @@ CMD ["gunicorn", "--bind", "0.0.0.0:8000", "app:app"]
 
 In a Dockerfile, a comment needs its own line. If you write `USER appuser  # not root`, Docker takes the comment for part of the instruction and the build fails. Add `.env` and the `.git` folder to your `.dockerignore` file.
 
-## 59.5 Frontend Framework Security
+## 62.5 Frontend Framework Security
 
 Modern frontend frameworks (React, Vue, Angular) give you basic protection against XSS, but their "bypass" features are dangerous.
 
@@ -330,7 +369,7 @@ One rule covers all three frameworks: read "bypass" as "danger". `dangerouslySet
 
 There's one more trap that automatic escaping doesn't cover: links. If a user can set the target of a link, they can enter an address that starts with `javascript:`. Accept only `https:` (and `mailto:` if you need it).
 
-## 59.6 How This Maps to the OWASP Top 10
+## 62.6 How This Maps to the OWASP Top 10
 
 The numbers below follow the **OWASP Top 10:2025**. The order was different in the 2021 edition: SSRF, for example, was a category of its own (A10:2021), and injection was A03:2021. When you read an older report, check its year.
 

@@ -1,0 +1,6 @@
+{{- /* Site yazarının geliştirdiği araçların tanıtımı. Yakınlık açıklaması her kutuda zorunlu olarak basılır. */ -}}
+<div role="note" aria-label="{{ T "own_tool" }}" class="own-tool">
+  <div class="own-tool-label">{{ T "own_tool" }}</div>
+  {{ partial "inner.html" (dict "inner" .Inner "page" .Page) }}
+  <p class="own-tool-note">{{ T "own_tool_note" }}</p>
+</div>

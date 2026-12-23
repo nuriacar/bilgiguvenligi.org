@@ -1,6 +1,7 @@
 ---
 title: 'Cihaz Güvenliği'
 description: 'Telefon kilidi, biyometrik güvenlik, uygulama izinleri, güncellemeler, Bluetooth, USB ve SIM kart güvenliği.'
+lastmod: 2026-12-23
 hero: '/img/hero/cihaz-guvenligi.webp'
 ---
 

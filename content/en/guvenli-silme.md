@@ -1,6 +1,7 @@
 ---
 title: 'Secure Erase and Device Handover'
 description: 'How to clear your data safely before you sell, give away, donate or recycle a phone, tablet or computer.'
+lastmod: 2026-12-23
 slug: 'secure-erase'
 hero: '/img/hero/guvenli-silme.webp'
 ---

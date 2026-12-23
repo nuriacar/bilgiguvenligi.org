@@ -1,6 +1,7 @@
 ---
 title: 'Güvenli Ödeme ve Alışveriş'
 description: 'Online alışveriş, kredi kartı kullanımı ve dijital ödemelerde güvenlik. Sahte siteler, ödeme dolandırıcılıkları ve korunma yöntemleri.'
+lastmod: 2026-12-23
 hero: '/img/hero/guvenli-odeme.webp'
 ---
 

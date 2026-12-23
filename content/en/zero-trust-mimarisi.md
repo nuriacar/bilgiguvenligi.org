@@ -1,6 +1,7 @@
 ---
 title: 'Zero Trust Architecture'
 description: 'Zero trust principles, NIST SP 800-207, "never trust, always verify", identity-centric design, microsegmentation, ZTNA and life after the VPN.'
+lastmod: 2026-12-23
 slug: 'zero-trust-architecture'
 hero: '/img/hero/eklenti-ve-uygulama-izinleri.webp'
 ---
@@ -9,7 +10,7 @@ The old logic was "inside is safe, outside is dangerous." Anyone who got onto th
 
 Zero trust is the philosophy of "never trust, always verify." Unlike classic perimeter security (firewall, VPN), it checks every access request, whether it comes from inside or outside. The reference document is NIST SP 800-207 (August 2020). It describes an architecture that shifts the focus from the network perimeter to users, devices and resources. For hands-on examples, NIST published the practice guide SP 1800-35 in June 2025.
 
-## 52.1 "Never Trust, Always Verify"
+## 54.1 "Never Trust, Always Verify"
 
 Classic security: "Anyone who comes through the door is family." Once inside, they go wherever they like.
 
@@ -23,7 +24,7 @@ In practice, this philosophy rests on the following assumptions:
 4. **Verification is continuous:** Signing in once isn't enough. When the context changes (location, device, behavior), access is reassessed.
 5. **Least privilege:** A user reaches only the resource needed for the task. Not "all servers" but "only the finance database, read only, for one hour."
 
-## 52.2 Three Pillars of Zero Trust
+## 54.2 Three Pillars of Zero Trust
 
 Models differ in how many pillars they count. These three are the ones to start with.
 
@@ -61,7 +62,7 @@ The resource being accessed.
 **Zero trust (ZTNA):** The employee connects through a ZTNA client and requests access only to the finance app. The system asks: (1) Has the user passed MFA? (2) Is this a company device, and is it up to date? (3) Is the location normal? (4) Is it within working hours? If everything checks out, only the finance app opens. The other systems aren't even visible. If something looks wrong, access is refused or the session is ended automatically.
 {{< /scenario >}}
 
-## 52.3 The Tenets of NIST SP 800-207
+## 54.3 The Tenets of NIST SP 800-207
 
 NIST's zero trust publication sets out seven tenets. In short:
 
@@ -73,7 +74,7 @@ NIST's zero trust publication sets out seven tenets. In short:
 6. Authentication and authorization are dynamic and strictly enforced before access is allowed
 7. The organization collects as much information as possible about assets, network and communications, and uses it to improve security
 
-## 52.4 Roadmap
+## 54.4 Roadmap
 
 Zero trust is a transformation, not a project with an end date. It happens in stages.
 
@@ -93,7 +94,7 @@ Zero trust is a transformation, not a project with an end date. It happens in st
 Zero trust isn't a product, and you can't buy it off the shelf, whatever the brochure says. It's an architectural philosophy in which several solutions work together across identity, devices and network.
 {{< /alert >}}
 
-## 52.5 ZTNA Solutions
+## 54.5 ZTNA Solutions
 
 There's a broad choice of ZTNA products that can replace a VPN. These are examples, not recommendations:
 
@@ -122,7 +123,7 @@ What ZTNA does better than a VPN:
 - **Don't forget old devices:** Industrial control systems, IoT and medical devices are part of zero trust too
 {{< /dodont >}}
 
-## 52.6 Zero Trust, Data Protection Law and ISO/IEC 27001
+## 54.6 Zero Trust, Data Protection Law and ISO/IEC 27001
 
 No data protection law orders you to adopt zero trust. But both the GDPR (Article 32) and KVKK (Article 12) require technical and organizational measures appropriate to protecting personal data, and zero trust helps you meet and document that duty. It also maps directly to controls in Annex A of ISO/IEC 27001:2022:
 

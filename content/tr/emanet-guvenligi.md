@@ -1,6 +1,7 @@
 ---
 title: 'Emanet Güvenliği'
 description: 'Telefonunu başkasına verirken veya devrederken alman gereken güvenlik önlemleri.'
+lastmod: 2026-12-23
 hero: '/img/hero/emanet-guvenligi.webp'
 ---
 

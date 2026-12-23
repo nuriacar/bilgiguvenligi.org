@@ -1,6 +1,7 @@
 ---
 title: 'Bulut Güvenliği'
 description: 'AWS, GCP, Azure bulut güvenliği, shared responsibility model, IAM policy, S3 bucket güvenliği, cloud misconfiguration ve CSPM.'
+lastmod: 2026-12-23
 hero: '/img/hero/veri-paylasimi.webp'
 ---
 
@@ -8,7 +9,7 @@ hero: '/img/hero/veri-paylasimi.webp'
 
 Bulut güvenliğinin kalbi "shared responsibility" (sorumluluk paylaşımı) prensibi. AWS/GCP/Azure bulutun *alt yapısını* güvenli tutar; sen *üzerinde ne çalıştırdığını, nasıl yapılandırdığını* güvenli tutarsın. En kritik 3 alan: IAM (kimlik ve erişim), depolama (bucket public mi?), misconfiguration (açık yönetim paneli, debug, default credentials). CSPM araçları sürekli tarama yapar.
 
-## 60.1 Shared Responsibility Model
+## 64.1 Shared Responsibility Model
 
 Bulut sağlayıcısı (AWS/GCP/Azure) ve müşteri arasında sorumluluk paylaşılır. Hangi katmanda kimin ne yaptığını bilmek kritik.
 
@@ -30,7 +31,7 @@ Bulut sağlayıcısı (AWS/GCP/Azure) ve müşteri arasında sorumluluk paylaş�
 Serverless (Lambda, Cloud Functions) veya yönetilen servis (S3, DynamoDB) kullanırsan, OS sorumluluğu sağlayıcıya kayar. Ama "veriye kim erişiyor", "policy nasıl" yine senin sorumluluğun. Sorumluluk kaybolmaz, sadece katman değiştirir.
 {{< /alert >}}
 
-## 60.2 IAM (Kimlik ve Erişim Yönetimi, İng. Identity and Access Management)
+## 64.2 IAM (Kimlik ve Erişim Yönetimi, İng. Identity and Access Management)
 
 Bulut güvenliğinin en zayıf noktalarından biri IAM'dir. Yanlış yazılmış bir policy, tüm hesabı savunmasız bırakır.
 
@@ -85,7 +86,7 @@ Buradaki `//` satırları açıklama içindir. JSON yorum kabul etmez; policy'yi
 Sızma testçisi bir web açığı (SSRF) buluyor. Sunucudan AWS metadata çekiyor: `http://169.254.169.254/latest/meta-data/iam/security-credentials/web-app-role`. Eğer IMDSv1 açıksa, credential doğrudan geliyor. Sızmacı bu credential ile AWS API'sine (Uygulama Programlama Arayüzü, İng. Application Programming Interface) gidiyor: `aws s3 ls` — tüm bucket'lar. `aws iam list-roles` — tüm role'ler. `aws lambda list-functions` — tüm fonksiyonlar. Eğer `web-app-role` geniş yetkiliyse, sızmacı tüm hesabı dakikalar içinde ele geçirir. IMDSv2 bu saldırıyı büyük ölçüde engeller, least privilege ise başarılı olursa zararı sınırlar.
 {{< /scenario >}}
 
-## 60.3 Storage Güvenliği (S3 / Blob / GCS)
+## 64.3 Storage Güvenliği (S3 / Blob / GCS)
 
 Storage bucket'ları, bulut ihlallerinde en sık görülen kaynaklardandır. Bir public bucket = tüm veri sızdı.
 
@@ -150,7 +151,7 @@ AWS S3 için Account-level ve Bucket-level Block Public Access mutlaka açık. B
 - **In-transit:** HTTPS zorunlu (PreSignedURL ile distribution)
 - **KMS:** Customer managed key + key rotation policy + key usage audit
 
-## 60.4 Misconfiguration Tipleri
+## 64.4 Misconfiguration Tipleri
 
 Bulut güvenlik olaylarının önemli bir bölümü misconfiguration (yanlış yapılandırma) kaynaklıdır.
 
@@ -183,7 +184,7 @@ Bulut güvenlik olaylarının önemli bir bölümü misconfiguration (yanlış y
 - **Uzun ömürlü access key oluşturma:** Sızarsa sen fark edene kadar geçerli kalır
 {{< /dodont >}}
 
-## 60.5 CSPM (Bulut Güvenliği Duruş Yönetimi, İng. Cloud Security Posture Management)
+## 64.5 CSPM (Bulut Güvenliği Duruş Yönetimi, İng. Cloud Security Posture Management)
 
 CSPM araçları, bulut hesabınızı sürekli tarar ve misconfiguration'ları raporlar.
 
@@ -205,7 +206,7 @@ CSPM'nin tipik bulguları:
 
 Bu bulgular GitLab/Jira ticket'ına çevrilip düzeltilmeli. CSPM sadece bulur, düzelten insandır.
 
-## 60.6 Cloud-Native Güvenlik Mimarisi
+## 64.6 Cloud-Native Güvenlik Mimarisi
 
 Bulut için yeniden düşün:
 

@@ -1,6 +1,7 @@
 ---
 title: 'Erişim Kontrolü ve API Güvenliği'
 description: 'RBAC, ABAC erişim kontrol modelleri, IDOR, path traversal, CORS ve API rate limiting. Python kod örnekleri ile güvenli erişim kontrolü ve API güvenliği mimarisi.'
+lastmod: 2026-12-23
 hero: '/img/hero/eklenti-ve-uygulama-izinleri.webp'
 ---
 
@@ -12,7 +13,7 @@ Kimlik doğrulama (authentication) "kimsin?" sorusunu sorar. Erişim kontrolü (
 
 **Hızlı ipucu:** API uç noktalarında `/api/users/{id}` desenini ara. `{id}` değiştirildiğinde başka kullanıcının verisi geliyorsa, IDOR açığı var demektir.
 
-## 58.1 Erişim Kontrol Modelleri
+## 60.1 Erişim Kontrol Modelleri
 
 Dört temel erişim kontrol modeli vardır:
 
@@ -72,7 +73,7 @@ def delete_user(id):
 RBAC tasarımında "en az rol" prensibi uygula. Bir kullanıcıya "admin" vermek kolaydır, geri almak zordur. Önce "viewer" ver, ihtiyaç oldukça yetkiyi artır. Role escalation (yetki tırmanması) en yaygın insider tehdit vektörüdür.
 {{< /alert >}}
 
-## 58.2 IDOR (Insecure Direct Object Reference)
+## 60.2 IDOR (Insecure Direct Object Reference)
 
 IDOR, bir kullanıcının kendi yetkisi dışındaki kaynağa doğrudan erişmesidir. Sistem "kullanıcı giriş yapmış" der ve hiç "bu kaynağa yetkisi var mı?" diye sormaz.
 
@@ -125,7 +126,7 @@ class Order(db.Model):
     user_id = db.Column(db.Integer, db.ForeignKey('users.id'))
 ```
 
-## 58.3 Path Traversal
+## 60.3 Path Traversal
 
 Path traversal, saldırganın dosya sisteminde yetkisiz dizinlere erişmesidir. Uygulama, kullanıcıdan dosya adı alır ve dosyayı okur. Saldırgan `../../etc/passwd` gönderirse, uygulama istemeden işletim sistemi dosyasını okur.
 
@@ -185,7 +186,7 @@ def download_file(filename):
 2. `Path.resolve()` ile `..` simgelerini çöz
 3. Çözülmüş yol taban dizin içinde mi, `is_relative_to()` ile kontrol et (Python 3.9+)
 
-## 58.4 CORS Güvenliği
+## 60.4 CORS Güvenliği
 
 CORS (Cross-Origin Resource Sharing), bir tarayıcının başka bir alan adından API'ye istek göndermesine izin veren mekanizmadır. Varsayılan olarak tarayıcı, "same-origin policy" uygular: `app.com` sitesi sadece `app.com` API'sinin yanıtlarını okuyabilir. `evil.com` sitesindeki JavaScript, `app.com` API'sinin yanıtını okuyamaz. Dikkat: basit istekler (örneğin form POST) yine de sunucuya ulaşır, bu yüzden CORS CSRF (Siteler Arası İstek Sahteciliği, İng. Cross-Site Request Forgery) koruması değildir.
 
@@ -240,7 +241,7 @@ def add_cors_headers(response):
 CORS, tarayıcı güvenlik mekanizmasıdır. Tarayıcı olmayan istemciler (curl, Postman, mobil uygulama) CORS'a takılmaz. CORS'u "API güvenliği" sanma; CORS sadece "başka sitenin JavaScript'i benim API'me istek atabilir mi?" sorusunu yanıtlar. Gerçek API güvenliği için kimlik doğrulama ve rate limiting şarttır.
 {{< /alert >}}
 
-## 58.5 API Rate Limiting ve Güvenliği
+## 60.5 API Rate Limiting ve Güvenliği
 
 Rate limiting, bir kullanıcının (veya IP'nin) belirli süre içinde yapabileceği istek sayısını sınırlar. Brute force, credential stuffing (kimlik bilgisi doldurma) ve DDoS (Dağıtık Hizmet Engelleme, İng. Distributed Denial of Service) saldırılarına karşı ilk savunma hattıdır.
 

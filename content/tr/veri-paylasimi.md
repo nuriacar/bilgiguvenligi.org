@@ -1,6 +1,7 @@
 ---
 title: 'Güvenli Veri ve Dosya Paylaşımı'
 description: 'Kaybolan mesajlar, dosya güvenliği, VPN, şifreli dosya paylaşım araçları ve güvenli iletişim protokolleri.'
+lastmod: 2026-12-23
 hero: '/img/hero/veri-paylasimi.webp'
 ---
 

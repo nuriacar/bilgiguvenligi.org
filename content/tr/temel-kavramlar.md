@@ -1,6 +1,7 @@
 ---
 title: 'Temel Kavramlar'
 description: 'Bilgi güvenliğinin temel çerçevesi: CIA üçgeni, doğru bilinen yanlışlar, temel terimler ve günlük güvenlik alışkanlıkları.'
+lastmod: 2026-12-23
 hero: '/img/hero/temel-kavramlar.webp'
 ---
 

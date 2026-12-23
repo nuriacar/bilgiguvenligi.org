@@ -1,6 +1,7 @@
 ---
 title: 'Authentication and Session Management'
 description: 'Password storage with bcrypt and Argon2, session management, JWT security, OAuth 2.0, MFA and passkeys, with Python examples of secure authentication.'
+lastmod: 2026-12-23
 slug: 'authentication-and-sessions'
 hero: '/img/hero/hesap-parola.webp'
 ---
@@ -11,7 +12,7 @@ In 2009, the social app company RockYou lost the passwords of 32 million users. 
 
 **Quick tip:** Look at the password column in your database. If you see plain text or MD5, fix it tonight.
 
-## 57.1 Password Storage
+## 59.1 Password Storage
 
 There's one right way to store passwords: a slow, salted hash function with an adjustable cost. Fast algorithms (MD5, SHA-1, SHA-256) are WRONG for passwords. Why? Because they let an attacker try billions of guesses per second. A single high-end graphics card can compute more than 100 billion MD5 hashes per second. At that speed, every possible eight-character password made of letters and digits is tried in under an hour. Add symbols and it still takes less than a day.
 
@@ -117,6 +118,22 @@ def verify_password_argon2(password: str, hash_str: str) -> bool:
 
 Argon2 stands up better to attacks with GPUs and custom chips because it needs a lot of memory. A graphics card that computes 100 billion MD5 hashes per second can run only as many Argon2 calculations at once as fit in its memory, and here each one takes 64 MB.
 
+Node.js and PHP have ready-made functions too, so don't write your own:
+
+```javascript
+// Node.js (npm install argon2)
+import argon2 from 'argon2';
+
+const hash = await argon2.hash(password);
+const ok = await argon2.verify(hash, password);
+```
+
+```php
+<?php
+$hash = password_hash($password, PASSWORD_DEFAULT);
+$ok = password_verify($password, $hash);
+```
+
 Which one should you pick? For a new project, use Argon2id, the variant this library uses by default and the first choice in OWASP's guidance. If your system already uses bcrypt with a sensible cost factor, there is no emergency.
 
 {{< alert level="critical" >}}
@@ -167,7 +184,7 @@ def verify_with_pepper(password: str, hashed: bytes) -> bool:
 - Don't write your own hash function
 {{< /dodont >}}
 
-## 57.2 Session Management
+## 59.2 Session Management
 
 The user has signed in. Now you have to answer "is this user still signed in?" on every request. That's what session management does.
 
@@ -247,7 +264,7 @@ def login_secure(user_id):
     return new_session_id
 ```
 
-## 57.3 JWT (JSON Web Token) Security
+## 59.3 JWT (JSON Web Token) Security
 
 A JWT is a digitally signed token that carries session information as JSON. The client sends it to the server with every request. The session data lives in the token rather than on the server (stateless).
 
@@ -318,7 +335,7 @@ payload = jwt.decode(token, SECRET_KEY, algorithms=['HS256'],
 A JWT can't be revoked on its own. Once issued, it is valid until it expires. When the user clicks "sign out", the browser deletes the token, but the token still works. If it was stolen, the attacker can use it until it expires. The solution: a short-lived access token (15 minutes) plus a longer-lived refresh token (7 days). Keep the refresh token in the database, hashed, so that you can revoke it.
 {{< /alert >}}
 
-## 57.4 OAuth 2.0 and OIDC
+## 59.4 OAuth 2.0 and OIDC
 
 OAuth 2.0 is an authorization protocol that lets one application act on a user's behalf in another. Think of the screen that asks "Do you allow this app to post to your account?" OIDC (OpenID Connect) is an authentication layer built on top of OAuth 2.0. It's what sits behind most "Sign in with ..." buttons.
 
@@ -379,7 +396,7 @@ access_token = response.json()["access_token"]
 Older OAuth 2.0 applications used the "implicit flow", which sends the access token straight back in the URL fragment (`#access_token=...`). The problem: the token can stay in the browser history, leak to other scripts on the page and end up in logs. Modern applications use the authorization code flow with PKCE instead. The token never travels in the URL. It's fetched with a separate POST request.
 {{< /accordion >}}
 
-## 57.5 MFA (Multi-Factor Authentication) Architecture
+## 59.5 MFA (Multi-Factor Authentication) Architecture
 
 MFA asks for two or more factors before it accepts that users are who they say they are. The factors are:
 
@@ -460,7 +477,7 @@ Codes sent by SMS are open to SIM swapping. The attacker tricks the mobile carri
 
 **Analogy:** Authentication is the guard at the door of a building. You prove who you are and the guard lets you in. Session management is the attendant inside who checks your badge number against a list: "is this badge still valid?" A JWT is a badge with the expiry time printed and stamped on it. Nobody inside looks at a list, they only check the stamp. If someone steals your badge, they walk around in your place until the time on it runs out.
 
-## 57.6 Passkeys and WebAuthn: Life After Passwords
+## 59.6 Passkeys and WebAuthn: Life After Passwords
 
 The basic problem with passwords is that people pick bad ones, reuse them and hand them over to scammers. The solution: **get rid of the password altogether**. Passkeys, which Apple, Google and Microsoft jointly committed to in 2022, do exactly that.
 

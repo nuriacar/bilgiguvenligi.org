@@ -1,6 +1,7 @@
 ---
 title: 'Digital Security for Organizations'
 description: 'Security governance, IT risk management, threat modeling and data protection under GDPR and KVKK, for IT managers, data protection leads and decision makers.'
+lastmod: 2026-12-23
 slug: 'organizations'
 ---
 

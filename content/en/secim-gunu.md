@@ -1,6 +1,7 @@
 ---
 title: 'Election Day Field Security'
 description: 'Digital security for observers, poll watchers, campaign teams and voters: Wi-Fi, phones, photos, QR codes, shared computers and a communication plan.'
+lastmod: 2026-12-23
 slug: 'election-day-field-security'
 hero: '/img/hero/secim-gunu.webp'
 ---

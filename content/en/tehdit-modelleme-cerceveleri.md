@@ -1,6 +1,7 @@
 ---
 title: 'Threat Modeling Frameworks'
 description: 'An overview of Microsoft SDL, STRIDE, PASTA and DREAD, and how to choose the right threat modeling framework.'
+lastmod: 2026-12-23
 slug: 'threat-modeling-frameworks'
 hero: '/img/hero/tehdit-modelleme.webp'
 ---
@@ -13,7 +14,7 @@ For the basics of threat modeling (the four questions, threat actors, your perso
 
 **Rule of thumb:** You don't need an expensive tool for threat modeling. You need paper and a pen. What counts is discipline and process.
 
-## 48.1 Why Do You Need a Framework?
+## 50.1 Why Do You Need a Framework?
 
 The critical question in threat modeling is "What should I look at?" Frameworks answer it systematically. Without one, threat modeling turns into random brainstorming, and important threats slip through.
 
@@ -28,7 +29,7 @@ The main frameworks:
 
 These aren't four versions of the same thing. SDL is a development process, STRIDE is a way to find threats, PASTA is a full risk analysis method and DREAD is a scoring scheme. That's why they can be combined.
 
-## 48.2 Microsoft SDL
+## 50.2 Microsoft SDL
 
 The SDL (Security Development Lifecycle) builds security into every stage of development. Threat modeling is one of its core parts. Microsoft describes threat modeling in five steps, which repeat as a cycle:
 
@@ -44,7 +45,7 @@ If you are developing a new system, the SDL is the best place to start. It bring
 
 {{< dfd-diagram >}}
 
-## 48.3 DREAD
+## 50.3 DREAD
 
 DREAD is an assessment model that scores each threat on five criteria:
 
@@ -58,7 +59,7 @@ DREAD is an assessment model that scores each threat on five criteria:
 Microsoft had stopped using DREAD by 2008. Its ratings are neither consistent nor objective: two experts can score the same threat very differently. You'll still meet it in the industry, but it isn't a reliable measure on its own. If you use it, use it alongside STRIDE or PASTA.
 {{< /alert >}}
 
-## 48.4 Which Framework Should You Choose?
+## 50.4 Which Framework Should You Choose?
 
 - **If you are building something new:** Start with the SDL. Embed security at the design stage.
 - **If you are reviewing an existing system and are new to threat modeling:** Use STRIDE. It's simple, structured and easy to learn.
@@ -87,7 +88,11 @@ You're developing an online store. You take payments and hold customer data. The
 - I set a schedule for keeping the model up to date
 {{< /checklist >}}
 
-## 48.5 Knowledge Check
+{{< own-tool >}}
+**[5GraphiTe](https://timurg.org/en/products/5graphite):** A PASTA-based threat modeling tool for organizations that use 5G networks. It shows the threats specific to your type of deployment and works out which gap to close first.
+{{< /own-tool >}}
+
+## 50.5 Knowledge Check
 
 {{< accordion question="Q8. What is the hallmark of threat modeling?" id="quiz-threat-modeling-hallmark" >}}
 

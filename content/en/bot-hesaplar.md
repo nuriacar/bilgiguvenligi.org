@@ -1,6 +1,7 @@
 ---
 title: 'Bot Accounts'
 description: 'How to recognize bot accounts, defend yourself against coordinated attacks and understand the troll economy.'
+lastmod: 2026-12-23
 slug: 'bot-accounts'
 hero: '/img/hero/bot-hesaplar.webp'
 ---
@@ -11,11 +12,11 @@ A hashtag starts trending. It is 3 a.m. Thousands of accounts are using the same
 
 {{< alert level="warning" >}}When many accounts post the same words with the same hashtag at the same time, someone may be running them all together. Don't share it. Block and report.{{< /alert >}}
 
-## 38.1 What Is a Bot?
+## 40.1 What Is a Bot?
 
 A bot is a social media account run by software. Not every bot is harmful: some post weather warnings or train delays and say openly that they are automated. The problem is bots that pretend to be people. Thousands of them working together can make a topic trend, push a false story until it goes viral or launch a smear campaign.
 
-## 38.2 How Can You Tell?
+## 40.2 How Can You Tell?
 
 <table>
 <caption>Signs of a bot account</caption>
@@ -51,7 +52,7 @@ A bot is a social media account run by software. Not every bot is harmful: some 
 
 One sign alone isn't proof. New users, shy users and passionate supporters are real people. Look for several signs together before you call someone a bot.
 
-## 38.3 What to Do About a Coordinated Attack
+## 40.3 What to Do About a Coordinated Attack
 
 1. **Document it:** Note the accounts that post similar text at the same time. Take screenshots.
 2. **Report it to the platform:** Report the accounts as fake or spam. Where the form has a text field, say that they are acting together and list the other accounts.
@@ -59,7 +60,7 @@ One sign alone isn't proof. New users, shy users and passionate supporters are r
 4. **Block and don't help it spread:** Block the bot accounts. Don't repost, like or quote what they post, even to make fun of it.
 5. **Speak up:** If you're the target, say what is true, once and clearly, on your own channels. If you can, get help from a communications adviser. If you say nothing at all, the bots get to tell the story. If you answer each bot, you feed it.
 
-## 38.4 The Troll Economy
+## 40.4 The Troll Economy
 
 Besides bots there are paid "trolls." These accounts are run by real people who are hired to post dozens of messages a day in praise of someone or against someone. Because a human is typing, they are harder to detect than bots.
 

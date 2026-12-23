@@ -1,6 +1,7 @@
 ---
 title: 'Zero Trust Mimarisi'
 description: 'Zero Trust prensipleri, NIST SP 800-207, "asla güvenme, sürekli doğrula" felsefesi, kimlik merkezli mimari, mikro-segmentasyon, ZTNA ve VPN sonrası dönem.'
+lastmod: 2026-12-23
 hero: '/img/hero/eklenti-ve-uygulama-izinleri.webp'
 ---
 
@@ -8,7 +9,7 @@ Eskiden "içerisi güvenli, dışarısı tehlikeli" mantığı vardı. Şirket a
 
 Zero Trust (Sıfır Güven), "asla güvenme, sürekli doğrula" felsefesidir. Klasik sınır güvenliğinin (firewall, VPN) aksine, her erişim isteğini — içeriden veya dışarıdan — her seferinde doğrular. NIST SP 800-207 standardı, kimlik merkezli, mikro-segmentasyonlu, sürekli izlemeli bir mimari tanımlar.
 
-## 52.1 "Asla Güvenme, Sürekli Doğrula"
+## 54.1 "Asla Güvenme, Sürekli Doğrula"
 
 Klasik güvenlik: "Kapıdan giren artık aileden sayılır." İçeride dilediğince dolaşır.
 
@@ -22,7 +23,7 @@ Bu felsefe şu varsayımlara dayanır (NIST SP 800-207):
 4. **Sürekli doğrulama:** Tek seferlik giriş yetmiyor. Bağlam değişirse (lokasyon, cihaz, davranış), erişim yeniden değerlendirilir.
 5. **En az ayrıcalık (least privilege):** Bir kullanıcı, bir görev için sadece ihtiyacı olan kaynağa erişir. "Tüm sunucular" değil, "sadece finans DB'si, sadece okuma, sadece 1 saat".
 
-## 52.2 Zero Trust'ın 3 Sütunu
+## 54.2 Zero Trust'ın 3 Sütunu
 
 ### 1. Kimlik (Identity)
 
@@ -58,7 +59,7 @@ Erişilen kaynağın kendisi.
 **Zero Trust (ZTNA):** Çalışan ZTNA istemcisi ile bağlanır. Sadece "finance app"e erişim ister. Sistem: (1) kullanıcı MFA (Çok Faktörlü Doğrulama, İng. Multi-Factor Authentication) geçti mi? (2) cihaz şirketin mi + güncel mi? (3) lokasyon normal mi? (4) saat mesai içinde mi? Hepsi evet → sadece finance app açılır. Diğer sistemleri göremez bile. Bir tehlike anında tek tıkla erişim kesilir.
 {{< /scenario >}}
 
-## 52.3 NIST SP 800-207 İlkeleri
+## 54.3 NIST SP 800-207 İlkeleri
 
 ABD Ulusal Standartlar ve Teknoloji Enstitüsü'nün Zero Trust standardı, 7 temel ilke:
 
@@ -70,7 +71,7 @@ ABD Ulusal Standartlar ve Teknoloji Enstitüsü'nün Zero Trust standardı, 7 te
 6. Tüm kaynakların kimlik doğrulaması ve yetkilendirmesi (authorization) dinamik yapılır
 7. Kullanıcılar, cihazlar, ağ hakkında mümkün maksimum telemetri toplanır
 
-## 52.4 Uygulama Yol Haritası
+## 54.4 Uygulama Yol Haritası
 
 Zero Trust bir proje değil, bir dönüşümdür. Aşamalı yapılır.
 
@@ -90,7 +91,7 @@ Zero Trust bir proje değil, bir dönüşümdür. Aşamalı yapılır.
 Zero Trust bir "ürün" değildir. "Zero Trust satın almak" diye bir şey yoktur. Bir mimari felsefesidir; kimlik, cihaz, ağ katmanlarında birden fazla çözüm birlikte çalışır.
 {{< /alert >}}
 
-## 52.5 ZTNA Çözümleri ve Pazar
+## 54.5 ZTNA Çözümleri ve Pazar
 
 VPN'in yerine geçen ZTNA pazarı hızla büyüyor:
 
@@ -118,7 +119,7 @@ ZTNA'nın VPN'e göre avantajları:
 - **Eski cihazları unutma:** ICS/IoT/medikal cihazlar da Zero Trust kapsamında
 {{< /dodont >}}
 
-## 52.6 Zero Trust ve KVKK / ISO 27001
+## 54.6 Zero Trust ve KVKK / ISO 27001
 
 Zero Trust, KVKK Madde 12 "teknik tedbirler" ve ISO 27001:2022 Ek A (Annex A) kontrolleri için doğrudan faydalı:
 

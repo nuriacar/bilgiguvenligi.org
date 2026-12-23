@@ -1,6 +1,7 @@
 ---
 title: 'Bilgi Savaşı, Algı Operasyonları ve Toplumsal Savunma'
 description: 'Bilgi savaşı, algı operasyonları, refleksif kontrol ve seçim dönemi bilgi savaşı taktikleri.'
+lastmod: 2026-12-23
 hero: '/img/hero/bilgi-savasi.webp'
 ---
 
@@ -10,7 +11,7 @@ Telefonuna bir bildirim düşüyor: "Sandığın taşındı, yeni yerini öğren
 
 {{< alert level="warning" >}}Haberi kaynağından doğrulamadan paylaşmak, bilgi savaşının bir aracına dönüşmen anlamına gelir. Her paylaşım bir sorumluluktur.{{< /alert >}}
 
-## 36.1 Savaş Değişti
+## 38.1 Savaş Değişti
 
 Eskiden savaş, tanklar ve uçaklarla yapılırdı. Bugün bir ülkeyi ele geçirmek için asker göndermeye gerek yok. Bir halkın algısını manipüle edebilirsen, o halk kendi adına karar verir sanırken senin istediğini seçer.
 
@@ -18,7 +19,7 @@ Buna **hibrit harp** (melez savaş) deniyor: askeri güç yerine ekonomik baskı
 
 **Dışarıdan da içeriden de gelir.** Hibrit harp yalnızca yabancı bir devletin saldırısı anlamına gelmez. Bir ülkede iktidar, muhalefet, derin devlet yapıları, iş dünyası veya başka organize güçler de aynı yöntemleri kullanabilir. Amaç her zaman aynıdır: Halkın algısını yönetmek ve kararlarını kendi lehine şekillendirmek. Saldırı kaynağı veya etki kaynağı kim olursa olsun, savunma aracı aynıdır: Akıl, şüphe, doğrulama ve eleştirel düşünce.
 
-## 36.2 Gerçek Bir Hikâye: Kırım'ın İşgali (2014)
+## 38.2 Gerçek Bir Hikâye: Kırım'ın İşgali (2014)
 
 2014 yılında Ukrayna'nın Kırım bölgesinde bir gece kimliksiz "yeşil adamlar" belirdi. Rusya devlet televizyonunda aynı saatlerde "Yerel halk kendi isteğiyle Rusya'ya katılıyor" haberi dönüyordu. Oysa bu adamlar Rus askerleriydi ve önceden planlanmış bir operasyonun parçasıydı.
 
@@ -26,7 +27,7 @@ Halkın bir kısmı televizyondaki habere inandı. Uluslararası toplum ne oldu�
 
 Bu tartışmada sık anılan bir metin, Rus Genelkurmay Başkanı Valery Gerasimov'un 2013 tarihli makalesidir. Gerasimov, savaşın kurallarının değiştiğini ve askeri olmayan yöntemlerin öneminin arttığını yazıyordu. Bazı yorumcular buna "Gerasimov doktrini" dedi. Terimi ortaya atan uzman ise sonradan böyle bir doktrin olmadığını söyledi.
 
-## 36.3 Refleksif Kontrol: Seni Kendi Aleyhine Karar Verdirmek
+## 38.3 Refleksif Kontrol: Seni Kendi Aleyhine Karar Verdirmek
 
 **Refleksif kontrol**, Rus askeri teorisinde "rakibin karar alma sürecini manipüle ederek kendi aleyhine kararlar almasını sağlamak" anlamına gelir. Kısaca: Sana yanlış bilgi verip, o bilgiye göre yanlış bir karar almanı sağlamak.
 
@@ -39,7 +40,7 @@ Bu tartışmada sık anılan bir metin, Rus Genelkurmay Başkanı Valery Gerasim
 - **Bölücü mesaj:** "Parti içinde ayrılık var, kurucular gidiyor" şeklinde yayılan asılsız haber, parti içi güveni sarsar.
 - **Aciliyet baskısı:** "Hemen paylaşmazsan kaybederiz!" diyerek düşünmeden paylaşıma teşvik. Bu, manipülasyonun en yaygın taktiğidir.
 
-## 36.4 Sosyal Kaos ve Kutuplaşma Silahı
+## 38.4 Sosyal Kaos ve Kutuplaşma Silahı
 
 Hibrit harbin en etkili araçlarından biri, toplumu iç çatışmaya sürüklemektir. Amaç doğrudan bir tarafı desteklemek değil, toplumun birbirine güvenini yok etmektir. Buna **sosyal kaos** denir.
 
@@ -54,13 +55,13 @@ Hibrit harbin en etkili araçlarından biri, toplumu iç çatışmaya sürüklem
 
 **Gerçek olay: Sahte domain saldırısı:** Rus istihbaratıyla bağlantılı bir grup, NATO ve Doğu Avrupa ülkelerini hedef alan sistematik bir siber istihbarat operasyonu yürüttü. Saldırganlar, gerçek NATO ve hükümet domainlerine çok benzeyen sahte domainler kiraladı: nato.nshq.in (gerçeği nshq.nato.int), login-osce.org (gerçeği osce.org), qov.hu.com (gerçeği gov.hu). NATO Özel Harekat Komutanlığı'na, Gürcistan İçişleri ve Savunma Bakanlıkları'na, Bulgaristan, Polonya, Macaristan hükümetlerine ve Türkiye'deki NATO birimlerine yönelik sahte e-postalar gönderildi. E-postalardaki belgeler, hedef kurumların kendi logolarını, personel isimlerini ve iç yazışma formatlarını kullanıyordu. Bu operasyon, hibrit harbin en kritik bileşenini gösterir: kurban, sahte haberin gerçek olduğuna sadece gösterişli bir iddiadan değil, kurumsal kimliğin birebir kopyalanmasından dolayı inanır.
 
-## 36.5 Bunlar Sıradan İnsanı Nasıl Etkiler?
+## 38.5 Bunlar Sıradan İnsanı Nasıl Etkiler?
 
 - Sokaktaki insan haberleri ayırt edemez hale gelir. "Neye inanacağını bilemiyorum" der, oy kullanmaktan vazgeçer.
 - Sosyal medyada gördüğü her şeyin gerçek olduğunu sanır ve yanlış bilgiyi daha da yayar.
 - "Zaten hepsi aynı" nihilizmine düşer. Bu da manipülasyonun nihai hedefidir: Halkın sandığa gitmemesi.
 
-## 36.6 Ne Yapmalısın?
+## 38.6 Ne Yapmalısın?
 
 - **Duygusal tetikleyene dikkat:** Bir haber sana öfke, korku veya aşırı sevinç veriyorsa, dur. Bu manipülasyonun amacıdır.
 - **Kaynağı kontrol et:** Haberi kim yayıyor? Tanınmış bir kurum mu, yoksa isimsiz bir sosyal medya hesabı mı?

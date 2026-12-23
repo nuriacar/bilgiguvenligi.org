@@ -1,6 +1,7 @@
 ---
 title: 'STRIDE and PASTA'
 description: 'The six threat categories of STRIDE, the seven risk-focused stages of PASTA, and the difference between a threat tree and an attack tree.'
+lastmod: 2026-12-23
 slug: 'stride-and-pasta'
 hero: '/img/hero/tehdit-santaj.webp'
 ---
@@ -9,7 +10,7 @@ STRIDE and PASTA are two of the best-known methods in threat modeling. STRIDE is
 
 **Rule of thumb:** Find the threats with STRIDE, then prioritize and defend with PASTA.
 
-## 49.1 STRIDE
+## 51.1 STRIDE
 
 Each letter of STRIDE stands for a category of threat. Each category is the opposite of a security property you want. Three of those properties are the CIA triad (confidentiality, integrity, availability); the other three are authentication, non-repudiation and authorization. OWASP, among others, refers to STRIDE in its threat modeling guidance.
 
@@ -34,7 +35,7 @@ Each letter of STRIDE stands for a category of threat. Each category is the oppo
 
 **Elevation of Privilege:** An ordinary user gains higher privileges. Taking over an administrator account, abusing a SUID binary.
 
-## 49.2 PASTA
+## 51.2 PASTA
 
 PASTA (Process for Attack Simulation and Threat Analysis) is a risk-focused framework with seven stages. It builds a bridge between business goals and security.
 
@@ -46,7 +47,7 @@ PASTA (Process for Attack Simulation and Threat Analysis) is a risk-focused fram
 6. **Model the attacks:** Build threat trees and attack trees, and design defenses.
 7. **Analyze risk and impact:** Bring everything together and work out how badly assets and the business would be affected.
 
-## 49.3 Threat Tree and Attack Tree
+## 51.3 Threat Tree and Attack Tree
 
 These two terms are often confused, and some authors use them interchangeably. In this guide we separate them, because the distinction is useful. Both come into play in stage six of PASTA.
 
@@ -113,7 +114,7 @@ Think of the threat tree as the strategic frame and the attack tree as the tacti
 - I shared the results with development and operations
 {{< /checklist >}}
 
-## 49.4 Knowledge Check
+## 51.4 Knowledge Check
 
 {{< accordion question="Q10. In which methodology do you build threat trees and attack trees as a stage of the process?" id="quiz-threat-tree" >}}
 

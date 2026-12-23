@@ -1,6 +1,7 @@
 ---
 title: 'Secure Coding Fundamentals'
 description: 'The secure software development life cycle, shifting security left, secure design principles, code review culture and the security standards every developer should know.'
+lastmod: 2026-12-23
 slug: 'secure-coding-fundamentals'
 hero: '/img/hero/lisans.webp'
 ---
@@ -11,7 +12,7 @@ In 2017, Equifax, one of the largest credit reporting companies in the world, lo
 
 **Quick tip:** Run `grep -ri "os.system\|eval(\|innerHTML" .` in your code repository. Every line it prints is a potential vulnerability and deserves a look.
 
-## 55.1 What Is a Secure SDLC?
+## 57.1 What Is a Secure SDLC?
 
 The SDLC (software development life cycle) is everything that happens to a piece of software from the first idea to the day it is retired. In a traditional SDLC, security waits until testing is over. The team builds, tests, and on the last day hopes "the security people will come and find something". That approach is dead.
 
@@ -44,7 +45,7 @@ The best-known secure SDLC framework is Microsoft SDL. You can read more about i
 A team has two weeks to ship a new payment page. Threat modeling is skipped at the design stage. The code is written, tested and released. Two months later a security researcher reports a SQL injection flaw in the payment page, and the logs show that an attacker found it first. The breach costs the company 500,000 euros. Threat modeling would have taken two hours. Now the team has to close the hole, notify the data protection authority and the customers, face a possible fine under the GDPR (or the KVKK, if the customers are in Turkey) and repair the company's reputation.
 {{< /scenario >}}
 
-## 55.2 The Shift-Left Philosophy
+## 57.2 The Shift-Left Philosophy
 
 Picture the development process as a line running from left to right. Traditionally, security sits at the far right, at the very end. Shifting left means moving it to the beginning. The idea is simple: the earlier you catch a flaw, the cheaper it is to fix.
 
@@ -67,7 +68,7 @@ A developer's job is to write code that works and is secure. The security team s
 The most common way shift-left fails: developers are told to "write secure code" and never trained to do it. A developer who doesn't know what a vulnerability looks like will create new ones every day without noticing. Training is a must.
 {{< /alert >}}
 
-## 55.3 Secure Design Principles
+## 57.3 Secure Design Principles
 
 Saltzer and Schroeder published eight design principles in 1975, and they still hold. Below are seven of them, plus Defense in Depth, which became common later. The eighth original principle, missing from this list, is least common mechanism: minimize the components that all users share and depend on.
 
@@ -98,7 +99,7 @@ Saltzer and Schroeder published eight design principles in 1975, and they still 
 - Don't tell developers to "write it securely" without training them
 {{< /dodont >}}
 
-## 55.4 A Culture of Code Review
+## 57.4 A Culture of Code Review
 
 In a security code review, another developer (or a security specialist) checks the code for vulnerabilities. Automated tools (SAST) catch many mistakes, but some are visible only to a human: business logic flaws, an authorization check in the wrong place, a race condition.
 
@@ -117,7 +118,7 @@ In a security code review, another developer (or a security specialist) checks t
 Treat code review as an attacker simulation. For every pull request, ask one question: "How would an attacker exploit this code?" That mindset finds things a checklist misses.
 {{< /alert >}}
 
-## 55.5 Security Standards and Classifications
+## 57.5 Security Standards and Classifications
 
 The security world uses a set of standards so that everyone speaks the same language:
 

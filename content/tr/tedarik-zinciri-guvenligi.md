@@ -1,6 +1,7 @@
 ---
 title: 'Tedarik Zinciri Güvenliği'
 description: 'Yazılım tedarik zinciri saldırıları, SolarWinds, dependency confusion, typosquatting, SLSA framework, Sigstore, SBOM ve package manager güvenliği.'
+lastmod: 2026-12-23
 hero: '/img/hero/eklenti-ve-uygulama-izinleri.webp'
 ---
 
@@ -8,7 +9,7 @@ hero: '/img/hero/eklenti-ve-uygulama-izinleri.webp'
 
 Tedarik zinciri güvenliği, yazılımınızın yaşam döngüsü boyunca bütünlüğünü sağlamaktır — kaynak kodundan build'e, dağıtımdan son kullanıcıya. SLSA (Supply-chain Levels for Software Artifacts), Sigstore ve SBOM endüstri standardı haline gelmiştir.
 
-## 64.1 Tedarik Zinciri Saldırı Tipleri
+## 68.1 Tedarik Zinciri Saldırı Tipleri
 
 ### 1. Dependency Saldırısı (Third-Party Library)
 
@@ -56,7 +57,7 @@ Kütüphane bakımcısının hesabının ele geçirilmesi. Ya da yayınlama sür
 
 Açık kaynak projelere gönderilen pull request'ler, kod incelemesinden geçse bile kötü amaçlı olabilir. 2024'te ortaya çıkan XZ Utils arka kapısı (backdoor) bunun en bilinen örneği. "Jia Tan" adını kullanan saldırgan, projeye yıllarca katkı verip bakımcı yetkisi kazandı ve arka kapıyı 5.6.0 ile 5.6.1 sürümlerine yerleştirdi (CVE-2024-3094). Yaygın Linux dağıtımlarının kararlı sürümlerine ulaşmadan fark edildi.
 
-## 64.2 SLSA (Yazılım Tedarik Zinciri Seviyeleri, İng. Supply-chain Levels for Software Artifacts)
+## 68.2 SLSA (Yazılım Tedarik Zinciri Seviyeleri, İng. Supply-chain Levels for Software Artifacts)
 
 Google'ın önderlik ettiği, Linux Foundation'ın sahiplendiği framework. Build sürecinin güvenliğini seviyelendirir.
 
@@ -68,7 +69,7 @@ Google'ın önderlik ettiği, Linux Foundation'ın sahiplendiği framework. Buil
 
 Bu seviyeler SLSA 1.0 ve sonrasındaki Build Track'e göredir. Eski 0.1 taslağında bir de SLSA 4 vardı (iki kişilik onay, reproducible build); 1.0 sürümünde çıkarılıp ileriye bırakıldı. SLSA 1.2 ile kaynak kodu sürecini kapsayan ayrı bir Source Track da eklendi. Çoğu kurum için Build L2 iyi bir başlangıç, Build L3 iyi bir hedeftir.
 
-## 64.3 Sigstore ve Code Signing
+## 68.3 Sigstore ve Code Signing
 
 Artifact'lerin kriptografik imzası. "Bu binary'i biz ürettik, değiştirilmedi" kanıtı.
 
@@ -91,7 +92,11 @@ cosign verify \
 
 Sigstore'un avantajı: her imza, kısa ömürlü bir sertifika kullanır. Uzun süre saklaman gereken bir anahtar yoktur. Kubernetes projesi de kendi sürümlerini Sigstore ile imzalar. Dikkat: keyless imzada kimliğin (e-posta veya workflow adresi) herkese açık Rekor kaydına yazılır.
 
-## 64.4 SBOM (Yazılım Bileşen Listesi, İng. Software Bill of Materials)
+{{< own-tool >}}
+**[Mühür](https://timurg.org/tr/products/muhur):** Tedarikçiden gelen yazılımın imzasını, kökenini (provenance) ve değiştirilip değiştirilmediğini tek bir politikayla denetler, gerekçesiyle kabul veya ret kararı verir.
+{{< /own-tool >}}
+
+## 68.4 SBOM (Yazılım Bileşen Listesi, İng. Software Bill of Materials)
 
 Bir yazılımın "içindekiler etiketi." Hangi dependency, hangi sürüm, hangi license.
 
@@ -109,7 +114,7 @@ grype sbom:./sbom.json
 
 **SBOM neden kritik?** Aralık 2021'de Log4Shell açıklandığında, SBOM'u olmayan kurumlar "hangi sistemlerimizde bu kütüphane var?" sorusunun cevabını elle aramak zorunda kaldı. SBOM varsa bu, tek bir sorgudur. ABD'de 2021 tarihli 14028 sayılı başkanlık kararnamesi SBOM'u federal alımların gündemine soktu. Ocak 2026'da yayınlanan OMB M-26-05 genelgesiyle, SBOM isteyip istememe kararı kurumlara bırakıldı.
 
-## 64.5 Package Manager Güvenliği
+## 68.5 Package Manager Güvenliği
 
 Her dilin farklı package manager'ı ve farklı tehdit modeli (threat model).
 
@@ -131,7 +136,13 @@ npm ve PyPI, paketin hangi depodan ve hangi workflow'dan çıktığını Sigstor
 - Proxy ile public internet'i kapat
 - Dependency taramasını her build'de çalıştır, yılda bir de elle gözden geçir
 
-## 64.6 Lockfile ve Reproducible Builds
+{{< own-tool >}}
+- **[Dr. Repo](https://timurg.org/tr/products/drrepo):** Bağımlılığının deposu arşive alınmış mı, terk edilmiş mi, tek kişiye mi kalmış diye bakar.
+- **[Lefteris](https://timurg.org/tr/products/lefteris):** Bağımlılıkların lisansını tanır ve projenin lisansıyla çakışanı gösterir.
+- **[Enfiye](https://timurg.org/tr/products/enfiye):** Depoya veya teslimata karışmış zararlı ve kılık değiştirmiş dosyaları içeriğinden tanır.
+{{< /own-tool >}}
+
+## 68.6 Lockfile ve Reproducible Builds
 
 ```json
 // package-lock.json — sürüm + hash
@@ -150,7 +161,7 @@ npm ve PyPI, paketin hangi depodan ve hangi workflow'dan çıktığını Sigstor
 
 `npm install` yerine `npm ci` kullanın. `ci`, lockfile'a birebir sadık kalır; yeni sürüm çekmez. Reproducibility'nin temeli.
 
-## 64.7 CI/CD Pipeline Sertleştirme
+## 68.7 CI/CD Pipeline Sertleştirme
 
 SolarWinds'in başına gelen olmaması için:
 

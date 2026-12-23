@@ -1,6 +1,7 @@
 ---
 title: 'Shadow IT'
 description: 'What shadow IT is, why it appears, which security risks it carries and how to manage it, including BYOD, AI tools and threat modeling with STRIDE and PASTA.'
+lastmod: 2026-12-23
 slug: 'shadow-it'
 hero: '/img/hero/eklenti-ve-uygulama-izinleri.webp'
 ---
@@ -11,7 +12,7 @@ The people who work for you are using tools of their own, and nobody told you. A
 
 **Rule of thumb:** You can't get rid of shadow IT completely. But if you ignore it, you're holding the door open for a Trojan horse.
 
-## 51.1 What Is Shadow IT?
+## 53.1 What Is Shadow IT?
 
 Shadow IT is any tool, app or service that people at work buy or use without the IT department knowing or agreeing. No IT department? Then it means without you knowing. Nobody has checked these tools, so they can be risky, and they get in the way of what you're trying to set up.
 
@@ -32,7 +33,7 @@ Shadow IT is more common than you think. Some examples:
 - A developer pastes proprietary source code to find a bug; the code may end up in training data
 - An employee allows an AI agent in a browser extension to read company email
 
-## 51.2 Why Does It Appear?
+## 53.2 Why Does It Appear?
 
 - The official way doesn't work well or is too complicated
 - People want to get their work done faster
@@ -41,7 +42,7 @@ Shadow IT is more common than you think. Some examples:
 
 There's a good side to it: people who find their own way can get more done. But what they find has to be safe enough for your business. And listen to what it's telling you. Shadow IT shows you exactly where the official tools let people down.
 
-## 51.3 Security Risks
+## 53.3 Security Risks
 
 - **Data breach:** An app nobody checked can let the wrong people see sensitive data.
 - **Malware:** Someone downloads cracked software or a free app, and it infects the whole company network.
@@ -49,7 +50,7 @@ There's a good side to it: people who find their own way can get more done. But 
 - **Compliance violations:** Data that the GDPR, KVKK or other privacy laws protect ends up on systems nobody approved.
 - **Orphaned accounts:** When the employee leaves, nobody closes an account that nobody knew about.
 
-## 51.4 The BYOD Connection
+## 53.4 The BYOD Connection
 
 BYOD (bring your own device) is a close relative of shadow IT. When people use their own phones and laptops for work, the rules you made for work devices may not reach them.
 
@@ -57,7 +58,7 @@ BYOD (bring your own device) is a close relative of shadow IT. When people use t
 When a personal device joins the company network, every risk on that device comes with it. Connecting a child's tablet to the corporate Wi-Fi means inviting in whatever malware was hiding in the games downloaded at home. Give guests and personal devices a separate network.
 {{< /alert >}}
 
-## 51.5 AI Tools
+## 53.5 AI Tools
 
 AI tools have slipped quietly into the working day. They summarize reports, go through spreadsheets, explain contracts, fix code and tidy up patient files. Work gets done faster, and that's a good thing. But every time, company data may be copied to a server that belongs to someone else. Without notice. Without permission. Without masking.
 
@@ -154,7 +155,7 @@ What to do before you send data to an AI tool:
 Read the document once before you send it to an AI tool. Is there a name in it? An ID number? Customer information? If so, mask it, anonymize it or redact it. If you can't, don't send it.
 {{< /alert >}}
 
-## 51.6 Threat Modeling Shadow IT with STRIDE
+## 53.6 Threat Modeling Shadow IT with STRIDE
 
 STRIDE is a way of sorting threats into six boxes. Let's try it on shadow IT:
 
@@ -165,7 +166,7 @@ STRIDE is a way of sorting threats into six boxes. Let's try it on shadow IT:
 - **Denial of Service:** An unofficial network setup, such as a rogue router, can bring down the corporate network.
 - **Elevation of Privilege:** An unofficial tool has more rights than it needs, and an attacker uses it to climb higher.
 
-## 51.7 Shadow IT with PASTA
+## 53.7 Shadow IT with PASTA
 
 PASTA plays an attack through from start to finish. Let's do that with a phishing attack on the company's bosses, known as whaling.
 
@@ -180,7 +181,7 @@ PASTA plays an attack through from start to finish. Let's do that with a phishin
 STRIDE finds the threats. PASTA plays the attack scenario through from beginning to end. Together they reveal the real risk of shadow IT.
 {{< /alert >}}
 
-## 51.8 Management Strategies
+## 53.8 Management Strategies
 
 You can't eliminate shadow IT, but you can manage it:
 
@@ -200,7 +201,7 @@ You can't eliminate shadow IT, but you can manage it:
 - Don't let personal devices onto the company network unchecked
 {{< /dodont >}}
 
-## 51.9 Knowledge Check
+## 53.9 Knowledge Check
 
 {{< accordion question="Q13. Which of these counts as shadow IT?" id="quiz-shadow-it" >}}
 

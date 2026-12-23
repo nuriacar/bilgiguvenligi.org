@@ -1,6 +1,7 @@
 ---
 title: 'Viruses and Malware'
 description: 'Viruses, trojans, ransomware, rootkits and adware: how they get in, how to keep them out and how to clean up.'
+lastmod: 2026-12-23
 slug: 'viruses-and-malware'
 hero: '/img/hero/virus-ve-kotu-amacli-yazilimlar.webp'
 ---

@@ -1,6 +1,7 @@
 ---
 title: 'Threats and Blackmail'
 description: 'How to prepare for blackmail and threats, close the gaps blackmailers use and respond in the first 10 minutes.'
+lastmod: 2026-12-23
 slug: 'threats-and-blackmail'
 hero: '/img/hero/tehdit-santaj.webp'
 ---

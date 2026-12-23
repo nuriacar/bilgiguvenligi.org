@@ -1,6 +1,7 @@
 ---
 title: 'Casus Yazılım Teşhis ve Temizlik'
 description: 'Devlet düzeyinde casus yazılımlar (Pegasus, Predator), korunma yöntemleri, teşhis protokolü ve cihaz temizliği.'
+lastmod: 2026-12-23
 hero: '/img/hero/casus-yazilim-teshisi.webp'
 ---
 

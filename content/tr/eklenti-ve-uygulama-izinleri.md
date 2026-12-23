@@ -1,6 +1,7 @@
 ---
 title: 'Eklenti ve Uygulama İzinleri'
 description: 'Uygulama izinleri, Android/iOS gizlilik ayarları, eklenti güvenliği, sideload riskleri ve izin denetimi.'
+lastmod: 2026-12-23
 hero: '/img/hero/eklenti-ve-uygulama-izinleri.webp'
 ---
 

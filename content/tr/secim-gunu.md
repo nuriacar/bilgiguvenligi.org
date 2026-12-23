@@ -1,6 +1,7 @@
 ---
 title: 'Seçim Günü Sahra Güvenliği'
 description: 'Açık Wi-Fi yasağı, telefon güvenliği, fotoğraf paylaşımı, QR kod tuzağı, ortak bilgisayar güvenliği ve dijital kanıt uyarıları.'
+lastmod: 2026-12-23
 hero: '/img/hero/secim-gunu.webp'
 ---
 

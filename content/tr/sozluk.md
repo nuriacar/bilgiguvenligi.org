@@ -1,6 +1,7 @@
 ---
 title: 'Sözlük'
 description: 'Dijital güvenlik terimleri sözlüğü'
+lastmod: 2026-12-23
 hero: '/img/hero/sozluk.webp'
 ---
 
@@ -375,6 +376,7 @@ Bu sözlük, rehber boyunca karşılaşacağın terimleri kısaca açıklar. Her
 - <span id="stride"></span>**STRIDE** (Spoofing, Tampering, Repudiation, Information Disclosure, Denial of Service, Elevation of Privilege): Microsoft tarafından geliştirilen tehdit modelleme çerçevesi. Altı tehdit kategorisini tanımlar.
 - <span id="sulama-deligi"></span>**Sulama Deliği** (Watering Hole): Sık kullandığın web sitesinin zehirlenip sana otomatik zararlı bulaştırılması. Hedefe doğrudan gitmek yerine yolunun üstünde pusu kurar.
 - <span id="swot"></span>**SWOT** (Strengths, Weaknesses, Opportunities, Threats): Güçlü yanları, zayıf yanları, fırsatları ve tehditleri tek tabloda toplayan analiz.
+- <span id="slopsquatting"></span>**Slopsquatting** (Uydurma Paket Tuzağı): Yapay zekânın uydurduğu paket adını önceden kapıp o adla zararlı paket yayınlamak. Kurmadan önce paketin sayfasını kendin aç.
 
 {{< /accordion >}}
 
@@ -442,12 +444,14 @@ Bu sözlük, rehber boyunca karşılaşacağın terimleri kısaca açıklar. Her
 - <span id="whaling"></span>**Whaling** (Balina Avlama): Üst düzey yöneticilere (CEO, bakan, genel müdür) yapılan hedefli oltalama. Spear phishing'in en üstü; inandırıcılığı ve hasarı daha büyüktür.
 - <span id="wpa"></span>**WPA2 / WPA3** (Wi-Fi Protected Access): Wi-Fi ağının şifreleme standartları. Modem ayarında bunlardan biri olsun; eski WEP ise dakikalar içinde kırılır.
 - <span id="wps"></span>**WPS** (Wi-Fi Korumalı Kurulum, İng. Wi-Fi Protected Setup): Modeme tuşa basarak hızlı bağlanma özelliği. Kırılması kolaydır; güvenlik için modem arayüzünden kapat.
+- <span id="webhook"></span>**Webhook** (Olay Bildirimi): Bir sistemin, olay olunca senin adresine kendiliğinden haber göndermesi. Gelen haberin imzasını doğrulamazsan sahtesini de kabul edersin.
 
 {{< /accordion >}}
 
 {{< accordion question="X" id="letter-x" >}}
 
 - <span id="xss"></span>**XSS** (Cross-Site Scripting): Siteler arası betik çalıştırma. Saldırganın web sayfasına JavaScript kodu enjekte etmesi. Kullanıcının tarayıcısı o kodu sayfanın parçası sanır ve çalıştırır; çerezler çalınabilir, oturum ele geçirilebilir.
+- <span id="xxe"></span>**XXE** (XML Dış Varlık Saldırısı, İng. XML External Entity): XML belgesine "şu dosyayı da oku" dedirterek sunucudaki dosyaları çalma yöntemi. Ayrıştırıcıda DTD kapatılarak önlenir.
 
 {{< /accordion >}}
 
@@ -464,6 +468,8 @@ Bu sözlük, rehber boyunca karşılaşacağın terimleri kısaca açıklar. Her
 - <span id="zero-day"></span>**Zero-day** (Sıfırıncı Gün): Sıfırıncı gün açığı. Üreticinin henüz farkında olmadığı veya yaması çıkmamış güvenlik açığı.
 - <span id="zero-trust"></span>**Zero Trust** (Sıfır Güven): "Asla güvenme, sürekli doğrula" felsefesi. Klasik sınır güvenliğinin (firewall, VPN) aksine, her erişim isteğini her seferinde doğrular. NIST SP 800-207 standardı. [Zero Trust Mimarisi](/tr/zero-trust-mimarisi/) bölümüne bak.
 - <span id="ztna"></span>**ZTNA** (Sıfır Güven Ağ Erişimi, İng. Zero Trust Network Access): VPN'in yerini alan modern erişim mimarisi. Tüm ağ yerine, uygulama düzeyinde erişim. Cloudflare Access, Zscaler, Netskope örnek.
+- <span id="zip-bombasi"></span>**Zip Bombası** (Zip Bomb): Küçük görünen ama açılınca diski dolduran arşiv dosyası.
+- <span id="zip-slip"></span>**Zip Slip**: Arşivdeki dosya adına `../` yazarak dosyayı hedef klasörün dışına çıkarma hilesi.
 
 {{< /accordion >}}
 

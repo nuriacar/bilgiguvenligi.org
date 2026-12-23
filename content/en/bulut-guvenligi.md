@@ -1,6 +1,7 @@
 ---
 title: 'Cloud Security'
 description: 'Securing AWS, Google Cloud and Azure: the shared responsibility model, IAM policies, storage buckets, common misconfigurations and CSPM tools.'
+lastmod: 2026-12-23
 slug: 'cloud-security'
 hero: '/img/hero/veri-paylasimi.webp'
 ---
@@ -9,7 +10,7 @@ In 2019, Capital One had a misconfigured web application firewall (WAF) running 
 
 At the heart of cloud security is the shared responsibility principle. AWS, Google Cloud or Azure secures the *underlying infrastructure*. You secure *what you run on it and how you configure it*. Three areas matter most: IAM (who can do what), storage (is that bucket public?) and misconfiguration (exposed admin panels, debug modes, default credentials). CSPM tools scan for these continuously.
 
-## 60.1 The Shared Responsibility Model
+## 64.1 The Shared Responsibility Model
 
 Responsibility is split between the cloud provider and the customer. You need to know who does what at each layer.
 
@@ -33,7 +34,7 @@ If you use serverless (Lambda, Cloud Functions) or managed services (S3, DynamoD
 
 The law draws a similar line. If you handle personal data, your cloud provider's certificates don't discharge your own duties. Under the GDPR (Article 32) and Turkey's KVKK (Article 12), the organization that decides why and how the data is processed must take appropriate technical and organizational measures. The two laws are separate and their details differ, so check the rules in every country where you operate.
 
-## 60.2 IAM (Identity and Access Management)
+## 64.2 IAM (Identity and Access Management)
 
 IAM is one of the weakest points in cloud security. A single badly written policy can leave the whole account exposed.
 
@@ -88,7 +89,7 @@ The `//` lines are there to explain. JSON doesn't allow comments, so delete them
 A penetration tester finds a web vulnerability (SSRF) and uses it to query AWS metadata from the server: `http://169.254.169.254/latest/meta-data/iam/security-credentials/web-app-role`. If IMDSv1 is enabled, the credentials come straight back. The tester takes them to the AWS API. `aws s3 ls` lists every bucket, `aws iam list-roles` every role, `aws lambda list-functions` every function. If `web-app-role` has broad permissions, the tester owns the whole account within minutes. IMDSv2 blocks most of these attacks, and least privilege limits the damage when one succeeds.
 {{< /scenario >}}
 
-## 60.3 Storage Security (S3 / Blob / GCS)
+## 64.3 Storage Security (S3 / Blob / GCS)
 
 Storage buckets are among the most common sources of cloud breaches. If a bucket is public, treat everything in it as leaked.
 
@@ -153,7 +154,7 @@ On AWS, turn on S3 Block Public Access at both the account and the bucket level.
 - **In transit:** HTTPS only (use presigned URLs to share files)
 - **KMS:** Customer managed keys, a key rotation policy and an audit trail of key usage
 
-## 60.4 Types of Misconfiguration
+## 64.4 Types of Misconfiguration
 
 A large share of cloud security incidents come from misconfiguration.
 
@@ -186,7 +187,7 @@ A large share of cloud security incidents come from misconfiguration.
 - **Don't create long-lived access keys:** A leaked one stays valid until you notice
 {{< /dodont >}}
 
-## 60.5 CSPM (Cloud Security Posture Management)
+## 64.5 CSPM (Cloud Security Posture Management)
 
 CSPM tools continuously scan your cloud accounts and report misconfigurations.
 
@@ -208,7 +209,7 @@ Typical CSPM findings:
 
 Turn these findings into GitLab or Jira tickets and fix them. A CSPM tool only finds problems. People fix them.
 
-## 60.6 Cloud-Native Security Architecture
+## 64.6 Cloud-Native Security Architecture
 
 Rethink your architecture for the cloud:
 

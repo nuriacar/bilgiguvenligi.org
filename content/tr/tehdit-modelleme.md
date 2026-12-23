@@ -1,6 +1,7 @@
 ---
 title: 'Tehdit Modelleme'
 description: 'Seçim süreçlerinde tehdit modelleme nedir, dört temel soru, tehdit aktörleri, kişisel tehdit profili, STRIDE analizi ve eylem planı oluşturma.'
+lastmod: 2026-12-23
 hero: '/img/hero/tehdit-modelleme.webp'
 ---
 

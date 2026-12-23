@@ -1,6 +1,7 @@
 ---
 title: 'Dijital Miras'
 description: "Ölüm sonrası dijital varlıkların ne olacağı, hesap vasiyeti, dijital varlık envanteri, parolaların güvenli iletimi ve Türkiye'de yasal durum."
+lastmod: 2026-12-23
 hero: '/img/hero/dijital-miras.webp'
 ---
 
@@ -10,7 +11,7 @@ Hesabında 5 Bitcoin var. Instagram'da 50.000 takipçin. E-Devlet parolan. Googl
 
 {{< alert level="tip" >}}Dijital miras planlaması, ölümden sonra ailenin karşılaşacağı en büyük engellerden birini kaldırır. Bugün 30 dakikanı ayır, sevdiklerine yıllar sürecek bir hukuki ve duygusal yükten kurtar.{{< /alert >}}
 
-## 32.1 Dijital Varlık Envanteri
+## 33.1 Dijital Varlık Envanteri
 
 İlk adım, neyin var neyin yok bilmek. Dijital varlıkların üç kategoriye ayrılır: finansal, sosyal ve kişisel. Bir kâğıda veya güvenli bir dijital not defterine hepsini listeleyerek başla.
 
@@ -40,7 +41,7 @@ Hesabında 5 Bitcoin var. Instagram'da 50.000 takipçin. E-Devlet parolan. Googl
 Envanteri fiziksel ve dijital olarak iki kopya halinde tut. Fiziksel kopya: not defteri veya dosya, kilitli bir çekmecede. Dijital kopya: şifreli bir USB bellek veya parola yöneticisinin (password manager) güvenli not bölümü. Envanteri yılda bir güncelle. Yeni bir hesap açtığında veya kapattığında listeyi revize et. Envanterin bulunduğu yeri bir güvendiğin kişiye söyle, ama içeriğini değil, sadece "dijital varlık listem şurada" bilgisi yeterli.
 {{< /accordion >}}
 
-## 32.2 Hesap Vasiyeti Ayarlama
+## 33.2 Hesap Vasiyeti Ayarlama
 
 Büyük teknoloji şirketleri, hesabının ölümünden sonra ne olacağını belirlemen için araçlar sunar. Pasif kalmak yerine bu ayarları şimdi yap.
 
@@ -62,7 +63,7 @@ Facebook ve Instagram'da bir "miras bağlantısı" (legacy contact) belirleyebil
 Bir sabah uyanıyorsun ve bir arkadaşının bir hafta önce hayatını kaybettiğini öğreniyorsun. Ortak bir Google Drive klasörünüz var, içinde on yıllık projeler ve anılar. Ailesi hesabına giremiyor. Google'dan verileri istiyorlar ama "hesap sahibinin izni olmadan veri paylaşamayız" yanıtını alıyorlar. Mahkeme süreci 6 ay sürüyor. Oysa arkadaşın Google'da "Etkin Olmayan Hesap Yöneticisi"ni aktif etseydi, ailesi birkaç gün içinde tüm verilere ulaşabilirdi.
 {{< /scenario >}}
 
-## 32.3 Parolaların Güvenli İletimi
+## 33.3 Parolaların Güvenli İletimi
 
 En büyük sorun: parolalar. Ölümünden sonra ailen hesaplarına giremezse, dijital varlıkların sonsuza kadar kilitli kalır. Ama parolalarını şimdi bir yere yazıp bırakmak da güvenlik riskidir. İkisi arasında denge kurman gerekir.
 
@@ -87,7 +88,7 @@ Bir parola yöneticisi (Bitwarden, 1Password, Apple Anahtar Zinciri) kullan. Tü
 - Kripto para cüzdan anahtarlarını yalnızca kafanda taşıma
 {{< /dodont >}}
 
-## 32.4 Kripto Para ve Dijital Varlıklar
+## 33.4 Kripto Para ve Dijital Varlıklar
 
 Kripto para, dijital mirasın en karmaşık parçasıdır. Bankaların aksine, kripto paranı kimse "geri alamaz" veya "sorduğunda veremez". Cüzdan anahtarını kaybettiğinde veya senden habersiz kaldığında o para sonsuza kadar kaybolur.
 
@@ -99,7 +100,7 @@ Kripto para, dijital mirasın en karmaşık parçasıdır. Bankaların aksine, k
 
 {{< alert level="warning" >}}Kripto para dünyasında "hesabı kurtarma" diye bir şey yoktur. Anahtarı kaybettiğinde her şeyi kaybedersin. Bankandaki gibi "müşteri hizmetlerini ara" seçeneğin yok.{{< /alert >}}
 
-## 32.5 Türkiye'de Yasal Durum
+## 33.5 Türkiye'de Yasal Durum
 
 Türk hukukunda dijital miras henüz ayrı bir kanunla düzenlenmemiştir. Ancak mevcut kanunlar kapsamında dijital varlıklar da miras hukukuna tabidir. Yani bir varlığın dijital olması, mirasçıya geçmeyeceği anlamına gelmez.
 

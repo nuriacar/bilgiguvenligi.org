@@ -1,6 +1,7 @@
 ---
 title: 'Email Infrastructure Security'
 description: 'SPF, DKIM, DMARC, MTA-STS, TLS-RPT and BIMI explained, how to defend against business email compromise, and best practices for hardening corporate email.'
+lastmod: 2026-12-23
 slug: 'email-infrastructure-security'
 hero: '/img/hero/mesajlasma.webp'
 ---
@@ -9,7 +10,7 @@ Email is still one of the main communication tools in business. It's also one of
 
 Email infrastructure security removes the uncertainty about who is who. Standards such as SPF (which servers may send mail for us), DKIM (signed mail), DMARC (policy enforcement) and MTA-STS (mandatory TLS) make it hard for anyone else to impersonate your organization's email address. Awareness training comes before the technical setup, and constant monitoring comes after it.
 
-## 53.1 Business Email Compromise (BEC)
+## 55.1 Business Email Compromise (BEC)
 
 BEC scenarios show why email infrastructure security matters so much.
 
@@ -23,7 +24,7 @@ BEC scenarios show why email infrastructure security matters so much.
 BEC attacks often involve no technical vulnerability at all. The attacker uses a real corporate account whose mailbox was taken over through phishing, or writes from a domain that looks like yours. SPF, DKIM and DMARC are the strongest technical barrier against mail that forges your exact domain. They don't help against a hijacked account or a lookalike domain.
 {{< /alert >}}
 
-## 53.2 Email Authentication Standards
+## 55.2 Email Authentication Standards
 
 ### SPF (Sender Policy Framework)
 
@@ -90,7 +91,7 @@ These enforce TLS while mail is in transit:
 
 Your company logo appears next to mail that passes DMARC. It builds trust in the brand and makes you stand out in the inbox. Gmail, Yahoo and Apple Mail are among those that support it, each with its own conditions. BIMI requires a DMARC policy of `p=quarantine` or `p=reject` (if your record still has `pct`, it must be 100). Gmail also asks for a certificate for the logo: a VMC (Verified Mark Certificate) or a CMC (Common Mark Certificate).
 
-## 53.3 Other Aspects of Email Infrastructure
+## 55.3 Other Aspects of Email Infrastructure
 
 ### Sender Reputation
 
@@ -123,7 +124,7 @@ To encrypt the content of the mail itself:
 
 If you send personal data, financial information or health data, make content encryption the default. Both the GDPR and KVKK expect security that fits the sensitivity of the data. Subject lines usually stay readable, so keep sensitive details out of them.
 
-## 53.4 Defending Against BEC: Technology and People
+## 55.4 Defending Against BEC: Technology and People
 
 The email standards (SPF, DKIM, DMARC) only stop people who forge your domain. If the attacker hijacks a corporate account through phishing, or uses a lookalike domain (`examp1e.com` instead of `example.com`), these standards don't help. You need the human layer.
 
@@ -145,7 +146,7 @@ The email standards (SPF, DKIM, DMARC) only stop people who forge your domain. I
 Has the money already gone? Call your bank immediately and ask for a recall and a freeze on the receiving account. Then report it to the police (in the US, also to the FBI at ic3.gov). The first hours matter most. Leave the email as it is: it is evidence.
 {{< /alert >}}
 
-## 53.5 Email Service Providers and Hardening
+## 55.5 Email Service Providers and Hardening
 
 SaaS providers (Mailchimp, SendGrid, Amazon SES, Microsoft 365) can send mail in your name. Bring each of them under SPF, DKIM and DMARC. The records below assume that the provider is the only sender for that domain. If you use several, combine them in one record.
 

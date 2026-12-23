@@ -1,6 +1,7 @@
 ---
 title: 'Deepfakes'
 description: 'What deepfakes are, real cases, how to spot them and how to protect yourself, your family and your team.'
+lastmod: 2026-12-23
 slug: 'deepfakes'
 hero: '/img/hero/obje-maske.webp'
 ---
@@ -11,11 +12,11 @@ Your phone rings. It's the voice of someone you love. "It's urgent, I'm in troub
 
 **Through the attacker's eyes:** A short sample of your voice is enough. Your videos, your voice messages, an interview: they can use all of it. If a friend calls and says "send money, it's urgent," don't trust your feelings. Trust the safe word you agreed on.
 
-## 40.1 What Is It?
+## 42.1 What Is It?
 
 A deepfake is a fake video, audio recording or image made with artificial intelligence that imitates a real person's face, voice or movements. It has become so good in recent years that someone with no technical knowledge can make a believable fake in minutes.
 
-## 40.2 Real Cases
+## 42.2 Real Cases
 
 **The Zelenskyy Video (March 2022)**
 
@@ -47,7 +48,7 @@ Parties and supporters used AI-generated content widely in India's general elect
 
 **Example scenario:** The day before an election, a short voice message in a party leader's voice lands in campaign groups: "Don't go to the polls tomorrow, we are going to challenge the election." The voice is a copy made with AI. A message like this can mislead voters, send teams the wrong way or start a crisis.
 
-## 40.3 How Can It Affect You?
+## 42.3 How Can It Affect You?
 
 <table>
 <caption>Deepfake threat scenarios</caption>
@@ -81,7 +82,7 @@ Parties and supporters used AI-generated content widely in India's general elect
 </tbody>
 </table>
 
-## 40.4 How to Protect Yourself
+## 42.4 How to Protect Yourself
 
 **Choose a safe word:**
 - Agree on a secret word with your family and close colleagues, in person.

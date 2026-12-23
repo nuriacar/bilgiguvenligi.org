@@ -6,11 +6,11 @@
 
 ## Ne Yapıyor?
 
-66 bölümlük dijital güvenlik rehberi. Türkçe ([bilgiguvenligi.org/tr/](https://bilgiguvenligi.org/tr/)) ve İngilizce ([bilgiguvenligi.org/en/](https://bilgiguvenligi.org/en/)). Kök adres Türkçe sürüme gider. İngilizcesi birebir çeviri değildir, uluslararası okura göre uyarlanmıştır. İçerik üç eğitim grubuna ayrılır:
+71 bölümlük dijital güvenlik rehberi. Türkçe ([bilgiguvenligi.org/tr/](https://bilgiguvenligi.org/tr/)) ve İngilizce ([bilgiguvenligi.org/en/](https://bilgiguvenligi.org/en/)). Kök adres Türkçe sürüme gider. İngilizcesi birebir çeviri değildir, uluslararası okura göre uyarlanmıştır. İçerik üç eğitim grubuna ayrılır:
 
-- **Herkes İçin Temel Bilgi Güvenliği Farkındalık Eğitimi** (43 bölüm): Temel kavramlardan dijital mirasa, sosyal mühendislikten casus yazılıma, yapay zeka tehditlerinden KVKK'ya kadar günlük hayatın her anında geçerli farkındalık
+- **Herkes İçin Temel Bilgi Güvenliği Farkındalık Eğitimi** (45 bölüm): Temel kavramlardan dijital mirasa, sosyal mühendislikten casus yazılıma, yapay zeka tehditlerinden KVKK'ya kadar günlük hayatın her anında geçerli farkındalık
 - **İT/BT Risk Yönetimi, Tehdit Modelleme ve Shadow IT** (11 bölüm): Kurumsal risk yönetimi, tehdit modelleme çerçeveleri, olay müdahalesi, Zero Trust mimarisi, e-posta altyapı güvenliği ve shadow IT
-- **Güvenli Kodlama Eğitimi** (12 bölüm): Güvenli kodlama temelleri, enjeksiyon saldırıları, kimlik doğrulama, diğer kritik web zafiyetleri, bulut güvenliği, mobil uygulama güvenliği, kriptografi, güvenlik testi, tedarik zinciri ve LLM/AI güvenliği
+- **Güvenli Kodlama Eğitimi** (15 bölüm): Güvenli kodlama temelleri, enjeksiyon saldırıları, kimlik doğrulama, diğer kritik web zafiyetleri, bulut güvenliği, mobil uygulama güvenliği, kriptografi, güvenlik testi, tedarik zinciri ve LLM/AI güvenliği
 
 ### İçerik Alanları
 
@@ -23,7 +23,7 @@ Temel kavramlardan yapay zeka tehditlerine, sosyal mühendislikten casus yazıl�
 - Sözlük (dijital güvenlik terimleri)
 - Acil Durum Kartı (yazdırılabilir)
 - SSS
-- Eğitim (3 eğitim grubu ve 66 bölümün tamamı)
+- Eğitim (3 eğitim grubu ve 71 bölümün tamamı)
 
 ### Ek Kaynaklar
 

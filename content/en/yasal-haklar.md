@@ -1,6 +1,7 @@
 ---
 title: 'Legal Rights and Where to Report'
 description: 'What the law gives you after a cyberattack, blackmail or a data breach, where to report in the EU, UK, US and elsewhere, and how to preserve evidence.'
+lastmod: 2026-12-23
 slug: 'legal-rights-and-reporting'
 hero: '/img/hero/yasal-haklar.webp'
 ---
@@ -21,7 +22,7 @@ It helps to know your rights, where to go and how to keep your evidence safe. Th
 You wake up and can't get into your Instagram account. Someone has changed the password and the email address. Your followers are seeing fake investment posts. You take screenshots right away, including the notification email that shows the new address. You start Instagram's recovery process. Then you file a report through your country's cybercrime reporting site, and because a friend has already lost money, you also go to the local police. You bring the date and time, the attacker's email address and your screenshots. You leave with a reference number. You'll need it for the bank, the platform and your insurer.
 {{< /scenario >}}
 
-## 31.1 What the Law Calls It
+## 32.1 What the Law Calls It
 
 You don't have to know what the crime is called to report it. Just say what happened, and the police or prosecutor will choose the charge. Still, it can help to know that what happened to you has a name in the law.
 
@@ -100,7 +101,7 @@ Yes. Report in the country where you live. You don't need to contact a foreign p
 
 {{< alert level="warning" >}}**Don't miss the deadline.** In some countries, certain offenses are only prosecuted if the victim files a formal complaint in time. In Germany that period is three months for offenses that require a request to prosecute, and in Turkey it is six months. In both, the clock starts when you learn of the act and of who did it. Civil claims have their own time limits. If you aren't sure, don't wait: report now.{{< /alert >}}
 
-## 31.2 Your Data Protection Rights
+## 32.2 Your Data Protection Rights
 
 If a company or public body misused your data or was careless with it, you usually go to the data protection authority, not the police. That's the public office that watches over how people's data is used. The EU's General Data Protection Regulation (GDPR) and Turkey's Personal Data Protection Law No. 6698 (KVKK) are a lot alike, but they aren't the same law. For one thing, the steps come in a different order.
 
@@ -155,7 +156,7 @@ If a company or public body misused your data or was careless with it, you usual
 Send a short written request to the privacy address in the company's privacy notice. Under the GDPR this is called a subject access request, and it is normally free. Say who you are, which account it's about and what you want: a copy of your data, where it came from and who it was shared with. Don't send a full copy of your ID unless they have good reason to doubt your identity, and if you must, cover the details they don't need. Note the date. The clock starts when they receive it.
 {{< /accordion >}}
 
-## 31.3 What Organizations Owe You
+## 32.3 What Organizations Owe You
 
 If an organization has your data, it has to follow certain rules. You can point to them when you complain. Under both the GDPR and KVKK they come down to these:
 
@@ -177,7 +178,7 @@ If you run an organization yourself, two chapters look at these duties from the 
 6. **Keep the notice.** It's evidence if your data is misused later.
 {{< /accordion >}}
 
-## 31.4 Where to Report
+## 32.4 Where to Report
 
 Different offices deal with different problems, and you can report to more than one. Start with the row that fits where you live.
 
@@ -258,7 +259,7 @@ Platforms have to follow the law too. So go to them as well as to the police.
 
 {{< alert level="warning" >}}Watch out for the second scam. After a loss, people may contact you claiming to be police, lawyers or "recovery experts" who can get your money back for a fee. Real authorities don't charge you to recover stolen money. The FBI says plainly that IC3 will never ask for payment to recover lost funds.{{< /alert >}}
 
-## 31.5 Writing Your Report
+## 32.5 Writing Your Report
 
 The clearer your report, the more they can do with it. Follow this list and fill in what fits your case.
 
@@ -292,7 +293,7 @@ That last point matters. Providers keep connection logs, the record of who signe
 - Platform support ticket numbers and correspondence
 - Proof of identity, if the authority asks for it
 
-## 31.6 Collecting Digital Evidence
+## 32.6 Collecting Digital Evidence
 
 An investigation stands on its evidence. If you save it well, things go faster. If you edit it or delete it, the whole case can fall apart.
 
@@ -365,7 +366,7 @@ To break the chain:
 
 **An analogy:** Legal rights are like a fire extinguisher. You know there is one on the wall somewhere. If you haven't checked where, you won't find it in the smoke.
 
-## 31.7 Source Protection for Journalists
+## 32.7 Source Protection for Journalists
 
 For journalists, one of the biggest legal questions is this: can anyone force me to name my source? The answer is very different from country to country, and there are usually exceptions.
 

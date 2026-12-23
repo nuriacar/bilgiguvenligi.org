@@ -1,6 +1,7 @@
 ---
 title: 'Risk Yanıtları ve İzleme'
 description: 'Dört risk yanıtı kategorisi, kalıntı risk, risk kütüğü, izleme ve kontrol yöntemleri, risk yönetiminin başarısızlık nedenleri.'
+lastmod: 2026-12-23
 hero: '/img/hero/sss.webp'
 ---
 
@@ -8,7 +9,7 @@ Riskleri tanımladın, değerlendirdin. Şimdi ne yapacaksın? Karar vermen gere
 
 **Özlü kural:** Her riske aynı tepkiyi veren, kaynağını israf eder. Ölçülü davranmayan, ya çok harcar ya çok savunmasız kalır.
 
-## 46.1 Dört Risk Yanıtı
+## 48.1 Dört Risk Yanıtı
 
 Bir riskle karşılaştığında yapabileceğin dört şey vardır:
 
@@ -21,7 +22,7 @@ Bir riskle karşılaştığında yapabileceğin dört şey vardır:
 Bu dört yanıtı tek tek değil, bir arada kullanabilirsin. Önce hafiflet, kalan kısmı sigortala (transfer), en düşük seviyeyi kabul et. Buna birleştirilmiş risk karşılama denir. Örneğin: Veri merkezi sel riskine karşı cihazları yerden yüksekte kur (hafiflet), kalan hasarı sigortala (transfer), çok küçük olasılığı göze al (kabul).
 {{< /alert >}}
 
-## 46.2 Kalıntı Risk
+## 48.2 Kalıntı Risk
 
 Bir riski hafiflettiğinde veya transfer ettiğinde, tamamen ortadan kalkmaz. Geriye kalan kısma **kalıntı risk** denir.
 
@@ -31,7 +32,7 @@ Bir riski hafiflettiğinde veya transfer ettiğinde, tamamen ortadan kalkmaz. Ge
 Önlemini aldın diye risk bitti sanma. Kalıntı risk her zaman vardır. Önemli olan, kalıntı riskin kabul edilebilir seviyede olmasıdır.
 {{< /alert >}}
 
-## 46.3 Risk Kütüğü
+## 48.3 Risk Kütüğü
 
 Risk kütüğü (risk register), tüm risklerin, durumlarının ve karşı önlemlerin (countermeasure) kaydedildiği bir depodur. Özel bir yazılım gerekmez; bir Excel dosyası başlangıç için yeter.
 
@@ -49,7 +50,7 @@ Risk kütüğü veriyi tek bir yerde tutar. Farklı ekiplerin elindeki dağını
 - Hedef kapanış tarihi
 {{< /checklist >}}
 
-## 46.4 İzleme ve Kontrol
+## 48.4 İzleme ve Kontrol
 
 Riski kütüğe eklemek yetmez. İzleme ve kontrol şarttır. İki temel yöntem:
 
@@ -70,7 +71,7 @@ Riski kütüğe eklemek yetmez. İzleme ve kontrol şarttır. İki temel yöntem
 - Veri analitiği ve görselleştirme panelleri: Veri kaynağından otomatik arayüz üretir
 - Kurumsal risk yönetimi yazılımları: Pahalıdır, panel ve analizi içinde barındırır
 
-## 46.5 Neden Başarısız Olur?
+## 48.5 Neden Başarısız Olur?
 
 Risk yönetimi iyi kurulmuş bile olsa başarısız olabilir. En yaygın nedenler:
 
@@ -101,7 +102,7 @@ Bir çalışan ayrılma sürecinde, müşteri veritabanını kişisel bulut depo
 Kurumda eski bir HR sistemi var. Destek süresi doldu, güncelleme almıyor. Zafiyet (vulnerability) değerlendirmesinde kritik açıklar çıktı. Niceliksel hesap: sistemde 5.000 çalışan verisi var, tek seferlik kayıp riski 200.000 TL. Yıllık olasılık %30. YKB = 60.000 TL. Çözüm: yama desteği olan yeni sisteme geçiş 150.000 TL (tek seferlik). Riski kabul etmek mi daha ucuz? Kısa vadede evet. Ama KVKK ihlali durumunda idari para cezası bu rakamın çok üstüne çıkabilir. Risk kabul etme kararı sadece maliyete değil, yasal ve itibari etkiye de bakmalı.
 {{< /scenario >}}
 
-## 46.6 Bilgi Kontrolü
+## 48.6 Bilgi Kontrolü
 
 {{< accordion question="S4. Aşağıdakilerden hangisi vakit alan, pahalı ve utanç verici bir süreçtir?" id="test-45-s4" >}}
 
@@ -121,7 +122,7 @@ d. Halt yedikten sonra kutsal mekanlarda poz verip medyaya servis etme
 
 {{< /accordion >}}
 
-## 46.7 Siber Sigorta ve Risk Transferi
+## 48.7 Siber Sigorta ve Risk Transferi
 
 Risk "transferi" yanıtı, mali yükü üçüncü tarafa kaydırmaktır. En yaygın araç: **siber sigorta**. 2020'lerden itibaren siber sigorta pazarı hızla büyüyor; Türkiye'de de siber sigorta ürünü sunan şirketler var.
 

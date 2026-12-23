@@ -1,6 +1,7 @@
 ---
 title: 'Tehdit ve Şantaj'
 description: 'Şantaj ve tehditlere karşı hazırlık, kriz yönetimi ve dijital savunma stratejileri.'
+lastmod: 2026-12-23
 hero: '/img/hero/tehdit-santaj.webp'
 ---
 

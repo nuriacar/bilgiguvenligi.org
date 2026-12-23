@@ -1,6 +1,7 @@
 ---
 title: 'Digital Security for Public Officials'
 description: 'Access control, campaign security, reputation protection and crisis communication for public officials, advisers, staff and field teams.'
+lastmod: 2026-12-23
 slug: 'public-officials'
 hero: '/img/hero/kamu-gorevlileri.webp'
 ---

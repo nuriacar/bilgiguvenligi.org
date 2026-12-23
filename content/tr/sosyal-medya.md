@@ -1,6 +1,7 @@
 ---
 title: 'Sosyal Medya Güvenliği'
 description: 'Oltalama tuzakları, giriş yapılan cihazlar, gizlilik ayarları, sahte hesaplar, konum paylaşımı ve fotoğraf meta verisi güvenliği.'
+lastmod: 2026-12-23
 hero: '/img/hero/sosyal-medya.webp'
 ---
 

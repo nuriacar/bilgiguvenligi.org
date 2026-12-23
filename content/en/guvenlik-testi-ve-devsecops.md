@@ -1,6 +1,7 @@
 ---
 title: 'Security Testing and DevSecOps'
 description: 'SAST, DAST and SCA, fuzzing, security in the CI/CD pipeline, and container and IaC security, with practical examples using Bandit, ZAP, pip-audit and Trivy.'
+lastmod: 2026-12-23
 slug: 'security-testing-and-devsecops'
 hero: '/img/hero/obje-el-sikisma.webp'
 ---
@@ -13,7 +14,7 @@ Writing secure code isn't enough. You also need automated checks that keep testi
 
 **Quick tip:** Run `pip install bandit && bandit -r src/` today. Any HIGH severity findings are waiting for you to fix them.
 
-## 63.1 SAST (Static Application Security Testing)
+## 67.1 SAST (Static Application Security Testing)
 
 SAST analyzes source code without running it. It scans the code for known vulnerability patterns. It tells you things like "this `os.system()` call includes user input, which is a command injection risk".
 
@@ -60,7 +61,7 @@ SAST tools produce false positives. Not every Bandit finding is a real vulnerabi
 | Fortify | Multiple | Paid | Enterprise, detailed |
 | CodeQL | Multiple | GitHub | GitHub code scanning |
 
-## 63.2 DAST (Dynamic Application Security Testing)
+## 67.2 DAST (Dynamic Application Security Testing)
 
 DAST scans a running application from the outside. It doesn't need the source code. It sends HTTP requests to the application and tests it live for flaws such as SQL injection, XSS and CSRF. This is "black box" testing: you see the application the way an attacker does.
 
@@ -99,7 +100,7 @@ The baseline scan is passive: it crawls the site and looks at the responses. The
 
 Use both. SAST catches problems early, during development. DAST confirms which ones are real, in staging.
 
-## 63.3 SCA (Software Composition Analysis)
+## 67.3 SCA (Software Composition Analysis)
 
 SCA scans the third-party libraries in your project for known vulnerabilities. Most of the code in a modern application comes from open source libraries. The code you wrote may be secure, but one known vulnerability in a dependency can put the whole system at risk.
 
@@ -142,7 +143,7 @@ cyclonedx-py requirements requirements.txt -o sbom.json
 During the Log4Shell crisis (CVE-2021-44228), the real question was "where do we use this library?". With an SBOM, you can answer that in minutes. Without one, you have to search every project one by one. More in [Supply Chain Security](/en/supply-chain-security/).
 {{< /alert >}}
 
-## 63.4 Fuzzing
+## 67.4 Fuzzing
 
 Fuzzing means feeding a program random or semi-random data to make it crash or misbehave. It finds flaws that SAST and DAST miss, because it automatically produces the kind of input that nobody would think of trying.
 
@@ -182,7 +183,7 @@ AFL (American Fuzzy Lop), its successor AFL++ and libFuzzer are the best-known c
 Never in production. Fuzzing deliberately sends invalid and malformed data to a program. That can corrupt a production database or take down a service. Always run it in a test or staging environment, on an isolated machine. You can add it to your CI pipeline, but as a separate job that runs for a long time, for example overnight.
 {{< /accordion >}}
 
-## 63.5 The CI/CD Security Pipeline
+## 67.5 The CI/CD Security Pipeline
 
 The CI/CD pipeline is the heart of DevSecOps. Every commit and every pull request goes through security tests automatically. Repetitive checks are automated, so human reviewers can focus on architecture and business logic.
 
@@ -257,7 +258,11 @@ A HIGH finding from Bandit, any known vulnerable dependency, a leaked secret or 
 Roll the pipeline out in stages. For the first week, run it in "report" mode: it warns but doesn't stop the build. Once the team is used to the tools, switch to "enforced" mode and let it stop the build. This softens the "security broke my build" pushback.
 {{< /alert >}}
 
-## 63.6 Container and IaC Security
+{{< own-tool >}}
+**[Zülüflü](https://timurg.org/en/products/zuluflu):** Connects the checks in this chapter to your CI as one ready-made pipeline, so you don't have to set them up one by one. Code analysis, secret, dependency, container and infrastructure scans run in order on your own server, and the results end up in one report.
+{{< /own-tool >}}
+
+## 67.6 Container and IaC Security
 
 Modern infrastructure is built on Docker containers and on Infrastructure as Code (IaC) such as Terraform and CloudFormation. These can have vulnerabilities too.
 

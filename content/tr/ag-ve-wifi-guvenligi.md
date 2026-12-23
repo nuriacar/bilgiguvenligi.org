@@ -1,6 +1,7 @@
 ---
 title: 'Ağ, Wi-Fi ve Akıllı Cihaz Güvenliği'
 description: 'Wi-Fi ağları, modem güvenliği, misafir ağı, VPN, kamuya açık ağ riskleri ve ev ağı korunma yöntemleri.'
+lastmod: 2026-12-23
 hero: '/img/hero/ag-ve-wifi-guvenligi.webp'
 ---
 

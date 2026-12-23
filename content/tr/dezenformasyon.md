@@ -1,6 +1,7 @@
 ---
 title: 'Dezenformasyon'
 description: 'Seçim dönemi dezenformasyon taktikleri, doğrulama yöntemleri ve Türkiye doğrulama kaynakları.'
+lastmod: 2026-12-23
 hero: '/img/hero/dezenformasyon.webp'
 ---
 
@@ -10,11 +11,11 @@ Bir sabah uyanıyorsun. Telefonunda yüzlerce bildirim. Bir haber, bir video, bi
 
 {{< alert level="warning" >}}"İlet" düğmesine basmadan önce dur. Bir haber sana çok duygusal bir tepki verdiriyorsa (öfke, korku, aşırı sevinç), bu muhtemelen manipülasyonun amacıdır. Paylaşmadan önce doğrula.{{< /alert >}}
 
-## 37.1 Dezenformasyon Nedir?
+## 39.1 Dezenformasyon Nedir?
 
 Bilerek ve tasarlayarak yayılan yanlış veya çarpıtılmış bilgiye dezenformasyon (disinformation) denir. Yanlışlıkla yayılan yanlış bilgiyse bilgi kirliliğidir (misinformation). İkisinin farkı önemli: Biri kasıtlı, diğeri kasıtsız. Ama seçim döneminde her ikisi de aynı zararı verir.
 
-## 37.2 Seçim Dönemi Yaygın Manipülasyon Taktikleri
+## 39.2 Seçim Dönemi Yaygın Manipülasyon Taktikleri
 
 <table>
 <caption>Seçim dönemi manipülasyon taktikleri</caption>
@@ -64,7 +65,7 @@ Bilerek ve tasarlayarak yayılan yanlış veya çarpıtılmış bilgiye dezenfor
 
 **Gerçek olay:** 2016 ABD başkanlık seçimlerinde Rusya destekli troll çiftlikleri (İnternet Araştırma Ajansı), sosyal medyada toplumsal kutuplaşma yaratan içerikler yayımladı. 3.000'den fazla sahte hesap, her iki tarafı da kışkırtan paylaşımlar yaparak milyonlarca insana ulaştı. ABD Senatosu İstihbarat Komitesi'ne göre amaç hem bir adayı destekleyip diğerine zarar vermek hem de toplumdaki ayrışmayı derinleştirmekti. Bu kampanyanın toplam erişiminin 126 milyon Facebook kullanıcısına ulaştığı tahmin ediliyor. Yalan haber sadece bir ülkenin değil, tüm dünyanın sorunudur.
 
-## 37.3 Doğrulama Yöntemleri (Herkes İçin)
+## 39.3 Doğrulama Yöntemleri (Herkes İçin)
 
 **1. Ters görsel arama (Reverse Image Search):**
 
@@ -112,7 +113,7 @@ Bir fotoğraf gerçekten o haberle mi alakalı, yoksa yıllar önce çekilmiş b
 - Aynı haberi en az iki bağımsız, güvenilir kaynakta ara.
 - Sadece başlığı okuma, haberin tamamını oku.
 
-## 37.4 Türkiye'ye Özel Doğrulama Kaynakları
+## 39.4 Türkiye'ye Özel Doğrulama Kaynakları
 
 <table>
 <caption>Türkiye'ye özel doğrulama kaynakları</caption>
@@ -132,7 +133,7 @@ Bir fotoğraf gerçekten o haberle mi alakalı, yoksa yıllar önce çekilmiş b
 </tbody>
 </table>
 
-## 37.5 Temel Kural
+## 39.5 Temel Kural
 
 > **Paylaşmadan önce dur, düşün, doğrula.** Bir haber sana çok duygusal bir tepki verdiriyorsa (öfke, korku, aşırı sevinç), bu muhtemelen manipülasyonun amacıdır. (Duygusal tetikleyenlere karşı detaylı savunma: [Bilgi Savaşı, Algı Operasyonları ve Toplumsal Savunma](/tr/bilgi-savasi/))
 

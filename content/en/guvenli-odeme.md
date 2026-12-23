@@ -1,6 +1,7 @@
 ---
 title: 'Safe Payments and Shopping'
 description: 'Shopping online, using cards and paying by phone safely: fake stores, payment scams, and how to get your money back when something goes wrong.'
+lastmod: 2026-12-23
 slug: 'safe-payments-and-shopping'
 hero: '/img/hero/guvenli-odeme.webp'
 ---

@@ -1,6 +1,7 @@
 ---
 title: 'Çocukların Dijital Güvenliği'
 description: 'Çocukları dijital tehditlerden koruma, yaş grubuna göre yaklaşım, saldırı türleri ve acil durum protokolü.'
+lastmod: 2026-12-23
 hero: '/img/hero/cocuk-dijital-guvenlik.webp'
 ---
 
@@ -10,7 +11,7 @@ hero: '/img/hero/cocuk-dijital-guvenlik.webp'
 
 {{< alert level="warning" >}}Çocukların dijital güvenliği aile güvenliğinin en kritik parçasıdır. Saldırganlar çocukların hesaplarından aileye sızabilir.{{< /alert >}}
 
-## 34.1 Yaş Grubuna Göre Yaklaşım
+## 36.1 Yaş Grubuna Göre Yaklaşım
 
 **Okul öncesi (0-6 yaş):**
 - Çocuğun fotoğrafını sosyal medyada paylaşırken yüzünü gizle veya paylaşma. Bu fotoğraflar kötü niyetli kişiler tarafından kötüye kullanılabilir.
@@ -34,7 +35,7 @@ hero: '/img/hero/cocuk-dijital-guvenlik.webp'
 - İki adımlı doğrulamayı (two-factor authentication, 2FA) çocuğun tüm hesaplarında aktif et. Parola yöneticisi (password manager) kullanmasını teşvik et.
 - Okul, kurs, tatil bilgilerini sosyal medyada paylaşmaması gerektiğini öğret.
 
-## 34.2 Çocuklara Yönelik Saldırı Türleri
+## 36.2 Çocuklara Yönelik Saldırı Türleri
 
 **Oyun içi oltalama (phishing):** Çocuğun oynadığı oyunda "ücretsiz kostüm" veya "hile kodu" vaadiyle zararlı bağlantı gönderilir. Tıklandığında casus yazılım (spyware) bulaşır veya hesap bilgileri çalınır.
 
@@ -44,7 +45,7 @@ hero: '/img/hero/cocuk-dijital-guvenlik.webp'
 
 **Siber zorbalık:** Çocuğu hedef alan toplu mesaj, dışlama veya tehdit kampanyaları. Kamu görevlisi veya tanınmış ailelerin çocukları özellikle hedef alınabilir.
 
-## 34.3 Çocuklar İçin Acil Durum Protokolü
+## 36.3 Çocuklar İçin Acil Durum Protokolü
 
 Çocuğun cihazında aşağıdaki belirtiler varsa hemen harekete geç:
 - Pil hızla bitiyor, veri kullanımı aniden arttı

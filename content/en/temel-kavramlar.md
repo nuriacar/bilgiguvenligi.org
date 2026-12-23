@@ -1,6 +1,7 @@
 ---
 title: 'Core Concepts'
 description: 'The basic framework of information security: the CIA triad, common myths, key terms and everyday security habits.'
+lastmod: 2026-12-23
 slug: 'core-concepts'
 hero: '/img/hero/temel-kavramlar.webp'
 ---

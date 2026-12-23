@@ -1,6 +1,7 @@
 ---
 title: 'Güvenlik Testi ve DevSecOps'
 description: 'SAST, DAST, SCA güvenlik test yöntemleri, fuzzing, CI/CD güvenlik pipeline entegrasyonu, container ve IaC güvenliği. Bandit, OWASP ZAP, pip-audit araçları ile pratik örnekler.'
+lastmod: 2026-12-23
 hero: '/img/hero/obje-el-sikisma.webp'
 ---
 
@@ -12,7 +13,7 @@ Güvenli kod yazmak yetmez. Yazılan kodun güvenli olduğunu otomatik olarak ka
 
 **Hızlı ipucu:** `pip install bandit && bandit -r src/` komutunu bugün çalıştır. HIGH seviyeli bulgular, düzeltilmeyi bekliyor.
 
-## 63.1 SAST (Statik Uygulama Güvenlik Testi, İng. Static Application Security Testing)
+## 67.1 SAST (Statik Uygulama Güvenlik Testi, İng. Static Application Security Testing)
 
 SAST, kaynak kodu çalıştırmadan analiz eder. Kodu tarar ve bilinen güvenlik açığı kalıplarını arar. "Bu `os.system()` çağrısı kullanıcı girdisi içeriyor, bu bir command injection riski" der.
 
@@ -59,7 +60,7 @@ SAST araçları false positive (yanlış alarm) üretir. Bandit'in her bulgusu g
 | Fortify | Çoklu | Ücretli | Kurumsal, detaylı |
 | CodeQL | Çoklu | GitHub | GitHub Advanced Security |
 
-## 63.2 DAST (Dinamik Uygulama Güvenlik Testi, İng. Dynamic Application Security Testing)
+## 67.2 DAST (Dinamik Uygulama Güvenlik Testi, İng. Dynamic Application Security Testing)
 
 DAST, çalışan uygulamayı dışarıdan tarar. Kaynak koda ihtiyacı yoktur. Uygulamaya HTTP istekleri gönderir, SQL injection, XSS (Siteler Arası Betik Çalıştırma, İng. Cross-Site Scripting), CSRF (Siteler Arası İstek Sahteciliği, İng. Cross-Site Request Forgery) gibi açıkları canlı test eder. "Kara kutu" testidir: saldırganın bakış açısıyla.
 
@@ -98,7 +99,7 @@ Temel tarama pasiftir: siteyi gezer, yanıtlara bakar, saldırı göndermez. Tam
 
 İkisini birlikte kullan. SAST erken yakalar (geliştirme aşaması), DAST gerçek açığı doğrular (staging aşaması).
 
-## 63.3 SCA (Yazılım Bileşen Analizi, İng. Software Composition Analysis)
+## 67.3 SCA (Yazılım Bileşen Analizi, İng. Software Composition Analysis)
 
 SCA, projenin kullandığı üçüncü parti kütüphanelerdeki bilinen açıkları tarar. Modern bir uygulamadaki kodun büyük bölümü açık kaynak kütüphanelerden gelir. Senin yazdığın kod güvenli olabilir ama bağımlılıklarında bilinen bir açık varsa, tüm sistemin tehlikededir.
 
@@ -141,7 +142,7 @@ cyclonedx-py requirements requirements.txt -o sbom.json
 Log4Shell (CVE-2021-44228) krizinde asıl soru "bu kütüphane bizde nerede var?" idi. SBOM'un varsa bu soruyu dakikalar içinde yanıtlarsın. Yoksa bütün projeleri tek tek taraman gerekir. SBOM, bağımlılık kriz anında hayati önem taşır. Ayrıntısı [Tedarik Zinciri Güvenliği](/tr/tedarik-zinciri-guvenligi/) bölümünde.
 {{< /alert >}}
 
-## 63.4 Fuzzing
+## 67.4 Fuzzing
 
 Fuzzing, programa rastgele (veya yarı-rastgele) veri gönderip çökme veya beklenmeyen davranış bulma tekniğidir. SAST ve DAST bulamayan açıkları bulur çünkü "bunu denemek kimse aklına gelmez" türünden girdileri otomatik üretir.
 
@@ -181,7 +182,7 @@ AFL (American Fuzzy Lop) ve libFuzzer, en bilinen coverage-guided fuzzing araçl
 Asla production'da. Fuzzing, programa kasıtlı olarak geçersiz/bozuk veri gönderir. Bu, production veritabanını bozabilir, hizmet çökertebilir. Fuzzing her zaman test/staging ortamında, izole edilmiş bir sanal makinede çalıştırılır. CI pipeline'ına eklenebilir ama her zaman ayrı bir job olarak, uzun süreli (gece boyu) çalışacak şekilde.
 {{< /accordion >}}
 
-## 63.5 CI/CD Güvenlik Pipeline'ı
+## 67.5 CI/CD Güvenlik Pipeline'ı
 
 DevSecOps'un (geliştirme, güvenlik ve operasyon birlikte, İng. Development, Security, Operations) kalbi CI/CD (Sürekli Entegrasyon ve Sürekli Dağıtım, İng. Continuous Integration / Continuous Deployment) pipeline'ıdır. Her commit, her pull request otomatik olarak güvenlik testinden geçer. Tekrarlayan kontroller otomatikleşir; insan incelemesi mimari ve iş mantığına odaklanır.
 
@@ -256,7 +257,11 @@ Bir adım sorun bulursa pipeline durur: `bandit` HIGH bulguda, `pip-audit` bilin
 Pipeline'ı kademeli kur. İlk hafta sadece "report" modunda çalıştır (uyarı ver ama pipeline'ı durdurma). Ekip tooling alıştığında "enforced" moda geç (pipeline'ı durdur). Bu, "security team broke my build" kültürel direncini azaltır.
 {{< /alert >}}
 
-## 63.6 Container ve IaC Güvenliği
+{{< own-tool >}}
+**[Zülüflü](https://timurg.org/tr/products/zuluflu):** Bu bölümdeki kontrolleri tek tek kurmak yerine hazır bir hat olarak CI'ına bağlar. Kod analizi, gizli anahtar, bağımlılık, konteyner ve altyapı taramaları kendi sunucunda sırayla çalışır, sonuç tek raporda toplanır.
+{{< /own-tool >}}
+
+## 67.6 Container ve IaC Güvenliği
 
 Modern altyapı, Docker container ve Terraform/CloudFormation gibi Infrastructure as Code (IaC) üzerine kuruludur. Bunlarda da güvenlik açığı olabilir.
 

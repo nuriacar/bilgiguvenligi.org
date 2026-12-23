@@ -1,6 +1,7 @@
 ---
 title: 'Digital Security for Journalists'
 description: 'A practical guide to protecting sources, communicating anonymously, defending against spyware and reporting safely.'
+lastmod: 2026-12-23
 slug: 'journalists'
 hero: '/img/hero/gazeteciler.webp'
 ---

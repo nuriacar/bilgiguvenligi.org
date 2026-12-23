@@ -1,6 +1,7 @@
 ---
 title: 'Tehdit Modelleme Pratiği'
 description: 'Ücretsiz tehdit modelleme araçları, 5 kişilik ekiple 2 saatlik beyin fırtınası oturumu ve başarı kuralları.'
+lastmod: 2026-12-23
 hero: '/img/hero/kontrol-kartlari.webp'
 ---
 
@@ -8,7 +9,7 @@ Teoriyi öğrendin: STRIDE, PASTA, SDL (Güvenli Geliştirme Yaşam Döngüsü, 
 
 **Özlü kural:** Hiç yapmamaktansa kağıt-kalemle sade bir başlangıç bile muhteşemdir. Önemli olan başlamak.
 
-## 50.1 Ücretsiz Araçlar
+## 52.1 Ücretsiz Araçlar
 
 Tehdit modellemek için özel yazılım şart değildir. Ama dijital araçlar kalıcı sonuç için faydalıdır.
 
@@ -28,7 +29,7 @@ Tehdit modellemek için özel yazılım şart değildir. Ama dijital araçlar ka
 Öneri: Başlangıç için IriusRisk (otomatik, kolay). Profesyonel kullanım için OWASP Threat Dragon (esnek, açık kaynak).
 {{< /alert >}}
 
-## 50.2 2 Saatlik Pratik Oturum
+## 52.2 2 Saatlik Pratik Oturum
 
 Beş kişilik bir ekiple iki saatte somut, ölçülebilir bir tehdit modeli üretebilirsin.
 
@@ -54,7 +55,7 @@ Beş kişilik bir ekiple iki saatte somut, ölçülebilir bir tehdit modeli üre
 Oturum sonunda her çözüm için bir sorumlu ve tamamlanma tarihi atamak şarttır. Takip olmayan eylem, eylem değildir. Ölçemiyorsan yoktur.
 {{< /alert >}}
 
-## 50.3 Başarı Kuralları
+## 52.3 Başarı Kuralları
 
 Dört kural, oturumun başarısını belirler:
 

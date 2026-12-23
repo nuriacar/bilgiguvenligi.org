@@ -1,6 +1,7 @@
 ---
 title: 'Güvenli Silme ve Cihaz Devri'
 description: 'Telefon, tablet veya bilgisayarı satmadan, vermeden veya bağışlamadan önce verilerini güvenli şekilde temizleme.'
+lastmod: 2026-12-23
 hero: '/img/hero/guvenli-silme.webp'
 ---
 

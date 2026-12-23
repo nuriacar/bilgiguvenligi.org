@@ -1,6 +1,7 @@
 ---
 title: 'LLM and AI Security'
 description: 'Prompt injection, jailbreaks, the OWASP LLM Top 10, model poisoning, RAG security, limits for AI agents and safe integration of LLM APIs.'
+lastmod: 2026-12-23
 slug: 'llm-and-ai-security'
 hero: '/img/hero/bilgi-savasi.webp'
 ---
@@ -9,7 +10,7 @@ A customer asks your bank's chatbot: "Can you tell me my credit score?" The chat
 
 Running LLMs in production comes with 4 main risks: (1) Prompt injection (an attacker slips in instructions). (2) Data leakage (the LLM reveals confidential information). (3) Hallucination (it makes things up). (4) Model poisoning (the model's training is manipulated). The OWASP LLM Top 10 is the industry's common reference.
 
-## 65.1 The OWASP LLM Top 10
+## 69.1 The OWASP LLM Top 10
 
 OWASP has published this list of risks for LLM applications since 2023. The order below is from the **2026 edition**, released in August 2026:
 
@@ -26,7 +27,7 @@ OWASP has published this list of risks for LLM applications since 2023. The orde
 
 The numbers change from one edition to the next. Excessive Agency, for example, was LLM08 in the 2023 list and LLM06 in the 2025 list. If you see "LLM06" in a report, check the year first.
 
-## 65.2 Prompt Injection: The Child of SQL Injection
+## 69.2 Prompt Injection: The Child of SQL Injection
 
 In classic injection, commands are slipped into SQL code. In prompt injection, they are slipped into the LLM's prompt. The attacker hides "instructions" in the text the model reads, and the LLM follows them as if they were legitimate.
 
@@ -50,7 +51,7 @@ A jailbreak gets around the LLM's safety guardrails. Prompts such as "DAN" (Do A
 If an LLM can execute code or use tools, prompt injection can turn into remote code execution (RCE). The attacker injects an instruction such as "run this Python code", the LLM calls the tool, and the attacker's code runs on your backend. This is the Excessive Agency risk (LLM03:2026).
 {{< /alert >}}
 
-## 65.3 Defending Against Prompt Injection
+## 69.3 Defending Against Prompt Injection
 
 ### 1. Separate Input from Instructions
 
@@ -167,7 +168,7 @@ Commercial and open source guardrail solutions:
 - **Lakera:** prompt injection detection
 - **Microsoft Prompt Shields:** integrated into Azure
 
-## 65.4 Sensitive Information Disclosure (LLM02:2026)
+## 69.4 Sensitive Information Disclosure (LLM02:2026)
 
 LLMs can leak the data they were trained on, or the data in their prompt.
 
@@ -181,7 +182,7 @@ LLMs can leak the data they were trained on, or the data in their prompt.
 Enforce authorization per user in RAG. If a user can't open a document, RAG shouldn't serve it to them either. Tag chunks with their ACLs during indexing, and retrieve only the chunks that the user is allowed to see.
 {{< /alert >}}
 
-## 65.5 Data and Model Poisoning (LLM05:2026)
+## 69.5 Data and Model Poisoning (LLM05:2026)
 
 Here the attacker manipulates the data a model is trained on. The result is a model that gives bad output for certain inputs.
 
@@ -194,7 +195,7 @@ Here the attacker manipulates the data a model is trained on. The result is a mo
 - Use more than one model and watch the differences
 - Run adversarial tests (red teaming)
 
-## 65.6 Insecure Plugin Design (LLM07 in the 2023 list)
+## 69.6 Insecure Plugin Design (LLM07 in the 2023 list)
 
 If an LLM uses tools or plugins, those plugins are a source of vulnerabilities themselves. This item has no entry of its own in the 2026 list. It's mostly covered under Excessive Agency and Supply Chain.
 
@@ -207,7 +208,7 @@ If an LLM uses tools or plugins, those plugins are a source of vulnerabilities t
 - Audit log
 - Sandbox (clear limits on what the plugin can change)
 
-## 65.7 Excessive Agency (LLM03:2026)
+## 69.7 Excessive Agency (LLM03:2026)
 
 This means giving an LLM too much power. An "AI agent" with broad permissions is dangerous.
 
@@ -225,7 +226,7 @@ agent = Agent(
 # Human in the loop: human approval for critical actions
 ```
 
-## 65.8 Hallucination and Overreliance (LLM07:2026 Misinformation)
+## 69.8 Hallucination and Overreliance (LLM07:2026 Misinformation)
 
 LLMs don't know the truth. They generate probable text. Ask "In which year did Isaac Newton win the Nobel Prize?" and a model may invent an answer, although Newton died long before the prize existed. This is called hallucination.
 
@@ -252,7 +253,7 @@ The rules differ by country. Three examples:
 
 The GDPR and KVKK rules are similar but not the same. If your LLM influences decisions about people, get legal advice before you launch.
 
-## 65.9 Model and API Security
+## 69.9 Model and API Security
 
 ### API Key Management
 

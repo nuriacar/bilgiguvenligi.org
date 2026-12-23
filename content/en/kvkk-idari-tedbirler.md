@@ -1,6 +1,7 @@
 ---
 title: 'Data Protection (GDPR and KVKK): Organizational Measures'
 description: 'GDPR and Turkey''s KVKK side by side: controllers, legal bases, records, breach deadlines, transfers and fines, with the organizational measures both expect.'
+lastmod: 2026-12-23
 slug: 'data-protection-organizational-measures'
 hero: '/img/hero/yasal-haklar.webp'
 ---
@@ -16,7 +17,7 @@ This chapter puts them side by side. Article 24 and Article 32 of the GDPR and A
 
 {{< alert level="info" >}}This chapter is general information, not legal advice. It reflects the rules as checked in December 2026. The GDPR also leaves room for national rules, so check the law of each member state you work in. The UK has its own version, the UK GDPR, which is similar but no longer identical. Many other countries have comparable laws of their own.{{< /alert >}}
 
-## 41.1 Who Is Responsible?
+## 43.1 Who Is Responsible?
 
 Both laws divide the roles in the same way:
 
@@ -62,7 +63,7 @@ You need a legal basis for everything you do with personal data. This is where p
 Don't ask for consent out of habit. If you need an address to deliver a parcel, the contract is your basis. Consent must be freely given and can be withdrawn. If you would carry on processing anyway after a "no", asking for consent misleads people.
 {{< /alert >}}
 
-## 41.2 Identifying the Risks
+## 43.2 Identifying the Risks
 
 You can't protect data until you know what could go wrong. Start with these questions:
 
@@ -80,7 +81,7 @@ Sensitive data follows stricter rules in both systems, but the lists differ. The
 
 Once you know the risks, choose measures that fit. Cost and feasibility count, but so does the damage you would prevent.
 
-## 41.3 Training and Awareness
+## 43.3 Training and Awareness
 
 Information security isn't a project with an end date. It's a process that includes everyone on the payroll, and one person who has never been told what to do can undo the rest.
 
@@ -95,7 +96,7 @@ Information security isn't a project with an end date. It's a process that inclu
 
 The fifth point deserves attention. If someone sends a spreadsheet to the wrong address and is afraid to say so, your 72 hours may be over before anyone knows.
 
-## 41.4 Policies, Records and the DPO
+## 43.4 Policies, Records and the DPO
 
 Policies only work when they match how people actually work. A binder nobody opens doesn't raise your level of security.
 
@@ -133,7 +134,7 @@ KVKK has no DPO requirement. Two roles in the Turkish system sound similar and a
 | Data controller's representative (KVKK) | Controllers not established in Turkey | Registers in VERBIS on their behalf and handles contact with the Authority and individuals |
 | Contact person (KVKK) | Registered controllers based in Turkey | Communication only. Carries no legal responsibility |
 
-## 41.5 Data Minimization
+## 43.5 Data Minimization
 
 Personal data should be accurate, limited to what you need and kept no longer than necessary. The GDPR sets this out in Article 5, KVKK in Article 4.
 
@@ -143,7 +144,7 @@ Organizations that have been around for a while collect far too much. Over the y
 
 A useful test for every field on every form: what would we be unable to do without it? If nobody can answer, remove the field.
 
-## 41.6 Managing Processors
+## 43.6 Managing Processors
 
 Your suppliers must protect the data at least as well as you do. Article 28 of the GDPR requires a contract with specific content and allows you to use only processors that offer sufficient guarantees. Under Article 12(2) of KVKK, the controller is jointly responsible with the processor for security measures.
 
@@ -174,7 +175,7 @@ Using a cloud service or giving a support team in another country access to your
 
 The EU's standard contractual clauses don't replace the Turkish standard contract, or the other way round. A company that sends data from both the EU and Turkey to the same provider may need both.
 
-## 41.7 VERBIS Registration
+## 43.7 VERBIS Registration
 
 VERBIS is Turkey's online Data Controllers' Registry. Under Article 16 of KVKK, controllers must register **before they start processing**. The GDPR has no counterpart, which is why foreign companies often overlook it.
 
@@ -182,7 +183,7 @@ VERBIS is Turkey's online Data Controllers' Registry. Under Article 16 of KVKK, 
 Registration isn't a formality you can catch up on later. Processing without a required registration can be fined. The Board exempts some controllers based on staff numbers, annual balance sheet and main activity. These criteria change, and the exemptions may not cover controllers based abroad. Don't assume you are exempt, check the current list at kvkk.gov.tr. An exemption covers registration only: all your other duties remain.
 {{< /alert >}}
 
-## 41.8 Breach Deadlines and Fines
+## 43.8 Breach Deadlines and Fines
 
 ### Breach Notification
 

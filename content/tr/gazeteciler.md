@@ -1,6 +1,7 @@
 ---
 title: 'Gazeteciler İçin Dijital Güvenlik'
 description: 'Haber kaynaklarını koruma, anonim iletişim, casus yazılıma karşı savunma ve güvenli habercilik için kapsamlı rehber.'
+lastmod: 2026-12-23
 hero: '/img/hero/gazeteciler.webp'
 ---
 

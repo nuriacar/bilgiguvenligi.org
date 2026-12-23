@@ -1,6 +1,7 @@
 ---
 title: 'Backup and Data Recovery'
 description: 'How to back up your phone and computer, the 3-2-1 rule, cloud and physical backups, testing, restoring and recovering lost files.'
+lastmod: 2026-12-23
 slug: 'backup-and-recovery'
 hero: '/img/hero/yedekleme-ve-veri-kurtarma.webp'
 ---

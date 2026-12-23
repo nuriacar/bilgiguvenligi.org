@@ -1,6 +1,7 @@
 ---
 title: 'Risk Responses and Monitoring'
 description: 'The four risk responses, residual risk, the risk register, monitoring and control, why risk management fails, and cyber insurance.'
+lastmod: 2026-12-23
 slug: 'risk-responses-and-monitoring'
 hero: '/img/hero/sss.webp'
 ---
@@ -9,7 +10,7 @@ You've found your risks and worked out how serious they are. Now what? Now you d
 
 **Rule of thumb:** If you treat every risk the same way, you waste money. You either spend too much or leave yourself wide open.
 
-## 46.1 The Four Risk Responses
+## 48.1 The Four Risk Responses
 
 There are four things you can do when you face a risk:
 
@@ -24,7 +25,7 @@ Names differ slightly between standards. You may also see reduce, retain or shar
 
 You don't have to pick just one. Mitigate first, insure what is left (transfer), and accept the smallest remainder. This is a combined risk response. Say your computers could be flooded: put them up off the floor (mitigate), insure the damage that could still happen (transfer) and live with the tiny chance that is left (accept).
 
-## 46.2 Residual Risk
+## 48.2 Residual Risk
 
 When you mitigate or transfer a risk, it doesn't go away completely. What's left over is called **residual risk**.
 
@@ -34,7 +35,7 @@ When you mitigate or transfer a risk, it doesn't go away completely. What's left
 Don't assume a risk is gone because you took a precaution. There's always something left. What matters is that you can live with it, and that someone who has the right to decide has said yes to it.
 {{< /alert >}}
 
-## 46.3 The Risk Register
+## 48.3 The Risk Register
 
 A risk register is a list of all your risks, where each one stands and what you're doing about it. You don't need special software. A spreadsheet is enough to start, and in a small shop so is a notebook.
 
@@ -66,7 +67,7 @@ A single entry might look like this:
 
 Protect the register itself. A list of your unresolved weaknesses is exactly what an attacker would like to read.
 
-## 46.4 Monitoring and Control
+## 48.4 Monitoring and Control
 
 Writing a risk down isn't enough. You also have to keep an eye on it. There are two ways to do that, and in a small business a fixed date in your calendar may be all you need:
 
@@ -90,7 +91,7 @@ Writing a risk down isn't enough. You also have to keep an eye on it. There are 
 - Data analytics and dashboards: generate a view automatically from your data sources
 - Enterprise risk management software: expensive, with dashboards and analysis built in
 
-## 46.5 Why Does It Fail?
+## 48.5 Why Does It Fail?
 
 You can set everything up well and it can still fail. The most common reasons:
 
@@ -121,7 +122,7 @@ An employee who is about to leave copies the customer database to a personal clo
 Your organization runs an old HR system. Support has ended and it no longer gets updates. The vulnerability assessment finds critical flaws. The quantitative view: the system holds the records of 5,000 employees, a single incident would cost €200,000 and the yearly likelihood is 30%. ALE = €60,000. The fix, moving to a supported system, costs €150,000 once. Is accepting the risk cheaper? In the first two years, on paper, yes. But the fine and the claims that follow a personal data breach can go far beyond this figure. Under the GDPR, failing to secure personal data can cost up to €10 million or 2% of worldwide annual turnover, whichever is higher. KVKK in Turkey has its own administrative fines. So before you accept a risk, look past the price tag. Think about the law and about your name too.
 {{< /scenario >}}
 
-## 46.6 Knowledge Check
+## 48.6 Knowledge Check
 
 {{< accordion question="Q6. Which of these is time-consuming, expensive and embarrassing?" id="quiz-crisis-management" >}}
 
@@ -143,7 +144,7 @@ Insurance transfers the cost of a risk. It doesn't make the event less likely or
 
 {{< /accordion >}}
 
-## 46.7 Cyber Insurance and Risk Transfer
+## 48.7 Cyber Insurance and Risk Transfer
 
 When you "transfer" a risk, someone else pays, or pays part of it. The most common way is **cyber insurance**. Cover, exclusions and conditions differ a great deal between insurers and countries, so read the policy itself and not the brochure.
 

@@ -1,6 +1,7 @@
 ---
 title: 'Kamu Görevlileri İçin Dijital Güvenlik'
 description: 'Kamu görevlileri, danışmanlar, ekipler ve saha çalışanları için erişim yönetimi, kampanya güvenliği, itibar koruma ve kriz iletişim planı.'
+lastmod: 2026-12-23
 hero: '/img/hero/kamu-gorevlileri.webp'
 ---
 

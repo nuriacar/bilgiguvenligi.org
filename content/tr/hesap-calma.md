@@ -1,6 +1,7 @@
 ---
 title: 'Hesap Çalındığında Acil Protokol'
 description: 'Sosyal medya, e-posta veya e-Devlet hesabın çalındığında ilk yapman gerekenler.'
+lastmod: 2026-12-23
 hero: '/img/hero/hesap-calma.webp'
 ---
 
@@ -12,21 +13,21 @@ Bir sabah uyandın ve Instagram'a giremiyorsun. "Parola yanlış" diyor. Parolay
 
 Sosyal medya, e-posta veya e-Devlet hesabının çalındığını fark edersen:
 
-## 28.1 İlk 5 Dakika (0-5 dakika)
+## 29.1 İlk 5 Dakika (0-5 dakika)
 
 1. **Telefonunu kontrol et:** SMS ile gelen "parolan değiştirildi" veya "yeni cihazdan giriş yapıldı" bildirimi var mı?
 2. **Hesaba girmeyi dene:** Hâlâ erişebiliyorsan derhal parolayı değiştir, tüm oturumları kapat, kurtarma e-postanı ve telefonunu kontrol et, iki adımlı doğrulamayı (two-factor authentication, 2FA) aç. Telefonunda zararlı yazılım (malware) olduğundan şüpheleniyorsan bunları başka bir cihazdan yap.
 3. **Erişemiyorsan:** Platformun resmî kurtarma akışını kullan (aşağıdaki tabloya bak). "Parolamı unuttum" dersen ve e-postana erişimin varsa sıfırlama linki gelir.
 4. **Banka hesabın bağlıysa:** Bankanı ara, İnternet bankacılığını geçici olarak kapattır.
 
-## 28.2 5-30 Dakika Arası
+## 29.2 5-30 Dakika Arası
 
 1. Kurtarma e-postasını kontrol et: saldırgan e-postanı değiştirdiyse, eski e-postana bir bildirim gelmiş olabilir
 2. E-postana erişemiyorsan: e-posta sağlayıcının destek formunu kullan (Google, Microsoft, Yahoo)
 3. Telefonun "şebeke yok" diyorsa: SIM swap saldırısı olabilir, operatörü derhal ara
 4. E-Devlet hesabın varsa: 160 numaralı e-Devlet Kapısı çağrı merkezini ara, durumu bildir ve parolanı yenile
 
-## 28.3 Saldırgan E-postayı Değiştirdiyse
+## 29.3 Saldırgan E-postayı Değiştirdiyse
 
 Saldırgan kurtarma e-postasını kendi e-postasına değiştirdiyse normal kurtarma yolları çalışmaz:
 
@@ -35,7 +36,7 @@ Saldırgan kurtarma e-postasını kendi e-postasına değiştirdiyse normal kurt
 3. Hesabı açtığın tarihi, eski parolalarını ve kullandığın cihazları hatırlamaya çalış, sahibi olduğunu göstermeye yarar
 4. Sabırlı ol: süre platforma göre birkaç saatten birkaç güne, bazen daha uzuna çıkabilir
 
-## 28.4 SIM Swap Saldırısı
+## 29.4 SIM Swap Saldırısı
 
 Telefonun aniden "şebeke yok" diyorsa ve bulunduğun yerde normalde çekiyorsa, birisi kimliğinle operatöre gidip numaranı kendi SIM kartına aktarmış olabilir.
 
@@ -44,7 +45,7 @@ Telefonun aniden "şebeke yok" diyorsa ve bulunduğun yerde normalde çekiyorsa,
 3. SMS ile gelen doğrulama kodları artık saldırgana gidiyordur: tüm hesaplarının parolalarını değiştir
 4. Banka hesaplarını kontrol et: SIM swap ile banka hesabı da ele geçirilebilir
 
-## 28.5 Çalınma Sonrası Temizlik
+## 29.5 Çalınma Sonrası Temizlik
 
 Hesabı kurtardıktan sonra:
 
@@ -55,7 +56,7 @@ Hesabı kurtardıktan sonra:
 - Takipçilerine "Hesabım ele geçirilmişti, son mesajlara itibar etmeyin" bildirimi yap
 - Kurtarma seçeneklerini (telefon, yedek e-posta) kontrol et, değiştirilmiş mi bak
 
-## 28.6 Platform Bazlı Kurtarma
+## 29.6 Platform Bazlı Kurtarma
 
 <table>
 <caption>Hesap Çalındığında Acil Protokol — Özet Tablo</caption>

@@ -1,6 +1,7 @@
 ---
 title: 'Handing Over Your Phone'
 description: 'What to do before you lend your phone, send it for repair or pass it on, and what to check when it comes back.'
+lastmod: 2026-12-23
 slug: 'handing-over-your-phone'
 hero: '/img/hero/emanet-guvenligi.webp'
 ---

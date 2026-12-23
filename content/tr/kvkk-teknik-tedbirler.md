@@ -1,6 +1,7 @@
 ---
 title: 'KVKK: Teknik Tedbirler'
 description: '6698 sayılı KVKK kapsamında alınması gereken teknik tedbirler. Güvenlik duvarı, şifreleme, erişim kontrolü, log izleme, zafiyet testleri, yedekleme ve bulut güvenliği.'
+lastmod: 2026-12-23
 hero: '/img/hero/yasal-haklar.webp'
 ---
 
@@ -10,7 +11,7 @@ KVKK'nın 12. maddesi teknik tedbirleri de zorunlu kılar. İdari tedbirler insa
 
 <a href="https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6698&MevzuatTur=1&MevzuatTertip=5" target="_blank" rel="noopener noreferrer" class="i-btn-link">6698 sayılı KVKK Tam Metni (Mevzuat Bilgi Sistemi) &#8599;</a>
 
-## 42.1 Siber Güvenlik Temelleri
+## 44.1 Siber Güvenlik Temelleri
 
 {{< checklist title="Zorunlu Teknik Tedbirler" >}}
 - Güvenlik duvarı (firewall) ile ağ trafiğini kontrol et
@@ -37,7 +38,7 @@ Kullanılmayan yazılım ve servisleri güncellemek yerine silmek tercih edilmel
 Özel nitelikli kişisel verileri (sağlık, biyometrik vb.) elektronik ortamda şifreleyerek sakla, anahtarları ayrı ve güvenli bir yerde tut. Bu bir tercih değil: Kurul'un 2018/10 sayılı kararı bunu yeterli önlemler arasında sayar.
 {{< /alert >}}
 
-## 42.2 Erişim Kontrolü
+## 44.2 Erişim Kontrolü
 
 Erişim kontrolü, kişisel veriye kimin, ne zaman, hangi yetkiyle eriştiğini yönetir.
 
@@ -47,7 +48,7 @@ Erişim kontrolü, kişisel veriye kimin, ne zaman, hangi yetkiyle eriştiğini 
 - **Erişim logları:** Kim, ne zaman, hangi veriye erişti; hepsi kayıt altında
 - **Düzenli yetki gözden geçirmesi:** İşten ayrılan, rol değiştiren personelin yetkileri derhal güncellenmeli
 
-## 42.3 İzleme ve Loglama
+## 44.3 İzleme ve Loglama
 
 Kişisel veri güvenliğinin takibi, ihlallerin tespit edilmesi için zorunludur.
 
@@ -60,7 +61,7 @@ Kişisel veri güvenliğinin takibi, ihlallerin tespit edilmesi için zorunludur
 Kurum veritabanına yapılan şüpheli bir sorgu log sistemi tarafından tespit edildi. Erişim, hafta sonu normal olmayan saatlerde, farklı bir lokasyondan yapılmıştı. İhlal, veri sızmadan önce engellendi. Log olmasaydı, ihlal aylar sonra fark edilebilirdi.
 {{< /scenario >}}
 
-## 42.4 Bulut Güvenliği
+## 44.4 Bulut Güvenliği
 
 Kişisel verilerin bulutta depolanması, KVKK (Kişisel Verilerin Korunması Kanunu) kapsamında özel dikkat gerektirir.
 
@@ -70,7 +71,7 @@ Kişisel verilerin bulutta depolanması, KVKK (Kişisel Verilerin Korunması Kan
 - Bulut ortamında da **şifreleme** ve **erişim kontrolü** uygula
 - **Yedekleme stratejisini** bulut sağlayıcısına bırakma
 
-## 42.5 Fiziksel Güvenlik ve Cihaz Yönetimi
+## 44.5 Fiziksel Güvenlik ve Cihaz Yönetimi
 
 Kişisel veri sadece siber saldırılarla değil, fiziksel erişimle de tehlikeye girer. Sunucunun çalınması, su basması, yangın veya yetkisiz birinin sunucu odasına girmesi de bir güvenlik ihlalidir.
 
@@ -89,7 +90,7 @@ Bir hastanenin BT departmanı, bozulan bir MRI cihazının kontrol birimini tami
 
 Bakım ve onarım amacıyla dışarıdan personel geliyorsa, kişisel verileri kopyalayıp kurum dışına çıkarmasını engellemek için gerekli önlemler alınmalı.
 
-## 42.6 BT Sistemleri Yaşam Döngüsü
+## 44.6 BT Sistemleri Yaşam Döngüsü
 
 Kişisel veri güvenliği, sistemlerin tedarikinden kaldırılmasına kadar tüm yaşam döngüsünü kapsar.
 
@@ -99,7 +100,7 @@ Kişisel veri güvenliği, sistemlerin tedarikinden kaldırılmasına kadar tüm
 - **Bakım:** Güvenlik yamaları zamanında uygulanmalı
 - **Kaldırma:** Eski sistemlerden kişisel veriler güvenli şekilde imha edilmeli
 
-## 42.7 Yedekleme ve Olay Yönetimi
+## 44.7 Yedekleme ve Olay Yönetimi
 
 Yedekleme, veri kaybına karşı son savunma hattıdır.
 

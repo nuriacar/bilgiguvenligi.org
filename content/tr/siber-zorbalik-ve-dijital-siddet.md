@@ -1,6 +1,7 @@
 ---
 title: 'Siber Zorbalık ve Dijital Şiddet'
 description: 'Çevrimiçi taciz, tehdit, nefret söylemi, dijital şiddet türleri, engelleme, bildirme ve hukuki haklar.'
+lastmod: 2026-12-23
 hero: '/img/hero/siber-zorbalik-ve-dijital-siddet.webp'
 ---
 
@@ -10,7 +11,7 @@ Siber zorbalık (cyberbullying), İnternet üzerinden birine kasıtlı ve sürek
 
 **Özlü kural:** Ekranın arkasındaki kişi de gerçektir. Verdiğin zarar da.
 
-## 35.1 Dijital Şiddet Türleri
+## 37.1 Dijital Şiddet Türleri
 
 ### Hakaret ve Ağır Eleştiri
 Sosyal medyada, yorumlarda, mesajlarda sürekli hakarete uğramak. Bu da bir şiddet türüdür.
@@ -34,7 +35,7 @@ Sadece sana değil, ait olduğun gruba (siyasi görüş, din, etnik köken, cins
 Dijital şiddet de fiziksel şiddet kadar gerçektir. Yaşanan kaygı, korku ve stres aynıdır. Bunu yaşayan biri olarak yalnız olmadığını bil. Yasal hakların var ve harekete geçebilirsin.
 {{< /alert >}}
 
-## 35.2 İlk An: Ne Yapmalı?
+## 37.2 İlk An: Ne Yapmalı?
 
 - **Panik yapma.** Derin nefes al. Duygusal tepki verme.
 - **Ekran görüntüsü al.** Her şeyi belgelemek için ekran görüntüsü al. Tarih, saat, gönderici görünsün. Bunu engellemeden önce yap: engelledikten sonra profile ulaşamayabilirsin.
@@ -52,7 +53,7 @@ Dijital şiddet de fiziksel şiddet kadar gerçektir. Yaşanan kaygı, korku ve 
 - Utandığın için sessiz kalma
 {{< /dodont >}}
 
-## 35.3 Engelleme ve Bildirme
+## 37.3 Engelleme ve Bildirme
 
 Her platformun kendi engelleme ve bildirme yöntemi vardır. Genel kurallar:
 
@@ -65,7 +66,7 @@ Her platformun kendi engelleme ve bildirme yöntemi vardır. Genel kurallar:
   - **Facebook:** Profil > Üç nokta > Engelle veya Bildir
   - **TikTok:** Profil > Paylaş > Engelle veya Bildir
 
-## 35.4 Kanıt Toplama
+## 37.4 Kanıt Toplama
 
 - Ekran görüntülerini al (tarih ve saat görünsün)
 - Mesajları silme, uygulamada kalsın
@@ -76,7 +77,7 @@ Her platformun kendi engelleme ve bildirme yöntemi vardır. Genel kurallar:
 - Çocuğa ait mahrem görüntüyü kopyalama ([çocuk mağdur için adımlar](/tr/santaj-ve-kriz/#cocuk-magdur))
 - Ekran görüntüsü ve ses kaydının delil değeri: [Yasal Haklar, 31.6](/tr/yasal-haklar/)
 
-## 35.5 Hukuki Haklar
+## 37.5 Hukuki Haklar
 
 Türkiye'de dijital şiddet suçtur. Başvurabileceğin yasalar:
 
@@ -96,7 +97,7 @@ Hakaret, ısrarlı takip ve özel hayatın gizliliğini ihlal kural olarak şika
 Bir seçim döneminde, bir siyasi adayı desteklediğin için sosyal medyada hedef alınıyorsun. Her gün onlarca hakaret mesajı alıyorsun. Adresin ve telefon numaran bir forumda yayınlanıyor. Ne yapacaksın? Önce ekran görüntülerini al. Sonra tüm hesapları engelle ve platformlara bildir. Adresin yayınlandığı için karakola git, TCK 136'dan suç duyurusunda bulun. Telefon numaranı değiştirmek zorunda kalabilirsin. Bir avukata danış. Yalnız olmadığını unutma, bu sana karşı değil, demokrasiye karşı bir saldırıdır.
 {{< /scenario >}}
 
-## 35.6 Korunma Yolları
+## 37.6 Korunma Yolları
 
 - **Profilini gizli yap:** Sadece takipçilerin görsün.
 - **Telefon numaranı gizli tut:** Profilinde telefon numarası olmasın.

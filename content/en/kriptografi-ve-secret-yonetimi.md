@@ -1,6 +1,7 @@
 ---
 title: 'Cryptography and Secrets Management'
 description: 'Weak algorithms to avoid, encrypting data with AES and ChaCha20, managing keys and secrets, and secret scanning tools, with practical examples using the Python cryptography library.'
+lastmod: 2026-12-23
 slug: 'cryptography-and-secrets'
 hero: '/img/hero/hesap-parola.webp'
 ---
@@ -13,7 +14,7 @@ Cryptography makes data unreadable to everyone except the person who holds the r
 
 **Quick tip:** Run `grep -rinE "md5|sha-?1|\bdes\b|3des|rc4|ecb" .` in your codebase. Every line it finds deserves a look: a broken algorithm may be in use there.
 
-## 62.1 Weak Encryption Algorithms
+## 66.1 Weak Encryption Algorithms
 
 Some algorithms are broken and no longer safe. Keep them out of production.
 
@@ -31,7 +32,7 @@ Some algorithms are broken and no longer safe. Keep them out of production.
 Data encrypted in ECB (Electronic Codebook) mode shows its patterns. The famous example is the "ECB penguin": encrypt a picture of a penguin with ECB and you can still see the penguin's outline in the encrypted data. NEVER use ECB. Always use GCM (which encrypts and protects integrity) or CBC + HMAC.
 {{< /alert >}}
 
-## 62.2 Encrypting Data (At Rest and In Transit)
+## 66.2 Encrypting Data (At Rest and In Transit)
 
 You need to encrypt data in two places: where it is stored (at rest) and while it moves (in transit).
 
@@ -130,7 +131,7 @@ decrypted = aesgcm.decrypt(nonce, ciphertext, associated_data=None)
 No. TDE (Transparent Data Encryption) encrypts at the disk level. If the disk is physically stolen, the data is protected. But if an attacker gets in through SQL injection, TDE does nothing, because the database hands over the data already decrypted. Application-level encryption encrypts the data before it is written to the database. The attacker sees only ciphertext and can't read it without the key. Use both: TDE for the disk, application-level encryption for the data.
 {{< /accordion >}}
 
-## 62.3 Secrets in Code
+## 66.3 Secrets in Code
 
 One of the most common and most dangerous security mistakes is hardcoding API keys, passwords and connection strings.
 
@@ -225,7 +226,7 @@ What Vault gives you:
 - Don't log secrets or show them in error messages
 {{< /dodont >}}
 
-## 62.4 Key Management
+## 66.4 Key Management
 
 Encryption keys are worth more than the data they encrypt. If your key leaks, all the encrypted data can be read. Managing keys is harder than encrypting, and it matters more.
 
@@ -291,7 +292,7 @@ Managed and software alternatives:
 - Azure Key Vault
 - HashiCorp Vault (self-hosted)
 
-## 62.5 Secret Scanning Tools
+## 66.5 Secret Scanning Tools
 
 These tools automatically find secrets hardcoded in code:
 
@@ -335,6 +336,10 @@ repos:
 ```
 
 With this configuration, a secret scan runs automatically before every `git commit`. For detect-secrets, first run `detect-secrets scan > .secrets.baseline` once. If a secret is found, the commit is blocked. But the hook runs on the developer's machine and can be skipped (`--no-verify`), so run the same scan in CI and turn on GitHub push protection too.
+
+{{< own-tool >}}
+**[Keyik](https://timurg.org/en/products/keyik):** Looks for secrets in your code and Git history, and its editor extension warns you while you type. If you want, it also finds personal data such as card numbers and IBANs, and masks them in the report.
+{{< /own-tool >}}
 
 {{< accordion question="How do I remove a secret from Git history?" id="git-secret-remove" >}}
 If you committed a secret and deleted it later, it is still in the Git history. Neither `git rm` nor deleting it in a later commit removes it from there. To rewrite the history, use `git filter-repo` or `BFG Repo-Cleaner` (Git no longer recommends its old `filter-branch` command). This changes the commit hashes, so everyone has to clone the repo again. The first and most important step comes before any of that: rotate the secret right away (create a new key, revoke the old one). Then even if the old secret survives in the history, it is useless.

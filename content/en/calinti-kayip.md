@@ -1,6 +1,7 @@
 ---
 title: 'Lost or Stolen Phone'
 description: 'What to do in the first 10 minutes after your phone is lost or stolen, and how to recover afterwards.'
+lastmod: 2026-12-23
 slug: 'lost-or-stolen-phone'
 hero: '/img/hero/calinti-kayip.webp'
 ---

@@ -1,6 +1,7 @@
 ---
 title: 'When Your Family Is Targeted'
 description: 'Why attackers go through the family, and how to protect partners, children, older relatives and the smart devices in your home.'
+lastmod: 2026-12-23
 slug: 'when-family-is-targeted'
 hero: '/img/hero/aile-guvenlik.webp'
 ---
@@ -15,13 +16,13 @@ This doesn't only apply to politicians. The family of a judge, a police chief, a
 
 **The attack chain:** For an attacker, the family is easier to reach than the person with the job. They start by looking up the partner, the children or the parents on social media. Public posts about vacations, schools and hobbies tell them a lot. Then comes a message that uses the well-known name: "Hi, I work with your mother. She asked me to send you this, it's urgent." The family member trusts it and taps the link. If they enter a password or install something, the attacker is in. From there they can get to photos, messages and locations. Good settings help, but what breaks this chain is a family that knows the trick.
 
-## 33.1 Why Them?
+## 34.1 Why Them?
 
 - Family members are usually less careful than the person with the public role. Their phones are less well protected.
 - If an attacker can't reach the target directly, they go for a partner, a child or a sibling. Those phones can give away where the target is, their messages, photos and plans.
 - "I'm not a politician, why would anyone go after me?" This belief makes them the easiest target of all.
 
-## 33.2 Rules That Protect the Family
+## 34.2 Rules That Protect the Family
 
 - **Rule:** The family follows the same basic security rules as the person in the public role:
   - Strong, unique passwords and two-factor authentication.
@@ -34,7 +35,7 @@ This doesn't only apply to politicians. The family of a judge, a police chief, a
 
 Explain why. People follow rules they understand. "Because my job attracts strange people and I want you to be safe" works better than a list on the fridge.
 
-## 33.3 Partners and Shared Accounts
+## 34.3 Partners and Shared Accounts
 
 - **Rule:** Don't share one iCloud, Google or social media account with your partner. If someone gets into yours, they're in your partner's too. Use family sharing features instead, which let each person keep their own account.
 - **Rule:** Keep work documents, strategy messages and schedules off your partner's phone.
@@ -42,7 +43,7 @@ Explain why. People follow rules they understand. "Because my job attracts stran
 
 {{< alert level="info" >}}Security is never a reason to control your partner. Demanding their passwords, reading their messages or tracking them without their agreement is abuse, and in many countries a crime. If this is happening to you, read [Cyberbullying and Digital Abuse](/en/cyberbullying-and-digital-abuse/).{{< /alert >}}
 
-## 33.4 People Who Work in Your Home
+## 34.4 People Who Work in Your Home
 
 - **Rule:** Cleaners, nannies, carers, cooks and tradespeople bring their own devices. You have no right to search their private phones, and you don't need to. Give them a separate guest Wi-Fi network and agree on clear rules: no photos in the house, no posts about the family, no phones in the study.
 - **Rule:** Put it in the contract. One short line about keeping things private makes it clear for both sides. Check references before you hand over a key.
@@ -78,7 +79,7 @@ Explain why. People follow rules they understand. "Because my job attracts stran
 For a few days the battery on your daughter's phone has been draining fast. Data use is up, and there are notification sounds without any message. She remembers a message from a "friend" with a link that asked her to install something. It may be nothing: an old battery, a game running in the background. It may also be spyware that uses the microphone, the camera and the location, so someone could be listening to what you say at home. What do you do? You don't shout and you don't delete anything. You put the phone in another room, use a different device to look for help, and follow the steps in the [Spyware](/en/spyware/) chapter.
 {{< /scenario >}}
 
-## 33.5 Protecting Older Relatives
+## 34.5 Protecting Older Relatives
 
 Many older people are perfectly good with technology. But scammers go after them on purpose: they may have savings, they are often at home, and many were brought up to be polite on the phone. In the family of a public figure, an older parent can also be the easiest way in.
 
@@ -149,7 +150,7 @@ Write these rules in large letters and put them next to the phone:
 4. **Something for free?** You're the one who will pay.
 5. **"Your grandchild has had an accident, send money"?** Hang up and call your grandchild.
 
-## 33.6 Smart Home Security
+## 34.6 Smart Home Security
 
 Anything in your home that goes online is a small computer. Doorbells, cameras, voice assistants, TVs and even refrigerators can have weak spots that let someone in.
 
@@ -181,7 +182,7 @@ Anything in your home that goes online is a small computer. Doorbells, cameras, 
 
 **Example scenario:** The mother of a member of parliament gets a WhatsApp message: "Your son has been in an accident, the hospital needs a deposit now." A minute later the phone rings and a voice that sounds like his is crying. She panics. She is told not to call him because he is in surgery, so she doesn't. She sends the money. The attacker had found the family on social media and copied the voice from a campaign video. This is called a family emergency scam. If they had talked about it at home and agreed on a code word, one question would have ended the call.
 
-## 33.7 Sharing Photos of Your Children
+## 34.7 Sharing Photos of Your Children
 
 Lots of parents post photos of their children without a second thought. If you're a politician, a judge, a police officer or a journalist, such a photo can be a security risk.
 

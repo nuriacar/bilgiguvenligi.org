@@ -1,6 +1,7 @@
 ---
 title: 'Social Media Security'
 description: 'Phishing traps, signed-in devices, privacy settings, fake accounts, location sharing and the hidden data in your photos.'
+lastmod: 2026-12-23
 slug: 'social-media-security'
 hero: '/img/hero/sosyal-medya.webp'
 ---

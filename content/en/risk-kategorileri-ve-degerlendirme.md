@@ -1,6 +1,7 @@
 ---
 title: 'Risk Categories and Assessment'
 description: 'IT risk categories, ways to identify risks, and qualitative and quantitative risk assessment with a worked example.'
+lastmod: 2026-12-23
 slug: 'risk-categories-and-assessment'
 hero: '/img/hero/acil-durum-karti.webp'
 ---
@@ -9,7 +10,7 @@ You've found your risks. Now you need to put them in order. They aren't all equa
 
 **Rule of thumb:** Your money and time run out. Risks don't. If you don't decide what comes first, you end up half-fixing everything.
 
-## 45.1 Risk Categories
+## 47.1 Risk Categories
 
 When you sort IT risks into groups, you notice the ones you missed. Some of these will only matter in a big company. Skip what doesn't fit you. The main groups are:
 
@@ -53,7 +54,7 @@ Risks that come from software and services other people make. If something you r
 Old equipment and systems you can't modernize. Think of the old computer that still runs perfectly well but no longer gets updates.
 {{< /accordion >}}
 
-## 45.2 How to Identify Risks
+## 47.2 How to Identify Risks
 
 These are the main methods for finding risks:
 
@@ -69,7 +70,7 @@ These are the main methods for finding risks:
 Risks don't live alone; one gives birth to the next. Moving to the cloud is an opportunity, but it brings staff training, loss of control, privacy and compliance questions along with it. When you assess a risk, ask: "Which other risks does this one trigger?"
 {{< /alert >}}
 
-## 45.3 Qualitative and Quantitative Assessment
+## 47.3 Qualitative and Quantitative Assessment
 
 There are two ways to assess a risk:
 
@@ -131,7 +132,7 @@ Your company wants to move its data center to the cloud. You go through the grou
 - I have presented the results to management
 {{< /checklist >}}
 
-## 45.4 Knowledge Check
+## 47.4 Knowledge Check
 
 {{< accordion question="Q3. A company pays barely more than the minimum wage. Instead of giving raises, it throws a lavish party at a luxury hotel. Which of these is NOT one of the risk categories this creates?" id="quiz-risk-category" >}}
 

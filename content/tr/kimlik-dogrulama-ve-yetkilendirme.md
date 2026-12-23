@@ -1,6 +1,7 @@
 ---
 title: 'Kimlik Doğrulama ve Oturum Yönetimi'
 description: 'Parola saklama (bcrypt, argon2), oturum yönetimi, JWT güvenliği, OAuth 2.0 ve MFA mimarisi. Python kod örnekleri ile güvenli kimlik doğrulama uygulamaları.'
+lastmod: 2026-12-23
 hero: '/img/hero/hesap-parola.webp'
 ---
 
@@ -10,7 +11,7 @@ hero: '/img/hero/hesap-parola.webp'
 
 **Hızlı ipucu:** Veritabanındaki parola kolonuna bak. Düz metin veya MD5 görüyorsan, bu gece düzelt.
 
-## 57.1 Parola Saklama
+## 59.1 Parola Saklama
 
 Parola saklamanın tek doğru yolu vardır: yavaş, tuzlu, parametreli bir hash (özet) fonksiyonu kullanmak. Hızlı algoritmalar (MD5, SHA-1, SHA-256) parola saklamak için YANLIŞ'tır. Neden? Çünkü bu algoritmalar saldırgana saniyede milyarlarca deneme yaptırır. Saldırgan bir GPU (Ekran Kartı İşlemcisi, İng. Graphics Processing Unit) ile saniyede 100 milyar MD5 hash üretebilir. Harf ve rakamdan oluşan 8 karakterlik her parola bir saatten kısa sürede denenir.
 
@@ -116,6 +117,22 @@ def verify_password_argon2(password: str, hash_str: str) -> bool:
 
 Argon2, GPU ve ASIC saldırılarına karşı daha dirençli çünkü bellek gereksinimi yüksektir. Saniyede 100 milyar MD5 hesaplayan bir ekran kartı, aynı anda ancak belleğine sığdığı kadar Argon2 hesabı yapabilir; burada her hesap 64 MB ister.
 
+Node.js ve PHP'de de hazır işlevler var, kendin yazma:
+
+```javascript
+// Node.js (npm install argon2)
+import argon2 from 'argon2';
+
+const hash = await argon2.hash(password);
+const ok = await argon2.verify(hash, password);
+```
+
+```php
+<?php
+$hash = password_hash($password, PASSWORD_DEFAULT);
+$ok = password_verify($password, $hash);
+```
+
 {{< alert level="critical" >}}
 Hangi algoritmayı kullanırsan kullan, kullanıcının parolasını ASLA loglama, ASLA ekrana yazma, ASLA hata mesajına ekleme. Parola hash'i bile loglanmamalı. Eğer bir hata ayıklama (debug) yapman gerekiyorsa, "parola doğru/yanlış" şeklinde çalış, parolanın kendisini asla yazdırma.
 {{< /alert >}}
@@ -164,7 +181,7 @@ def verify_with_pepper(password: str, hashed: bytes) -> bool:
 - Kendi hash fonksiyonunu yazma
 {{< /dodont >}}
 
-## 57.2 Oturum Yönetimi
+## 59.2 Oturum Yönetimi
 
 Kullanıcı giriş yaptı. Şimdi "bu kullanıcı hâlâ giriş yapmış mı?" sorusunu her istekte yanıtlaman gerek. Bunu oturum (session) yönetimi ile yaparsın.
 
@@ -242,7 +259,7 @@ def login_secure(user_id):
     return new_session_id
 ```
 
-## 57.3 JWT (JSON Web Token) Güvenliği
+## 59.3 JWT (JSON Web Token) Güvenliği
 
 JWT (JSON Web Token), oturum bilgilerini JSON olarak taşıyan, dijital imzalı (digital signature) bir tokendır. Tarayıcıdan sunucuya her istekte gönderilir. Oturum bilgisi sunucuda değil, token'ın içinde taşınır (stateless).
 
@@ -313,7 +330,7 @@ payload = jwt.decode(token, SECRET_KEY, algorithms=['HS256'],
 JWT iptal edilemez. Bir token yayınladığında, süresi dolana kadar geçerlidir. Kullanıcı "çıkış yap" dediğinde, tarayıcı token'ı siler ama token hâlâ geçerlidir. Çalındıysa saldırgan süresi dolana kadar kullanabilir. Çözüm: kısa süreli access token (15 dk) + uzun süreli refresh token (7 gün). Refresh token'ı veritabanında tut, iptal edebilirsin.
 {{< /alert >}}
 
-## 57.4 OAuth 2.0 ve OIDC
+## 59.4 OAuth 2.0 ve OIDC
 
 OAuth 2.0, bir uygulamanın başka bir uygulamada senin adına işlem yapmasına izin veren bir yetki protokolüdür. "Bu uygulamaya kendi adına tweet atma izni veriyor musun?" mantığı. OIDC (OpenID Connect), OAuth 2.0'ın üzerine inşa edilmiş bir kimlik doğrulama katmanıdır.
 
@@ -374,7 +391,7 @@ access_token = response.json()["access_token"]
 Eski OAuth 2.0 uygulamalarında "implicit flow" kullanılırdı. Bu akışta access token doğrudan URL fragment'ında (`#access_token=...`) gönderilir. Sorun: token tarayıcı geçmişinde kalır, JavaScript'e sızar, loglanabilir. Modern uygulamalarda implicit flow yerine authorization code flow + PKCE kullanılır. Token URL'de taşınmaz, ayrı bir POST isteğiyle alınır.
 {{< /accordion >}}
 
-## 57.5 MFA (Çok Faktörlü Doğrulama, İng. Multi-Factor Authentication) Mimarisi
+## 59.5 MFA (Çok Faktörlü Doğrulama, İng. Multi-Factor Authentication) Mimarisi
 
 Multi-Factor Authentication (MFA), kullanıcının kim olduğunu kanıtlamak için iki veya daha fazla faktör ister. Faktörler:
 
@@ -455,7 +472,7 @@ SMS ile gönderilen doğrulama kodu, SIM swap saldırısına açıktır. Saldır
 
 **Benzetme:** Kimlik doğrulama, bir binanın kapısındaki güvenlik görevlisidir. Parolanı söylersin, içeri alır. Oturum yönetimi, içeride dolaşırken "hâlâ sen misin?" diye biletini kontrol eden görevlidir. JWT ise mühürlü bir bilettir: görevli her seferinde mühre ve son kullanma saatine bakar, ama "bu bilet iptal edildi mi?" diye listeye bakmaz. Bilet çalınırsa, süresi dolana kadar başkası senin yerine gezer.
 
-## 57.6 Passkeys ve WebAuthn — Parola Sonrası
+## 59.6 Passkeys ve WebAuthn — Parola Sonrası
 
 Parolaların temel sorunu: insanlar kötü seçer, yeniden kullanır, sosyal mühendislik (social engineering) ile verir. Çözüm: **parolayı tamamen kaldır**. Passkeys (Apple, Google, Microsoft tarafından 2022'den beri destekleniyor) bu yaklaşımı temsil eder.
 

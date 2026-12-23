@@ -1,6 +1,7 @@
 ---
 title: 'Hesap ve Parola Güvenliği'
 description: 'Parola kuralları, e-Devlet güvenliği, iki adımlı doğrulama, kurtarma seçenekleri, e-posta ve tarayıcı güvenliği.'
+lastmod: 2026-12-23
 hero: '/img/hero/hesap-parola.webp'
 ---
 

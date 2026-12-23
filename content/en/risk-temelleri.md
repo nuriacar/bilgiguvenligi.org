@@ -1,6 +1,7 @@
 ---
 title: 'Risk Fundamentals'
 description: 'The basics of IT risk management: risk, threat and vulnerability, the risk formula, risk appetite, threat categories and common security weaknesses.'
+lastmod: 2026-12-23
 slug: 'risk-fundamentals'
 hero: '/img/hero/home.webp'
 ---
@@ -9,7 +10,7 @@ Whether you run a corner shop or a company of a thousand people, the most import
 
 **Rule of thumb:** If you don't identify the risk, you live through the problem. If you live through the problem, you manage a crisis. And crisis management is expensive, exhausting and embarrassing.
 
-## 44.1 Risk and Issue
+## 46.1 Risk and Issue
 
 A **risk** is an uncertain event that may happen in the future. Maybe it will, maybe it won't. Not every risk is bad: you take some on purpose, because you want to grow. Trying a new technology or opening in a new market is a good kind of risk. We call that an opportunity.
 
@@ -19,7 +20,7 @@ An **issue** is a risk that has happened, or is happening right now. The uncerta
 Your company domain is about to expire. That's a risk. Renew it and the risk goes away. But you have no inventory and nobody tracks domains. The date passes and no one notices. The domain drops and a stranger registers it. Your website address, your email and your reputation are now in that person's hands. The risk has become an issue, and you are managing a crisis.
 {{< /scenario >}}
 
-## 44.2 What Is Risk Management?
+## 46.2 What Is Risk Management?
 
 Risk management means finding your risks, working out how serious they are, bringing them down to a level you can live with, and keeping an eye on them. It goes around in four steps:
 
@@ -43,7 +44,7 @@ If your business is small, a sheet of paper and the four steps above will take y
 
 Standards get updated from time to time, so check which edition is current before you build your work or a contract around one.
 
-## 44.3 The Risk Formula
+## 46.3 The Risk Formula
 
 Four concepts are enough to understand risk:
 
@@ -64,7 +65,7 @@ How big is the risk? For that you need two more things: how likely it is, and ho
 
 Don't take the math too seriously. The formulas are there to help you think. They get everyone in the room to talk about the same two questions: how likely is it, and how bad would it be?
 
-## 44.4 Risk Appetite and Tolerance
+## 46.4 Risk Appetite and Tolerance
 
 A practical way to sort risks is to picture three rings, from the center outward:
 
@@ -76,7 +77,7 @@ A practical way to sort risks is to picture three rings, from the center outward
 Definitions of appetite and tolerance vary between standards and industries. What matters is that you write down your own, with examples and amounts, and that the person in charge signs it. "We accept up to four hours of downtime for the online store" is useful. "We have a low risk appetite" isn't.
 {{< /alert >}}
 
-## 44.5 Types of Assets
+## 46.5 Types of Assets
 
 Assets fall into two groups:
 
@@ -87,7 +88,7 @@ Assets fall into two groups:
 Most businesses protect the things they can touch and forget the rest. Yet a customer database or a trade secret can be worth far more than every computer in the building.
 {{< /alert >}}
 
-## 44.6 Threat Categories
+## 46.6 Threat Categories
 
 Threats fall into three main categories:
 
@@ -111,7 +112,7 @@ Threats fall into three main categories:
 
 {{< alert level="warning" >}}The insider threat is one of the most dangerous. A firewall can't stop it, because the attacker is already inside and already has access.{{< /alert >}}
 
-## 44.7 IT Vulnerabilities
+## 46.7 IT Vulnerabilities
 
 Common IT vulnerabilities fall into six categories:
 
@@ -141,7 +142,7 @@ Common IT vulnerabilities fall into six categories:
 - Keep all risks in one list and put a name next to each
 {{< /checklist >}}
 
-## 44.8 Knowledge Check
+## 46.8 Knowledge Check
 
 {{< accordion question="Q1. What separates a risk from an issue?" id="quiz-risk-vs-issue" >}}
 

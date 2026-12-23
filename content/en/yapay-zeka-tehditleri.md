@@ -1,6 +1,7 @@
 ---
 title: 'AI Threats'
 description: 'AI-written phishing, voice cloning scams, leaking data into chatbots, AI-powered social engineering, and how to defend yourself.'
+lastmod: 2026-12-23
 slug: 'ai-threats'
 hero: '/img/hero/obje-maske.webp'
 ---

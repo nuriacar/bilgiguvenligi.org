@@ -1,6 +1,7 @@
 ---
 title: 'Olay Müdahalesi (Incident Response)'
 description: "NIST IR lifecycle, siber olay müdahale planı, fidye yazılımı playbook'u, iletişim planı, forensik zincir, tabletop egzersizleri ve SOAR."
+lastmod: 2026-12-23
 hero: '/img/hero/kriz.webp'
 ---
 
@@ -8,7 +9,7 @@ Cuma akşamı 22:00. SOC (Güvenlik Operasyon Merkezi, İng. Security Operations
 
 Olay müdahalesi (IR), bir siber saldırı tespit edildiğinde uygulanan planlı yanıt sürecidir. Sahada en çok kullanılan yol haritası, SANS'ın altı adımlı modelidir: Hazırlık, Tespit, İzolasyon, Temizlik, Kurtarma, Dersler. İyi bir IR planı, ihlalin süresini ve maliyetini düşürür.
 
-## 47.1 NIST ve SANS: IR Yaşam Döngüsü
+## 49.1 NIST ve SANS: IR Yaşam Döngüsü
 
 ABD Ulusal Standartlar ve Teknoloji Enstitüsü'nün (NIST) güncel rehberi **NIST SP 800-61 Rev. 3**'tür (Nisan 2025). Rev. 2'nin yerini aldı. Olay müdahalesini ayrı bir süreç olarak değil, Siber Güvenlik Çerçevesi'nin (CSF 2.0) altı işlevinin parçası olarak anlatır:
 
@@ -75,7 +76,7 @@ Bu üç aşama pratikte iç içe geçer.
 **Saat 0 (Pazartesi 03:00):** Saldırgan phishing (oltalama) ile bir muhasebe elemanının bilgisayarına sızmış. **Saat 4 (07:00):** Lateral movement; ağda 50 sisteme yayıldı. **Saat 48 (Çarşamba 03:00):** Şifreleme başlar. **Saat 49 (04:00):** SOC uyarıyı doğrular, IR ekibi toplanır. İhlal öğrenildi: KVKK'nın 72 saati şimdi başlar. **Saat 50:** Etkilenen segment izole edilir, ele geçirilen hesap dondurulur. **Saat 52 (07:00):** Kriz iletişimi: yönetim, hukuk, KVKK sorumlusu, sigorta. **Saat 53 (08:00):** Çalışanlar kilitli ekranlarla karşılaşır, hazır bilgilendirme metni gönderilir. **Saat 60:** Forensik image alınır, ardından temiz yedekten geri yükleme başlar. **Saat 72 (Perşembe 03:00):** Kurul'a bildirim yapılır. Son sınır Saat 121'di (49 + 72); ekip beklemedi. **Gün 7:** Kritik sistemler geri açılır. **Gün 30:** Post-mortem raporu.
 {{< /scenario >}}
 
-## 47.2 Fidye Yazılımı (Ransomware) Playbook'u
+## 49.2 Fidye Yazılımı (Ransomware) Playbook'u
 
 Fidye yazılımı, 2020'den beri en yıkıcı siber tehdit. Özel IR playbook'u gerekir.
 
@@ -92,7 +93,7 @@ Fidye yazılımı, 2020'den beri en yıkıcı siber tehdit. Özel IR playbook'u 
 - **Yedekleri aynı ağda tutma:** Fidye yazılımı yedekleri de şifreler
 {{< /dodont >}}
 
-## 47.3 İletişim Planı
+## 49.3 İletişim Planı
 
 Olay anında iletişim, teknik müdahaleden daha zor olabilir.
 
@@ -109,7 +110,7 @@ Olay anında iletişim, teknik müdahaleden daha zor olabilir.
 İletişimde "ifade vermek" yerine "bilgilendirmek" dili kullan. "Saldırgan X sistemi ele geçirdi" yerine "bir güvenlik olayı tespit edildi, müdahale ediliyor". Her cümle hukuk tarafından onaylanmalı.
 {{< /alert >}}
 
-## 47.4 Tabletop Egzersizleri
+## 49.4 Tabletop Egzersizleri
 
 Sporcu gibi, IR ekibi de maça çıkmadan antrenman yapmalı. Tabletop egzersizi, ekibin bir senaryo üzerinden ağızdan tartışmasıdır.
 
@@ -117,7 +118,7 @@ Sporcu gibi, IR ekibi de maça çıkmadan antrenman yapmalı. Tabletop egzersizi
 
 Her çeyrekte bir senaryo: fidye yazılımı, içeriden sızma, tedarikçi ihlali, veri sızıntısı, DDoS (Dağıtık Hizmet Engelleme, İng. Distributed Denial of Service).
 
-## 47.5 Forensik Zincir ve Delil Yönetimi
+## 49.5 Forensik Zincir ve Delil Yönetimi
 
 Adli dava ihtimali için delil zinciri (chain of custody) sağlam olmalı.
 
@@ -126,11 +127,11 @@ Adli dava ihtimali için delil zinciri (chain of custody) sağlam olmalı.
 - **Saklama:** Şifreli, erişim kontrollü, yazmaya karşı korumalı depolama
 - **Raporlama:** Türk mahkemesinde geçerli, bilirkişi tarafından hazırlanabilir rapor
 
-## 47.6 Otomasyon: SOAR
+## 49.6 Otomasyon: SOAR
 
 SOAR (Security Orchestration, Automation and Response), tekrarlayan müdahale adımlarını otomatikleştirir. Örneğin: "Phishing e-postası bildirildi" → otomatik e-posta analizi → URL sandbox'ta patlat → kötü amaçlıysa göndereni engelle → tüm kullanıcılardan sil → case aç. Analistin saatlerini alan iş dakikalara iner.
 
-## 47.7 Metrikler
+## 49.7 Metrikler
 
 İyi bir IR programı ölçülmelidir:
 - **MTTD** (Tespit Süresi, İng. Mean Time to Detect): Sızma ile tespit arası süre (hedef: 24 saatten az)
@@ -138,7 +139,7 @@ SOAR (Security Orchestration, Automation and Response), tekrarlayan müdahale ad
 - **MTTC** (İzolasyon Süresi, İng. Mean Time to Contain): Tespit ile izolasyonun tamamlanması arası süre (hedef: olay tipine göre)
 - **Fark edilmeden kalma süresi** (Dwell time): Saldırgan ağda ne kadar süre fark edilmedi (Mandiant M-Trends 2026 raporunda ortanca değer 14 gün)
 
-## 47.8 Siber Sigorta
+## 49.8 Siber Sigorta
 
 [Risk Yanıtları ve İzleme →](/tr/risk-yanitlari-ve-izleme/) bölümünde "risk transferi" altında değinmiştik. IR açısından siber sigorta:
 - İhlal sonrası IR maliyetini (uzman ekip, forensik, hukuk) karşılayabilir

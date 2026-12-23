@@ -1,6 +1,7 @@
 ---
 title: 'Browser Security'
 description: 'Browser settings, extensions, cookies, HTTPS, private windows, ad blockers and safer browsing habits.'
+lastmod: 2026-12-23
 slug: 'browser-security'
 hero: '/img/hero/internet-tarayici-guvenligi.webp'
 ---

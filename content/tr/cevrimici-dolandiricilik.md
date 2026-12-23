@@ -1,6 +1,7 @@
 ---
 title: 'Çevrimiçi Dolandırıcılık'
 description: 'Online scam türleri, yatırım dolandırıcılığı, romantik tuzaklar, kargo ve fatura sahtekarlıkları, korunma yöntemleri ve dolandırıldığında yapılması gerekenler.'
+lastmod: 2026-12-23
 hero: '/img/hero/cevrimici-dolandiricilik.webp'
 ---
 

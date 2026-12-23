@@ -1,6 +1,7 @@
 ---
 title: 'Data Protection (GDPR and KVKK): Technical Measures'
 description: 'The technical security measures the GDPR and Turkey''s KVKK expect: encryption, access control, logging, testing, cloud security, backups and breach response.'
+lastmod: 2026-12-23
 slug: 'data-protection-technical-measures'
 hero: '/img/hero/yasal-haklar.webp'
 ---
@@ -28,7 +29,7 @@ Article 32 of the GDPR and Article 12 of Turkey's KVKK both make security a lega
 
 {{< alert level="info" >}}This chapter is general information, not legal advice. The legal points were checked in December 2026. National rules and sector laws, for example for health, finance and critical infrastructure, may ask for more.{{< /alert >}}
 
-## 42.1 The Basics
+## 44.1 The Basics
 
 {{< checklist title="Core Technical Measures" >}}
 - Control network traffic with a firewall
@@ -63,7 +64,7 @@ Encrypt sensitive data such as health or biometric records, and keep the keys in
 
 Replacing names with codes is **pseudonymization**. It lowers the risk, but if someone holds the key that links codes to names, the data is still personal and the law still applies. **Anonymization** means nobody can reasonably identify the person anymore, even by combining data sets. It's much harder than it looks. Date of birth, postal code and gender together can be enough to single someone out.
 
-## 42.2 Access Control
+## 44.2 Access Control
 
 Access control decides who can see which personal data, when and with what rights.
 
@@ -75,7 +76,7 @@ Access control decides who can see which personal data, when and with what right
 
 Give administrators a separate account for administration and a normal one for daily work. Shared accounts make logs worthless, because you can no longer tell who did what.
 
-## 42.3 Monitoring and Logging
+## 44.3 Monitoring and Logging
 
 You can't report a breach you never noticed. Monitoring is what starts the 72-hour clock at the right moment and not six months late.
 
@@ -90,7 +91,7 @@ Logs contain personal data too. Limit who can see them, set a retention period a
 The logging system flags an odd query on the customer database. It came on a weekend, at an unusual hour, from a location where nobody works. The account belongs to an accountant who is on holiday. The team locks the account and ends the session. The logs show that 40 records were opened and that nothing was exported. The team can now assess the risk, document the incident and decide whether it has to be reported. Without logs, the breach might have been discovered months later, and nobody could have said how much was taken.
 {{< /scenario >}}
 
-## 42.4 Cloud Security
+## 44.4 Cloud Security
 
 You can outsource the servers. You can't outsource the responsibility.
 
@@ -105,7 +106,7 @@ You can outsource the servers. You can't outsource the responsibility.
 | Customer data on servers in the US | Is the provider certified under the EU-US Data Privacy Framework? If not, standard contractual clauses and a transfer assessment | Is there an adequacy decision? If not, a safeguard such as the Turkish standard contract, notified within five business days |
 | Customer data on servers in Germany | No transfer for an EU company | It is still a transfer abroad for a company in Turkey |
 
-## 42.5 Physical Security and Device Management
+## 44.5 Physical Security and Device Management
 
 Personal data isn't lost only through cyberattacks. A stolen server, a flood, a fire or a stranger in the server room are security incidents too. So is a folder left on a train.
 
@@ -129,7 +130,7 @@ A private clinic in Ankara sells its old laptops to a second-hand dealer. The di
 
 If technicians come to you, stay with them and make sure they can't copy personal data and take it away.
 
-## 42.6 The Life Cycle of IT Systems
+## 44.6 The Life Cycle of IT Systems
 
 Data protection starts before you buy a system and ends after you switch it off.
 
@@ -141,7 +142,7 @@ Data protection starts before you buy a system and ends after you switch it off.
 
 The GDPR calls this **data protection by design and by default** (Article 25). "By default" has a very practical meaning: the most private setting should be the one users get if they touch nothing.
 
-## 42.7 Backups and Incident Response
+## 44.7 Backups and Incident Response
 
 Backups are your last line of defense against data loss. The GDPR explicitly expects you to be able to restore access to personal data in good time after an incident. Losing data is a breach too, even if nobody stole it.
 

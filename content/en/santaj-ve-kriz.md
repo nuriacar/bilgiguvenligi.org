@@ -1,6 +1,7 @@
 ---
 title: 'Blackmail and Crisis Management'
 description: 'Step-by-step response to blackmail and sextortion, help when a minor is involved, media handling, deepfakes and the legal route.'
+lastmod: 2026-12-23
 slug: 'blackmail-crisis-management'
 hero: '/img/hero/santaj-ve-kriz.webp'
 ---

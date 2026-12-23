@@ -1,6 +1,7 @@
 ---
 title: 'Social Engineering'
 description: 'How social engineering works: the psychological levers it pulls, twelve attack techniques from phishing to deepfakes, and how to defend yourself.'
+lastmod: 2026-12-23
 slug: 'social-engineering'
 hero: '/img/hero/sosyal-muhendislik.webp'
 ---

@@ -1,6 +1,7 @@
 ---
 title: 'Kriz Karar Ağacı'
 description: 'Acil durumda ne yapacağını bilmiyorsan buradan başla'
+lastmod: 2026-12-23
 hero: '/img/hero/kriz.webp'
 ---
 

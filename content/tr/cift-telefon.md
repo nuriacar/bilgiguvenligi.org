@@ -1,6 +1,7 @@
 ---
 title: 'Çift Telefon Sistemi'
 description: 'İş ve özel telefon ayrımı, kozmik oda kuralı, kamera kapatıcılar ve şarj güvenliği.'
+lastmod: 2026-12-23
 hero: '/img/hero/cift-telefon.webp'
 ---
 
@@ -8,7 +9,7 @@ Bir siyasetçinin telefonu düşün. Sabah kahvaltıda aile grubuna mesaj atar, 
 
 **Özlü kural:** İş telefonun başkasının, özel telefonun senindir. İkisini ayırmazsan ikisini de kaybedersin.
 
-## 29.1 İş ve Özel Telefon Ayrımı
+## 30.1 İş ve Özel Telefon Ayrımı
 
 - **Kural:** Siyasetçi kesinlikle iki ayrı telefon kullanır.
   - **Özel Telefon:** Aile, yakın çevre, hassas görüşmeler. Kimse dokunmaz, kimse bilmez.
@@ -26,7 +27,7 @@ Bir siyasetçinin telefonu düşün. Sabah kahvaltıda aile grubuna mesaj atar, 
 
 Çift telefon kullanmanın temel mantığı "bölümlendirme" ilkesidir (compartmentalization). Bir telefon ele geçirilirse veya casus yazılım (spyware) bulaşırsa, diğer telefon güvende kalır. İki dünyanı fiziksel olarak ayırarak riski azaltırsın. Örneğin bir siyasetçinin tek telefonuna sıradan bir WhatsApp grubundaki link yüzünden casus yazılım bulaştığını düşün. Saldırgan aynı anda strateji görüşmelerini, günlük programı ve özel yazışmaları izler. Kişisel ve iş yaşamının aynı cihazda buluşması bu yüzden tehlikelidir.
 
-## 29.2 "Kozmik Oda" Kuralı
+## 30.2 "Kozmik Oda" Kuralı
 
 - **Kural:** Kritik ve gizli toplantıların yapıldığı odalara özel kalem dahil hiç kimsenin telefonu, akıllı saati, tableti sokulmaz.
 - **Uygulama:** Toplantı öncesi tüm cihazlar kapıda toplanır. Kural siyasetçi için de geçerlidir. Bir cihaz mutlaka gerekiyorsa yalnızca o içeri alınır ve odadaki herkes bunu bilir.
@@ -34,19 +35,19 @@ Bir siyasetçinin telefonu düşün. Sabah kahvaltıda aile grubuna mesaj atar, 
 
 {{< alert level="warning" >}}Kozmik oda kuralı ihlal edildiğinde, toplantı içeriği anında sızdırılabilir. Özel kalem dahil hiç kimsenin cihazı kritik toplantı odasına sokulmaz.{{< /alert >}}
 
-## 29.3 Kamera Kapatıcılar
+## 30.3 Kamera Kapatıcılar
 
 - **Kural:** Tüm dizüstü bilgisayar, tablet ve telefon kameralarında fiziksel kamera kapatıcı (webcam cover) takılı ve kapalı durur. MacBook'ta kalın kapatıcı kullanma: Apple, kapak kapanırken ekranın zarar görebileceğini söylüyor. 0,1 mm'den kalınsa kapağı kapatmadan çıkar veya çıkarılabilir bant kullan.
 - **Kural:** Telefon masada dururken arka kamera daima zemine veya bir yüzeye bakacak şekilde konur.
 
-## 29.4 Akıllı Saat ve Giyilebilir Cihaz Güvenliği
+## 30.4 Akıllı Saat ve Giyilebilir Cihaz Güvenliği
 
 - **Kural:** Akıllı saat, fitness bilekliği ve benzeri giyilebilir cihazlar (wearable) da tıpkı telefon gibi mikrofon, kamera, konum ve veri taşıyabilir.
 - **Kural:** "Kozmik Oda" kuralı akıllı saatleri de kapsar. Toplantılara akıllı saatle girilmez.
 - **Yap:** Akıllı saat toplantı süresince odanın dışında bırakılır. Bluetooth'u kapatmak yetmez: birçok saatin kendi hattı vardır veya kaydı sonra aktarır.
 - **Kural:** Saatin kaydettiği sağlık verileri, konum geçmişi ve günlük rutin bilgiler hassastır. Saatin parolasız olmamasına dikkat edilir.
 
-## 29.5 Şarj ve Temin Güvenliği
+## 30.5 Şarj ve Temin Güvenliği
 
 - **Kural:** Siyasetçinin telefonunu şarja takacak ve cihazına dokunacak tek kişi kendisidir.
 - **Yapma:** Şoförün, sekreterin veya herhangi bir personelin telefonu şarja takıp odasında/arasında bırakmasına izin verilmez.

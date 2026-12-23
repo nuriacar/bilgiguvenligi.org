@@ -1,6 +1,7 @@
 ---
 title: 'Shadow IT'
 description: 'Shadow IT nedir, neden ortaya çıkar, hangi güvenlik riskleri taşır ve nasıl yönetilir? BYOD, STRIDE ile shadow IT tehdit modellemesi.'
+lastmod: 2026-12-23
 hero: '/img/hero/eklenti-ve-uygulama-izinleri.webp'
 ---
 
@@ -10,7 +11,7 @@ hero: '/img/hero/eklenti-ve-uygulama-izinleri.webp'
 
 **Özlü kural:** Shadow IT'yi tamamen yok edemezsin. Ama görmezden gelmek, Truva atını kapıya davet etmektir.
 
-## 51.1 Shadow IT Nedir?
+## 53.1 Shadow IT Nedir?
 
 Shadow IT, çalışanların BT departmanının bilgisi veya izni olmadan satın aldığı ve kullandığı teknoloji araçları ve hizmetleridir. Resmi politikalara uymayan bu çözümler güvenlik riskleri taşır ve kurumun BT stratejisiyle çatışır.
 
@@ -31,7 +32,7 @@ Shadow IT sandığından daha yaygındır. İşte birkaç örnek:
 - Yazılımcı tescilli kaynak kodu yapıştırıp hata aratır; kod eğitim verisine karışabilir
 - Çalışan tarayıcı eklentisi AI agent'ına şirket e-postalarını okuma izni verir
 
-## 51.2 Neden Ortaya Çıkar?
+## 53.2 Neden Ortaya Çıkar?
 
 - Resmi süreçler yetersiz veya karmaşık
 - Çalışanlar işlerini daha hızlı yapmaya çalışıyor
@@ -40,14 +41,14 @@ Shadow IT sandığından daha yaygındır. İşte birkaç örnek:
 
 Güzel bir yanı da var: Çalışanlar kendi çözümlerini bularak daha verimli çalışabilir. Ama bu çözümlerin güvenlik standartlarıyla uyumlu olması gerekir.
 
-## 51.3 Güvenlik Riskleri
+## 53.3 Güvenlik Riskleri
 
 - **Veri ihlali (data breach):** Resmi politikalara uymayan uygulamalar hassas verilere kötü niyetli erişim sağlayabilir.
 - **Kötü amaçlı yazılım (malware):** Çalışanın indirdiği crack'li yazılım veya ücretsiz uygulama, kurum ağına kötü amaçlı yazılım bulaştırabilir.
 - **Görünürlük kaybı:** BT, hangi verinin nerede olduğunu bilmiyor. Veri nereye gidiyor, kim erişiyor, hangi bulutta duruyor; hiçbiri kontrol altında değil.
 - **Uyumluluk ihlali:** KVKK (Kişisel Verilerin Korunması Kanunu) veya GDPR (AB Genel Veri Koruma Tüzüğü, İng. General Data Protection Regulation) kapsamındaki veriler, onaylanmamış sistemlerde işleniyor.
 
-## 51.4 BYOD İlişkisi
+## 53.4 BYOD İlişkisi
 
 BYOD (Bring Your Own Device), Shadow IT'nin yakın akrabasıdır. Çalışanların kişisel cihazlarını iş amaçlı kullanması, resmi BT politikalarını atlatabilir.
 
@@ -55,7 +56,7 @@ BYOD (Bring Your Own Device), Shadow IT'nin yakın akrabasıdır. Çalışanlar�
 Kişisel cihaz iş ağına bağlandığında, kişisel cihazdaki tüm riskler kurum ağına taşınır. Çocuğun tabletini şirket ağına bağlamak, evde indirilen oyunların içindeki kötü amaçlı yazılımı kurum ağına davet etmektir.
 {{< /alert >}}
 
-## 51.5 Yapay Zeka ve Web AI Araçları
+## 53.5 Yapay Zeka ve Web AI Araçları
 
 Yapay zeka araçları iş akışına sessizce girdi. Rapor özetletiliyor, Excel analiz ettiriliyor, sözleşme yorumlanıyor, kod debug ediliyor, hasta dosyası formatlanıyor. Verimlilik artıyor; güzel. Ama her seferinde şirket verisi bir yabancı sunucuya kopyalanıyor. Habersiz. İzinsiz. Maskelemeden.
 
@@ -145,7 +146,7 @@ AI'ye veri göndermeden önce yapılması gerekenler:
 AI'ye göndermeden önce belgeyi bir kez oku. İsim var mı? Kimlik no var mı? Müşteri bilgisi var mı? Varsa maskele, anonimleştir veya redakte et. Yapamıyorsan, gönderme.
 {{< /alert >}}
 
-## 51.6 STRIDE ile Shadow IT Tehdit Modellemesi
+## 53.6 STRIDE ile Shadow IT Tehdit Modellemesi
 
 STRIDE (Spoofing, Tampering, Repudiation, Information Disclosure, Denial of Service, Elevation of Privilege) çerçevesini Shadow IT'ye uygulayalım:
 
@@ -156,7 +157,7 @@ STRIDE (Spoofing, Tampering, Repudiation, Information Disclosure, Denial of Serv
 - **Denial of Service:** Resmi olmayan bir ağ yapılandırması, kurum ağını kilitleyebilir.
 - **Elevation of Privilege:** Resmi olmayan bir araç üzerinden yetki yükseltme (privilege escalation) yapılabilir.
 
-## 51.7 PASTA ile Shadow IT
+## 53.7 PASTA ile Shadow IT
 
 PASTA'nın adımlarını Shadow IT'ye uygulayalım. Senaryo: Şirkette yöneticilere yönelik bir oltalama (Whaling) saldırısı.
 
@@ -171,7 +172,7 @@ PASTA'nın adımlarını Shadow IT'ye uygulayalım. Senaryo: Şirkette yönetici
 STRIDE tehditleri bulur, PASTA saldırı senaryosunu baştan sona işler. İkisini birlikte kullanmak, Shadow IT'nin gerçek riskini ortaya çıkarır.
 {{< /alert >}}
 
-## 51.8 Yönetim Stratejileri
+## 53.8 Yönetim Stratejileri
 
 Shadow IT'yi yok edemezsin ama yönetebilirsin:
 
@@ -191,7 +192,7 @@ Shadow IT'yi yok edemezsin ama yönetebilirsin:
 - Kişisel cihazları kontrolsüz kurum ağına bağlatma
 {{< /dodont >}}
 
-## 51.9 Bilgi Kontrolü
+## 53.9 Bilgi Kontrolü
 
 {{< accordion question="S13. Aşağıdakilerden hangisi Shadow IT kapsamına girer?" id="test-49-s13" >}}
 

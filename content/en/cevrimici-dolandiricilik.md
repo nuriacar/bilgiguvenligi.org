@@ -1,6 +1,7 @@
 ---
 title: 'Online Scams'
 description: 'The most common online scams, from parcel texts and fake bank calls to investment, romance and recovery scams, how to spot them, and what to do and where to report if you are caught.'
+lastmod: 2026-12-23
 slug: 'online-scams'
 hero: '/img/hero/cevrimici-dolandiricilik.webp'
 ---

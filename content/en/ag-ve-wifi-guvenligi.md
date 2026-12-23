@@ -1,6 +1,7 @@
 ---
 title: 'Network, Wi-Fi and Smart Device Security'
 description: 'How to secure your home router, guest network and smart devices, and how to use public Wi-Fi and VPNs safely.'
+lastmod: 2026-12-23
 slug: 'network-and-wifi-security'
 hero: '/img/hero/ag-ve-wifi-guvenligi.webp'
 ---

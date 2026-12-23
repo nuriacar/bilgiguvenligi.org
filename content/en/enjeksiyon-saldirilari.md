@@ -1,6 +1,7 @@
 ---
 title: 'Injection Attacks and Defense'
 description: 'SQL injection, command injection, XSS and CSRF explained with Python examples, and how to stop them with parameterized queries, output encoding and CSRF tokens.'
+lastmod: 2026-12-23
 slug: 'injection-attacks'
 hero: '/img/hero/virus-ve-kotu-amacli-yazilimlar.webp'
 ---
@@ -13,7 +14,7 @@ One morning, your site's user table is gone. There's a single odd line in the lo
 
 Injection is fifth in the 2025 edition of the Top 10 from OWASP, the Open Worldwide Application Security Project (A05:2025). In this chapter we look at three common types of injection with Python examples: SQL injection, command injection and XSS (cross-site scripting). We also cover CSRF (cross-site request forgery). Strictly speaking it isn't an injection flaw, and the 2025 list files it under A01 Broken Access Control, but you should deal with it at the same time.
 
-## 56.1 SQL Injection
+## 58.1 SQL Injection
 
 In SQL injection, an attacker slips SQL code into the queries your application sends to its database. It's one of the most destructive flaws in the history of the web, and it still turns up in new code.
 
@@ -93,11 +94,33 @@ def get_user(email, conn):
 
 The `%s` here is psycopg2's placeholder, not Python string formatting. Pass the values as the second argument and let the driver quote them. If you write `"..." % email` yourself, you are back to the vulnerable version.
 
+### The Same Rule in Node.js and PHP
+
+The language changes, the rule doesn't: the query text and the value travel separately.
+
+```javascript
+// Node.js (pg)
+const { rows } = await pool.query(
+  'SELECT id, email, name FROM users WHERE email = $1',
+  [email]
+);
+```
+
+```php
+<?php
+// PHP (PDO)
+$stmt = $pdo->prepare('SELECT id, email, name FROM users WHERE email = ?');
+$stmt->execute([$email]);
+$user = $stmt->fetch();
+```
+
+In Node.js, check the type of the value too (`typeof email === 'string'`). A JSON body can carry an object instead of text, and some libraries turn that into a query you didn't expect. When you display data, use `htmlspecialchars($name, ENT_QUOTES, 'UTF-8')` in PHP, and `<%= %>` rather than `<%- %>` in EJS templates.
+
 {{< accordion question="Does an ORM protect me from SQL injection?" id="orm-sql-injection" >}}
 Not automatically. ORMs such as Django ORM and SQLAlchemy use parameterized queries and protect you in most cases. BUT if you write raw SQL (`raw()` in Django, `text()` in SQLAlchemy) and build it with string concatenation, you create an injection flaw again. An ORM is a good default, not a guarantee. The same rules apply to raw SQL.
 {{< /accordion >}}
 
-## 56.2 Command Injection
+## 58.2 Command Injection
 
 In command injection, an attacker gets your application to run operating system commands of their choosing. If the application calls a system command and user input ends up in that command, the attacker can add their own.
 
@@ -170,7 +193,7 @@ def ping_host(host):
     subprocess.run(["ping", "-c", "1", safe_host], capture_output=True, timeout=5)
 ```
 
-## 56.3 XSS (Cross-Site Scripting)
+## 58.3 XSS (Cross-Site Scripting)
 
 In XSS, an attacker injects JavaScript into your web page. The user's browser takes that code for part of the page and runs it. The attacker can steal cookies, hijack sessions and record keystrokes.
 
@@ -265,7 +288,7 @@ element.innerHTML = DOMPurify.sanitize(userInput)
 - Don't run user data through eval() or exec()
 {{< /dodont >}}
 
-## 56.4 CSRF (Cross-Site Request Forgery)
+## 58.4 CSRF (Cross-Site Request Forgery)
 
 In CSRF, an attacker uses your user's session to do things on your site without the user knowing. The user is signed in to your site and, in the same browser, visits the attacker's site. The attacker's page makes the browser send a request to your site. If the browser attaches the session cookie, your site believes the request came from the user.
 
@@ -350,7 +373,7 @@ response.set_cookie(
 Django turns CSRF protection on in new projects. In Flask, install Flask-WTF and enable it for the whole application with `CSRFProtect(app)`. Use the protection your framework gives you instead of writing your own, and above all, don't switch it off.
 {{< /alert >}}
 
-## 56.5 Input Validation and Output Encoding
+## 58.5 Input Validation and Output Encoding
 
 All types of injection share one root cause: the program can't tell data from commands. You solve this in two layers.
 

@@ -1,6 +1,7 @@
 ---
 title: 'Threat Modeling in Practice'
 description: 'Free threat modeling tools, a two-hour session for a team of five, and the ground rules that make it work.'
+lastmod: 2026-12-23
 slug: 'threat-modeling-in-practice'
 hero: '/img/hero/kontrol-kartlari.webp'
 ---
@@ -9,7 +10,7 @@ You have learned the theory: STRIDE, PASTA, SDL. How do you put it to work tomor
 
 **Rule of thumb:** A simple start with pen and paper beats never doing it at all. What matters is that you begin.
 
-## 50.1 Free Tools
+## 52.1 Free Tools
 
 You don't need special software to model threats. But digital tools help if you want a result that lasts.
 
@@ -29,7 +30,7 @@ You don't need special software to model threats. But digital tools help if you 
 Our suggestion: IriusRisk to begin with (automated, easy), OWASP Threat Dragon for professional use (flexible, open source). A threat model describes your weak spots in detail, so before you use an online tool, check where the data is stored and who can see it.
 {{< /alert >}}
 
-## 50.2 A Two-Hour Working Session
+## 52.2 A Two-Hour Working Session
 
 With a team of five you can produce a concrete, measurable threat model in two hours.
 
@@ -55,7 +56,7 @@ With a team of five you can produce a concrete, measurable threat model in two h
 At the end of the session, every solution must have an owner and a due date. An action nobody follows up on isn't an action. If you can't measure it, it doesn't exist.
 {{< /alert >}}
 
-## 50.3 Ground Rules
+## 52.3 Ground Rules
 
 Four rules decide whether the session succeeds:
 

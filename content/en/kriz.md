@@ -1,6 +1,7 @@
 ---
 title: 'Crisis Decision Tree'
 description: 'Start here if you don''t know what to do in an emergency'
+lastmod: 2026-12-23
 slug: 'crisis-decision-tree'
 hero: '/img/hero/kriz.webp'
 ---
@@ -66,7 +67,7 @@ If the battery runs down fast, the phone gets hot or you see apps you don't know
 
 All steps: [Spyware Diagnosis and Cleanup](/en/spyware-diagnosis-and-cleanup/)
 
-**If you think a partner or family member is watching you through your phone:** Removing the app can tip them off. Your safety comes first. Contact a domestic abuse organization from a device they can't get to.
+**If you think a partner or family member is watching you through your phone:** Removing the app can tip them off. Your safety comes first. Contact a domestic abuse organization from a device they can't get to. Step by step: [If Your Partner or Ex Is Tracking You](/en/if-your-partner-is-tracking-you/)
 
 **If it looks like an ordinary bad app, or one that floods you with ads (adware):**
 

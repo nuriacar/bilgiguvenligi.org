@@ -1,6 +1,7 @@
 ---
 title: 'Mobil Uygulama Güvenliği'
 description: 'iOS ve Android uygulama güvenliği, certificate pinning, secure storage, jailbreak/root detection, ekran kaydı koruması, deep link güvenliği ve OWASP MASVS.'
+lastmod: 2026-12-23
 hero: '/img/hero/cihaz-guvenligi.webp'
 ---
 
@@ -8,7 +9,7 @@ Banka uygulamanız App Store'da. Bir saldırgan, müşterinizin telefonunu çald
 
 Mobil uygulama güvenliği iki boyutlu: (1) Network — SSL pinning ile MITM (ortadaki adam)’i engelle. (2) Device — secure storage ile veriyi koru, jailbreak/root tespiti ile riskli cihazları engelle. OWASP MASVS (Mobile Application Security Verification Standard) endüstri standardıdır.
 
-## 61.1 OWASP MASVS
+## 65.1 OWASP MASVS
 
 OWASP'ın (Open Worldwide Application Security Project) mobil uygulamalar için güvenlik standardı. Güncel sürümde (MASVS v2) 8 kategori var:
 
@@ -23,7 +24,7 @@ OWASP'ın (Open Worldwide Application Security Project) mobil uygulamalar için 
 
 Eski sürümdeki L1 ve L2 seviyeleri artık ayrı test profilleri olarak tanımlanıyor: MAS-L1 (temel güvenlik), MAS-L2 (ileri güvenlik), MAS-R (tersine mühendisliğe dayanıklılık) ve MAS-P (mahremiyet). Banka ve sağlık gibi yüksek riskli uygulamalarda L2 ve R profillerini hedefle.
 
-## 61.2 Certificate Pinning
+## 65.2 Certificate Pinning
 
 Mobil uygulama, sunucuyla TLS (Aktarım Katmanı Güvenliği, İng. Transport Layer Security) konuşur. Ama saldırgan cihaza kendi root certificate'ini yükletebilirse trafiğin arasına girebilir (MITM, man-in-the-middle). Certificate pinning, uygulamanın sadece belirli public key'lere sahip sunucuları kabul etmesini sağlar.
 
@@ -84,7 +85,7 @@ val client = OkHttpClient.Builder()
 Pinning'de mutlaka backup pin kullan. Sunucunun anahtarı değişirse ana pin geçersiz olur. Backup pin yoksa uygulama sunucuya bağlanamaz ve acil güncelleme yayınlaman gerekir. Yedek anahtarı önceden üret ve sunucudan ayrı, güvenli bir yerde sakla.
 {{< /alert >}}
 
-## 61.3 Secure Storage
+## 65.3 Secure Storage
 
 Mobil cihazda veri saklama yöntemleri, güvenlik seviyesine göre değişir.
 
@@ -155,7 +156,7 @@ Eski rehberlerde önerilen `EncryptedSharedPreferences` (Jetpack Security) 2025'
 
 Keystore, API 23 ve üzerinde AES (Gelişmiş Şifreleme Standardı, İng. Advanced Encryption Standard) anahtarı saklar. Çoğu modern cihazda bu anahtar donanım desteklidir ve uygulama dışına çıkarılamaz.
 
-## 61.4 Jailbreak / Root Detection
+## 65.4 Jailbreak / Root Detection
 
 Jailbreak'li iOS veya root'lu Android cihazlarda, uygulama güvenliği ciddi şekilde azalır: sandbox atlanır, bellek okunabilir, kod enjekte edilebilir. Banka uygulamaları bu cihazları tespit edip riske göre davranmalıdır: uyarmalı, hassas işlemleri kısıtlamalı veya reddetmeli.
 
@@ -185,7 +186,7 @@ func isJailbroken() -> Bool {
 
 Bu basit check'ler production'da kolayca atlatılır. Ticari çözümler (Guardsquare DexGuard, Promon SHIELD, OneSpan) saldırıyı zorlaştırır ama hiçbiri kesin değildir. Asıl güvenlik kararını sunucuda ver.
 
-## 61.5 Ekran Kaydı ve Screenshot Koruması
+## 65.5 Ekran Kaydı ve Screenshot Koruması
 
 Banka uygulamalarında kritik: ekran görüntüsü alındığında veya ekran kaydı yapıldığında hassas alanlar gizlenmeli.
 
@@ -205,7 +206,7 @@ window.setFlags(WindowManager.LayoutParams.FLAG_SECURE,
                WindowManager.LayoutParams.FLAG_SECURE)
 ```
 
-## 61.6 Deep Link ve URL Scheme Güvenliği
+## 65.6 Deep Link ve URL Scheme Güvenliği
 
 Uygulamalar, `myapp://` şemaları veya Universal Links / App Links ile açılır. Saldırgan, sahte deep link ile uygulamanı tetikleyip, parametreleri sömürebilir.
 
@@ -226,7 +227,7 @@ Uygulamalar, `myapp://` şemaları veya Universal Links / App Links ile açılı
 - Gelen URL'yi validate et, sadece beklenen parametreler
 - Hassas aksiyon (para transferi) için tekrar kimlik doğrulama iste
 
-## 61.7 IPC (Inter-Process Communication) Güvenliği
+## 65.7 IPC (Inter-Process Communication) Güvenliği
 
 Android'de Activity, Service, BroadcastReceiver'lar diğer uygulamalarla konuşabilir. Bu yüzden export edilmiş bileşenler risklidir.
 
@@ -244,7 +245,7 @@ Android'de Activity, Service, BroadcastReceiver'lar diğer uygulamalarla konuşa
 
 iOS'ta URL scheme ve pasteboard benzer şekilde sömürülebilir.
 
-## 61.8 Code Obfuscation ve Anti-Tampering
+## 65.8 Code Obfuscation ve Anti-Tampering
 
 Mobil APK/IPA, kolayca decompile edilebilir. Banka uygulamasında hardcoded secret varsa, reverse engineering ile çıkarılır.
 

@@ -1,6 +1,7 @@
 ---
 title: 'Yedekleme ve Veri Kurtarma'
 description: 'Veri yedekleme yöntemleri, 3-2-1 kuralı, bulut ve fiziksel yedek, veri kurtarma ve geri yükleme.'
+lastmod: 2026-12-23
 hero: '/img/hero/yedekleme-ve-veri-kurtarma.webp'
 ---
 

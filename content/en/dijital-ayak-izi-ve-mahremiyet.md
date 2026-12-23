@@ -1,6 +1,7 @@
 ---
 title: 'Digital Footprint and Privacy'
 description: 'The traces you leave online, who collects them, how to leave fewer, and your rights over your data under GDPR, KVKK and other laws.'
+lastmod: 2026-12-23
 slug: 'digital-footprint-and-privacy'
 hero: '/img/hero/dijital-ayak-izi-ve-mahremiyet.webp'
 ---

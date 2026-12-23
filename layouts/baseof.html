@@ -71,6 +71,7 @@
         </button>
         <ul id="nav-menu" class="nav-menu nav-dropdown">
           <li><a href="{{ site.Home.RelPermalink }}" aria-label="{{ T "home" }}" class="nav-link">{{ T "contents" }}</a></li>
+          <li><a href="{{ (site.GetPage "/sozluk").RelPermalink }}" class="nav-link">{{ T "glossary" }}</a></li>
           <li><a href="{{ (site.GetPage "/sss").RelPermalink }}" aria-label="{{ T "faq_long" }}" class="nav-link">{{ T "faq" }}</a></li>
           <li><a href="{{ (site.GetPage "/egitim").RelPermalink }}" class="nav-link">{{ T "training" }}</a></li>
           <li><a href="{{ (site.GetPage "/lisans").RelPermalink }}" class="nav-link">{{ T "licence" }}</a></li>

@@ -1,6 +1,7 @@
 ---
 title: 'Yakın Çalışma Ekibi Güvenliği'
 description: 'Parola devretme yasağı, rol tabanlı yetki yönetimi, personel ayrılma protokolü ve ekip iletişim kuralları.'
+lastmod: 2026-12-23
 hero: '/img/hero/yakin-calisma-ekibi.webp'
 ---
 
@@ -10,7 +11,7 @@ Bir siyasetçinin en büyük gücü, ekibidir. Ama en büyük zafiyeti de ekibid
 
 **Hızlı ipucu:** 30 saniyede yap: Personel listeni gözden geçir. Ayrılan var mı? Hesapları hâlâ aktif mi? Her ayrılan kişinin yetkilerini derhal geri al.
 
-## 30.1 Parola Devretme Yasağı
+## 31.1 Parola Devretme Yasağı
 
 - **Kural:** Yakın çalışma ekibi, danışman veya sekreter siyasetçinin kişisel e-posta, e-Devlet veya sosyal medya hesaplarının ana parolasını bilmez.
 - **İstisna:** Acil durumda geçici erişim verildiyse, iş bitiminde parola anında değiştirilir. Bu kural ihlal edildiğinde sıfır tolerans uygulanır.
@@ -24,7 +25,7 @@ Bir siyasetçinin en büyük gücü, ekibidir. Ama en büyük zafiyeti de ekibid
 - Ayrılan personelin yetkilerini açık bırakma
 {{< /dodont >}}
 
-## 30.2 Rol Tabanlı Yetki Yönetimi
+## 31.2 Rol Tabanlı Yetki Yönetimi
 
 - **Kural:** Sosyal medya hesaplarını yönetecek danışmanlara parola verilmez. Bunun yerine platformların resmi araçları kullanılır:
   - **Facebook / Instagram:** Business Manager üzerinden kısmi erişim (yalnızca gereken görevler).
@@ -39,7 +40,7 @@ Bir siyasetçinin en büyük gücü, ekibidir. Ama en büyük zafiyeti de ekibid
 - **Ayrılma anında:** Tüm roller tek tıkla kaldırılır, parola değişikliğine gerek kalmaz.
 {{< /accordion >}}
 
-## 30.3 Ekibin Cihaz Güvenliği
+## 31.3 Ekibin Cihaz Güvenliği
 
 - **Kural:** Siyasetçinin yanındaki tüm ekibin telefonları en az siyasetçinin telefonu kadar korunur.
 - **Neden:** Danışmanın telefonu ele geçirilirse siyasetçinin programı, konumu, mesajlaşmaları ve stratejileri sızar. Zayıf halka siyasetçi değil, ekibidir.
@@ -53,7 +54,7 @@ Bir siyasetçinin en büyük gücü, ekibidir. Ama en büyük zafiyeti de ekibid
 - Danışman cihazları düzenli güvenlik güncellemesi alıyor
 {{< /checklist >}}
 
-## 30.4 Personel Ayrılma Protokolü
+## 31.4 Personel Ayrılma Protokolü
 
 - **Kural:** Ekipten ayrılan her personel için derhal şu adımlar atılır:
   1. Tüm sosyal medya hesaplarındaki yetkileri kaldırılır (Business Manager, X yetki devri).
@@ -66,7 +67,7 @@ Bir siyasetçinin en büyük gücü, ekibidir. Ama en büyük zafiyeti de ekibid
 
 {{< alert level="warning" >}}Personel ayrılma protokolü uygulaması geciktirildiğinde, ayrılan kişi tüm kurumsal hesaplara, belgelere ve iletişim kanallarına erişimini sürdürür. En zararlı sızıntılar çoğu zaman ayrılan eski çalışanlardan gelir.{{< /alert >}}
 
-## 30.5 Ekip İletişim Protokolü
+## 31.5 Ekip İletişim Protokolü
 
 - **Kural:** Siyasetçi ve ekip arasında "kim ne zaman hangi kanaldan iletişim kurar" bellidir:
   - **Acil:** Telefonla arama (tanıdık numara).

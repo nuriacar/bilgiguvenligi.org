@@ -1,6 +1,7 @@
 ---
 title: 'Haftalık Kontrol Listesi'
 description: 'Şüphe olmasa bile haftada bir yapılması gereken güvenlik kontrol listesi.'
+lastmod: 2026-12-23
 hero: '/img/hero/haftalik-kontrol.webp'
 ---
 

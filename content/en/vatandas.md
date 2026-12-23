@@ -1,6 +1,7 @@
 ---
 title: 'Digital Security for Citizens'
 description: 'Everyday protection, awareness of disinformation and practical security for voters, observers and people who handle sensitive data at work.'
+lastmod: 2026-12-23
 slug: 'citizens'
 hero: '/img/hero/vatandas.webp'
 ---

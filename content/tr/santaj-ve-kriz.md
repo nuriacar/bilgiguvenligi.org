@@ -1,6 +1,7 @@
 ---
 title: 'Şantaj ve Kriz Yönetimi'
 description: 'Şantaj kriz yönetimi, adım adım prosedür, sextortion, medya iletişimi ve hukuki süreç.'
+lastmod: 2026-12-23
 hero: '/img/hero/santaj-ve-kriz.webp'
 ---
 

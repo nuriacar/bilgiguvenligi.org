@@ -1,6 +1,7 @@
 ---
 title: 'Travel and Border Security'
 description: 'How to prepare your devices for border crossings, hotels, transport and work trips abroad.'
+lastmod: 2026-12-23
 slug: 'travel-and-borders'
 hero: '/img/hero/seyahat-sinir.webp'
 ---

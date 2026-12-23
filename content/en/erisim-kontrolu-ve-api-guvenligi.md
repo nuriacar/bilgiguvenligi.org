@@ -1,6 +1,7 @@
 ---
 title: 'Access Control and API Security'
 description: 'Access control models such as RBAC and ABAC, IDOR, path traversal, CORS and API rate limiting, with Python examples of a secure design.'
+lastmod: 2026-12-23
 slug: 'access-control-and-api-security'
 hero: '/img/hero/eklenti-ve-uygulama-izinleri.webp'
 ---
@@ -13,7 +14,7 @@ Authentication asks "who are you?" Access control, or authorization, asks "are y
 
 **Quick tip:** Look for the `/api/users/{id}` pattern in your API endpoints. If changing `{id}` returns another user's data, you have an IDOR flaw.
 
-## 58.1 Access Control Models
+## 60.1 Access Control Models
 
 There are four basic access control models:
 
@@ -73,7 +74,7 @@ def delete_user(id):
 Apply "least role" when you design RBAC. Making someone an "admin" is easy, taking it back is hard. Start with "viewer" and add permissions as the need arises. Review roles regularly too: people change jobs, and their old permissions tend to stay behind.
 {{< /alert >}}
 
-## 58.2 IDOR (Insecure Direct Object Reference)
+## 60.2 IDOR (Insecure Direct Object Reference)
 
 IDOR means a user can directly reach a resource that isn't theirs. The system says "the user is signed in" and never asks "is this user allowed to see this resource?"
 
@@ -127,7 +128,7 @@ class Order(db.Model):
 
 If you switch, the route has to change too: `<uuid:order_id>` instead of `<int:order_id>`, converted with `str()` before the lookup. And keep the authorization check. UUIDs leak through shared links, logs and emails.
 
-## 58.3 Path Traversal
+## 60.3 Path Traversal
 
 In path traversal, an attacker reaches directories in the file system that should be off limits. The application takes a file name from the user and reads the file. If the attacker sends `../../etc/passwd`, the application ends up reading an operating system file.
 
@@ -189,7 +190,7 @@ def download_file(filename):
 
 These layers keep the attacker inside the folder. They don't decide whose file it is. If the uploads belong to different users, you need the ownership check from section 58.2 as well.
 
-## 58.4 CORS Security
+## 60.4 CORS Security
 
 CORS (Cross-Origin Resource Sharing) is the mechanism that lets a web page read responses from an API on another origin. By default the browser applies the same-origin policy: JavaScript on `evil.com` can't read responses from the API on `app.com`. Note that simple requests, such as a form POST, still reach the server. That's why CORS isn't a protection against CSRF.
 
@@ -244,7 +245,7 @@ def add_cors_headers(response):
 CORS is a browser mechanism. Clients that aren't browsers (curl, Postman, mobile apps) aren't affected by it. Don't mistake CORS for "API security". It only answers the question "can JavaScript on another site read my API's responses?" Real API security needs authentication, authorization and rate limiting.
 {{< /alert >}}
 
-## 58.5 API Rate Limiting and Security
+## 60.5 API Rate Limiting and Security
 
 Rate limiting caps how many requests a user (or an IP address) can make in a given period. It's a first line of defense against brute force, credential stuffing (trying passwords leaked from other sites) and floods of requests to your application.
 

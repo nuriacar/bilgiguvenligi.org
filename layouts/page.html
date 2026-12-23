@@ -12,7 +12,9 @@
   <a href="{{ site.Home.RelPermalink }}#group-{{ .id }}" class="i-group-breadcrumb">{{ .title }}</a>
   {{- end }}
   <h1 class="chapter-title">{{ .Title }}</h1>
-  <div class="prose page-body">
+  {{- if not .Params.lastmod }}{{ errorf "%s: lastmod eksik" .File.Path }}{{ end }}
+  <p class="updated">{{ T "updated" }}: <time datetime="{{ .Lastmod.Format "2006-01-02" }}">{{ .Lastmod | time.Format ":date_long" }}</time></p>
+  <div class="prose page-body"{{ if ne .File.ContentBaseName "sozluk" }} data-glossary="{{ partialCached "glossary-data.html" . site.Language.Lang }}"{{ end }}>
     {{ .Content }}
   </div>
   {{ partial "chapter-nav.html" $chapter }}

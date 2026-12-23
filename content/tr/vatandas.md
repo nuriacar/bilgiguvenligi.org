@@ -1,6 +1,7 @@
 ---
 title: 'Vatandaş İçin Dijital Güvenlik'
 description: 'Vatandaşlar için temel korunma, dezenformasyon farkındalığı ve dijital güvenlik.'
+lastmod: 2026-12-23
 hero: '/img/hero/vatandas.webp'
 ---
 

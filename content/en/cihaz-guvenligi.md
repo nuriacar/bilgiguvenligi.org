@@ -1,6 +1,7 @@
 ---
 title: 'Device Security'
 description: 'Screen locks, biometrics, app permissions, updates, Bluetooth, USB, computers and SIM protection: how to secure the devices you use every day.'
+lastmod: 2026-12-23
 slug: 'device-security'
 hero: '/img/hero/cihaz-guvenligi.webp'
 ---

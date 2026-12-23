@@ -1,6 +1,7 @@
 ---
 title: 'Supply Chain Security'
 description: 'Software supply chain attacks and defenses: SolarWinds, dependency confusion, typosquatting, the SLSA framework, Sigstore, SBOMs and package manager security.'
+lastmod: 2026-12-23
 slug: 'supply-chain-security'
 hero: '/img/hero/eklenti-ve-uygulama-izinleri.webp'
 ---
@@ -9,7 +10,7 @@ In 2020, attackers who had broken into SolarWinds injected code into the build p
 
 Supply chain security means protecting the integrity of your software throughout its life cycle, from source code to build, from distribution to the end user. SLSA (Supply-chain Levels for Software Artifacts), Sigstore and SBOMs have become the industry's common tools for this.
 
-## 64.1 Types of Supply Chain Attack
+## 68.1 Types of Supply Chain Attack
 
 ### 1. Dependency Attack (Third-Party Library)
 
@@ -57,7 +58,7 @@ Someone takes over a maintainer's account, or the process that publishes the pac
 
 A pull request sent to an open source project can be malicious even if it passes code review. The best-known example is the XZ Utils backdoor, uncovered in 2024. An attacker using the name "Jia Tan" contributed to the project for years, earned maintainer rights and planted a backdoor in versions 5.6.0 and 5.6.1 (CVE-2024-3094). It was caught before it reached the stable releases of the major Linux distributions.
 
-## 64.2 SLSA (Supply-chain Levels for Software Artifacts)
+## 68.2 SLSA (Supply-chain Levels for Software Artifacts)
 
 This framework was initiated by Google and is now hosted by the Linux Foundation's Open Source Security Foundation. It defines levels for the security of a build process.
 
@@ -69,7 +70,7 @@ This framework was initiated by Google and is now hosted by the Linux Foundation
 
 These levels follow the Build Track of SLSA 1.0 and later. The old 0.1 draft also had an SLSA 4 (two-person review, reproducible builds), which was removed in version 1.0 and left for the future. SLSA 1.2 added a separate Source Track that covers how source code is managed. For most organizations, Build L2 is a good start and Build L3 a good target.
 
-## 64.3 Sigstore and Code Signing
+## 68.3 Sigstore and Code Signing
 
 Signing gives your artifacts a cryptographic signature. It's proof that "we produced this binary, and it hasn't been changed".
 
@@ -92,7 +93,11 @@ cosign verify \
 
 The advantage of keyless signing is that each signature uses a short-lived certificate, so there is no long-term key for you to guard. The Kubernetes project signs its own releases with Sigstore too. Be aware that with keyless signing, your identity (your email address or workflow address) is written to the public Rekor log.
 
-## 64.4 SBOM (Software Bill of Materials)
+{{< own-tool >}}
+**[Mühür](https://timurg.org/en/products/muhur):** Checks the signature, the origin (provenance) and the integrity of software you receive from a supplier against a single policy, then accepts or rejects it and says why.
+{{< /own-tool >}}
+
+## 68.4 SBOM (Software Bill of Materials)
 
 An SBOM is the ingredients label of a piece of software: which dependency, which version, which license.
 
@@ -117,7 +122,7 @@ grype sbom:./sbom.json
 
 Other countries have their own rules. This is general information, not legal advice.
 
-## 64.5 Package Manager Security
+## 68.5 Package Manager Security
 
 Every language has its own package manager and its own threat model.
 
@@ -139,7 +144,13 @@ npm and PyPI can also show which repository and which workflow a package came fr
 - Go through a proxy and block direct access to public registries
 - Scan dependencies on every build, and review them by hand once a year
 
-## 64.6 Lock Files and Reproducible Installs
+{{< own-tool >}}
+- **[Dr. Repo](https://timurg.org/en/products/drrepo):** Tells you whether a dependency's repository has been archived, abandoned or left to a single person.
+- **[Lefteris](https://timurg.org/en/products/lefteris):** Identifies the licenses of your dependencies and shows which ones conflict with yours.
+- **[Enfiye](https://timurg.org/en/products/enfiye):** Recognizes malicious and disguised files in a repository or delivery by their content.
+{{< /own-tool >}}
+
+## 68.6 Lock Files and Reproducible Installs
 
 ```json
 // package-lock.json: version + hash
@@ -158,7 +169,7 @@ npm and PyPI can also show which repository and which workflow a package came fr
 
 In CI, use `npm ci` instead of `npm install`. It installs exactly what the lock file says and doesn't pull in newer versions. This is the foundation of reproducibility.
 
-## 64.7 Hardening the CI/CD Pipeline
+## 68.7 Hardening the CI/CD Pipeline
 
 To avoid ending up like SolarWinds:
 

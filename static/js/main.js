@@ -1,6 +1,6 @@
 var TEXT = document.documentElement.lang === 'en'
-  ? { light: 'Light theme', dark: 'Dark theme', searchError: 'Search could not be loaded.', noResult: 'No results found.', normal: 'Normal View', easy: 'Easy Read' }
-  : { light: 'Açık tema', dark: 'Koyu tema', searchError: 'Arama dizini yüklenemedi.', noResult: 'Sonuç bulunamadı.', normal: 'Normal Görünüm', easy: 'Kolay Okuma' };
+  ? { light: 'Light theme', dark: 'Dark theme', searchError: 'Search could not be loaded.', noResult: 'No results found.', normal: 'Normal View', easy: 'Easy Read', glossary: 'Open in the glossary', close: 'Close' }
+  : { light: 'Açık tema', dark: 'Koyu tema', searchError: 'Arama dizini yüklenemedi.', noResult: 'Sonuç bulunamadı.', normal: 'Normal Görünüm', easy: 'Kolay Okuma', glossary: 'Sözlükte aç', close: 'Kapat' };
 
 (function () {
   var html = document.documentElement;
@@ -292,4 +292,95 @@ var TEXT = document.documentElement.lang === 'en'
       window.print();
     });
   });
+})();
+
+// "Sayfadan hemen çık": geri tuşuyla bu sayfaya dönülmesin diye adresi değiştirir
+document.querySelectorAll('[data-action="leave"]').forEach(function (el) {
+  el.addEventListener('click', function (e) {
+    e.preventDefault();
+    window.location.replace(el.href);
+  });
+});
+
+// Metinde geçen sözlük terimleri: her terimin sayfadaki ilk geçişi, açıklamasını gösteren bağlantıya döner
+(function () {
+  var body = document.querySelector('[data-glossary]');
+  if (!body) return;
+  var SKIP = 'a, code, pre, h1, h2, h3, h4, button, summary, th, .fridge, .scenario-label, .checklist-title, .own-tool';
+  var box = null;
+  var opener = null;
+
+  fetch(body.dataset.glossary).then(function (res) { return res.json(); }).then(function (data) {
+    var byName = {};
+    data.terms.forEach(function (t) {
+      t.term.split(' / ').forEach(function (name) {
+        if (name.length > 1) byName[name.toLowerCase()] = { name: name, entry: t };
+      });
+    });
+    var names = Object.keys(byName).sort(function (a, b) { return b.length - a.length; }).map(function (n) {
+      return n.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+    });
+    var pattern = new RegExp('(?<![\\p{L}\\p{N}_/.-])(' + names.join('|') + ')(?![\\p{L}\\p{N}_/-])', 'giu');
+    var used = {};
+    var walker = document.createTreeWalker(body, NodeFilter.SHOW_TEXT, function (node) {
+      return node.parentElement.closest(SKIP) ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT;
+    });
+    var nodes = [];
+    while (walker.nextNode()) nodes.push(walker.currentNode);
+    nodes.forEach(function (node) { mark(node, pattern, byName, used, data.url); });
+  }).catch(function () {}); // Sözlük yüklenemezse metin olduğu gibi kalır
+
+  function mark(node, pattern, byName, used, url) {
+    var text = node.nodeValue;
+    var parts = document.createDocumentFragment();
+    var last = 0;
+    var match;
+    pattern.lastIndex = 0;
+    while ((match = pattern.exec(text))) {
+      var found = byName[match[1].toLowerCase()];
+      if (!found || used[found.entry.id]) continue;
+      // Kısaltmalar (SIM, RAT) yalnızca aynı yazımla eşleşir
+      if (found.name === found.name.toUpperCase() && match[1] !== found.name) continue;
+      used[found.entry.id] = true;
+      var link = document.createElement('a');
+      link.href = url + '#' + found.entry.id;
+      link.className = 'term';
+      link.textContent = match[1];
+      link.addEventListener('click', show.bind(null, found.entry));
+      parts.append(text.slice(last, match.index), link);
+      last = match.index + match[1].length;
+    }
+    if (last) {
+      parts.append(text.slice(last));
+      node.replaceWith(parts);
+    }
+  }
+
+  function show(entry, e) {
+    if (e.metaKey || e.ctrlKey || e.shiftKey) return;
+    e.preventDefault();
+    if (!box) {
+      box = document.createElement('div');
+      box.className = 'term-box';
+      box.setAttribute('role', 'dialog');
+      box.innerHTML = '<strong></strong><p></p><div class="term-box-actions"><a></a><button type="button"></button></div>';
+      box.querySelector('a').textContent = TEXT.glossary;
+      box.querySelector('button').textContent = TEXT.close;
+      box.querySelector('button').addEventListener('click', hide);
+      document.body.append(box);
+      document.addEventListener('keydown', function (ev) { if (ev.key === 'Escape' && !box.hidden) hide(); });
+    }
+    opener = e.currentTarget;
+    box.setAttribute('aria-label', entry.term);
+    box.querySelector('strong').textContent = entry.term;
+    box.querySelector('p').textContent = entry.text;
+    box.querySelector('a').href = opener.href;
+    box.hidden = false;
+    box.querySelector('button').focus();
+  }
+
+  function hide() {
+    box.hidden = true;
+    if (opener) opener.focus();
+  }
 })();

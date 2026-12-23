@@ -1,6 +1,7 @@
 ---
 title: 'Sosyal Mühendislik'
 description: 'Sosyal mühendislik saldırı teknikleri, insan psikolojisinin zayıf noktaları, oltalama, korkutma, derin sahtekarlık ve korunma stratejileri.'
+lastmod: 2026-12-23
 hero: '/img/hero/sosyal-muhendislik.webp'
 ---
 

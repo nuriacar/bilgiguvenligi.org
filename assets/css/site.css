@@ -1873,3 +1873,74 @@ a.lang-link:hover {
   .nav:has(.search-input:focus) :is(.nav-brands, .nav-spacer) { display: none; }
   .nav:has(.search-input:focus) :is(.nav-right, .nav-search) { flex: 1; }
 }
+
+/* Ana sayfa: "Başına ne geldi?" */
+.triage {
+  margin: 0 0 var(--sp-6);
+  padding: var(--sp-5);
+  border: 2px solid var(--c-critical);
+  background: var(--c-critical-bg);
+}
+.triage-title { font-size: var(--fs-h2); font-weight: var(--fw-bold); color: var(--text-bright); }
+.triage-lead { margin: var(--sp-2) 0; color: var(--text-light); }
+.triage-lead a { color: var(--text-bright); text-decoration: underline; }
+.triage-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(16rem, 100%), 1fr));
+  gap: var(--sp-3);
+  margin: var(--sp-4) 0;
+}
+.triage-link {
+  display: flex;
+  align-items: center;
+  min-height: 3rem;
+  padding: var(--sp-3) var(--sp-4);
+  border: 1px solid var(--c-critical);
+  background: var(--bg-deep);
+  color: var(--text-bright);
+  font-weight: var(--fw-semibold);
+  text-decoration: none;
+}
+.triage-link:hover, .triage-link:focus-visible { background: var(--bg-mid); }
+
+/* Takip edilme sayfası: çıkış düğmesi kaydırınca da görünür */
+.leave-btn { position: fixed; right: var(--sp-4); bottom: var(--sp-4); z-index: 50; }
+
+.updated { margin-bottom: var(--sp-5); font-size: var(--fs-label); color: var(--text-dim); }
+
+/* Site yazarının araçları */
+.own-tool { margin: var(--sp-5) 0; padding: var(--sp-4) var(--sp-5); border: 1px dashed var(--c-accent); }
+.own-tool-label { font-size: var(--fs-label); font-weight: var(--fw-bold); color: var(--c-accent); }
+.prose .own-tool-note { margin-bottom: 0; font-size: var(--fs-label); color: var(--text-dim); }
+
+/* Metin içi sözlük terimleri */
+.prose a.term { color: inherit; font-weight: inherit; text-decoration: underline dotted; text-underline-offset: 0.2em; }
+.term-box {
+  position: fixed;
+  inset: auto var(--sp-4) var(--sp-4);
+  z-index: 60;
+  max-width: 36rem;
+  margin: 0 auto;
+  padding: var(--sp-4) var(--sp-5);
+  border: 2px solid var(--c-accent);
+  background: var(--bg-deep);
+  color: var(--text-bright);
+}
+.term-box[hidden] { display: none; }
+.term-box p { margin: var(--sp-2) 0 var(--sp-3); }
+.term-box-actions { display: flex; justify-content: space-between; align-items: center; gap: var(--sp-4); }
+.term-box a { color: var(--c-accent-bright); text-decoration: underline; }
+.term-box button { padding: var(--sp-2) var(--sp-4); background: var(--c-accent); color: var(--bg-deep); font-weight: var(--fw-semibold); }
+
+/* Buzdolabı sayfası */
+.fridge { margin: var(--sp-5) 0; padding: var(--sp-5); border: 3px solid var(--text-bright); color: var(--text-bright); font-size: 1.4em; }
+.fridge .fridge-title { margin-top: 0; font-size: 1.4em; font-weight: var(--fw-black); }
+.fridge .fridge-line { overflow-wrap: anywhere; }
+
+@media print {
+  .term-box, .updated, .leave-btn { display: none; }
+  .prose a.term { text-decoration: none; }
+  body:has(.fridge) .main-inner > :not(.page-body),
+  .page-body:has(.fridge) > :not(.fridge) { display: none; }
+  .fridge { border: 0; padding: 0; }
+}

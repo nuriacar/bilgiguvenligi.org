@@ -1,6 +1,7 @@
 ---
 title: 'Casus Yazılım'
 description: 'Casus yazılımlara karşı korunma yöntemleri, Android/iOS güvenlik ayarları ve mobil tehditler.'
+lastmod: 2026-12-23
 hero: '/img/hero/casus-yazilim.webp'
 ---
 
@@ -92,7 +93,7 @@ Evet ama dikkatli ol. Malwarebytes, Certo ve benzeri uygulamalar temel bir taram
 {{< /accordion >}}
 
 {{< accordion question="Eşim veya partnerim casus yazılım yükleyebilir mi?" id="yakin-cevresi" >}}
-Maalesef evet. "Partnerware" adı verilen casus yazılımlar, yakın çevreden birinin fiziksel erişimle telefonuna yüklediği yazılımlardır. İlişki kontrolü veya şüphe amacıyla kullanılır. Bu tür yazılımlar genellikle ayarlar > güvenlik bölümünde "sistem servisi" gibi masum isimlerle gizlenir. Eğer telefonuna fiziksel erişimi olan biri varsa ve yukarıdaki belirtileri görüyorsan, partnerware ihtimalini de göz önünde bulundur. Uygulamayı hemen kaldırma: takip eden kişi bunu fark edip sana zarar verebilir. Önce kendi güvenliğini planla, güvendiğin birinden başka bir telefonla destek iste. Tehlikedeysen 112'yi ara.
+Maalesef evet. "Partnerware" adı verilen casus yazılımlar, yakın çevreden birinin fiziksel erişimle telefonuna yüklediği yazılımlardır. İlişki kontrolü veya şüphe amacıyla kullanılır. Bu tür yazılımlar genellikle ayarlar > güvenlik bölümünde "sistem servisi" gibi masum isimlerle gizlenir. Eğer telefonuna fiziksel erişimi olan biri varsa ve yukarıdaki belirtileri görüyorsan, partnerware ihtimalini de göz önünde bulundur. Uygulamayı hemen kaldırma: takip eden kişi bunu fark edip sana zarar verebilir. Önce kendi güvenliğini planla, güvendiğin birinden başka bir telefonla destek iste. Tehlikedeysen 112'yi ara. Adım adım plan: [Eşin veya Eski Sevgilin Seni Takip Ediyorsa](/tr/takip-edilmek/)
 {{< /accordion >}}
 
 ## 26.3 Şüphelendiğinde Ne Yapma

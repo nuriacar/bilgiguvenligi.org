@@ -1,6 +1,7 @@
 ---
 title: 'Derin Sahte (Deepfake)'
 description: 'Deepfake tehditleri, gerçek vakalar, tespit yöntemleri ve korunma stratejileri.'
+lastmod: 2026-12-23
 hero: '/img/hero/obje-maske.webp'
 ---
 
@@ -10,11 +11,11 @@ Telefonun çalıyor. Arayan, bir yakınının sesi. "Çok acil, başım dertte, 
 
 **Saldırgan gözüyle:** Deepfake için sesinin 30 saniyesi yeter. Telefon konuşmaların, videoların, hatta bir röportajın: hepsi senin sesini kopyalamak için malzeme. Arkadaşın arar, "çok acil para gönder" derse duyguna değil, önceden belirlediğin güven kelimesine güven.
 
-## 40.1 Nedir?
+## 42.1 Nedir?
 
 Derin sahte (deepfake), yapay zekâ kullanılarak gerçek insanların yüzünü, sesini veya hareketlerini taklit eden sahte video, ses kaydı veya görüntü üretme teknolojisidir. 2020'den itibaren bu teknoloji o kadar gelişti ki, teknik bilgisi olmayan biri bile birkaç dakikada inandırıcı sahte içerik üretebilir.
 
-## 40.2 Gerçek Vakalar
+## 42.2 Gerçek Vakalar
 
 **Zelensky Deepfake Videosu (Mart 2022)**
 
@@ -42,7 +43,7 @@ Hindistan'da genel seçimlerde deepfake teknolojisi geniş çapta kullanıldı. 
 
 **Örnek senaryo:** Seçimden bir gün önce parti gruplarına bir liderin sesiyle kısa bir mesaj düşer: "Yarın sandığa gitmeyin, itiraz edeceğiz." Ses yapay zekâ ile kopyalanmıştır. Sadece birkaç saniyelik ses örneğiyle inandırıcı sahte mesajlar üretmek artık mümkün. Bu tür saldırılar özellikle seçim dönemlerinde siyasetçilerin sesini taklit ederek seçmenleri yanıltmak, sahte talimatlar vermek veya kriz çıkarmak için kullanılabilir. Ses kopyalama teknolojisi her geçen gün daha erişilebilir hale geliyor.
 
-## 40.3 Seni Nasıl Etkiler?
+## 42.3 Seni Nasıl Etkiler?
 
 <table>
 <caption>Deepfake tehdit senaryoları</caption>
@@ -72,7 +73,7 @@ Hindistan'da genel seçimlerde deepfake teknolojisi geniş çapta kullanıldı. 
 </tbody>
 </table>
 
-## 40.4 Korunma Yöntemleri
+## 42.4 Korunma Yöntemleri
 
 **Güven kelimesi (safe word) belirle:**
 - Aile üyeleri ve yakın çalışma arkadaşlarıyla önceden gizli bir kelime kararlaştır.

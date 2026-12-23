@@ -1,6 +1,7 @@
 ---
 title: 'Tehdit Modelleme Çerçeveleri'
 description: 'Microsoft SDL, DREAD ve tehdit modelleme çerçevelerine genel bakış. Hangi çerçeveyi ne zaman seçmelisin?'
+lastmod: 2026-12-23
 hero: '/img/hero/tehdit-modelleme.webp'
 ---
 
@@ -12,7 +13,7 @@ Tehdit modellemenin temelleri (dört soru, tehdit aktörleri, kişisel tehdit pr
 
 **Özlü kural:** Tehdit modelleme yapmak için pahalı bir araca değil, kağıt ve kaleme ihtiyacın var. Önemli olan disiplin ve süreçtir.
 
-## 48.1 Neden Çerçeveye İhtiyacın Var?
+## 50.1 Neden Çerçeveye İhtiyacın Var?
 
 Tehdit modelleme (threat modeling) yaparken "neye bakmalıyım?" sorusu kritiktir. Çerçeveler bu soruya sistematik cevap verir. Çerçevesiz tehdit modelleme, rastgele beyin fırtınası olur; önemli tehditler gözden kaçar.
 
@@ -25,7 +26,7 @@ Başlıca çerçeveler:
 | PASTA | Risk odaklı (saldırgan bakışı) | Bağımsız |
 | DREAD | Risk puanlama | Microsoft (terk etti) |
 
-## 48.2 Microsoft SDL
+## 50.2 Microsoft SDL
 
 SDL (Security Development Lifecycle), geliştirmenin her aşamasında güvenliği savunan bir çerçevedir. Temel parçalarından biri tehdit modellemedir. Microsoft tehdit modellemeyi beş adımda anlatır; adımlar döngüsel olarak tekrar eder:
 
@@ -41,7 +42,7 @@ SDL, yeni bir sistem geliştiriyorsan en iyi başlangıçtır. Tasarım aşamas�
 
 {{< dfd-diagram >}}
 
-## 48.3 DREAD
+## 50.3 DREAD
 
 DREAD (Damage, Reproducibility, Exploitability, Affected Users, Discoverability), her tehdidi beş kritere göre puanlayan bir değerlendirme modelidir:
 
@@ -55,7 +56,7 @@ DREAD (Damage, Reproducibility, Exploitability, Affected Users, Discoverability)
 DREAD, 2008'den beri Microsoft tarafından resmi olarak terk edilmiştir. Verdiği risk değerlendirmesi tutarlı ve objektif değildir. Endüstride hala kullanılır, ancak tek başına güvenilir bir ölçüt değildir. STRIDE veya PASTA ile birlikte kullanılması önerilir.
 {{< /alert >}}
 
-## 48.4 Hangi Çerçeveyi Seçmeli?
+## 50.4 Hangi Çerçeveyi Seçmeli?
 
 - **Yeni geliştirme yapıyorsan:** SDL ile başla. Tasarım aşamasında güvenliği göm.
 - **Var olan sistemi inceliyorsan ve tehdit modellemede yeniysen:** STRIDE kullan. Basit, yapılandırılmış, öğrenmesi kolay.
@@ -84,7 +85,11 @@ Bir e-ticaret sitesi geliştiriyorsun. Ödeme alıyorsun, kullanıcı bilgileri 
 - Modeli güncel tutmak için bir takvim belirledim
 {{< /checklist >}}
 
-## 48.5 Bilgi Kontrolü
+{{< own-tool >}}
+**[5GraphiTe](https://timurg.org/tr/products/5graphite):** 5G ağı kullanan kurumlar için PASTA tabanlı tehdit modelleme aracı. Ağının kurulum türüne özgü tehditleri gösterir ve hangi açığı önce kapatman gerektiğini hesaplar.
+{{< /own-tool >}}
+
+## 50.5 Bilgi Kontrolü
 
 {{< accordion question="S8. Tehdit Modelleme'nin alametifarikası nedir?" id="test-46-s8" >}}
 

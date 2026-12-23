@@ -1,0 +1,8 @@
+{{- /* Sözlük sayfasındaki maddeleri metin içi açıklama kutusu için JSON dosyasına çevirir; adresini döndürür. */ -}}
+{{- $page := site.GetPage "/sozluk" -}}
+{{- $terms := slice -}}
+{{- range findRESubmatch `(?m)^- <span id="([^"]+)"></span>\*\*(.+?)\*\*(?: \([^)]*\))?: (.+)$` $page.RawContent -}}
+  {{- $terms = $terms | append (dict "id" (index . 1) "term" (index . 2) "text" (index . 3 | $page.RenderString | plainify | htmlUnescape)) -}}
+{{- end -}}
+{{- $data := dict "url" $page.RelPermalink "terms" $terms | jsonify -}}
+{{- return (resources.FromString (printf "js/glossary.%s.json" site.Language.Lang) $data | fingerprint).RelPermalink -}}

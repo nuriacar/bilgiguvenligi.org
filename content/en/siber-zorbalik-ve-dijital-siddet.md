@@ -1,6 +1,7 @@
 ---
 title: 'Cyberbullying and Digital Abuse'
 description: 'Online harassment, threats, doxxing and image-based abuse: what to do first, how to block, report and save evidence, and what the law offers you.'
+lastmod: 2026-12-23
 slug: 'cyberbullying-and-digital-abuse'
 hero: '/img/hero/siber-zorbalik-ve-dijital-siddet.webp'
 ---
@@ -13,7 +14,7 @@ Cyberbullying means hurting someone online on purpose, again and again. It happe
 
 {{< alert level="critical" >}}If someone threatens to hurt you, knows where you live or is on their way, call the emergency number: 112 in the EU, 999 in the UK, 911 in the US and Canada. If you are thinking about harming yourself, please don't stay alone with it. Call the emergency number or a crisis line in your country, or go to someone you trust.{{< /alert >}}
 
-## 35.1 Forms of Digital Abuse
+## 37.1 Forms of Digital Abuse
 
 Whether something is a crime depends on the country and on the details. In many places, you can be punished for the things below.
 
@@ -42,7 +43,7 @@ A partner or ex-partner demands your passwords, reads your messages, tracks your
 Digital abuse is real abuse. So are the worry, the fear and the stress. You aren't alone, you did nothing to deserve it, and there are things you can do.
 {{< /alert >}}
 
-## 35.2 The First Moments
+## 37.2 The First Moments
 
 - **Don't panic.** Take a breath. Don't answer while you are angry or afraid.
 - **Take screenshots.** Record everything, with the date, time and sender visible. Do this before you block anyone.
@@ -64,7 +65,7 @@ Digital abuse is real abuse. So are the worry, the fear and the stress. You aren
 **If the abuser is a current or former partner, be careful with quick moves.** Blocking them, changing passwords or removing a tracking app can tell them that you know, and may make things worse. First talk to a domestic abuse organization, from a device they have never had access to. Make a safety plan with them first. The steps in this chapter on blocking and passwords come after that.
 {{< /alert >}}
 
-## 35.3 Blocking and Reporting
+## 37.3 Blocking and Reporting
 
 Every platform has its own tools. The order matters: **save, report, block.** After blocking, you may no longer be able to see the profile or the messages.
 
@@ -88,7 +89,7 @@ Where to find it (names and positions change with updates):
 - In the US, covered platforms must remove intimate images shared without consent within 48 hours of a valid request. In the UK, regulated platforms have had a similar duty since June 29, 2026.
 - Ask search engines to remove the results as well. Google has a form for it.
 
-## 35.4 Saving Evidence
+## 37.4 Saving Evidence
 
 - Take screenshots with the date and time visible
 - Leave the messages in the app
@@ -100,7 +101,7 @@ Where to find it (names and positions change with updates):
 
 One message may look like nothing. The log shows that there were fifty, and stalking and harassment laws often look for exactly that kind of pattern.
 
-## 35.5 Your Legal Options
+## 37.5 Your Legal Options
 
 Laws differ by country. Use this to find your way around. It isn't legal advice.
 
@@ -119,7 +120,7 @@ Some offenses are only prosecuted if you file a complaint in time. In Germany th
 During an election campaign you post that you support a candidate. The next day there are dozens of insults, and by the evening your address and phone number are in a forum. What do you do? You ask a friend to help you take screenshots, with links and times. You report the posts and ask the forum to remove your address. Then you block the accounts and set your profile to private. Because your address is public, you go to the police the same day, show them the threats and ask what they can do if somebody turns up. You tell your neighbors and your employer, so they aren't caught off guard. You filter calls from unknown numbers and keep the option of a new number open. A lawyer or an advice center helps you with the next steps. What happened is not only an attack on you. It's an attempt to scare people out of public debate.
 {{< /scenario >}}
 
-## 35.6 Protecting Yourself
+## 37.6 Protecting Yourself
 
 - **Set your profile to private,** or keep a public and a private account strictly apart.
 - **Hide your phone number** and turn off "find me by phone number".

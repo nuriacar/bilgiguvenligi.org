@@ -1,6 +1,7 @@
 ---
 title: 'Spyware Diagnosis and Cleanup'
 description: 'Government-grade spyware such as Pegasus, Predator and Graphite: how to protect yourself, what to do if you are suspicious and how to recover.'
+lastmod: 2026-12-23
 slug: 'spyware-diagnosis-and-cleanup'
 hero: '/img/hero/casus-yazilim-teshisi.webp'
 ---

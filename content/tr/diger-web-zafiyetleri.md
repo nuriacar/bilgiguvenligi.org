@@ -1,6 +1,7 @@
 ---
 title: 'Diğer Kritik Web Zafiyetleri'
 description: "SSRF, mass assignment, insecure deserialization, security misconfiguration, frontend framework güvenliği (React/Angular/Vue) ve OWASP Top 10'un geri kalanı."
+lastmod: 2026-12-23
 hero: '/img/hero/internet-tarayici-guvenligi.webp'
 ---
 
@@ -8,7 +9,7 @@ SQL injection, XSS, CSRF — [Enjeksiyon Saldırıları →](/tr/enjeksiyon-sald
 
 Bu bölüm, [Enjeksiyon Saldırıları →](/tr/enjeksiyon-saldirilari/) ve [Kimlik Doğrulama →](/tr/kimlik-dogrulama-ve-yetkilendirme/) bölümlerinin kapsamadığı kritik web zafiyetlerini toplar: SSRF, Mass Assignment, Insecure Deserialization, Security Misconfiguration, Frontend framework güvenliği. Her biri için Python örneğiyle yanlış/doğru karşılaştırması.
 
-## 59.1 SSRF (Sunucu Taraflı İstek Sahteciliği, İng. Server-Side Request Forgery)
+## 62.1 SSRF (Sunucu Taraflı İstek Sahteciliği, İng. Server-Side Request Forgery)
 
 SSRF, sunucunuzu "vekil" yapar. Saldırgan, sunucudan kendi yerine istek yapmasını ister. Sunucu güvenlik duvarı (firewall) arkasında olduğu için, saldırganın doğrudan ulaşamayacağı kaynaklara (iç servisler, bulut metadata, yönetim arayüzleri) erişebilir.
 
@@ -92,7 +93,7 @@ def fetch_avatar():
 Bulut ortamlarında SSRF kritik. AWS IMDSv2 kullanmıyorsanız, bir SSRF açığı tüm hesabı ele geçirebilir. IMDSv2 (PUT-tabanlı token) zorunlu kılın. Ayrıca AWS metadata servisi için `HttpTokens=required` set edin.
 {{< /alert >}}
 
-## 59.2 Mass Assignment (Overposting)
+## 62.2 Mass Assignment (Overposting)
 
 Framework'lerin "kolaylık" özelliğinin yarattığı açık. Form verisi otomatik olarak model'e atanır. Ama saldırgan forma gizli bir alan ekler: `is_admin=true`. Sunucu, bu alanı da işler ve kullanıcı admin olur.
 
@@ -150,7 +151,7 @@ class RegisterDTO(BaseModel):
 - **Mass assignment hatalarını "küçük" görme:** Admin yetkisi, ücretsiz premium, e-posta değiştirme, hepsi buradan çıkar
 {{< /dodont >}}
 
-## 59.3 Insecure Deserialization
+## 62.3 Insecure Deserialization
 
 Nesnelerin (object) disk üzerine kaydedilip geri yüklenmesi (serialization/deserialization). Eğer güvenilmeyen veri deserialize edilirse, saldırgan kod çalıştırabilir.
 
@@ -211,7 +212,7 @@ def session_data():
 pickle.loads() güvenilmeyen veri ile = remote code execution. Bu, "`senin sunucunu ele geçirmenin en kolay yolu`" olarak bilinir. Asla kullanıcı verisini pickle ile okuma. JSON veya Protobuf kullan. Veri kullanıcıda duruyorsa (cookie gibi) mutlaka imzala.
 {{< /alert >}}
 
-## 59.4 Security Misconfiguration
+## 62.4 Security Misconfiguration
 
 Yanlış yapılandırma, OWASP Top 10:2025'te ikinci sırada (A02). Konfigürasyon hataları "kodda açık yok ama sistem yine de savunmasız" durumudur.
 
@@ -236,6 +237,44 @@ app.config['DEBUG'] = False
 app.config['SECRET_KEY'] = os.environ['SECRET_KEY']  # güçlü, env var
 CORS(app, origins=['https://sirketiniz.com'], supports_credentials=True)
 ```
+
+### Güvenlik Başlıkları ve CSP
+
+Sunucun, tarayıcıya "bu sayfada şunlara izin ver, gerisini engelle" diyebilir. Bunu yanıt başlıklarıyla yapar. En güçlüsü **CSP**'dir (İçerik Güvenlik Politikası, İng. Content Security Policy): sayfaya bir şekilde sızan betiğin çalışmasını engeller. XSS'e karşı ikinci kapıdır, birincisi hâlâ çıktıyı kaçışlamaktır.
+
+```python
+import secrets
+from flask import g
+
+@app.before_request
+def create_nonce():
+    g.csp_nonce = secrets.token_urlsafe(16)  # Her istekte yeni
+
+@app.after_request
+def security_headers(response):
+    response.headers['Content-Security-Policy'] = (
+        "default-src 'self'; "
+        f"script-src 'self' 'nonce-{g.csp_nonce}'; "
+        "object-src 'none'; base-uri 'self'; form-action 'self'; "
+        "frame-ancestors 'none'"  # Sayfan başka sitede çerçeve içinde açılamaz
+    )
+    response.headers['X-Content-Type-Options'] = 'nosniff'
+    response.headers['Referrer-Policy'] = 'strict-origin-when-cross-origin'
+    response.headers['Strict-Transport-Security'] = 'max-age=31536000'
+    return response
+```
+
+Şablonda kendi satır içi betiğine aynı değeri ver: `<script nonce="{{ g.csp_nonce }}">`. Saldırganın eklediği betik bu değeri bilemez ve çalışmaz.
+
+| Başlık | Ne işe yarar |
+|--------|--------------|
+| `Content-Security-Policy` | Hangi kaynaktan betik, resim, çerçeve yüklenebileceğini belirler |
+| `frame-ancestors` (CSP içinde) | Tıklama tuzağını (clickjacking) önler. Eski tarayıcılar için `X-Frame-Options: DENY` ekle |
+| `Strict-Transport-Security` | Tarayıcıya "bu siteye hep HTTPS ile gel" der. Alt alan adların hazır değilse `includeSubDomains` ekleme |
+| `X-Content-Type-Options: nosniff` | Tarayıcının dosya türünü tahmin etmesini engeller |
+| `Referrer-Policy` | Dış siteye giden ziyaretçinin hangi sayfadan geldiğini kısaltır |
+
+**Çalışan siteye nasıl eklersin?** Önce `Content-Security-Policy-Report-Only` adıyla ekle: tarayıcı engellemez, yalnızca konsola yazar. Neyin bozulacağını gör, düzelt, sonra gerçek başlığa geç. `script-src` içine `'unsafe-inline'` yazarsan CSP'nin XSS'e karşı faydasının çoğu gider.
 
 ### Docker ve Konteyner Misconfiguration
 
@@ -267,7 +306,7 @@ CMD ["gunicorn", "--bind", "0.0.0.0:8000", "app:app"]
 
 Dockerfile'da yorum kendi satırında olmalı. `USER appuser  # root değil` yazarsan Docker, yorumu komutun parçası sayar ve build hata verir. `.env` ve `.git` klasörünü `.dockerignore` dosyasına ekle.
 
-## 59.5 Frontend Framework Güvenliği
+## 62.5 Frontend Framework Güvenliği
 
 Modern frontend framework'ler (React, Vue, Angular) XSS'e (Siteler Arası Betik Çalıştırma, İng. Cross-Site Scripting) karşı temel koruma sağlar ama "bypass" özellikleri tehlike yaratır.
 
@@ -327,7 +366,7 @@ content = this.userData;
 Üç framework'ün ortak kuralı: "bypass" özelliği aslında "tehlike" bayrağıdır. `dangerouslySetInnerHTML`, `v-html`, `bypassSecurityTrust*` — hepsi, temizlenmemiş veriyle XSS açığı yaratır. Kullanmadan önce iki kez düşün; çoğu durumda gerekmez.
 {{< /alert >}}
 
-## 59.6 OWASP Top 10 Bağlantıları
+## 62.6 OWASP Top 10 Bağlantıları
 
 Aşağıdaki numaralar **OWASP Top 10:2025** sürümüne göredir. 2021 sürümünde sıralama farklıydı: örneğin SSRF ayrı bir maddeydi (A10:2021), enjeksiyon ise A03:2021'di. Eski raporları okurken yılına bak.
 
@@ -343,7 +382,7 @@ Diğer OWASP maddeleri için:
 - A05:2025 - Injection → [Enjeksiyon Saldırıları →](/tr/enjeksiyon-saldirilari/)
 - A06:2025 - Insecure Design → [Güvenli Kodlama Temelleri →](/tr/guvenli-kodlama-temelleri/)
 - A07:2025 - Authentication Failures → [Kimlik Doğrulama →](/tr/kimlik-dogrulama-ve-yetkilendirme/)
-- A09:2025 - Security Logging and Alerting Failures → [Olay Müdahalesi →](/tr/olay-mudahalesi/)
+- A09:2025 - Security Logging and Alerting Failures → [Hata Yönetimi, Loglama ve İş Mantığı →](/tr/hata-log-ve-is-mantigi/), [Olay Müdahalesi →](/tr/olay-mudahalesi/)
 - A10:2025 - Mishandling of Exceptional Conditions → [Güvenli Kodlama Temelleri →](/tr/guvenli-kodlama-temelleri/) (hata durumunda güvenli varsayılan)
 
 {{< checklist title="Diğer Web Zafiyetleri Kontrol Listesi" >}}

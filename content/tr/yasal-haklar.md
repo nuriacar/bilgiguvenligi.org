@@ -1,6 +1,7 @@
 ---
 title: 'Yasal Haklar ve Başvuru Yolları'
 description: 'KVKK, siber suçlar ve şantaj konusunda yasal hakların ve başvuru kanalları.'
+lastmod: 2026-12-23
 hero: '/img/hero/yasal-haklar.webp'
 ---
 
@@ -18,7 +19,7 @@ Siber saldırıya uğradığında yasal haklarını bilmek, doğru kuruma başvu
 Sabah uyandığında Instagram hesabına giremiyorsun. Parolan değiştirilmiş, e-posta adresi başka bir adrese yönlendirilmiş. Takipçilerine sahte gönderiler yapılmış. Hemen ekran görüntülerini alıyorsun. Instagram destek formunu dolduruyorsun. Ardından en yakın savcılığa gidip suç duyurusunda bulunuyorsun. Dilekçene hesap çalınma tarihini, saldırganın kullandığı e-posta adresini ve ekran görüntülerini ekliyorsun. Savcılık soruşturma numarası veriyor. Bu numarayla siber suçlar birimine başvuruyorsun.
 {{< /scenario >}}
 
-## 31.1 Temel Haklar ve İlgili Kanun Maddeleri
+## 32.1 Temel Haklar ve İlgili Kanun Maddeleri
 
 Türk hukukunda siber suçlar birden fazla kanun maddesiyle düzenlenir. Her maddenin kapsamı ve yaptırımı farklıdır. Hangi suçun işlendiğini bilmek, doğru başvuruyu yapmanı sağlar.
 
@@ -51,7 +52,7 @@ Kişisel verilerin işlenmesinde kişinin temel hak ve özgürlüklerini korumak
 
 {{< alert level="warning" >}}**Şikayet süresini kaçırma.** Hakaret, ısrarlı takip (stalking), haberleşmenin gizliliğini ihlal ve özel hayatın gizliliğini ihlal kural olarak şikayete bağlıdır. Süre, fiili ve failin kim olduğunu öğrendiğin günden itibaren 6 aydır (TCK 73). Hakarette şikayet hakkı, olayın üzerinden 2 yıl geçince her durumda biter. Emin değilsen bekleme, hemen başvur.{{< /alert >}}
 
-## 31.2 KVKK İdari Tedbirler
+## 32.2 KVKK İdari Tedbirler
 
 KVKK, veri sorumlularından hem idari hem teknik tedbirler almasını bekler. İdari tedbirler, organizasyonel ve prosedürel önlemlerdir.
 
@@ -65,7 +66,7 @@ KVKK, veri sorumlularından hem idari hem teknik tedbirler almasını bekler. İ
 
 **Veri işleyenler (data processor) ile ilişkilerin yönetimi:** Verilerini işleyen üçüncü taraflarla sözleşme yap. Sözleşmede KVKK uyumluluğunu, veri güvenliğini ve ihlal bildirim yükümlülüğünü açıkça belirt.
 
-## 31.3 KVKK Teknik Tedbirler
+## 32.3 KVKK Teknik Tedbirler
 
 Teknik tedbirler, bilgi sistemleri ve yazılım düzeyinde alınan güvenlik önlemleridir.
 
@@ -81,7 +82,7 @@ Teknik tedbirler, bilgi sistemleri ve yazılım düzeyinde alınan güvenlik ön
 
 **Kişisel verilerin yedeklenmesi:** Verileri düzenli olarak yedekle. Yedekleri ayrı bir güvenli konumda sakla. Yedeklerin şifreli olduğundan emin ol. Yedekten geri yükleme prosedürünü test et.
 
-## 31.4 Başvuru Kanalları
+## 32.4 Başvuru Kanalları
 
 Her kurum farklı konularda yetkilidir. Doğru kuruma başvurmak süreci hızlandırır. Aşağıdaki tabloda hangi durumda hangi kuruma başvuracağını bulabilirsin.
 
@@ -131,13 +132,13 @@ Her kurum farklı konularda yetkilidir. Doğru kuruma başvurmak süreci hızlan
 
 **Savcılığa başvurma adımları:**
 1. En yakın cumhuriyet başsavcılığına git.
-2. Suç duyurusu dilekçesi hazırla (bkz. bölüm 31.5).
+2. Suç duyurusu dilekçesi hazırla (bkz. bölüm 32.5).
 3. Delilleri ekle: ekran görüntüleri, mesaj kayıtları, e-posta başlıkları.
 4. Kimlik fotokopini ve varsa diğer belgeleri ekle.
 5. Başvuru numarası al. Bu numarayı sakla.
 6. Siber suçlar bürosuna başvurarak süreci takip et.
 
-## 31.5 Şikayet Dilekçe Şablonu
+## 32.5 Şikayet Dilekçe Şablonu
 
 Siber suç şikayeti için dilekçe hazırlarken aşağıdaki yapıyı kullan. Her bölümü kendi durumuna göre doldur.
 
@@ -163,7 +164,7 @@ Siber suç şikayeti için dilekçe hazırlarken aşağıdaki yapıyı kullan. H
 - Banka veya finansal işlem ekstreleri (varsa)
 - Platform destek talebi numaraları ve yazışmalar
 
-## 31.6 Dijital Kanıt Toplama
+## 32.6 Dijital Kanıt Toplama
 
 Dijital deliller, savcılık sürecinin temelini oluşturur. Doğru toplanan deliller soruşturmayı hızlandırır. Yanlış toplanan veya silinen deliller süreci zora sokar.
 
@@ -259,7 +260,7 @@ Saldırıya uğrarsan bu bölümdeki başvuru kanallarını sırayla kullan.
 
 **Benzetme:** Yasal haklar, bir yangın söndürme tüpü gibidir. Duvarda asılı durduğunu bilirsin ama nerede olduğunu önceden öğrenmezsen, yangın çıktığında bulamazsın.
 
-## 31.7 Gazeteciler için Kaynak Gizliliği
+## 32.7 Gazeteciler için Kaynak Gizliliği
 
 Gazeteciler için en kritik yasal konulardan biri kaynaklarının gizliliğidir. Türkiye'de haber kaynağının gizliliği Anayasa ve basın kanunları kapsamında korunur ancak sınırları tartışmalıdır.
 

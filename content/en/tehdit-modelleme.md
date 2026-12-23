@@ -1,6 +1,7 @@
 ---
 title: 'Personal Threat Modeling'
 description: 'What threat modeling is and how to do it for yourself: four key questions, threat actors, your personal profile, STRIDE and an action plan, with examples from election periods.'
+lastmod: 2026-12-23
 slug: 'personal-threat-modeling'
 hero: '/img/hero/tehdit-modelleme.webp'
 ---

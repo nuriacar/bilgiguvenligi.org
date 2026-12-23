@@ -1,6 +1,7 @@
 ---
 title: 'Incident Response'
 description: 'The NIST and SANS incident response models, a ransomware playbook, breach notification under GDPR and KVKK, communication, evidence handling, tabletop exercises and SOAR.'
+lastmod: 2026-12-23
 slug: 'incident-response'
 hero: '/img/hero/kriz.webp'
 ---
@@ -9,7 +10,7 @@ Friday, 10 p.m. An analyst in the security operations center (SOC) sees an alert
 
 Incident response is the planned process you follow when a cyberattack is detected. The roadmap most widely used in the field is the six-step SANS model: Preparation, Identification, Containment, Eradication, Recovery, Lessons Learned. A good IR plan shortens a breach and lowers its cost.
 
-## 47.1 NIST and SANS: The IR Life Cycle
+## 49.1 NIST and SANS: The IR Life Cycle
 
 The current guide from the US National Institute of Standards and Technology (NIST) is **NIST SP 800-61 Rev. 3** (April 2025), which replaced Rev. 2. It no longer describes incident response as a separate process. Instead it treats it as part of the six functions of the Cybersecurity Framework (CSF) 2.0:
 
@@ -86,7 +87,7 @@ A post-mortem meeting after the breach. The focus is on learning, not on blame.
 **Hour 0 (Monday 03:00):** The attacker uses credentials phished from an accounting employee to enter that employee's computer. **Hour 4 (07:00):** Lateral movement: the attacker has reached 50 systems. **Hour 48 (Wednesday 03:00):** Encryption begins. **Hour 49 (04:00):** The SOC confirms the alert and the IR team assembles. It's clear that personal data is affected, so the organization is now aware of the breach and the 72-hour clock starts. **Hour 50:** The affected segment is isolated and the compromised account is frozen. **Hour 52 (07:00):** Crisis communication: management, legal, data protection officer, insurer. **Hour 53 (08:00):** Employees arrive to locked screens and receive a prepared notice. **Hour 60:** Forensic images are taken, then restoration from clean backups begins. **Hour 72 (Thursday 03:00):** The first notification goes to the data protection authority. The deadline was hour 121 (49 + 72), but the team didn't wait. Missing details will follow in a second report. **Day 7:** Critical systems are back online. **Day 30:** Post-mortem report.
 {{< /scenario >}}
 
-## 47.2 Ransomware Playbook
+## 49.2 Ransomware Playbook
 
 Ransomware is among the most destructive threats an organization faces. It deserves its own playbook.
 
@@ -104,7 +105,7 @@ Ransomware is among the most destructive threats an organization faces. It deser
 - **Don't keep backups on the same network:** Ransomware encrypts the backups too
 {{< /dodont >}}
 
-## 47.3 Breach Notification: GDPR and KVKK Side by Side
+## 49.3 Breach Notification: GDPR and KVKK Side by Side
 
 If personal data is involved, the technical incident is also a legal one. The EU's General Data Protection Regulation (GDPR) and Turkey's Personal Data Protection Law No. 6698 (KVKK) look alike, but they are separate laws. If you process the data of people in both places, you may have to notify twice.
 
@@ -136,7 +137,7 @@ Rules change. In November 2025 the European Commission proposed extending the GD
 
 This overview isn't legal advice. The law differs by country and changes over time. Work out before an incident, with a lawyer, which authorities you must notify, and put the list in the IR plan.
 
-## 47.4 Communication Plan
+## 49.4 Communication Plan
 
 During an incident, communication can be harder than the technical response.
 
@@ -155,7 +156,7 @@ During an incident, communication can be harder than the technical response.
 Inform, don't speculate. Instead of "The attacker took over system X," say "We have detected a security incident and are responding to it." Have every sentence approved by legal. Careful doesn't mean misleading, though: never deny or play down something you know to be true. When you write to affected people, use plain language and tell them what they can do to protect themselves.
 {{< /alert >}}
 
-## 47.5 Tabletop Exercises
+## 49.5 Tabletop Exercises
 
 Like an athlete, an IR team has to train before the match. In a tabletop exercise the team talks its way through a scenario.
 
@@ -163,7 +164,7 @@ Like an athlete, an IR team has to train before the match. In a tabletop exercis
 
 Run a different scenario each time: ransomware, an insider, a supplier breach, a data leak, a DDoS attack.
 
-## 47.6 Forensics and Chain of Custody
+## 49.6 Forensics and Chain of Custody
 
 In case the incident ends up in court, the chain of custody must be solid.
 
@@ -172,11 +173,11 @@ In case the incident ends up in court, the chain of custody must be solid.
 - **Storage:** Encrypted, access-controlled, write-protected
 - **Reporting:** A report that would stand up in the courts of your country, prepared by a qualified forensic expert where required
 
-## 47.7 Automation: SOAR
+## 49.7 Automation: SOAR
 
 SOAR (security orchestration, automation and response) automates repetitive response steps. For example: "Phishing email reported" → automatic email analysis → open the URL in a sandbox → if malicious, block the sender → delete the message from every mailbox → open a case. Work that takes an analyst hours is done in minutes. Keep a human in the loop for actions that can stop the business, such as isolating a production server.
 
-## 47.8 Metrics
+## 49.8 Metrics
 
 A good IR program is measured. The targets below are examples; set your own.
 
@@ -185,7 +186,7 @@ A good IR program is measured. The targets below are examples; set your own.
 - **MTTC** (mean time to contain): Time between detection and full containment (target depends on the type of incident)
 - **Dwell time:** How long the attacker stayed in the network unnoticed (the global median in Mandiant's M-Trends 2026 report is 14 days)
 
-## 47.9 Cyber Insurance
+## 49.9 Cyber Insurance
 
 We covered this under risk transfer in [Risk Responses and Monitoring](/en/risk-responses-and-monitoring/). From an IR point of view, cyber insurance:
 

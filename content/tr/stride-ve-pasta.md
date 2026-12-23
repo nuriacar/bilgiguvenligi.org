@@ -1,6 +1,7 @@
 ---
 title: 'STRIDE ve PASTA'
 description: 'STRIDE metodolojisinin altı tehdit kategorisi, PASTA yedi adımlık risk odaklı süreci, tehdit ağacı ve saldırı ağacı farkı.'
+lastmod: 2026-12-23
 hero: '/img/hero/tehdit-santaj.webp'
 ---
 
@@ -8,7 +9,7 @@ STRIDE ve PASTA, tehdit modellemenin (threat modeling) iki ana çerçevesidir. S
 
 **Özlü kural:** STRIDE ile tehditleri bul, PASTA ile önceliklendir ve savun.
 
-## 49.1 STRIDE
+## 51.1 STRIDE
 
 STRIDE, her harfi bir tehdit kategorisini temsil eder. Her kategori, korumak istediğin bir özelliğin tersidir. Bunların üçü CIA üçlüsüdür (Gizlilik, Bütünlük, Erişilebilirlik), diğer üçü kimlik doğrulama (authentication), reddedilemezlik ve yetkilendirmedir. OWASP (Open Worldwide Application Security Project) gibi güvenlik standartları STRIDE'ı referans gösterir.
 
@@ -33,7 +34,7 @@ STRIDE, her harfi bir tehdit kategorisini temsil eder. Her kategori, korumak ist
 
 **Elevation of Privilege:** Sıradan bir kullanıcının daha yüksek yetkiler elde etmesi. Yönetici hesabını ele geçirme, SUID suistimali.
 
-## 49.2 PASTA
+## 51.2 PASTA
 
 PASTA (Process for Attack Simulation and Threat Analysis), risk odaklı yedi adımlı bir çerçevedir. İş hedefleriyle güvenlik arasında köprü kurar.
 
@@ -45,7 +46,7 @@ PASTA (Process for Attack Simulation and Threat Analysis), risk odaklı yedi ad�
 6. **Saldırı modelleme:** Tehdit ve saldırı ağaçları oluşturulur, savunma mekanizmaları tasarlanır.
 7. **Risk ve etki analizi:** Tüm veriler toplanır, varlıkların ve işin ne ölçüde etkileneceği hesaplanır.
 
-## 49.3 Tehdit Ağacı ve Saldırı Ağacı
+## 51.3 Tehdit Ağacı ve Saldırı Ağacı
 
 Bu iki kavram sık karıştırılır. PASTA'nın altıncı adımında birlikte kullanılırlar.
 
@@ -112,7 +113,7 @@ Tehdit ağacı ile saldırı ağacı farklı şeylerdir. Tehdit ağacı strateji
 - Sonuçları geliştirme/operasyon ekibiyle paylaştım
 {{< /checklist >}}
 
-## 49.4 Bilgi Kontrolü
+## 51.4 Bilgi Kontrolü
 
 {{< accordion question="S9. Tehdit Ağacı hangi metodolojide bulunur?" id="test-47-s9" >}}
 

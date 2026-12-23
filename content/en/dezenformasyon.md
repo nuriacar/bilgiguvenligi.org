@@ -1,6 +1,7 @@
 ---
 title: 'Disinformation'
 description: 'Common disinformation tactics around elections, step-by-step verification methods and where to find independent fact-checkers in your country.'
+lastmod: 2026-12-23
 slug: 'disinformation'
 hero: '/img/hero/dezenformasyon.webp'
 ---
@@ -11,11 +12,11 @@ You wake up to hundreds of notifications. A story, a video, a screenshot. Everyo
 
 {{< alert level="warning" >}}Stop before you press "Forward." If a story gives you a very strong emotional reaction (anger, fear, extreme joy), someone may be playing with your feelings on purpose. Check before you share.{{< /alert >}}
 
-## 37.1 What Is Disinformation?
+## 39.1 What Is Disinformation?
 
 Disinformation is false or twisted information that someone spreads on purpose. When your aunt passes on something false by mistake, that's called misinformation. The difference matters: one is a lie, the other is an accident. But around an election, both can do the same damage.
 
-## 37.2 Common Manipulation Tactics Around Elections
+## 39.2 Common Manipulation Tactics Around Elections
 
 <table>
 <caption>Manipulation tactics during election periods</caption>
@@ -69,7 +70,7 @@ Disinformation is false or twisted information that someone spreads on purpose. 
 
 **Real event:** Around the 2016 US presidential election, a Russian "troll farm" called the Internet Research Agency published content designed to deepen social divisions. Twitter identified 3,814 accounts linked to it, and Facebook estimated that its content may have reached up to 126 million people. According to the US Senate Intelligence Committee, the campaign aimed both to help one candidate and harm another, and to widen existing divisions in society. Operations of this kind have since been documented in many countries and from many different sources. It can happen in any country, yours included.
 
-## 37.3 How to Verify (for Everyone)
+## 39.3 How to Verify (for Everyone)
 
 **1. Reverse image search:**
 
@@ -124,7 +125,7 @@ The oldest result isn't always the original. It only proves that the photo exist
 - Look for the same story in at least two independent, reliable sources. Two sites quoting the same post count as one source.
 - Read the whole story, not only the headline.
 
-## 37.4 Where to Find Fact-Checkers in Your Country
+## 39.4 Where to Find Fact-Checkers in Your Country
 
 <table>
 <caption>Finding independent fact-checkers and official information</caption>
@@ -161,7 +162,7 @@ The oldest result isn't always the original. It only proves that the photo exist
 
 Fact-checkers can make mistakes too. A good one shows its evidence and links to its sources, so you can judge for yourself.
 
-## 37.5 The Basic Rule
+## 39.5 The Basic Rule
 
 > **Before you share: stop, think, verify.** If a story makes you very angry, very scared or overjoyed, that may be exactly what someone wanted. (For more on what to do when a story pushes your buttons: [Information Warfare, Influence Operations and Public Defense](/en/information-warfare/))
 

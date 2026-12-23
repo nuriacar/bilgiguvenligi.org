@@ -1,6 +1,7 @@
 ---
 title: 'Aile Üyelerinin Hedef Alınması'
 description: 'Kamu görevlisinin ailesinin dijital güvenliği, aileyi korumak için kurallar ve çocukların dijital güvenliği.'
+lastmod: 2026-12-23
 hero: '/img/hero/aile-guvenlik.webp'
 ---
 
@@ -14,13 +15,13 @@ Bu yalnızca siyasetçiler için geçerli değil. Bir hakimin, bir polis müdür
 
 **Saldırı zinciri:** Saldırganlar için bir siyasetçinin ailesi, doğrudan kendisinden daha kolay bir hedeftir. Çünkü aile üyeleri genelde siyasetçi kadar dikkatli değildir. Saldırgan önce siyasetçinin eşinin, çocuğunun veya ebeveyninin sosyal medya hesabını araştırır. Açık paylaşımlardan (tatil, okul, hobiler) bir profil çıkarır. Sonra o kişiye siyasetçinin adını kullanarak bir mesaj gönderir: "Babamın danışmanıyım, acil bir şey söyleyecek". Aile üyesi güvenir, linki tıklar. Saldırgan artık ailenin cihazındadır. Oradan siyasetçiye ait fotoğraflara, mesajlara, konum bilgisine erişir. Aile güvenliği teknik önlemler kadar, farkındalıkla da sağlanır.
 
-## 33.1 Neden Hedef?
+## 34.1 Neden Hedef?
 
 - Aile üyeleri genellikle siyasetçiden daha az dikkatlidir. Telefonları daha az korunur.
 - Saldırgan siyasetçiye direkt ulaşamıyorsa eşine, çocuğuna veya kardeşine ulaşır. Onların cihazlarından siyasetçinin konumu, mesajları, fotoğrafları ve program bilgisi sızdırılabilir.
 - Aile üyeleri "ben siyasetçi değilim, beni neden hedeflesinler?" diye düşünür. Bu yanılgı onları en kolay hedef yapar.
 
-## 33.2 Aileyi Korumak İçin Kurallar
+## 34.2 Aileyi Korumak İçin Kurallar
 
 - **Kural:** Siyasetçinin ailesi de en az siyasetçi kadar dijital güvenlik kurallarını uygulamalıdır:
   - Güçlü parola ve iki adımlı doğrulama (two-factor authentication, 2FA).
@@ -30,13 +31,13 @@ Bu yalnızca siyasetçiler için geçerli değil. Bir hakimin, bir polis müdür
 - **Kural:** Aile üyeleri siyasetçinin programını, konumunu ve özel hayatını sosyal medyada paylaşmamalıdır.
 - **Kural:** Aile üyelerine tanınmayan kişilerden gelen "Siyasetçinin adına" telefon, mesaj veya e-postalara itibar edilmemeli. Doğrulama siyasetçinin kendisinden yapılmalı.
 
-## 33.3 Eş ve Ortak Hesap Tehlikesi
+## 34.3 Eş ve Ortak Hesap Tehlikesi
 
 - **Kural:** Siyasetçi ve eşinin ortak iCloud, Google veya sosyal medya hesabı olmamalıdır. Ortak hesap, birinin ele geçirilmesiyle diğerinin de ele geçirilmesi demektir.
 - **Kural:** Eşin telefonunda siyasetçinin iş belgeleri, strateji mesajları veya program bilgisi bulunmamalıdır.
 - **Kural:** Eş, siyasetçinin telefonuna veya bilgisayarına erişimi olsa bile, bu cihazları kendi sosyal medyasından veya arkadaş çevresinden paylaşmamalıdır. "Eşim toplantıda" şeklinde bir paylaşım bile konum ve program ifşasıdır.
 
-## 33.4 Hizmetliler ve Ev Çalışanları
+## 34.4 Hizmetliler ve Ev Çalışanları
 
 - **Kural:** Siyasetçinin evinde çalışan temizlik personeli, bakıcı, aşçı gibi kişilere ayrı bir misafir Wi-Fi ağı (guest network) ver ve kuralları baştan yazılı konuş: evde fotoğraf çekilmez, aile hakkında paylaşım yapılmaz, çalışma odasına telefonla girilmez. Kişisel telefonlarını karıştırma, bu onların özel hayatıdır.
 - **Kural:** Evdeki kablosuz ağ (Wi-Fi) güçlü bir parolayla korunmalı, WPA2 veya WPA3 kullanmalıdır. Ağın adını gizlemek güvenlik sağlamaz. Misafir ve hizmetliler için ayrı bir "misafir ağı" oluşturulmalıdır.
@@ -69,7 +70,7 @@ Bu yalnızca siyasetçiler için geçerli değil. Bir hakimin, bir polis müdür
 Çocuğunun telefonunda son günlerde pil hızla bitiyor, veri kullanımı artmış ve telefondan anlık bildirim sesleri geliyor ama mesaj yok. Çocuğunun "arkadaşından" gelen şüpheli bir mesajla telefona bir bağlantıya tıklamış olabilir. Bu bağlantı casus yazılım (spyware) yüklemiş olabilir. Saldırgan artık çocuğunun mikrofonunu, kamerasını ve konumunu izliyor olabilir. Bu yolla saldırgan siyasetçinin ev içi konuşmalarını, konumunu ve programını elde edebilir. Ne yaparsın?
 {{< /scenario >}}
 
-## 33.5 Yaşlı Aile Üyelerinin Dijital Güvenliği
+## 34.5 Yaşlı Aile Üyelerinin Dijital Güvenliği
 
 Yaşlı kullanıcılar, dijital güvenlik konusunda en kırılgan gruptur. Teknolojik terimlere uzak olmaları, dolandırıcılık yöntemlerini bilmemeleri ve yardımseverlik eğilimleri onları hedef yapar. Siyasetçi veya kritik kurum çalışanı ailelerinde yaşlı bireyler, saldırganların aileye sızmak için kullandığı en kolay yoldur.
 
@@ -136,7 +137,7 @@ Aşağıdaki kuralları büyük puntoyla yazıp telefonun arkasına veya mutfak 
 4. **Bir şey "bedava" ise, sen ödersin.** Hediye çeki, ödül, kupon bunlar tuzak.
 5. **Arayıp "torunun kaza yaptı, para gönder" derlerse,** önce torununu sen ara.
 
-## 33.6 Akıllı Ev (IoT) Güvenliği
+## 34.6 Akıllı Ev (IoT) Güvenliği
 
 Evdeki İnternete bağlı cihazlar saldırganlar için kolay hedeflerdir. Akıllı kapı zili, güvenlik kamerası, sesli asistan (Google Home, Amazon Alexa), akıllı TV ve hatta akıllı buzdolabı, güvenlik açığı barındırabilir.
 
@@ -169,7 +170,7 @@ Evdeki İnternete bağlı cihazlar saldırganlar için kolay hedeflerdir. Akıll
 
 **Örnek senaryo:** Bir siyasetçinin annesine WhatsApp'tan "Oğlun kaza geçirdi, acil para lazım" mesajı gelir (kriz anında sahte yardım çağrısı). Anne panikler, "telefonu meşgul" dendiği için oğlunu aramaz, parayı gönderir. Mesajı gönderen numara aslında SIM swap saldırısıyla ele geçirilmiş bir hattır. Saldırgan, aile bireylerini bulmak için sosyal medyayı taramıştır. Bu saldırı türüne "acil durum dolandırıcılığı" (emergency scam) denir. Siyasetçi bu senaryoyu ailesine önceden anlatmış olsaydı, anne parayı göndermeyebilirdi. Aile güvenliği sadece siyasetçiyi değil, onun aracılığıyla tüm kampanyayı korur.
 
-## 33.7 Çocuk Fotoğraflarını Paylaşırken Dikkat Edilmesi Gerekenler
+## 34.7 Çocuk Fotoğraflarını Paylaşırken Dikkat Edilmesi Gerekenler
 
 Çocuğunun fotoğraflarını sosyal medyada paylaşmak birçok ebeveyn için doğaldır. Ama siyasetçi, hakim, polis müdürü veya kritik bir kurumda çalışıyorsan, çocuğunun fotoğrafı bir güvenlik riski olabilir.
 

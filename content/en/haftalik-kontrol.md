@@ -1,6 +1,7 @@
 ---
 title: 'Weekly Checklist'
 description: 'A short security check to do once a week, even when nothing seems wrong.'
+lastmod: 2026-12-23
 slug: 'weekly-checklist'
 hero: '/img/hero/haftalik-kontrol.webp'
 ---

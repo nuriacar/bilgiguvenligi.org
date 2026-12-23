@@ -1,6 +1,7 @@
 ---
 title: 'Kurumsal Dijital Güvenlik'
 description: 'BT yöneticileri, sistem uzmanları, KVKK sorumluları ve karar vericiler için IT risk yönetimi, tehdit modelleme, KVKK uyumu ve kurumsal güvenlik yönetişimi.'
+lastmod: 2026-12-23
 ---
 
 Kurumunda binlerce kişisel veri işleniyor. Müşteri kimlikleri, çalışan kayıtları, sözleşmeler, finansal veriler. Bir gün bir çalışan, "kargonuzu takip edin" başlıklı bir e-postadaki linke tıklıyor. Tek tıklama. O tıklama, tüm ağa zararlı yazılım (malware) sızdıran bir kapı açıyor. Veriler karaborsada satılıyor. KVKK Kurumu kapınızda. Gazetelerde kurumunuzun adı. Müşteriler güvenini kaybediyor. Bu senaryo kurgu değil: her gün bir kurumda yaşanıyor.

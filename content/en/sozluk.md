@@ -1,6 +1,7 @@
 ---
 title: 'Glossary'
 description: 'A glossary of digital security terms in plain English'
+lastmod: 2026-12-23
 slug: 'glossary'
 hero: '/img/hero/sozluk.webp'
 ---
@@ -388,6 +389,7 @@ This glossary briefly explains the terms you'll meet in this guide, mostly in a 
 - <span id="stride"></span>**STRIDE**: A threat modeling framework developed by Microsoft. It defines six categories of threat. See [STRIDE and PASTA](/en/stride-and-pasta/).
 - <span id="supply-chain-attack"></span>**Supply Chain Attack**: Attacking an organization through one of its suppliers or third-party services instead of directly.
 - <span id="swot"></span>**SWOT** (Strengths, Weaknesses, Opportunities, Threats): A one-page table of strengths, weaknesses, opportunities and threats.
+- <span id="slopsquatting"></span>**Slopsquatting**: Publishing a malicious package under a name that AI tools tend to invent. Open the package page yourself before you install anything.
 
 {{< /accordion >}}
 
@@ -446,12 +448,14 @@ This glossary briefly explains the terms you'll meet in this guide, mostly in a 
 - <span id="whaling"></span>**Whaling**: Spear phishing aimed at the biggest targets: CEOs, ministers, senior executives. More convincing, and more damaging.
 - <span id="wpa"></span>**WPA2 / WPA3**: The encryption standards for Wi-Fi. Make sure your router uses one of them; the old WEP can be cracked in minutes.
 - <span id="wps"></span>**WPS** (Wi-Fi Protected Setup): A feature for connecting to a router quickly with a button or PIN. The PIN method is easy to break; turn WPS off in your router settings.
+- <span id="webhook"></span>**Webhook**: A message one system sends to your address by itself when something happens. If you don't check its signature, you'll accept fake ones too.
 
 {{< /accordion >}}
 
 {{< accordion question="X" id="letter-x" >}}
 
 - <span id="xss"></span>**XSS** (Cross-Site Scripting): Injecting JavaScript into a web page. The user's browser takes the code for part of the page and runs it, which can expose cookies and hand over the session. See [Injection Attacks and Defense](/en/injection-attacks/).
+- <span id="xxe"></span>**XXE** (XML External Entity): Making an XML document say "read that file as well" to steal files from a server. Switching off DTDs in the parser prevents it.
 
 {{< /accordion >}}
 
@@ -461,6 +465,8 @@ This glossary briefly explains the terms you'll meet in this guide, mostly in a 
 - <span id="zero-day"></span>**Zero-Day**: A vulnerability the vendor doesn't know about yet, or hasn't yet patched.
 - <span id="zero-trust"></span>**Zero Trust**: The idea of "never trust, always verify". The old way was one strong gate (firewall, VPN), and whoever got in was trusted. Here everyone is checked at every door, every time. The reference standard is NIST SP 800-207. See [Zero Trust Architecture](/en/zero-trust-architecture/).
 - <span id="ztna"></span>**ZTNA** (Zero Trust Network Access): The modern replacement for VPN access: you reach individual applications instead of the whole network. Examples: Cloudflare Access, Zscaler, Netskope.
+- <span id="zip-bomb"></span>**Zip Bomb**: An archive that looks small but fills the disk when you unpack it.
+- <span id="zip-slip"></span>**Zip Slip**: Putting `../` in a file name inside an archive so that the file lands outside the target folder.
 
 {{< /accordion >}}
 

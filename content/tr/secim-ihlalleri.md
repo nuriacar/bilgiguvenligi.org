@@ -1,6 +1,7 @@
 ---
 title: 'Seçim İhlalleri'
 description: 'Seçim dönemi dijital yasaklar, sandık güvenliği, paylaşım kuralları ve hukuki yaptırımlar.'
+lastmod: 2026-12-23
 hero: '/img/hero/secim-ihlalleri.webp'
 ---
 
@@ -10,7 +11,7 @@ Seçim günü. Elin telefonunda. Sandıktan çıkan ilk sonuçları gördün. Pa
 
 {{< alert level="critical" >}}TCK 217/A: Halkı yanıltıcı bilgiyi alenen yaymanın cezası 1 yıldan 3 yıla kadar hapistir. Her yanlış paylaşım bu suçu oluşturmaz: sırf korku veya panik yaratmak amacıyla, ülkenin güvenliği, kamu düzeni veya genel sağlıkla ilgili gerçeğe aykırı bir bilgiyi, kamu barışını bozabilecek şekilde yaymak gerekir. Yine de doğrulamadan paylaşma.{{< /alert >}}
 
-## 39.1 Dijital Yasaklar
+## 41.1 Dijital Yasaklar
 
 - **Kural:** Seçim yasakları (medya yayın yasağı, propaganda yasağı) dijital mecraları da kapsar.
 - **Kural:** Yasak saatlerinde sosyal medyadan propaganda, tahmin veya sonuç paylaşma. Kişisel hesap bile olsa.
@@ -25,19 +26,19 @@ Seçim günü. Elin telefonunda. Sandıktan çıkan ilk sonuçları gördün. Pa
 
 - **Kural:** Sandık çevresinde dijital araçlarla (canlı yayın, fotoğraf, video) propaganda yapma. Seçim kanunlarına göre suçtur.
 
-## 39.2 Sandık Sonuçları
+## 41.2 Sandık Sonuçları
 
 - **Kural:** Sandık sonuçlarını resmi kanaldan (YSK) paylaş. Resmi olmayan sonuçları "kesin sonuç" gibi sunma.
 - **Kural:** Sandık çevresinde çektiğin fotoğraflarda diğer kişilerin yüzleri, oy pusulaları, kimlik bilgileri görünmesin.
 
-## 39.3 Seçim Dönemi Paylaşım Kuralları
+## 41.3 Seçim Dönemi Paylaşım Kuralları
 
 - **Yapma:** Adayın özel hayatına ilişkin (aile, sağlık, inanç) içerik paylaşma. Bu hem etik değildir hem hukuki sorumluluk doğurur.
 - **Yapma:** Rakip aday veya parti hakkında doğrulanmamış iddiaları "Son dakika!" heyecanıyla paylaşma.
 - **Yap:** Paylaşımlarında seçim kanunlarına aykırı ifade (hakaret, iftira, nefret söylemi) kullanmaktan kaç. Bu içerikler silinse bile ekran görüntüsü kanıt olarak kullanılabilir.
 - **Yap:** Seçim kampanyalarında kişisel verileri (seçmen listeleri, anket verileri) KVKK'ya (Kişisel Verilerin Korunması Kanunu) uygun kullan.
 
-## 39.4 Dijital İhlallerde Hukuki Yaptırımlar
+## 41.4 Dijital İhlallerde Hukuki Yaptırımlar
 
 Seçim döneminde dijital mecralarda işlenen suçların yasal karşılıkları:
 
@@ -89,7 +90,7 @@ Seçim döneminde dijital mecralarda işlenen suçların yasal karşılıkları:
 </tbody>
 </table>
 
-## 39.5 İhlal Tespit Edildiğinde Ne Yapılır?
+## 41.5 İhlal Tespit Edildiğinde Ne Yapılır?
 
 1. **Kanıtı koru:** Ekran görüntüsü al (tarih, saat, URL, hesap adı görünsün). Video kaydı al.
 2. **Platforma bildir:** İlgili sosyal medya platformunda ihlal bildirimi yap.

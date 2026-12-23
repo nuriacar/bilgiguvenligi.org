@@ -1,6 +1,7 @@
 ---
 title: 'Mesajlaşma Güvenliği'
 description: 'Güvenli mesajlaşma uygulamaları, uçtan uca şifreleme ve karşılıklı doğrulama yöntemleri.'
+lastmod: 2026-12-23
 hero: '/img/hero/mesajlasma.webp'
 ---
 

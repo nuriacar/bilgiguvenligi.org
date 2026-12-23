@@ -1,6 +1,7 @@
 ---
 title: 'Accounts and Passwords'
 description: 'Password rules, passkeys, two-factor authentication, recovery options, government accounts, and keeping your email and browser sign-ins safe.'
+lastmod: 2026-12-23
 slug: 'accounts-and-passwords'
 hero: '/img/hero/hesap-parola.webp'
 ---

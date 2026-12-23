@@ -1,6 +1,7 @@
 ---
 title: 'Election Violations'
 description: 'Campaign silence, exit polls, filming at polling places and early results: how election rules apply to your phone, and how to report a violation.'
+lastmod: 2026-12-23
 slug: 'election-violations'
 hero: '/img/hero/secim-ihlalleri.webp'
 ---
@@ -11,7 +12,7 @@ Election day. Your phone is in your hand. You have just seen the first numbers f
 
 {{< alert level="critical" >}}Election rules change from country to country, and sometimes even between states or regions of the same country. The examples on this page show how different they can be. They aren't legal advice and they can change. Always check the current rules with your own election authority.{{< /alert >}}
 
-## 39.1 Rules That Apply to Your Phone
+## 41.1 Rules That Apply to Your Phone
 
 Four kinds of rules catch people by surprise:
 
@@ -59,20 +60,20 @@ Four kinds of rules catch people by surprise:
 - **Rule:** If campaigning or publishing is banned, act as if social media is included, until your election authority says otherwise.
 - **Rule:** Don't use live streams, photos or videos to campaign in or around a polling place.
 
-## 39.2 Results
+## 41.2 Results
 
 - **Rule:** Share results from the official source: your election authority. Never call unofficial numbers "final results."
 - **Rule:** If you are an observer or party representative, follow your organization's instructions on who publishes numbers and when.
 - **Rule:** If you take photos near a polling place, check that you can't see other people's faces, ballots or ID documents in them.
 
-## 39.3 What to Share, and What Not To, During a Campaign
+## 41.3 What to Share, and What Not To, During a Campaign
 
 - **Don't:** Share content about a candidate's private life (family, health, faith) to humiliate them. It's wrong, and it can also get you into legal trouble.
 - **Don't:** Spread unverified claims about any candidate or party because they are "breaking news."
 - **Do:** Keep insults, false accusations, threats and hate speech out of your posts. Deleting a post doesn't undo it: a screenshot can still be used as evidence.
 - **Do:** Handle voter lists, canvassing notes and survey answers lawfully. In the EU, personal data that reveals political opinions is a special category under GDPR Article 9 and needs extra protection. In Turkey, political opinion is a special category under KVKK Article 6. Similar laws exist elsewhere.
 
-## 39.4 Which Laws Can Apply?
+## 41.4 Which Laws Can Apply?
 
 The names and penalties are different everywhere, but the law often has something to say about the things in this table. Look up the rule in your own country before you act or accuse someone.
 
@@ -134,7 +135,7 @@ The names and penalties are different everywhere, but the law often has somethin
 </tbody>
 </table>
 
-## 39.5 What to Do When You Find a Violation
+## 41.5 What to Do When You Find a Violation
 
 1. **Preserve the evidence:** Take a screenshot showing the date, time, URL and account name. Record the video if there is one.
 2. **Report it to the platform:** Choose the most accurate category. Some platforms have specific rules against false information about how to vote. In the EU, the Digital Services Act requires platforms to let users report illegal content.

@@ -1,6 +1,7 @@
 ---
 title: 'Bot Hesaplar'
 description: 'Bot hesapları tanıma yöntemleri, koordineli saldırılara karşı savunma ve troll ekonomisi.'
+lastmod: 2026-12-23
 hero: '/img/hero/bot-hesaplar.webp'
 ---
 
@@ -10,11 +11,11 @@ Bir hashtag trend topic oluyor. Saat gece 03.00. Binlerce hesap aynı anda, ayn�
 
 {{< alert level="warning" >}}Aynı saatte, aynı kelimelerle, aynı hashtag ile birden fazla hesap paylaşım yapıyorsa bu koordineli bot saldırısıdır. Paylaşma, engelle ve bildir.{{< /alert >}}
 
-## 38.1 Nedir?
+## 40.1 Nedir?
 
 Bot (otomatik hesap), bir yazılım tarafından kontrol edilen sahte sosyal medya hesabıdır. Binlerce bot aynı anda çalışarak trend topic oluşturabilir, yalan haberi viral yapabilir veya bir siyasetçi hakkında karalama kampanyası başlatabilir.
 
-## 38.2 Nasıl Anlaşılır?
+## 40.2 Nasıl Anlaşılır?
 
 <table>
 <caption>Bot hesap tanıma işaretleri</caption>
@@ -48,7 +49,7 @@ Bot (otomatik hesap), bir yazılım tarafından kontrol edilen sahte sosyal medy
 </tbody>
 </table>
 
-## 38.3 Koordineli Bot Saldırısına Karşı Ne Yapılır?
+## 40.3 Koordineli Bot Saldırısına Karşı Ne Yapılır?
 
 1. **Tespit et:** Aynı saatte, benzer metinle atan hesapları not et. Ekran görüntüsü al.
 2. **Platformlara bildir:** Koordineli sahte hesap ağı olarak toplu bildirim yap (Twitter/X, Facebook, Instagram).
@@ -56,7 +57,7 @@ Bot (otomatik hesap), bir yazılım tarafından kontrol edilen sahte sosyal medy
 4. **Engelle ve yayma:** Bot hesapları engelle. Botların paylaştığı içeriği "retweet" veya "beğeni" ile amplifiye etme.
 5. **Kriz iletişimi:** Hedef alındıysan, kriz iletişim danışmanıyla gerçekleri paylaş. Sessiz kalmak algıyı botlara bırakmak demektir.
 
-## 38.4 Troll Ekonomisi
+## 40.4 Troll Ekonomisi
 
 Botların yanında ücretli "troll" hesaplar da vardır. Bunlar gerçek insanlar tarafından yönetilir ama parayla tutulmuşlardır. Belirli bir siyasetçiye veya partiye destek için veya karalamak için günde onlarca mesaj atarlar. Türkiye'de bu tür organize sosyal medya operasyonlarının varlığı belgelenmiştir.
 

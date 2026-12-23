@@ -1,6 +1,7 @@
 ---
 title: 'Çalıntı veya Kayıp Telefon'
 description: 'Telefon kaybedildiğinde veya çalındığında ilk 10 dakikada yapılması gerekenler ve kurtarma adımları.'
+lastmod: 2026-12-23
 hero: '/img/hero/calinti-kayip.webp'
 ---
 

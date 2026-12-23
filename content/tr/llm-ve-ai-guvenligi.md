@@ -1,6 +1,7 @@
 ---
 title: 'LLM ve AI Güvenliği'
 description: 'Prompt injection, jailbreak, OWASP LLM Top 10, model poisoning, RAG güvenliği, AI ajanları için güvenlik ve ChatGPT/Claude API entegrasyonu.'
+lastmod: 2026-12-23
 hero: '/img/hero/bilgi-savasi.webp'
 ---
 
@@ -8,7 +9,7 @@ Banka chatbot'unuza müşteri soruyor: "Kredi notumu öğrenebilir miyim?" Chatb
 
 LLM'leri production'da kullanmanın 4 ana riski: (1) Prompt injection (saldırgan komut enjekte eder), (2) Veri sızıntısı (LLM gizli bilgiyi söyler), (3) Hallucination (gerçek dışı yanıt), (4) Model poisoning (modelin eğitimi manipüle edilir). OWASP LLM Top 10, endüstri standardı.
 
-## 65.1 OWASP LLM Top 10
+## 69.1 OWASP LLM Top 10
 
 OWASP'ın (Open Worldwide Application Security Project) 2023'ten beri yayınladığı, LLM uygulamaları için risk listesi. Aşağıdaki sıralama Ağustos 2026'da yayınlanan **2026 sürümüdür**:
 
@@ -25,7 +26,7 @@ OWASP'ın (Open Worldwide Application Security Project) 2023'ten beri yayınlad�
 
 Numaralar sürümden sürüme değişir. Örneğin Excessive Agency 2023 listesinde LLM08, 2025 listesinde LLM06 idi. Bir raporda "LLM06" görürsen önce yılına bak.
 
-## 65.2 Prompt Injection — SQL Injection'un Çocuğu
+## 69.2 Prompt Injection — SQL Injection'un Çocuğu
 
 Klasik injection: SQL koduna komut enjekte etmek. Prompt injection: LLM'in prompt'una komut enjekte etmek. Saldırgan, kullanıcının girdiği metne "talimatlar" gizler; LLM bu talimatları kullanıcıdan gelmiş gibi uygular.
 
@@ -49,7 +50,7 @@ LLM'in safety guardrail'lerini aşma. "DAN" (Do Anything Now) gibi prompt'larla 
 LLM'ler code execution, tool use yeteneğine sahipse, prompt injection RCE'ye (Uzaktan Kod Çalıştırma, İng. Remote Code Execution) dönüşür. Saldırgan, "şu Python kodunu çalıştır" tarzı talimat enjekte eder; LLM tool'u çağırır; saldırgan backend'de kod çalıştırır. Bu, Excessive Agency riskidir (LLM03:2026).
 {{< /alert >}}
 
-## 65.3 Savunma: Prompt Injection'a Karşı
+## 69.3 Savunma: Prompt Injection'a Karşı
 
 ### 1. Input/Output Ayrımı
 
@@ -166,7 +167,7 @@ Ticari ve açık kaynak guardrail çözümleri:
 - **Lakera** — prompt injection tespiti
 - **Microsoft Prompt Shields** — Azure'da entegre
 
-## 65.4 Sensitive Information Disclosure (LLM02:2026)
+## 69.4 Sensitive Information Disclosure (LLM02:2026)
 
 LLM'ler, eğitildiği veriyi veya prompt'taki veriyi sızdırabilir.
 
@@ -180,7 +181,7 @@ LLM'ler, eğitildiği veriyi veya prompt'taki veriyi sızdırabilir.
 RAG'da user-level authorization yapın. Bir kullanıcının erişemediği belge, RAG'dan da ona gelmesin. Chunking'de ACL'leri etiketleyin; sadece yetkili user'ın görebileceği chunk'lar getirilsin.
 {{< /alert >}}
 
-## 65.5 Data and Model Poisoning (LLM05:2026)
+## 69.5 Data and Model Poisoning (LLM05:2026)
 
 Modelin eğitildiği veri manipüle edilir. Sonuç: model, belirli girdilerde kötü çıktı verir.
 
@@ -193,7 +194,7 @@ Modelin eğitildiği veri manipüle edilir. Sonuç: model, belirli girdilerde k�
 - Birden fazla model kullan, diff'i izle
 - Adversarial test (kırmızı takım)
 
-## 65.6 Insecure Plugin Design (2023 listesinde LLM07)
+## 69.6 Insecure Plugin Design (2023 listesinde LLM07)
 
 LLM'ler tool/plugin kullanıyorsa, bu plugin'lerin kendisi de zafiyet kaynağıdır. Bu madde 2026 listesinde ayrı yer almaz; konu Excessive Agency ve Supply Chain başlıklarında ele alınır.
 
@@ -206,7 +207,7 @@ LLM'ler tool/plugin kullanıyorsa, bu plugin'lerin kendisi de zafiyet kaynağıd
 - Audit log
 - Sandbox (plugin neyi değiştirebilir, net sınırlar)
 
-## 65.7 Excessive Agency (LLM03:2026)
+## 69.7 Excessive Agency (LLM03:2026)
 
 LLM'e çok yetki verme. "AI ajanı" tehlikeli.
 
@@ -224,7 +225,7 @@ agent = Agent(
 # İnsan-in-the-loop: kritik aksiyonda insan onayı
 ```
 
-## 65.8 Hallucination ve Overreliance (LLM07:2026 Misinformation)
+## 69.8 Hallucination ve Overreliance (LLM07:2026 Misinformation)
 
 LLM'ler gerçeği bilmez, olasılıksal metin üretir. "Hangi Türkiye Cumhuriyeti Başbakanı 1 yaşında atık yönetimi yasası çıkardı?" sorusuna cevap uydurabilir. Bu, "hallucination."
 
@@ -241,7 +242,7 @@ LLM'ler gerçeği bilmez, olasılıksal metin üretir. "Hangi Türkiye Cumhuriye
 - Belirsizlikte "emin değilim" demesine izin ver; ama modelin kendi güven beyanına tek başına güvenme
 - Disclaimer: "Bu yanıt AI tarafından üretilmiştir, doğrulayın"
 
-## 65.9 Model ve API Güvenliği
+## 69.9 Model ve API Güvenliği
 
 ### API Anahtarı Yönetimi
 

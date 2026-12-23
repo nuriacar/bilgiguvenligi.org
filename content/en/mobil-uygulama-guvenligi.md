@@ -1,6 +1,7 @@
 ---
 title: 'Mobile App Security'
 description: 'Security for iOS and Android apps: certificate pinning, secure storage, jailbreak and root detection, screen capture protection, deep links and OWASP MASVS.'
+lastmod: 2026-12-23
 slug: 'mobile-app-security'
 hero: '/img/hero/cihaz-guvenligi.webp'
 ---
@@ -9,7 +10,7 @@ Your banking app is live in the App Store. An attacker tricks a customer into in
 
 Mobile app security has two sides. (1) Network: use certificate pinning to stop man-in-the-middle (MITM) attacks. (2) Device: protect data with secure storage, and use jailbreak and root detection to handle risky devices. OWASP MASVS (Mobile Application Security Verification Standard) is the industry standard.
 
-## 61.1 OWASP MASVS
+## 65.1 OWASP MASVS
 
 This is OWASP's security standard for mobile apps. The current version (MASVS v2) has 8 categories:
 
@@ -24,7 +25,7 @@ This is OWASP's security standard for mobile apps. The current version (MASVS v2
 
 The L1 and L2 levels of the old version are now defined as separate testing profiles: MAS-L1 (essential security), MAS-L2 (advanced security), MAS-R (resilience against reverse engineering) and MAS-P (privacy). For high-risk apps such as banking and health, aim for the L2 and R profiles.
 
-## 61.2 Certificate Pinning
+## 65.2 Certificate Pinning
 
 A mobile app talks to its server over TLS. But if an attacker can get their own root certificate trusted on the device, they can sit in the middle of the traffic (MITM, man-in-the-middle). Certificate pinning makes the app accept only servers that hold specific public keys.
 
@@ -87,7 +88,7 @@ val client = OkHttpClient.Builder()
 Always include a backup pin. If the server's key changes, the main pin stops matching. Without a backup pin, the app can't connect and you have to ship an emergency update. Generate the backup key in advance and store it somewhere safe, away from the server.
 {{< /alert >}}
 
-## 61.3 Secure Storage
+## 65.3 Secure Storage
 
 There are several ways to store data on a mobile device, and they aren't equally safe.
 
@@ -158,7 +159,7 @@ fun decrypt(iv: ByteArray, data: ByteArray): String {
 
 The Keystore can hold AES keys on API 23 and above. On most modern devices the key is hardware-backed and can't be extracted.
 
-## 61.4 Jailbreak and Root Detection
+## 65.4 Jailbreak and Root Detection
 
 On a jailbroken iPhone or a rooted Android device, app security drops sharply: the sandbox can be bypassed, memory can be read and code can be injected. Banking apps should detect these devices and respond according to the risk: warn the user, restrict sensitive operations or refuse to run.
 
@@ -188,7 +189,7 @@ func isJailbroken() -> Bool {
 
 Simple checks like these are easy to bypass in production. Commercial products (Guardsquare DexGuard, Promon SHIELD, OneSpan) make the attack harder, but none of them is airtight. Make the real security decisions on the server.
 
-## 61.5 Screen Recording and Screenshot Protection
+## 65.5 Screen Recording and Screenshot Protection
 
 This is critical for banking apps: sensitive fields should be hidden when someone takes a screenshot or records the screen.
 
@@ -208,7 +209,7 @@ window.setFlags(WindowManager.LayoutParams.FLAG_SECURE,
                WindowManager.LayoutParams.FLAG_SECURE)
 ```
 
-## 61.6 Deep Link and URL Scheme Security
+## 65.6 Deep Link and URL Scheme Security
 
 Apps can be opened through `myapp://` schemes or through Universal Links and App Links. An attacker can trigger your app with a forged deep link and abuse its parameters.
 
@@ -229,7 +230,7 @@ Apps can be opened through `myapp://` schemes or through Universal Links and App
 - Validate the incoming URL and accept only the parameters you expect
 - Ask the user to authenticate again before a sensitive action such as a money transfer
 
-## 61.7 IPC (Inter-Process Communication) Security
+## 65.7 IPC (Inter-Process Communication) Security
 
 On Android, Activities, Services and BroadcastReceivers can talk to other apps. That makes exported components a risk.
 
@@ -247,7 +248,7 @@ On Android, Activities, Services and BroadcastReceivers can talk to other apps. 
 
 On iOS, URL schemes and the pasteboard can be abused in similar ways.
 
-## 61.8 Code Obfuscation and Anti-Tampering
+## 65.8 Code Obfuscation and Anti-Tampering
 
 Mobile app packages (APK and IPA files) can be taken apart. If a banking app contains a hardcoded secret, reverse engineering will bring it out.
 
