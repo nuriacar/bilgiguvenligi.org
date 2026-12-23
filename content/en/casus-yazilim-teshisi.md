@@ -121,7 +121,6 @@ A big demonstration is planned for Saturday. A new account with the logo of the 
 {{< dodont >}}
 + Restart your phone from time to time (even when you suspect nothing)
 + Turn on Lockdown Mode (iPhone) or Advanced Protection (Android)
-+ Keep your operating system up to date
 + Keep Google Play Protect on (Android)
 + Download files only after you've checked where they come from
 + Make a regular encrypted backup that an expert can examine
@@ -142,6 +141,8 @@ A big demonstration is planned for Saturday. A new account with the logo of the 
 5. **Change your passwords from a clean device** and close all sessions.
 6. **After the examination,** reset or replace the phone as the expert advises. Don't restore apps or settings from an old backup.
 
+**If the person watching you may be a partner, an ex or a relative,** plan for your safety first. Even changing passwords or putting the phone aside can tell them that you know: [If Your Partner or Ex Is Tracking You](/en/if-your-partner-is-tracking-you/)
+
 {{< checklist title="If You Suspect Your Phone Is Compromised" >}}
 - Stopped sensitive conversations and tasks on that phone
 - Protected the evidence: no apps deleted, no update, no reset
@@ -159,7 +160,7 @@ If an expert confirms that your phone has Pegasus, Predator or something similar
 1. **Take the phone out of use:** Even a factory reset may not solve it completely, because some spyware can stay on the device. Have a trusted digital forensics lab examine the phone first. Once the evidence is safe, reset or destroy the phone, as the expert advises.
 2. **Replace the SIM card:** Stop using the old one and get a new one from your carrier. Ask whether you should change your number too.
 3. **Don't move anything from the old backup to the new phone:** Old apps, settings and system files in particular must not go to the new phone. Start from scratch.
-4. **Change every password:** The old ones are no longer safe. Choose new, strong and unique passwords, or passkeys.
+4. **Change every password:** The old ones are no longer safe. Use a clean device and choose new, strong and unique passwords, or passkeys.
 5. **MVT examination:** The Mobile Verification Toolkit is an open source tool released by Amnesty International's Security Lab. It searches a phone or its backup for traces of Pegasus, Predator and similar spyware. This is part of the examination in step 1. Have it done by a trusted expert before the reset.
 6. **Warn the people around you:** Your friends, family, colleagues and sources were exposed as well. Tell them in a safe way, so they can protect themselves and get their phones checked.
 

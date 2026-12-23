@@ -14,12 +14,12 @@ Riskleri tanımladın, değerlendirdin. Şimdi ne yapacaksın? Karar vermen gere
 Bir riskle karşılaştığında yapabileceğin dört şey vardır:
 
 - **Kaçınma:** Riskin kaynağından kurtulmak. Sineği öldürmek yerine bataklığı kurutmak. Güvenlik veya regülasyon açısından riskli bir bulut hizmetini hiç kullanmamak gibi.
-- **Kabul Etme:** Skoru düşük olan bir risk için aksiyon almamak. Riskin gerçekleşmesi durumunda sonuçlarını kabul ettiğini biliyor olman gerekir.
+- **Kabul Etme:** Skoru düşük olan bir risk için aksiyon almamak. Ama neye razı olduğunu bil ve yaz: gerçekleşirse sonucuna katlanırsın.
 - **Hafifletme:** Riskin etkisini veya olasılığını azaltmak. Tüm personele düzenli bilgi güvenliği eğitimi vermek, sızma testleri (penetration test) yaptırmak gibi.
-- **Transfer Etme:** Riski üçüncü tarafa aktarmak. Sigorta yaptırmak veya güvenliği dışarıdan uzman bir firmaya devretmek gibi.
+- **Transfer Etme:** Riskin bir kısmını üçüncü tarafa aktarmak. Sigorta yaptırmak veya güvenliği dışarıdan uzman bir firmaya devretmek gibi. Faturayı başkası ödeyebilir ama müşteriye ve denetleyici kuruma karşı sorumlu yine sensin.
 
 {{< alert level="info" >}}
-Bu dört yanıtı tek tek değil, bir arada kullanabilirsin. Önce hafiflet, kalan kısmı sigortala (transfer), en düşük seviyeyi kabul et. Buna birleştirilmiş risk karşılama denir. Örneğin: Veri merkezi sel riskine karşı cihazları yerden yüksekte kur (hafiflet), kalan hasarı sigortala (transfer), çok küçük olasılığı göze al (kabul).
+Bu dört yanıtı tek tek değil, bir arada kullanabilirsin. Önce hafiflet, kalan kısmı sigortala (transfer), en düşük seviyeyi kabul et. Buna birleştirilmiş risk karşılama denir. Örneğin sel riskine karşı veri merkezindeki cihazları yerden yükseğe kur (hafiflet), kalan hasarı sigortala (transfer), çok küçük olasılığı göze al (kabul).
 {{< /alert >}}
 
 ## 48.2 Kalıntı Risk
@@ -47,8 +47,11 @@ Risk kütüğü veriyi tek bir yerde tutar. Farklı ekiplerin elindeki dağını
 - Seçilen yanıt stratejisi (kaçın/kabul/hafiflet/transfer)
 - Sorumlu kişi ve departman
 - Durum (açık, kapalı, izleniyor)
+- Kalıntı risk ve onu kimin kabul ettiği
 - Hedef kapanış tarihi
 {{< /checklist >}}
+
+Kütüğün kendisini de koru. Kapatmadığın açıkların listesi, tam da saldırganın okumak isteyeceği şeydir.
 
 ## 48.4 İzleme ve Kontrol
 
@@ -75,7 +78,7 @@ Riski kütüğe eklemek yetmez. İzleme ve kontrol şarttır. İki temel yöntem
 
 Risk yönetimi iyi kurulmuş bile olsa başarısız olabilir. En yaygın nedenler:
 
-- **Risk kültürünün olmaması:** Risk bildirmenin değil, bildirmemenin sorun çıkardığı bir ortam yoksa, insanlar konuşmaz.
+- **Risk kültürünün olmaması:** Riski saklayan değil de bildiren zor duruma düşüyorsa, insanlar susar.
 - **Direnen insanlar:** "Eski köye yeni adet getirmeyin" zihniyeti. Bunlar plan yapmana bile engel olur; en büyük risk kendileridir.
 - **Tepe yönetimin kayıtsızlığı:** Yönetim kurulu siber güvenliğe önem vermiyorsa, bütçe ve kaynak gelmez. Olay olduktan sonra ise üç katı parayı üç günde öderler.
 - **İletişim eksikliği:** Risk yönetim planı kurumda paylaşılmazsa, her departman kendi başına hareket eder.
@@ -95,16 +98,16 @@ Birçok kurum risk yönetimini başlatır ama sonuna kadar götüremez. Süreci 
 {{< /dodont >}}
 
 {{< scenario label="Senaryo: İç Tehdit ve Eksik İzleme" >}}
-Bir çalışan ayrılma sürecinde, müşteri veritabanını kişisel bulut depolamasına kopyalıyor. Bunu fark ettiğinde risk çoktan sorun olmuş durumda. Risk kütüğüne bakıyorsun: "İç tehdit - veri sızdırma" riski yazılı ama yanıt stratejisi boş. Departman müdürü bu çalışanın erişim yetkilerini revize etmemiş. Şimdi kriz yönetiyorsun: hukuk süreci, KVKK (Kişisel Verilerin Korunması Kanunu) ihlal bildirimi, müşteri bilgilendirmesi. Oysa doğru yanıt stratejisi uygulanmış olsaydı, ayrılan personelin erişimi aynı gün kapatılır (hafifletme), log izleme kurulurdu (izleme). Kalıntı risk her zaman vardır ama doğru yanıt seçimi, krizi baştan önler.
+Bir çalışan ayrılma sürecinde, müşteri veritabanını kişisel bulut depolamasına kopyalıyor. Bunu fark ettiğinde risk çoktan sorun olmuş durumda. Risk kütüğüne bakıyorsun: "İç tehdit - veri sızdırma" riski yazılı ama yanıt stratejisi boş. Departman müdürü bu çalışanın erişim yetkilerini revize etmemiş. Şimdi kriz yönetiyorsun: hukuk süreci, KVKK (Kişisel Verilerin Korunması Kanunu) ihlal bildirimi, müşteri bilgilendirmesi. Oysa doğru yanıt stratejisi uygulanmış olsaydı, ayrılan personelin erişimi aynı gün kapatılır (hafifletme), log izleme kurulurdu (izleme). Kalıntı risk her zaman vardır ama doğru yanıtı seçmek çoğu krizi baştan önler.
 {{< /scenario >}}
 
 {{< scenario label="Senaryo: Risk Kabul mu, Azaltma mı?" >}}
-Kurumda eski bir HR sistemi var. Destek süresi doldu, güncelleme almıyor. Zafiyet (vulnerability) değerlendirmesinde kritik açıklar çıktı. Niceliksel hesap: sistemde 5.000 çalışan verisi var, tek seferlik kayıp riski 200.000 TL. Yıllık olasılık %30. YKB = 60.000 TL. Çözüm: yama desteği olan yeni sisteme geçiş 150.000 TL (tek seferlik). Riski kabul etmek mi daha ucuz? Kısa vadede evet. Ama KVKK ihlali durumunda idari para cezası bu rakamın çok üstüne çıkabilir. Risk kabul etme kararı sadece maliyete değil, yasal ve itibari etkiye de bakmalı.
+Kurumda eski bir HR sistemi var. Destek süresi doldu, güncelleme almıyor. Zafiyet (vulnerability) değerlendirmesinde kritik açıklar çıktı. Niceliksel hesap: sistemde 5.000 çalışan verisi var, tek seferlik kayıp riski 200.000 TL. Yıllık olasılık %30. YKB = 60.000 TL. Çözüm: yama desteği olan yeni sisteme geçiş 150.000 TL (tek seferlik). Riski kabul etmek mi daha ucuz? Kâğıt üzerinde ilk iki yıl evet. Ama KVKK ihlali durumunda idari para cezası bu rakamın çok üstüne çıkabilir. Risk kabul etme kararı sadece maliyete değil, yasal ve itibari etkiye de bakmalı.
 {{< /scenario >}}
 
 ## 48.6 Bilgi Kontrolü
 
-{{< accordion question="S4. Aşağıdakilerden hangisi vakit alan, pahalı ve utanç verici bir süreçtir?" id="test-45-s4" >}}
+{{< accordion question="S6. Aşağıdakilerden hangisi vakit alan, pahalı ve utanç verici bir süreçtir?" id="test-45-s4" >}}
 
 a. Risk Yönetimi  
 b. **Kriz Yönetimi ✓**  
@@ -120,6 +123,8 @@ b. Evlilik sözleşmesi
 c. Yedek anahtar  
 d. Halt yedikten sonra kutsal mekanlarda poz verip medyaya servis etme
 
+Kur korumalı mevduat, kur riskini başkasına devreder. Bu hafifletme değil, transferdir.
+
 {{< /accordion >}}
 
 ## 48.7 Siber Sigorta ve Risk Transferi
@@ -132,7 +137,7 @@ Risk "transferi" yanıtı, mali yükü üçüncü tarafa kaydırmaktır. En yayg
 - İhlal sonrası müdahale maliyeti (IR firması, forensik)
 - İş durması kaybı (business interruption)
 - Veri geri yükleme maliyeti
-- Müşteri bilgilendirme maliyeti (KVKK zorunlu)
+- Müşteri bilgilendirme maliyeti (KVKK bildirimi zorunlu tutar)
 
 **Third-party (başkasının zararı):**
 - Müşteri davaları
@@ -148,21 +153,21 @@ Risk "transferi" yanıtı, mali yükü üçüncü tarafa kaydırmaktır. En yayg
 
 **Underwriting süreci:**
 
-Sigorta şirketi poliçe vermeden önce sizin güvenlik olgunluğunuzu değerlendirir. Zayıfsa: poliçe pahalı veya verilmez. Güçlüyse: prim düşük, kapsam geniş. Tipik sorular:
+Sigorta şirketi poliçe vermeden önce güvenliğinin ne kadar iyi olduğuna bakar. Zayıfsa: poliçe pahalı veya verilmez. Güçlüyse: prim düşük, kapsam geniş. Tipik sorular:
 - MFA (Çok Faktörlü Doğrulama, İng. Multi-Factor Authentication) zorunlu mu?
 - Yedekler çevrimdışı mı?
 - IR planı var mı?
 - Çalışan eğitimi düzenli mi?
 - EDR/SIEM kurulu mu?
 
-Sigorta, aynı zamanda bir "güvenlik denetimi" görevi görür. İyi not almak için iyi güvenlik gerek.
+Soruları doğru yanıtla. Olmayan bir önlemi var gösterirsen, en gereken anda ödeme alamayabilirsin. Başvuru bir bakıma güvenlik sınavıdır: iyi not için iyi güvenlik gerekir.
 
 **İhlal anında:**
 
-Poliçede belirlenen IR firmasıyla çalışmak zorunda kalabilirsiniz. Sigorta şirketine hemen haber verin — onaysız masraflar karşılanmayabilir. Tüm iletişim yazılı (e-posta), gecikme kayıt altında.
+Poliçede belirlenen olay müdahale (IR) firmasıyla çalışmak zorunda kalabilirsin. Sigorta şirketine hemen haber ver, onaysız masraflar karşılanmayabilir. Yazışmaların hepsi yazılı olsun, gecikmeleri not et. E-postan ele geçirilmiş olabilirse başka bir kanal kullan.
 
 {{< alert level="info" >}}
-Siber sigorta bir "güvenlik" değildir; "mali risk azaltma"dır. Tek başına yeterli değil — IR planı, yedekleme, eğitimle birlikte kullanılır. Sigorta şirketinin "siz zaten koruyamadınız" diyerek ödemeyi reddetmesi (ihmal iddiası) görülebilir; bu yüzden iyi dokümantasyon şart.
+Siber sigorta seni saldırıdan korumaz, yalnızca faturayı hafifletir. Tek başına yetmez; IR planı, yedekleme ve eğitimle birlikte kullanılır. Sigorta şirketi ihmal olduğunu söyleyip ödemeyi reddedebilir. Bu yüzden aldığın önlemlerin kaydını tut.
 {{< /alert >}}
 
 ## İlgili Bölümler

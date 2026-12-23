@@ -41,6 +41,18 @@ If someone is sending you scary messages and wants money or information from you
 
 Find out what to do: [Threats and Blackmail](/en/threats-and-blackmail/)
 
+## I've Been Scammed and Sent Money
+
+If you sent money or gave away card details or a code, every minute counts:
+
+1. Call your bank now. Say "fraud" and ask them to stop the payment and block your card.
+2. Stop replying and don't send any more money.
+3. Save the messages, the amount and the account details you paid to. Don't delete the chat.
+4. Change any password you shared, from another device. If they connected to your phone or computer, take that device off the internet.
+5. Report it to the police or your national fraud service.
+
+People who call and offer to "get your money back" are scammers too. All steps: [Online Scams](/en/online-scams/)
+
 ## My Phone Has Been Lost or Stolen
 
 If your device is out of your hands, act fast:
@@ -169,6 +181,7 @@ If all of this is new to you, start with the basic words and ideas:
 
 - [Hacked Account: Emergency Protocol](/en/hacked-account-recovery/)
 - [Threats and Blackmail](/en/threats-and-blackmail/)
+- [Online Scams](/en/online-scams/)
 - [Lost or Stolen Phone](/en/lost-or-stolen-phone/)
 - [Spyware](/en/spyware/)
 - [Spyware Diagnosis and Cleanup](/en/spyware-diagnosis-and-cleanup/)

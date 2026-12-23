@@ -16,12 +16,12 @@ Burada anlatılanlar için bilgisayarcıya ihtiyacın yok. Bir öğleden sonra y
 ## Önce Bu Beş İş
 
 1. **İşletme e-postanı koru.** Her şeyin anahtarı o. Başka yerde kullanmadığın uzun bir parola ve iki adımlı doğrulama koy.
-2. **Instagram ve WhatsApp Business'ta iki adımlı doğrulamayı aç.** Yedek kodları yazdır, kasaya koy.
+2. **Instagram ve WhatsApp Business'ta iki adımlı doğrulamayı aç.** Instagram'ın yedek kodlarını yazdır, kasaya koy. WhatsApp'ta yedek kod yoktur: PIN belirle, yanına kurtarma e-postanı ekle.
 3. **Yedek al.** Müşteri listesi, muhasebe dosyaları, fotoğraflar. Haftada bir harici diske kopyala, sonra diski **çıkar**. Takılı kalan disk de şifrelenir.
 4. **Güncellemeleri otomatiğe al.** Kasadaki bilgisayar ve modem dahil.
 5. **IBAN değişikliğini telefonla doğrula.** E-postayla gelen "hesabımız değişti" mesajına güvenip para gönderme. Tedarikçini, bildiğin numaradan ara.
 
-{{< scenario label="Senaryo: Mavi Tik Mesajı" >}}
+{{< scenario label="Senaryo: Sahte Telif Mesajı" >}}
 Elif takı satıyor, 40 bin takipçisi var. "Telif ihlali nedeniyle hesabınız 24 saat içinde kapatılacak" diye bir mesaj geliyor. Altında itiraz formu. Form Instagram'a benziyor, Elif parolasını ve gelen kodu yazıyor. Beş dakika sonra hesap yok. Akşam aynı hesaptan "kampanya" adıyla takipçilerinden para toplanıyor. Elif'in kaybı yalnızca hesap değil, müşterinin güveni.
 {{< /scenario >}}
 
@@ -54,20 +54,21 @@ Müşteriye verdiğin Wi-Fi ile kasanın, POS'un ve kameranın olduğu ağ ayrı
 Ad ve telefon tuttuğun anda KVKK (Kişisel Verilerin Korunması Kanunu) seni de ilgilendirir. Büyük şirket olman gerekmez.
 
 - **Gerekmeyeni alma.** Saç kesmek için T.C. kimlik numarası gerekmez.
+- **Bilgiyi neden aldığını söyle.** Buna aydınlatma denir, kısa bir yazı yeter. Kanun bunu izinden ayrı olarak ister.
 - **Kimlik fotoğrafını WhatsApp'ta biriktirme.** İşin bitince sil.
 - **Kart numarasını asla yazma,** deftere de telefona da. Ödeme linki veya sanal POS kullan.
-- **Kampanya mesajı için izin al.** "Numarası bende vardı" izin değildir.
+- **Kampanya mesajı için izin al.** "Numarası bende vardı" izin değildir. Aldığın onayı İleti Yönetim Sistemi'ne (İYS, iys.org.tr) kaydet.
 - **Veri çalındıysa saklama.** Kişisel Verileri Koruma Kurulu'na 72 saat içinde, etkilenen müşterilere de en kısa sürede haber vermen gerekir. Ayrıntı: [KVKK: İdari Tedbirler](/tr/kvkk-idari-tedbirler/)
 
 ## E-imzan ve Mali Mührün
 
-E-imza, ıslak imzan kadar geçerlidir. Onu ve PIN kodunu muhasebecine bırakmak, boş kâğıda imza atıp bırakmaktır.
+E-imza, ıslak imzan kadar geçerlidir. Onu ve PIN kodunu muhasebecine bırakmak, boş kâğıda imza atıp bırakmaktır. Mali mühür de işletmenin e-faturadaki imzasıdır, aynı kurallar onun için de geçerlidir.
 
 - PIN'ini kimseyle paylaşma, cihazın üstüne yazma.
 - İşin bitince USB'yi bilgisayardan çıkar.
 - İşini başkası yapacaksa e-imzanı değil, **vekâlet veya yetki** ver.
 - Kaybolduysa veya çalındıysa sertifikayı veren kuruluşu hemen ara, iptal ettir.
-- Haberin olmadan adına e-imza çıkarılmış olabileceğinden şüpheleniyorsan sertifika sağlayıcılara ve savcılığa başvur.
+- Adına habersiz e-imza çıkarılmış mı diye arada bak: e-Devlet'te "Nitelikli Elektronik Sertifika Sorgulama" hizmetini aç. Tanımadığın bir sertifika varsa onu veren kuruluşa iptal ettir, savcılığa başvur.
 
 {{< dodont >}}
 + Parayı kendi banka uygulamanda gör, sonra ürünü ver
@@ -83,7 +84,7 @@ E-imza, ıslak imzan kadar geçerlidir. Onu ve PIN kodunu muhasebecine bırakmak
 ## Başına Geldiyse
 
 - **Hesap çalındı:** [Hesap Çalındığında Acil Protokol](/tr/hesap-calma/). Müşterilerine başka kanaldan hemen duyur: "Hesabımız çalındı, para göndermeyin."
-- **Dosyaların şifrelendi:** Bilgisayarın ağ kablosunu çek, kapatma. Diğer bilgisayarları ağdan ayır. Yedeğine dokunmadan önce bir uzmandan yardım al.
+- **Dosyaların şifrelendi:** Bilgisayarın ağ kablosunu çek, Wi-Fi'ını kapat ama bilgisayarı açık bırak. Diğer bilgisayarları ağdan ayır. Yedeğine dokunmadan önce bir uzmandan yardım al.
 - **Yanlış yere para gitti:** Bankanı hemen ara, sonra savcılığa git. Dakikalar önemli.
 
 {{< checklist title="Dükkân Kontrol Listesi" >}}

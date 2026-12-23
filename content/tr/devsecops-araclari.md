@@ -46,7 +46,7 @@ Gerçek sızıntılar içeren 11 bin dosyalık açık test setinde yaygın ücre
 
 ### Dr. Repo: Bu Pakete Hâlâ Bakan Var mı?
 
-[Dr. Repo](https://timurg.org/tr/products/drrepo) bağımlılıklarının deposuna bakar: arşive alınmış mı, terk edilmiş mi, tek kişiye mi kalmış? Etiketli 20 pakette terk edilmiş olanı yaşayandan 20'de 20 ayırdı.
+[Dr. Repo](https://timurg.org/tr/products/drrepo) bağımlılıklarının deposuna bakar: arşive alınmış mı, terk edilmiş mi, tek kişiye mi kalmış? Etiketli 20 paketin 20'sinde de terk edilmiş olanı yaşayandan doğru ayırdı.
 
 ### Lefteris: Lisanslar Çakışıyor mu?
 

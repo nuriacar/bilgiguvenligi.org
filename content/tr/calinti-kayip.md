@@ -7,21 +7,23 @@ hero: '/img/hero/calinti-kayip.webp'
 
 O anı bilirsin. Cebine elini atarsın ve telefon yok. Montun ceplerini karıştırırsın, çantayı açarsın, her yere bakarsın. Yok. O an içinde bir boşluk oluşur. Sadece telefonun değeri değildir kaybettiğin. İçindeki fotoğraflar, mesajlar, hesaplar, anılar... Ama en önemlisi, telefonunu bulan kişi artık senin adına işlem yapabilir. O andan itibaren her saniye önemlidir. Utanmak, beklemek, "acaba düşürdüm mü" diye düşünmek... Bunların her biri, verilerinin sızması için geçen süredir.
 
-Telefon kaybı veya çalınması, çoğu insan için utanç vericidir. "Ben düşürdüm" veya "Çaldırdım" demek zordur. Oysa bu tepki tam da saldırganların işine yarar: utanç yüzünden vakit kaybedilir, bildirim gecikir, veriler sızmaya başlar. Siber güvenlik önce zihin temizliğiyle başlar: "Başıma geldi, şimdi ne yapmalıyım?" demek. Telefon kaybetmek insanlık halidir. Bunu bir an önce kabullenip harekete geç. Asıl korunması gereken telefon değil, içindeki verilerdir. Bir saniye bile utanma. Hemen protokolü uygula.
+Telefon kaybı veya çalınması, çoğu insan için utanç vericidir. "Ben düşürdüm" veya "Çaldırdım" demek zordur. Oysa bu tepki tam da saldırganların işine yarar: utanç yüzünden vakit kaybedilir, bildirim gecikir, veriler sızmaya başlar. Kendine şunu söyle: "Başıma geldi, şimdi ne yapıyorum?" Telefon kaybetmek insanlık halidir. Asıl korunması gereken telefon değil, içindeki verilerdir. Bir saniye bile utanma. Hemen protokolü uygula.
 
 **Saldırı zinciri:** Telefonunu bulan veya çalan biri ekran kilidini aşmayı dener. Aşamazsa SIM kartı çıkarıp başka cihaza takar, SMS doğrulama kodlarını ele geçirir. Ardından bu kodlarla parola sıfırlama yaparak hesaplarına girer. Bu zinciri kırmanın yolu: telefonu uzaktan kilitlemek, SIM kartı derhal kapattırmak ve tüm hesaplardan çıkış yapmaktır. Zaman kaybetmeden ilk 10 dakikada bu adımları at.
 
 {{< scenario label="Senaryo: Metroda Telefonunu Düşürdün" >}}
-Kalabalık bir metro vagondasın. Telefondan mesaj kontrolü yaparken birden cihaz elinden kaydı ve yere düştü. Eğildiğinde telefon artık yerinde değildi. Acil yapman gerekenler: telefonu uzaktan kilitle, SIM kartı kapattır, bankanı ara, hesaplardan çıkış yap, parolaları değiştir. Ama tüm bunlar için başka bir cihaza ve hızlı tepkiye ihtiyacın var. İlk 10 dakika kritik.
+Kalabalık bir metro vagonundasın. Telefondan mesaj kontrolü yaparken birden cihaz elinden kaydı ve yere düştü. Eğildiğinde telefon artık yerinde değildi. Acil yapman gerekenler: telefonu uzaktan kilitle, SIM kartı kapattır, bankanı ara, hesaplardan çıkış yap, parolaları değiştir. Ama tüm bunlar için başka bir cihaza ve hızlı tepkiye ihtiyacın var. İlk 10 dakika kritik.
 {{< /scenario >}}
 
 **Saldırgan gözüyle:** Ekran kilidin güçlüyse saldırganın kolay hedefi SIM karttır. SIM kartı alır, başka telefona takar, SMS doğrulama kodlarını toplar. Hesaplarına bu yolla girmeyi dener. Bu yüzden telefonu kilitler kilitlemez SIM kartı kapattır, parola değiştirmeyi ondan sonra yap. SIM kartına PIN koymak da bu yolu zorlaştırır. Saldırgan kilitli kapıyı zorlamaz, anahtarı çalar.
 
+Telefon kilidi açıkken kapılıp kaçırıldıysa hırsız bunlarla uğraşmaz, doğrudan e-postana ve banka uygulamana girer. O zaman daha da hızlı olman gerekir.
+
 ## 22.1 Telefonunu Kaybettiğinde İlk 10 Dakika
 
-1. **Uzaktan kilitle:** Başka bir cihazdan "Cihazımı Bul" özelliğini aç, telefonu kilitle (iPhone'da "Kayıp" olarak işaretle).
-2. **SIM kartı kapattır:** Operatörünü ara, hattı askıya aldır.
-3. **Bankanı ara:** Mobil bankacılığı ve kartlarını geçici olarak kapattır.
+1. **Uzaktan kilitle:** Başka bir cihazdan iPhone için iCloud.com/find adresine gir, "Kayıp Olarak İşaretle"yi seç. Android için android.com/find adresinden Find Hub'ı (eski adı "Cihazımı Bul") aç ve kilitle. Giriş yapamıyorsan ve Uzaktan Kilit'i önceden açtıysan android.com/lock ekranı yalnızca telefon numaranla kilitler.
+2. **SIM kartı kapattır:** Operatörünü ara, hattı askıya aldır. eSIM için de aynısını yap.
+3. **Bankanı ara:** Mobil bankacılığı ve telefonundaki cüzdana ekli olanlar dahil kartlarını geçici olarak kapattır.
 4. **Hesaplardan çıkış yap, parolaları değiştir:** Başka cihazdan e-posta ve sosyal medya hesaplarında "Tüm cihazlardan çıkış yap" de. Sonra e-posta ve banka parolalarını değiştir.
 5. **Bildir:** En yakın karakola git, tutanak tuttur. e-Devlet üzerinden BTK'ya (Bilgi Teknolojileri ve İletişim Kurumu) kayıp/çalıntı ihbarı yapıp telefonun IMEI (Uluslararası Mobil Cihaz Kimliği, İng. International Mobile Equipment Identity) numarasını kapattır.
 6. **Uzaktan silme en son çare:** Telefonu bulma umudun kalmadığında sil.
@@ -36,6 +38,7 @@ Kalabalık bir metro vagondasın. Telefondan mesaj kontrolü yaparken birden cih
 - Telefonu aramakla vakit kaybetme
 - Çalınan iPhone'u hesabından kaldırma: Etkinleştirme Kilidi kalkar
 - SIM kartı kapattırmayı geciktirme
+- Haritada yerini görsen bile telefonu almaya kendin gitme, polise bildir
 - "Telefonun bulundu" diyen mesajlardaki linke tıklama, kimseye kod verme
 {{< /dodont >}}
 
@@ -51,11 +54,13 @@ Kalabalık bir metro vagondasın. Telefondan mesaj kontrolü yaparken birden cih
 
 - **Yedekten dön:** Yedekleme yapılmışsa (şifreli), yeni cihaza geri yükle.
 - **Polise bildir:** Tutanak, hattın veya hesapların kötüye kullanılırsa elinde belge olur.
-- **IMEI kapattır:** e-Devlet üzerinden BTK'ya kayıp/çalıntı ihbarı yap. Telefon Türkiye'deki şebekelerde kullanılamaz hale gelir. IMEI numarası telefonun kutusunda ve faturasında yazar.
+- **IMEI kapattır:** e-Devlet üzerinden BTK'ya kayıp/çalıntı ihbarı yap. Telefon Türkiye'deki şebekelerde kullanılamaz hale gelir. IMEI numarası telefonun kutusunda ve faturasında yazar. Telefon elindeyken *#06# tuşlarsan da görürsün, bugün bir yere yaz.
+
+**"Telefonun bulundu" mesajları:** Hırsızlıktan günler sonra Apple'dan veya Google'dan gelmiş gibi görünen bir mesaj alabilirsin: "iPhone'unun yeri bulundu, görmek için giriş yap." İnanma, oltalamadır. Hırsız telefonu satabilmek için parolanı istiyor. Apple, cihazının bulunduğunu haber vermek için sana ulaşmaz.
 
 {{< checklist title="Kayıp Telefon Protokolü" >}}
 - Cihazı uzaktan kilitle ("Cihazımı Bul")
-- SIM kartı askıya aldır
+- SIM kartı veya eSIM'i askıya aldır
 - Bankanı ara
 - Tüm hesaplardan çıkış yap
 - E-posta ve banka parolalarını değiştir
@@ -79,9 +84,9 @@ Telefonun kaybolur, çalınır veya çöker. Cihaz yerine konur, veri yerine kon
 </thead>
 <tbody>
 <tr><td><strong>iCloud yedekleme</strong></td><td>Otomatik, kolay</td><td>Bulut riski, hesap ele geçirilirse arşiv sızar</td><td>Orta (2FA gerekli)</td></tr>
-<tr><td><strong>iTunes/Finder yedekleme</strong></td><td>Şifreli, yerel</td><td>Manuel işlem, harici disk gerektirir</td><td>Yüksek</td></tr>
+<tr><td><strong>iTunes/Finder yedekleme</strong></td><td>Yerel, şifrelenebilir</td><td>Manuel işlem, bilgisayar gerektirir</td><td>Yüksek (şifreliyse)</td></tr>
 <tr><td><strong>Google yedekleme</strong></td><td>Otomatik (Android)</td><td>Bulut riski, Google hesabına bağlı</td><td>Orta</td></tr>
-<tr><td><strong>Harici diske yedekleme</strong></td><td>Tam kontrol, offline</td><td>Fiziksel kayıp riski, düzenli gerektirir</td><td>Çok yüksek (şifreliyse)</td></tr>
+<tr><td><strong>Harici diske yedekleme</strong></td><td>Tam kontrol, offline</td><td>Fiziksel kayıp riski, düzenli yapman gerekir</td><td>Çok yüksek (şifreliyse)</td></tr>
 <tr><td><strong>Şifreli bulut (Cryptomator vb.)</strong></td><td>Uzaktan erişim, şifreli</td><td>Ek yazılım gerektirir</td><td>Yüksek</td></tr>
 </tbody>
 </table>
@@ -98,18 +103,20 @@ Telefonun kaybolur, çalınır veya çöker. Cihaz yerine konur, veri yerine kon
 - **Bulut yedekleme uyarısı:** Özel fotoğraf ve videoların buluta otomatik yüklenmesi güvenlik riski oluşturur. Bulut hesabı ele geçirilirse tüm arşiv sızdırılır. Kamu görevlileri için fiziksel, şifreli harici diske yedekleme tercih edilmelidir (bkz. [Tehdit ve Şantaj](/tr/tehdit-santaj/)).
 
 **iPhone yedekleme:**
-- Ayarlar > Apple ID > iCloud > iCloud Yedekleme açık
+- Ayarlar > [Adın] > iCloud > iCloud Yedekleme açık
 - Şifreli yedekleme için: iTunes/Finder'da "Yerel yedeklemeyi şifrele" kutusunu işaretle
 
 **Android yedekleme:**
-- Ayarlar > Google > Yedekle açık
+- Ayarlar > Google > Tüm hizmetler > Yedekleme açık
 - Google Fotoğraflar'da otomatik yedekleme aktif
 
 ## 22.4 Önleyici Kurallar
 
 - **Yap:** "Cihazımı Bul" özelliğinin önceden açık olduğundan emin ol. Kapalıysa uzaktan kilitleyemezsin.
-  - **iPhone:** Ayarlar > Apple ID > Cihazımı Bul açık olmalı.
-  - **Android:** Ayarlar > Google bölümünde cihaz bulma özelliği açık olmalı (yeni adı Find Hub, eski adı "Cihazımı Bul").
+  - **iPhone:** Ayarlar > [Adın] > Bul açık olmalı. Face ID ve Parola ayarlarında Çalınan Aygıt Koruması'nı da aç.
+  - **Android:** Ayarlar > Google bölümünde cihaz bulma özelliği açık olmalı (yeni adı Find Hub, eski adı "Cihazımı Bul"). Telefonunda varsa hırsızlık koruması bölümünden Uzaktan Kilit'i ve hırsızlık algılamayı da aç.
+- **Yap:** SIM kartına PIN koy. Mümkün olan yerde SMS kodu yerine geçiş anahtarı (passkey) veya doğrulama uygulaması kullan.
+- **Yap:** Kilit ekranında mesaj önizlemesini gizle, kodlar kilit açılmadan okunamasın.
 - **Yap:** Düzenli yedekleme al (şifreli). Telefon kaybında en büyük kayıp veri olur, cihaz değil.
 
 **Benzetme:** Telefon kaybı, ev anahtarını kaybetmek gibidir. Anahtarın kendisi değil, anahtarla açılan kapılar asıl kaygı vericidir. Neyse ki dijital dünyada anahtarı değiştirmek, evin kilidini değiştirmekten çok daha kolaydır.

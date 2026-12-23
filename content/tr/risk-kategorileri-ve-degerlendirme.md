@@ -57,12 +57,12 @@ Eski altyapılar, modernize edilemeyen sistemler. Sorunsuz çalışan ama günce
 
 Riskleri tespit etmek için kullanılan başlıca yöntemler:
 
-- **Zafiyet (vulnerability) değerlendirmesi:** Nessus, OpenVAS gibi araçlarla aktif tarama. Sistemlerdeki açık noktalar belirlenir, bir şey bozulmaz.
-- **Sızma testi (penetration test):** Bulunan zafiyetlerin gerçekten sömürülebilir olduğunu kanıtlama. Bilgi toplama, tarama, sömürme, raporlama adımlarından oluşur.
+- **Zafiyet (vulnerability) değerlendirmesi:** Nessus, OpenVAS gibi araçlarla aktif tarama. Sistemlerdeki açık noktalar belirlenir ama içeri girilmeye çalışılmaz. Yine de planlı yap: eski veya hassas sistemler taramadan etkilenebilir.
+- **Sızma testi (penetration test):** Bulunan zafiyetlerin gerçekten sömürülebilir olduğunu kanıtlama. Bilgi toplama, tarama, sömürme, raporlama adımlarından oluşur. Yazılı izin ve belirlenmiş bir kapsam olmadan yapılmaz.
 - **Red teaming:** Gerçek bir saldırgan gibi davranarak sisteme sızma. Doğaçlama ve TTP (Taktik, Teknik ve Prosedürler, İng. Tactics, Techniques and Procedures) simülasyonu içerir.
 - **Güvenlik değerlendirmesi:** Tüm kaynaklardan kapsamlı değerlendirme alma.
 - **BT denetimleri:** GRC (Governance, Risk, Compliance) ekiplerince yürütülen denetimler.
-- **SWOT (Güçlü ve Zayıf Yönler, Fırsatlar, Tehditler, İng. Strengths, Weaknesses, Opportunities, Threats) analizi:** Güçlü yanlar, zayıflıklar, fırsatlar, tehditler. İş odaklı stratejik bakış.
+- **SWOT analizi (İng. Strengths, Weaknesses, Opportunities, Threats):** Güçlü yanlar, zayıflıklar, fırsatlar, tehditler. İşe bütün olarak bakar.
 - **İş etkisi analizi:** Bir risk gerçekleşirse iş süreçleri ne kadar etkilenir?
 
 {{< alert level="warning" >}}
@@ -79,20 +79,26 @@ Etki ve olasılık matrisi kullanır. Tahmine dayalı, öznel ama uygulaması ko
 
 **Risk Skoru = Olasılık × Etki**
 
-Düşük-orta-yüksek etiketleriyle hızlı önceliklendirme yapılır.
+Düşük-orta-yüksek etiketleriyle hızlı önceliklendirme yapılır. Basit bir matris şöyledir:
+
+| Olasılık ↓ / Etki → | Düşük | Orta | Yüksek |
+|---------------------|-------|------|--------|
+| **Yüksek** | Orta | Yüksek | Kritik |
+| **Orta** | Düşük | Orta | Yüksek |
+| **Düşük** | Düşük | Düşük | Orta |
 
 **Niceliksel (Quantitative)**
 
-Veri ve formüller kullanır. Objektif ama uygulaması zordur. Beş temel değişken:
+Veri ve formüller kullanır. Daha nesneldir ama uygulaması zordur, sonuç da girdiğin rakamlar kadar doğrudur. Beş temel değişken (parantezde İngilizce kısaltması):
 
-- **Varlık Değeri (VD):** Varlığın parasal değeri
-- **Maruz Kalma Faktörü (MKF):** Risk gerçekleştiğinde oluşacak kayıp oranı
-- **Solo Kayıp Beklentisi (SKB):** Tek olayda beklenen kayıp = VD × MKF
-- **Yıllık Meydana Gelme Sıklığı (YMGS):** Bir yıl içinde gerçekleşme sıklığı
-- **Yıllık Kayıp Beklentisi (YKB):** Yıllık beklenen kayıp = SKB × YMGS
+- **Varlık Değeri (VD, İng. AV):** Varlığın parasal değeri
+- **Maruz Kalma Faktörü (MKF, İng. EF):** Risk gerçekleştiğinde oluşacak kayıp oranı
+- **Solo Kayıp Beklentisi (SKB, İng. SLE):** Tek olayda beklenen kayıp = VD × MKF
+- **Yıllık Meydana Gelme Sıklığı (YMGS, İng. ARO):** Bir yıl içinde gerçekleşme sıklığı
+- **Yıllık Kayıp Beklentisi (YKB, İng. ALE):** Yıllık beklenen kayıp = SKB × YMGS
 
 {{< alert level="tip" >}}
-Örnek: Değeri 100.000 TL olan bir sunucu, her 10 yılda bir sel riskiyle karşı karşıya. Sel durumunda sunucunun %40'ı zarar görüyor.
+Örnek: Değeri 100.000 TL olan bir sunucunun bulunduğu binayı yaklaşık 10 yılda bir sel basıyor. Sel olursa sunucu değerinin %40'ını kaybediyor.
 
 - VD = 100.000 TL
 - MKF = 0,40
@@ -100,7 +106,7 @@ Veri ve formüller kullanır. Objektif ama uygulaması zordur. Beş temel deği�
 - YMGS = 0,1 (10 yılda bir)
 - YKB = SKB × YMGS = 40.000 × 0,1 = 4.000 TL
 
-Yıllık kayıp beklentin 4.000 TL. Koruma çözümü yıllık 8.000 TL'ye mal oluyorsa, riski kabul etmek mantıklı. 2.000 TL'ye mal oluyorsa, korumak mantıklı. Hesap kitap yapmadan karar verme.
+Yıllık kayıp beklentin 4.000 TL. Koruma çözümü yıllık 8.000 TL'ye mal oluyorsa, riski kabul etmek mantıklı. 2.000 TL'ye mal oluyor ve riskin çoğunu gideriyorsa, korumak mantıklı. Hesap kitap yapmadan karar verme. Formülün dışında kalanı da unutma: çalışamadığın günler, kaybolan veri, hukuki dertler.
 {{< /alert >}}
 
 {{< dodont >}}
@@ -134,9 +140,11 @@ b. Kaynaksal Risk
 c. Takvimsel Risk  
 d. **Taktiksel Risk ✓**
 
+Mutsuz çalışan hata yapar (operasyonel), iyi eleman gider (kaynaksal), projeler sarkar (takvimsel). "Taktiksel risk" ise bu bölümdeki kategorilerden biri değil.
+
 {{< /accordion >}}
 
-{{< accordion question="S5. Aşağıdakilerden hangisi Anası - Danası (Parent - Child) bağımlılığı taşımaz?" id="test-44-s5" >}}
+{{< accordion question="S4. Aşağıdakilerden hangisi Anası - Danası (Parent - Child) bağımlılığı taşımaz?" id="test-44-s5" >}}
 
 a. Adalet mülkün temelidir. (Hz. Ömer)  
 b. Anasına bak, kızını al; tarağına bak, bezini al.  
@@ -145,7 +153,7 @@ d. Sakın bir çiviyi küçümseme! Bir çivi bir nalı, nal bir atı, at bir ko
 
 {{< /accordion >}}
 
-{{< accordion question="S6. Keyfimize göre değil de hesap kitap yaparak değerleme yaptığımız risk değerlendirme tipi hangisidir?" id="test-44-s6" >}}
+{{< accordion question="S5. Keyfimize göre değil de hesap kitap yaparak değerleme yaptığımız risk değerlendirme tipi hangisidir?" id="test-44-s6" >}}
 
 a. Tipitip  
 b. Niteliksel  

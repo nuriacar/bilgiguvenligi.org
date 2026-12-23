@@ -9,13 +9,13 @@ hero: '/img/hero/hesap-parola.webp'
 
 Kriptografi, veriyi okunamaz hale getirip yalnızca doğru anahtara sahip kişinin okuyabilmesini sağlar. Ama yanlış kullanıldığında, sahte güvenlik hissi yaratır. Zayıf bir algoritmayla korunan sistem, şifresiz olandan daha tehlikeli olabilir. Çünkü şifresiz sistem en azından "korunmuyorum" der; zayıf şifreli sistem "güvendeyim" yalanını söyler.
 
-**Özlü kural:** Kendi şifreleme algoritmanı yazma. Standart, test edilmiş, açık kriptografi kütüphaneleri kullan. Kendi kriptografini yazmak, güvenlik dünyasındaki en büyük ölümcül hatalardan biridir.
+**Özlü kural:** Kendi şifreleme algoritmanı yazma. Standart, test edilmiş, açık kriptografi kütüphaneleri kullan. Kendi kriptografini yazmak, güvenlikte yapabileceğin en ağır hatalardan biridir.
 
 **Hızlı ipucu:** Kod tabanında `grep -rinE "md5|sha-?1|\bdes\b|3des|rc4|ecb" .` çalıştır. Çıkan her satırda kırılmış bir algoritma kullanılıyor olabilir.
 
 ## 66.1 Zayıf Şifreleme Algoritmaları
 
-Bazı algoritmalar kırılmıştır ve artık güvenli değildir. Üretimde kullanılmaları yasaktır.
+Bazı algoritmalar kırılmıştır ve artık güvenli değildir. Canlı sistemde (production) kullanma.
 
 | Algoritma | Tür | Durum | Yerine ne |
 |-----------|-----|-------|-----------|
@@ -23,19 +23,23 @@ Bazı algoritmalar kırılmıştır ve artık güvenli değildir. Üretimde kull
 | SHA-1 | Hash | **Kırık** | SHA-256 veya SHA-3 |
 | DES | Simetrik | **Kırık** (56-bit anahtar) | AES-256 |
 | 3DES | Simetrik | **Kullanımdan kalktı** | AES-256 |
-| RC4 | Simetrik | **Kırık** | AES-256-GCM veya ChaCha20 |
-| RSA-1024 | Asimetrik | **Zayıf** | RSA-2048+ veya ECDSA |
+| RC4 | Simetrik | **Kırık** | AES-256-GCM veya ChaCha20-Poly1305 |
+| RSA-1024 | Asimetrik | **Zayıf** | RSA-2048+ veya ECDSA (imza için) |
 | ECB mode | Mod | **Güvensiz** (desen sızdırır) | GCM veya CBC+HMAC |
 
 {{< alert level="critical" >}}
 ECB (Electronic Codebook) modunda şifrelenen veride desenler görünür. Ünlü "ECB pingvin" örneği: bir pingvin resmi ECB ile şifrelendiğinde, şifreli veride pingvinin silueti hâlâ görülebilir. ECB ASLA kullanılmamalıdır. Her zaman GCM (hem şifreler hem bütünlük sağlar) veya CBC + HMAC (Anahtarlı Özet Doğrulama Kodu, İng. Hash-based Message Authentication Code) kullan.
 {{< /alert >}}
 
+**Parolayı şifreleme, özetle.** Şifrelenen parola, anahtar çalınınca geri açılır. SHA-256 de tek başına yetmez: çok hızlıdır, saldırgan saniyede milyarlarca deneme yapabilir. Parola için Argon2id veya bcrypt gibi bilerek yavaş çalışan bir yöntem kullan.
+
+**Kuantum bilgisayarlar:** Yeterince güçlü bir kuantum bilgisayar RSA ve ECDSA'yı kırabilir. Bugün kaydedilen şifreli trafik de o gün açılabilir. NIST buna dayanıklı ilk standartları 2024'te yayınladı (anahtar değişimi için ML-KEM, imza için ML-DSA). Uzun yıllar gizli kalması gereken verin varsa TLS kütüphaneni güncel tut ve ML-KEM desteğini sor. AES-256 bu tehdide karşı güvenli sayılıyor.
+
 ## 66.2 Veri Şifreleme (Rest vs Transit)
 
 Veriyi iki yerde şifrelemen gerekir: dururken (at rest) ve hareket halindeyken (in transit).
 
-### Transit (Hareket Halinde): TLS (Taşıma Katmanı Güvenliği, İng. Transport Layer Security)
+### Transit (Hareket Halinde): TLS (Aktarım Katmanı Güvenliği, İng. Transport Layer Security)
 
 Veri ağ üzerinden giderken TLS ile şifrelenir. HTTPS, TLS'nin web'deki kullanımıdır.
 
@@ -99,6 +103,10 @@ tc_no = decrypt_tc_no(row['tc_no_encrypted'])
 ```
 
 **Fernet nedir?** Python `cryptography` kütüphanesinin sağladığı, AES-128-CBC + HMAC-SHA256 kullanan yüksek seviyeli bir şifreleme API'sidir (Uygulama Programlama Arayüzü, İng. Application Programming Interface). Şifreleme + bütünlük kontrolü tek turda yapar. Anahtar üretimi, IV üretimi, zaman damgası otomatiktir. "Yanlış kullanma" ihtimalini en aza indirir.
+
+{{< alert level="info" >}}
+**Kanun ne diyor?** KVKK Madde 12 "gerekli her türlü teknik ve idari tedbiri" almanı ister, o maddede şifrelemeyi adıyla anmaz. GDPR ise şifrelemeyi uygun tedbirlere örnek gösterir (Madde 32). GDPR'a göre çalınan veri saldırgan için okunamaz durumdaysa, örneğin şifreliyse, etkilenen kişilere haber vermen gerekmeyebilir (Madde 34). Bu ancak anahtar da sızmadıysa işe yarar. İki kanun ayrıdır. Bu genel bilgidir, hukuki danışmanlık değildir.
+{{< /alert >}}
 
 ### AES-GCM ile Daha İnce Kontrol
 
@@ -223,7 +231,7 @@ Vault'un avantajları:
 
 ## 66.4 Key Management
 
-Şifreleme anahtarları (encryption key), şifrelenmiş veriden daha değerlidir. Anahtarınız sızarsa, tüm şifreli veri deşifre olur. Anahtar yönetimi şifrelemeden daha zor ve daha önemlidir.
+Şifreleme anahtarları (encryption key), şifrelenmiş veriden daha değerlidir. Anahtarın sızarsa şifreli verinin tamamı okunabilir. Anahtar yönetimi şifrelemeden daha zor ve daha önemlidir.
 
 ### Anahtar Üretimi
 
@@ -298,10 +306,10 @@ Koda gömülmüş secret'ları otomatik tespit eden araçlar:
 trufflehog git https://github.com/example/repo.git
 
 # Tum commit tarihcesini tarar
-# Sizdirmis oldugunuz bir secret 2 yil once bile olsa bulur
+# Sizdirdigin bir secret 2 yil once bile olsa bulur
 ```
 
-**git-secrets:** AWS tarafından geliştirildi. Pre-commit hook olarak çalışır. Commit yapmadan önce çalışır ve secret varsa commit'i engeller.
+**git-secrets:** AWS tarafından geliştirildi. Pre-commit hook olarak çalışır ve içinde secret varsa commit'i engeller.
 
 ```bash
 # git-secrets kurulumu
@@ -335,11 +343,11 @@ repos:
 Bu yapılandırma ile her `git commit` öncesinde otomatik olarak secret taraması yapılır. detect-secrets için önce bir kez `detect-secrets scan > .secrets.baseline` çalıştır. Secret bulunursa commit engellenir. Ama hook geliştiricinin bilgisayarında çalışır ve atlanabilir (`--no-verify`); bu yüzden aynı taramayı CI'da ve GitHub push protection ile de yap.
 
 {{< accordion question="Secret'ı git history'sinden nasıl silerim?" id="git-secret-sil" >}}
-Bir secret'ı commit ettiysen ve sonra sildin, git history'sinde hâlâ durur. `git rm` veya sonraki commit'te silme, history'den kaldırmaz. Çözüm: `git filter-repo` veya `BFG Repo-Cleaner` kullan (git, eski `filter-branch` komutunu artık önermiyor). Ama bu, tüm commit hash (özet)'lerini değiştirir. Herkesin yeniden clone yapması gerekir. İlk ve en önemli adım: secret'ı hemen rotate et (yeni anahtar üret, eskisini iptal et). Eski secret history'de kalsa bile artık işe yaramaz.
+Önce secret'ı hemen yenile: yeni anahtar üret, eskisini iptal et. En önemli adım budur; eski secret history'de kalsa bile artık işe yaramaz. Sonra history'yi temizle. `git rm` ya da sonraki bir commit'te silmek onu history'den kaldırmaz. Bunun için `git filter-repo` veya `BFG Repo-Cleaner` kullan (git, eski `filter-branch` komutunu artık önermiyor). Bu işlem commit hash'lerini değiştirir, herkesin depoyu yeniden clone etmesi gerekir.
 {{< /accordion >}}
 
 {{< scenario label="Senaryo: AWS Anahtarı Sızıntısı" >}}
-Bir geliştirici, AWS access key'i kod içinde bırakıp GitHub public reposuna pushladı. 4 dakika sonra otomatik bir bot, anahtarı tespit etti. Bot, anahtarla AWS API'sine bağlandı, 50 EC2 instance (büyük sunucu) açtı ve kripto para madenciliği başlattı. 6 saat sonra AWS alarm verdiğinde fatura 14.000 dolardı. Çözüm: AWS console'dan anahtarı iptal et (1 dakika), instance'ları kapat (5 dakika), AWS support'a başvur (fatura affı için). Ama daha önemlisi: pre-commit hook ile bunu en baştan engellemek. Secret tarama araçları, bu senaryoyu commit aşamasında durdururdu.
+Bir geliştirici, AWS access key'i kod içinde bırakıp GitHub public reposuna pushladı. 4 dakika sonra otomatik bir bot, anahtarı tespit etti. Bot, anahtarla AWS API'sine bağlandı, 50 EC2 instance (büyük sunucu) açtı ve kripto para madenciliği başlattı. 6 saat sonra AWS alarm verdiğinde fatura 14.000 dolardı. Çözüm: AWS console'dan anahtarı iptal et (1 dakika), bütün bölgelerdeki instance'ları kapat (5 dakika), CloudTrail'de saldırganın yeni kullanıcı veya anahtar açıp açmadığına bak ve varsa sil, AWS Support'a başvur (faturada indirim istemek için). En iyisi bunu baştan önlemek: secret tarayan bir pre-commit hook, bu senaryoyu commit aşamasında durdururdu.
 {{< /scenario >}}
 
 {{< checklist title="Kriptografi ve Secret Yönetimi Kontrol Listesi" >}}

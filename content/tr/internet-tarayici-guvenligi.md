@@ -9,14 +9,14 @@ hero: '/img/hero/internet-tarayici-guvenligi.webp'
 
 İnternet tarayıcısı (Chrome, Safari, Firefox, Edge) sadece web sayfası göstermez. Geçmişini kaydeder, parolalarını hatırlar, konumunu bilir, alışkanlıklarını öğrenir ve bunları sitelerle paylaşır. Çoğu kullanıcı bu ayarlara hiç girmez. Oysa birkaç dakikalık ayar, seni çoğu saldırıdan korur.
 
-**Özlü kural:** Tarayıcın, İnternetin gözüdür. Gözünü ne kadar korursan o kadar iyi görürsün.
+**Özlü kural:** Tarayıcını güncel tut, eklentiyle doldurma, bir şey yazmadan önce adresi oku.
 
 ## 8.1 Doğru Tarayıcı Seçimi
 
-- **Öneri:** Firefox veya Brave kullan. Chrome yaygın ama Google'a çok veri gönderir. Safari (iPhone/Mac) ortalamadır.
+- **Öneri:** Firefox veya Brave kullan. Chrome yaygındır ve güvenlik düzeltmelerini hızlı alır, ama Google'a çok veri gönderir. Safari (iPhone/Mac) ikisinin arasındadır.
 - **Neden:** Her tarayıcı senin hakkında veri toplar. Ama bazıları daha az toplar, bazıları reklam takibini varsayılan olarak engeller.
 - **Yap:** Kullandığın tarayıcıyı güncel tut. Eski tarayıcılar bilinen açıklarla saldırıya uğrar.
-- **Güvenlik odaklı tarayıcı:** Firefox Focus (iOS/Android) gizlilik odaklıdır, her kapatışta geçmişi temizler.
+- **Hızlı ve gizli aramalar için:** Firefox Focus (iOS/Android) takip kodlarını engeller, tek dokunuşla tüm oturumu siler.
 
 ## 8.2 HTTPS ve Kilit Simgesi
 
@@ -35,7 +35,7 @@ hero: '/img/hero/internet-tarayici-guvenligi.webp'
 - **Kural:** Az eklenti, az risk. Her eklenti tarayıcına ekstra bir kapı açar.
 - **Yap:** Sadece gerçekten ihtiyacın olan eklentileri yükle. Eklenti sayısı 5'i geçmesin.
 - **Yapma:** "Tarayıcını hızlandırır", "İndirim bulur", "Video indirir" gibi bilinmeyen eklentilere güvenme. Çoğu veri toplar veya reklam enjekte eder.
-- **Yap:** Eklentileri düzenli kontrol et. Kullanmadıklarını kaldır.
+- **Yap:** Eklentileri düzenli kontrol et. Kullanmadıklarını kaldır. İyi bir eklenti başkasına satılıp kötüye dönebilir.
 - **Önerilen eklentiler:** uBlock Origin (reklam engelleyici; Chrome artık desteklemiyor, orada uBlock Origin Lite kullan), Bitwarden (parola yöneticisi).
 - **Yap:** Tarayıcının ayarlarından "Yalnızca HTTPS" / "Her zaman güvenli bağlantı kullan" seçeneğini aç. Bunun için artık eklenti gerekmez.
 
@@ -61,16 +61,17 @@ hero: '/img/hero/internet-tarayici-guvenligi.webp'
 
 ## 8.5 Gizli Sekme ve Geçmiş Yönetimi
 
-- **Gizli sekme:** Tarayıcının "gizli" veya "misafir" modu, geçmişini ve çerezleri kaydetmez. Ama seni tamamen görünmez yapmaz. İnternet servis sağlayıcın ve ziyaret ettiğin siteler seni yine görür.
+- **Gizli sekme:** Tarayıcının "gizli" modu, pencereyi kapattığında geçmişini ve çerezleri saklamaz. Ama seni tamamen görünmez yapmaz. İnternet servis sağlayıcın ve ziyaret ettiğin siteler seni yine görür.
 - **Yap:** Ortak bilgisayar kullanıyorsan (kütüphane, iş yeri, sandık) mutlaka gizli sekme kullan.
-- **Yapma:** Gizli sekmenin seni tamamen koruduğunu sanma. Girdiğin siteler, İnternet sağlayıcın ve ağ yöneticisi seni yine görebilir.
+- **Yapma:** Gizli sekmenin seni tamamen koruduğunu sanma. Yalnızca o cihazdaki izi temizler, fazlasını yapmaz.
 - **Yap:** Tarayıcı geçmişini düzenli temizle. Haftada bir eski kayıtları sil.
 
 ## 8.6 Reklam Engelleyici Kullanımı
 
-- **Neden:** Reklamlar sadece can sıkıcı değil, tehlikelidir de. Bazı reklamlar virüs yayar, sahte indirme butonları gösterir, seni dolandırıcılık sitelerine yönlendirir.
+- **Neden:** Reklamlar sadece can sıkıcı değil, tehlikelidir de. Bazı reklamlar virüs yayar, sahte indirme butonları gösterir, seni dolandırıcılık sitelerine yönlendirir. Arama motorunda gerçek sonuçların üstünde, bankan veya bilinen bir uygulama gibi görünen sahte reklamlar da çıkar.
 - **Yap:** uBlock Origin eklentisini kur (Chrome'da uBlock Origin Lite). Bu eklenti reklamları, takip kodlarını ve kötü amaçlı içerikleri engeller.
 - **Yap:** Mobil tarayıcında da reklam engelleyici kullan (Brave tarayıcıda varsayılan olarak var).
+- **Yapma:** Bildirim göndermek isteyen siteye düşünmeden "İzin ver" deme. Sahte virüs uyarıları çoğu zaman bu yoldan gelir. Verdiysen tarayıcı ayarlarında Bildirimler bölümünden o siteyi kaldır.
 
 ## 8.7 Otomatik Doldurma ve Parola Yönetimi
 
@@ -78,6 +79,7 @@ hero: '/img/hero/internet-tarayici-guvenligi.webp'
 - **Yap:** Bunun yerine Bitwarden gibi bir parola yöneticisi (password manager) kullan. (bkz. Hesap ve Parola Güvenliği)
 - **Yap:** Tarayıcıda kayıtlı eski parolaları temizle.
 - **Yapma:** "Otomatik doldur" ile kredi kartı bilgilerini tarayıcıda saklama.
+- **İşe yarayan bir uyarı:** Parola yöneticisi parolanı yalnızca kaydettiğin sitede doldurur. Bankana benzeyen bir sayfada sessiz kalıyorsa dur, adresi yeniden oku.
 
 {{< scenario label="Senaryo: Ortak Bilgisayarda Girilen Hesap" >}}
 Seçim günü sandıkta görevlisin. Sandık sonuçlarını girmek için okuldaki ortak bilgisayarı kullanman gerekiyor. Bilgisayarın tarayıcısında bir sürü kayıtlı parola var, önceki kullanıcılardan kalma. Sen kendi hesabına giriş yapıyorsun, işin bitiyor. Ama tarayıcı "Parolanı kaydedeyim mi?" diye soruyor. "Hayır" de. İşin bitince hem hesabından çıkış yap, hem de tarayıcının geçmişini temizle. Gizli sekme kullan: geçmiş ve çerezler tarayıcıda kalmaz. Ama bilgisayarda casus yazılım (spyware) varsa gizli sekme seni korumaz. Mümkünse kendi cihazını kullan.
@@ -85,16 +87,16 @@ Seçim günü sandıkta görevlisin. Sandık sonuçlarını girmek için okuldak
 
 **Gerçek olay:** 2022'de güvenlik şirketi McAfee, toplam 1,4 milyon kez yüklenmiş beş zararlı Chrome eklentisi buldu. En çok yüklenenler "Netflix Party" adını taşıyordu. Eklentiler masum görünüyordu ama arka planda girilen siteleri izliyor ve alışverişlerden haksız komisyon almak için çerezlere müdahale ediyordu. Ders: Bilinmeyen eklentilere güvenme, eklenti sayısını az tut.
 
-**Benzetme:** Tarayıcı, evinin penceresidir. Perdeyi ne kadar açarsan o kadar çok şey görürsün ama o kadar çok görünürsün. Eklentiler ise pencereye taktığın ekstra aksesuarlardır. Her biri farklı bir iş yapar ama fazlası pencereyi kapatır, görüşünü bozar. Az ve öz olan en iyisidir.
+**Benzetme:** Tarayıcı, evinin penceresidir. Perdeyi ne kadar açarsan o kadar çok şey görürsün ama o kadar çok görünürsün. Eklentiler ise pencereye taktığın ekstra aksesuarlardır. Her biri bir işe yarar, ama fazlasını takarsan içeriyi kimin izlediğini göremezsin.
 
 {{< checklist title="Tarayıcı Güvenliği Kontrol Listesi" >}}
 - Tarayıcının en güncel sürümünü kullanıyorsun
 - Üçüncü taraf çerezleri engellendi
 - Takip koruması açık
 - Reklam engelleyici (uBlock Origin) kurulu (Chrome'da uBlock Origin Lite)
-- Tarayıcıda kayıtlı parola yok (parola yöneticisi kullan)
+- Tarayıcıda kayıtlı parola yok (parola yöneticisi kullanıyorsun)
 - Eklenti sayısı 5 veya altında
-- Otomatik doldurma kapalı
+- Kart bilgilerin otomatik doldurmada kayıtlı değil
 - Tarayıcı geçmişi haftada bir temizleniyor
 {{< /checklist >}}
 
@@ -103,7 +105,7 @@ Hayır. Gizli sekme sadece senin cihazında geçmiş ve çerez kaydetmez. Ama İ
 {{< /accordion >}}
 
 {{< accordion question="Tarayıcının parola kaydetme özelliği güvenli mi?" id="tarayici-sifre-kaydetme" >}}
-Ayrı bir parola yöneticisi daha iyidir. Chrome, Safari veya Edge'ın yerleşik parola kaydetme özelliği, bilgisayarına fiziksel erişimi olan birine tüm parolalarını açar. Cihazının kilidi açıksa veya kilit parolanı biliyorsa kayıtlı parolaları görebilir ya da hesaplarına doğrudan girebilir. Bunun yerine Bitwarden gibi bağımsız bir parola yöneticisi kullan. Parola yöneticisi, parolalarını tek bir ana parola arkasında şifreli saklar.
+Ayrı bir parola yöneticisi daha iyidir. Chrome, Safari veya Edge'ın yerleşik parola kaydetme özelliği, bilgisayarına fiziksel erişimi olan birine tüm parolalarını açar. Cihazının kilidi açıksa veya kilit parolanı biliyorsa kayıtlı parolaları görebilir ya da hesaplarına doğrudan girebilir. Bunun yerine Bitwarden gibi bağımsız bir parola yöneticisi kullan. Parola yöneticisi, parolalarını tek bir ana parola arkasında şifreli saklar ve birkaç dakika sonra kendini kilitleyebilir. Yine de cihazı yalnız sen kullanıyorsan tarayıcıya kaydetmek, her yerde aynı parolayı kullanmaktan çok daha güvenlidir.
 {{< /accordion >}}
 
 {{< accordion question="Hangi tarayıcıyı kullanmalıyım?" id="tarayici-secim" >}}

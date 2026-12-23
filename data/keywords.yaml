@@ -1,0 +1,20 @@
+# Aramada sayfayı öne çıkaran, okurun kendi ağzıyla yazdığı sözcükler. Sayfada görünmez.
+hesap-parola: { tr: 'şifre şifremi unuttum şifre değiştirme doğrulama kodu edevlet', en: 'login passcode verification code 2fa mfa' }
+cevrimici-dolandiricilik: { tr: 'dolandırıldım dolandırıcı kandırıldım param gitti sahte site sahte ilan', en: 'scammed fraud got scammed fake website' }
+guvenli-odeme: { tr: 'banka kartı kredi kartı kart kopyalandı kartımdan para çekildi', en: 'credit card stolen card bank' }
+hesap-calma: { tr: 'hesabım çalındı hacklendim hesabıma girilmiş instagram whatsapp hesabım', en: 'i was hacked account stolen instagram whatsapp' }
+calinti-kayip: { tr: 'telefonum çalındı telefonum kayboldu telefonumu kaybettim', en: 'my phone was stolen lost my phone' }
+tehdit-santaj: { tr: 'tehdit ediliyorum şantaj yapıyorlar', en: 'being threatened blackmailed' }
+santaj-ve-kriz: { tr: 'şantaj fotoğrafımı yayacak çıplak fotoğraf', en: 'sextortion nudes intimate images' }
+siber-zorbalik-ve-dijital-siddet: { tr: 'taciz ediliyorum hakaret ısrarlı mesaj', en: 'harassment bullying stalking' }
+takip-edilmek: { tr: 'takip ediliyorum konumum airtag eşim telefonumu izliyor', en: 'being tracked location airtag stalkerware' }
+casus-yazilim-teshisi: { tr: 'telefonum dinleniyor mu telefonum izleniyor mu', en: 'is my phone tapped spyware check' }
+virus-ve-kotu-amacli-yazilimlar: { tr: 'virüs bulaştı bilgisayarım yavaşladı fidye', en: 'infected ransomware trojan' }
+veri-paylasimi: { tr: 'kimlik fotokopisi dosya gönderme', en: 'send files id copy' }
+ag-ve-wifi-guvenligi: { tr: 'modem ayarları vpn', en: 'router vpn' }
+yasal-haklar: { tr: 'polis şikayet savcılık suç duyurusu 155 112 avukat', en: 'police report complaint lawyer' }
+dezenformasyon: { tr: 'yalan haber sahte haber teyit', en: 'fake news fact check' }
+yapay-zeka-tehditleri: { tr: 'chatgpt ses taklidi', en: 'chatgpt voice cloning' }
+sosyal-muhendislik: { tr: 'oltalama phishing sahte arama sahte sms qr kod', en: 'phishing fake call smishing qr code' }
+gazeteciler: { tr: 'gazeteci basın kaynak koruma', en: 'press reporter source protection' }
+kucuk-isletme: { tr: 'esnaf dükkan', en: 'shop small company' }

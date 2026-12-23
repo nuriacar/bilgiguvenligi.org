@@ -26,7 +26,7 @@ Example: if your phone has no screen lock, anyone who finds it can open your mes
 
 Nobody has changed the information behind your back. When you send someone a document, they should be able to check that it's the same one you sent. When integrity breaks down, someone can send messages in your name, quietly change a document or delete the record of a payment.
 
-Example: you email an invoice, and the account number on it's still the one you typed when it arrives. That's integrity.
+Example: you email an invoice, and the account number on it is still the one you typed when it arrives. That's integrity.
 
 ### Availability
 
@@ -110,7 +110,7 @@ It usually comes in through a fake app or a bad link, or someone who had your ph
 {{< accordion question="Are a password and encryption the same thing?" id="password-vs-encryption" >}}
 No. A **password** is a secret that proves to a system that you are you. It's what you type to sign in to your email. **Encryption** turns data into something unreadable for anyone without the key. The "end-to-end encryption" in a messaging app isn't a password. It means that only you and the person you're writing to can read the messages.
 
-The two work at different points. A site can have a strong password and still store your data unencrypted, and a chat can be encrypted while anyone holding your unlocked phone can read it. In short, a password controls **who gets in**, and encryption protects **the data itself**. You need both.
+The two work at different points. You can have a strong password on a site that stores your data unencrypted, and a chat can be encrypted while anyone holding your unlocked phone can read it. In short, a password controls **who gets in**, and encryption protects **the data itself**. You need both.
 {{< /accordion >}}
 
 ## 1.5 Good Habits
@@ -159,8 +159,8 @@ These are the most common mistakes, and they do real damage:
 {{< checklist title="Daily Security Checklist" >}}
 - Check for unexpected notifications or sign-in alerts
 - Verify the sender before tapping a link
-- Never share a password
-- Keep sensitive tasks off public Wi-Fi
+- Keep your passwords to yourself
+- Do sensitive tasks on mobile data or your own network
 - Turn off Bluetooth and location when not in use
 - Check for app updates
 {{< /checklist >}}
@@ -170,7 +170,7 @@ These are the most common mistakes, and they do real damage:
 **The attack chain:** WannaCry worked in three steps. First, it used an exploit called EternalBlue, developed by the US National Security Agency (NSA) and later leaked, which targeted a flaw in the Windows file-sharing protocol. Second, once inside, the ransomware encrypted the files on the computer and went looking for other machines that hadn't been updated. Third, it demanded $300 in Bitcoin and threatened to delete the files if the victim didn't pay. It also deleted the local backup copies Windows keeps on the same machine. The lesson: install updates right away, and keep a backup that isn't connected to your computer.
 
 {{< scenario label="Scenario: Putting the concepts to work" >}}
-You're on your way to work. A notification appears on your phone: "New sign-in to your Google Account from an unknown device." What do you do? Someone who has read this page thinks like this: "This is a sign of a threat. The vulnerability: my password may have leaked. The risk: I could lose the account. I'll open my account settings myself instead of tapping the link in the message, change my password, turn on two-factor authentication and check recent sign-ins." That's how these words show up in everyday life. If you know them, you know when to act.
+You're on your way to work. A notification appears on your phone: "New sign-in to your Google Account from an unknown device." What do you do? Someone who has read this page thinks like this: "This is a sign of a threat. The vulnerability: my password may have leaked. The risk: I could lose the account. I'll open my account settings myself instead of tapping the link in the message, change my password, sign out of all devices, turn on two-factor authentication and check recent sign-ins." That's how these words show up in everyday life. If you know them, you know when to act.
 {{< /scenario >}}
 
 **Think of it this way:** Information security is like locking your front door at night. You may live on a quiet street, and it takes two seconds, but you sleep better knowing it's done. The lock keeps out the burglar, and it keeps out the doubt as well.

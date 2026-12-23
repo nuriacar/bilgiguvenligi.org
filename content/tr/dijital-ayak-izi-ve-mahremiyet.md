@@ -1,15 +1,15 @@
 ---
 title: 'Dijital Ayak İzi ve Mahremiyet'
-description: 'İnternette bıraktığın izler, veri toplama, profilleme, gizlilik ve çevrimiçi mahremiyetini koruma.'
+description: 'İnternette bıraktığın izler, onları kimin topladığı, nasıl azaltacağın ve verilerin üzerindeki KVKK hakların.'
 lastmod: 2026-12-23
 hero: '/img/hero/dijital-ayak-izi-ve-mahremiyet.webp'
 ---
 
 Bir sabah uyandın ve telefonunda bir reklam gördün. Dün akşam arkadaşınla konuştuğun bir ürünün reklamıydı. "Telefon beni dinliyor" diye düşündün. Belki dinlemiyordur ama kesin olan bir şey var: her tıklaman, her araman, her beğeni, her gezdiğin sayfa, her izlediğin video kaydediliyor. Bu kayıtlardan oluşan bir dosyan var. O dosyada senin hakkında senin bilmediğin kadar çok şey var.
 
-Buna dijital ayak izi denir. İnternette bıraktığın her iz, seni tanımlayan bir parçadır. Zamanla bu parçalar birleşir ve ortaya senin dijital bir kopyan çıkar. O kopya senin kadar değerlidir - bazen senden daha değerli.
+Buna dijital ayak izi denir. İnternette bıraktığın her iz, seni tanımlayan bir parçadır. Zamanla bu parçalar birleşir ve ortaya senin dijital bir kopyan çıkar. O kopya para eder, ama parayı kazanan sen değilsin.
 
-**Özlü kural:** İnternette her adımın bir iz bırakır. O izleri bilerek yürü.
+**Özlü kural:** İnternette her adımın bir iz bırakır. Bunu bilerek yürü.
 
 ## 14.1 Dijital Ayak İzi Nedir?
 
@@ -47,7 +47,7 @@ Telefonunda bir uygulama kullanıyorsun. O uygulama, senin kim olduğunu, nerede
 - **Tarayıcı değiştir:** Firefox veya Brave kullan. Bunlar varsayılan olarak takip kodlarını engeller.
 - **Sosyal medya ayarları:** Profillerini gizli yap. Paylaşımlarını sadece tanıdıkların görsün.
 - **Çerezleri (cookie) temizle:** Tarayıcı ayarlarından çerezleri düzenli sil. Haftada bir yap.
-- **Gereksiz uygulamaları sil:** Kullanmadığın uygulamaları telefonundan sil. Her uygulama bir veri toplama noktasıdır.
+- **Gereksiz uygulamaları sil:** Kullanmadığın uygulamaları telefonundan sil. Her uygulama bir veri toplama noktasıdır. Silmeden önce hesabını kapat, yoksa verin onlarda kalır.
 - **Konum paylaşımını kapat:** Fotoğraf çekerken konum eklemeyi kapat. Sosyal medyada konum etiketi kullanma.
 - **Sanal kart kullan:** Alışverişlerinde banka kartın yerine sanal kart kullan. Her siteye gerçek kart bilgini verme.
 
@@ -68,13 +68,32 @@ Telefonunda bir uygulama kullanıyorsun. O uygulama, senin kim olduğunu, nerede
 - **Kendini arat:** Google'da adını ve soyadını ara. Çıkan sonuçları kontrol et. Neler var, neler yok?
 - **Google Uyarıları kur:** Kendi adın için uyarı kur. Biri senin hakkında yeni bir şey yayınlarsa haberin olsun.
 - **Sosyal medyada adını ara:** Sahte hesap var mı kontrol et.
-- **Veri brokerlarından çıkış:** Bazı siteler (örneğin `whitepages.com`) kişisel bilgilerini yayınlar. Bu sitelere başvurarak bilgilerini kaldırabilirsin.
+- **Veri brokerlarından çıkış:** Bazı siteler (örneğin ABD'deki `whitepages.com`) kişisel bilgileri yayınlar. Bu sitelere başvurup bilgilerini kaldırtabilirsin.
 
 ## 14.6 Çocukların Ayak İzi
 
 - **Kural:** Çocuğunun fotoğraflarını sosyal medyada paylaşmadan önce düşün. O fotoğraf bir gün çocuğunun karşısına çıkabilir.
 - **Yapma:** Çocuğunun okulunu, adresini, günlük rutinini paylaşma.
-- **Yap:** Çocuğunun fotoğraflarını paylaşırken yüzünü kapat veya siluet kullan. (bkz. [Aile Üyelerinin Hedef Alınması](/tr/aile-guvenlik/), 33.7)
+- **Yap:** Çocuğunun fotoğraflarını paylaşırken yüzünü kapat veya siluet kullan. (bkz. [Aile Üyelerinin Hedef Alınması](/tr/aile-guvenlik/), 34.7)
+
+## 14.7 Verilerin Üzerindeki Hakların
+
+Bir şirket veya kurum senin verini tutuyorsa ona sorabilirsin, cevap vermek zorundadır. KVKK'nın (6698 sayılı Kişisel Verilerin Korunması Kanunu) 11. maddesi sana şu hakları verir:
+
+- Verinin işlenip işlenmediğini, ne için kullanıldığını ve kimlere aktarıldığını öğrenmek
+- Yanlış veya eksik verinin düzeltilmesini istemek
+- Şartları oluştuğunda verinin silinmesini veya yok edilmesini istemek
+- Yalnızca otomatik analizle aleyhine çıkan bir sonuca itiraz etmek
+- Hukuka aykırı işleme yüzünden zarar gördüysen zararının giderilmesini istemek
+
+**Nasıl yapılır:**
+
+1. Şirketin aydınlatma metninde başvuru adresini bul. Ne istediğini yaz: "KVKK madde 11 uyarınca hakkımda hangi verileri tuttuğunuzu bildirin."
+2. Başvurunun tarihini ve bir kopyasını sakla. Gerekenden fazla kimlik bilgisi gönderme.
+3. En geç 30 gün içinde cevap vermeleri gerekir. Başvuru kural olarak ücretsizdir.
+4. Reddederlerse, cevap yetersizse veya hiç gelmezse [Kişisel Verileri Koruma Kurulu'na](https://www.kvkk.gov.tr) şikayet et. Süren, cevabı öğrendiğin günden itibaren 30, her durumda başvurundan itibaren 60 gündür. Önce şirkete başvurmadan Kurul'a gidemezsin.
+
+Avrupa Birliği'nde bir şirketle işin varsa GDPR (Avrupa'nın veri koruma kanunu) benzer haklar tanır. Bu hakların sınırları da vardır: örneğin bankan, kanunun saklamasını istediği kayıtları silmez. (bkz. [Yasal Haklar ve Başvuru Yolları](/tr/yasal-haklar/))
 
 **Benzetme:** Dijital ayak izin (digital footprint), kumsalda yürürken bıraktığın ayak izlerine benzer. Gelgit geldiğinde çoğu iz silinir ama bazıları kalıcı olur. İnternette de bıraktığın izlerin çoğu kalıcıdır. O yüzden kumsalda yürür gibi dikkatli adım at.
 
@@ -91,7 +110,7 @@ Hayır. Gizli mod sadece tarayıcı geçmişini senin bilgisayarında kaydetmez.
 {{< /accordion >}}
 
 {{< accordion question="Verilerim daha önce sızdırılmış mı?" id="haveibeenpwned" >}}
-haveibeenpwned.com sitesine gir, e-posta adresini yaz. Sitede hangi veri sızıntılarında adresin ele geçirildiğini görebilirsin. Eğer listede varsa, o hizmetlerdeki parolalarını hemen değiştir. Bu site güvenli ve saygın bir güvenlik araştırmacısı (Troy Hunt) tarafından işletiliyor.
+haveibeenpwned.com sitesine gir, e-posta adresini yaz. Sitede hangi veri sızıntılarında adresin ele geçirildiğini görebilirsin. Eğer listede varsa, o hizmetlerdeki parolalarını ve aynı parolayı kullandığın diğer yerleri hemen değiştir. Siteyi saygın bir güvenlik araştırmacısı olan Troy Hunt işletiyor. Listede yoksan bu iyi bir işaret ama kesin güvence değil: her sızıntı bilinmez.
 {{< /accordion >}}
 
 {{< checklist title="Dijital Ayak İzi Azaltma Kontrol Listesi" >}}
@@ -111,3 +130,4 @@ haveibeenpwned.com sitesine gir, e-posta adresini yaz. Sitede hangi veri sızın
 - [Çocukların Dijital Güvenliği](/tr/cocuk-dijital-guvenlik/)
 - [Aile Güvenliği](/tr/aile-guvenlik/)
 - [İnternet Tarayıcı Güvenliği](/tr/internet-tarayici-guvenligi/)
+- [Yasal Haklar ve Başvuru Yolları](/tr/yasal-haklar/)

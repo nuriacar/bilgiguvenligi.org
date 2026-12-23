@@ -7,7 +7,7 @@ hero: '/img/hero/yedekleme-ve-veri-kurtarma.webp'
 
 Telefonun bir sabah açılmıyor. Ekran karardı, siyah bir levha gibi duruyor. Ya da bir mesaj geldi: "Dosyalarına erişim engellendi, 500 dolar Bitcoin gönder." Belki de telefonunu düşürdün, cam kırıldı, bir daha açılmadı. O an aklına gelen ilk şey: "Fotoğraflarım, mesajlarım, notlarım, rehberim... Hepsi gitti mi?"
 
-Evet, hepsi gidebilir. Ama gitmek zorunda değil. Bir yedeğin varsa, hiçbir şey kaybolmaz. Yedekleme, dijital hayatının sigortasıdır. Her gün kullanıyorsun, farkında değilsin. Ama sigortanın ne zaman işe yaradığını ancak kaza olunca anlarsın.
+Evet, hepsi gidebilir. Ama gitmek zorunda değil. Çalışan bir yedeğin varsa kaybettiğin yalnızca bir telefon olur. Yedekleme, dijital hayatının sigortasıdır. Bir kere kurarsın, unutursun. Değerini ancak kaza olunca anlarsın.
 
 **Özlü kural:** Yedeği olmayan veri, kaybolmayı bekleyen veridir.
 
@@ -33,14 +33,14 @@ Evet, hepsi gidebilir. Ama gitmek zorunda değil. Bir yedeğin varsa, hiçbir ş
 
 ### iPhone Yedekleme
 
-- **iCloud Yedekleme:** Ayarlar > [Adın] > iCloud > iCloud Yedekleme > Aç. Otomatik yedek alır. Kolay ama bulut riski var: hesabın ele geçirilirse yedeğin de gider.
-- **Bilgisayara Yedekleme (Finder/iTunes):** Telefonu bilgisayara bağla, Finder'da telefonu seç, "Bu bilgisayara yedekle" seç. "Yerel yedeklemeyi şifrele" seçeneğini işaretle. En güvenlisi.
+- **iCloud Yedekleme:** Ayarlar > [Adın] > iCloud > iCloud Yedekleme > Aç. Otomatik yedek alır. Kolay ama bulut riski var: hesabın ele geçirilirse yedeğine de ulaşabilirler. Daha sağlamını istersen iCloud ayarlarında "Gelişmiş Veri Koruma"yı aç: yedeklerini senden başkası açamaz. Ama kurtarma yöntemlerini kaybedersen Apple da yardım edemez.
+- **Bilgisayara Yedekleme (Finder/iTunes):** Telefonu bilgisayara bağla, Finder'da telefonu seç, "Bu bilgisayara yedekle" seç. "Yerel yedeklemeyi şifrele" seçeneğini işaretle. En güvenlisi budur. Parolayı kaybetme: onsuz yedek açılmaz.
 
 ### Android Yedekleme
 
-- **Google Yedekleme:** Ayarlar > Google > Yedekleme > Aç. Uygulama verileri, arama geçmişi, ayarlar yedeklenir.
+- **Google Yedekleme:** Ayarlar > Google > Tüm hizmetler > Yedekleme > Aç. Uygulama verileri, arama kayıtları, rehber, mesajlar ve ayarlar yedeklenir.
 - **Google Fotoğraflar:** Fotoğrafların otomatik olarak buluta yedeklenir.
-- **Harici Diske Yedekleme:** Telefonu bilgisayara bağla, dosyaları kopyala. En güvenli yöntem.
+- **Harici Diske Yedekleme:** Telefonu bilgisayara bağla, dosyaları kopyala. Disk şifreliyse en güvenli yöntem budur.
 
 {{< alert level="warning" >}}
 Bulut yedekleme pratiktir ama risklidir. Hesabın ele geçirilirse tüm yedeğin sızabilir. Kamu görevlileri ve siyasetçiler için fiziksel, şifreli harici diske yedekleme daha güvenlidir.
@@ -57,7 +57,7 @@ Bulut yedekleme pratiktir ama risklidir. Hesabın ele geçirilirse tüm yedeğin
 <tr><td>iCloud yedekleme</td><td>Otomatik, kolay</td><td>Orta</td><td>Hesap ele geçirilirse arşiv sızar</td></tr>
 <tr><td>iTunes/Finder yedekleme</td><td>Manuel işlem</td><td>Yüksek</td><td>Parola koymak şart</td></tr>
 <tr><td>Google yedekleme</td><td>Otomatik</td><td>Orta</td><td>Google hesabına bağlı</td></tr>
-<tr><td>Harici disk</td><td>Manuel</td><td>Çok yüksek</td><td>Fiziksel kayıp riski</td></tr>
+<tr><td>Harici disk</td><td>Manuel</td><td>Çok yüksek (şifreliyse)</td><td>Kaybolabilir, çalınabilir, bozulabilir</td></tr>
 <tr><td>Bulut (şifreli)</td><td>Karmaşık</td><td>Yüksek</td><td>Doğru araç gerek (Cryptomator)</td></tr>
 </tbody>
 </table>
@@ -65,7 +65,7 @@ Bulut yedekleme pratiktir ama risklidir. Hesabın ele geçirilirse tüm yedeğin
 ## 19.4 Bilgisayar Yedekleme
 
 - **Windows:** Başlat menüsünde "Dosya Geçmişi" diye ara, harici diski seç ve aç. Veya harici diske manuel kopyala.
-- **Mac:** Time Machine ile harici diske düzenli yedekleme. Sistem Ayarları > Time Machine > Yedekleme Diskini Seç.
+- **Mac:** Time Machine ile harici diske düzenli yedekleme. Sistem Ayarları > Genel > Time Machine'den yedekleme diskini ekle, şifreleme seçeneğini işaretle.
 - **Kural:** Bilgisayar yedeğini de şifrele. Şifresiz harici disk bulan herkes verilerine erişebilir.
 
 ## 19.5 Yedek Testi ve Geri Yükleme
@@ -80,11 +80,11 @@ Telefonun elinden kaydı, yere düştü. Ekran kırıldı, telefon açılmıyor.
 
 ## 19.6 Veri Kurtarma Araçları
 
-- **Silinen dosyalar:** Bir dosyayı sildikten sonra hemen yeni bir şey yazma. Silinen dosyalar tamamen gitmez, üzerine yeni veri yazılana kadar kurtarılabilir.
-- **Android:** DiskDigger gibi uygulamalar silinen bazı fotoğrafları kurtarabilir. Köklenmemiş telefonda sonuç sınırlıdır; sırf bunun için telefonunu kökleme.
+- **Silinen dosyalar:** Cihazı kullanmayı hemen bırak. Birçok diskte silinen dosya, üzerine yeni veri yazılana kadar durur. Yeni telefonlarda ve SSD'lerde bu süre çok kısa olabilir, buna güvenme.
+- **Android:** Önce Google Fotoğraflar'ın veya Galeri'nin çöp kutusuna bak. DiskDigger gibi uygulamalar silinen bazı fotoğrafları kurtarabilir. Köklenmemiş telefonda sonuç sınırlıdır; sırf bunun için telefonunu kökleme.
 - **iPhone:** Silinen fotoğraflar "Son Silinenler" albümünde 30 gün kalır.
-- **Bilgisayar:** Recuva (Windows) veya TestDisk ile silinen dosyalar kurtarılabilir.
-- **Kural:** Profesyonele ihtiyacın varsa veri kurtarma firmalarına başvur. Ama çok pahalı olabilir.
+- **Bilgisayar:** Önce Çöp Kutusu'na, sonra bulut hizmetinin çöp klasörüne bak. Olmazsa Recuva (Windows) veya TestDisk ve PhotoRec bazı dosyaları kurtarabilir. Programı, kurtarmaya çalıştığın diske değil başka bir diske kur.
+- **Kural:** Veri gerçekten önemliyse kendin denemeyi bırak, veri kurtarma firmasına git. Çok pahalı olabilir, önce fiyatı sor.
 
 **Benzetme:** Yedekleme, bir kitabın fotokopisini çekip ayrı bir yerde saklamak gibidir. Kitap yanarsa, ıslanırsa veya kaybolursa fotokopiden tekrar başabilirsin. Fotokopi yoksa kitap gerçekten kaybolur.
 
@@ -104,7 +104,7 @@ Telefonun elinden kaydı, yere düştü. Ekran kırıldı, telefon açılmıyor.
 {{< /accordion >}}
 
 {{< accordion question="Fidye yazılımı yedeğimi de şifreler mi?" id="fidye-yedek" >}}
-Yedeklerin aynı bilgisayarda veya sürekli bağlı bir harici diskteyse, evet. Fidye yazılımı (ransomware) bağlı tüm sürücüleri şifreler. Bundan korunmak için: 1) Yedek diskin kullanmadığın zaman bilgisayardan ayrı olsun. 2) Bulut yedeklemeyi de kullan ama farklı bir hesapla. 3) Çevrimdışı yedek her zaman en güvenli seçenektir. Saldırgan ulaşamadığı yedeğe dokunamaz.
+Yedeklerin aynı bilgisayarda veya sürekli bağlı bir harici diskteyse, evet. Fidye yazılımı (ransomware) bağlı tüm sürücüleri şifreler. Bundan korunmak için: 1) Yedek diskin kullanmadığın zaman bilgisayardan ayrı olsun. 2) Bulut yedeklemeyi de kullan ama farklı bir hesapla ve sürüm geçmişi açık olsun (eski kopyaya dönebilmek için). 3) Çevrimdışı yedek her zaman en güvenli seçenektir. Saldırgan ulaşamadığı yedeğe dokunamaz.
 {{< /accordion >}}
 
 ## İlgili Bölümler

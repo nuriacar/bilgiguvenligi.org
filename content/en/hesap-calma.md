@@ -75,7 +75,7 @@ Type these addresses into your browser yourself. Don't use links from messages o
 <tbody>
 <tr><td>Facebook</td><td>facebook.com/hacked</td></tr>
 <tr><td>Instagram</td><td>instagram.com/hacked</td></tr>
-<tr><td>WhatsApp</td><td>Register again with your number and enter the 6-digit code. This signs the other person out</td></tr>
+<tr><td>WhatsApp</td><td>Register again with your number and enter the 6-digit code. This signs the other person out. If it asks for a PIN you didn't set, wait 7 days and try again</td></tr>
 <tr><td>X (Twitter)</td><td>help.x.com, "Help with my compromised account"</td></tr>
 <tr><td>Google (Gmail)</td><td>accounts.google.com/signin/recovery</td></tr>
 <tr><td>Microsoft (Outlook)</td><td>account.live.com/acsr</td></tr>

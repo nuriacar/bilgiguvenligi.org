@@ -7,11 +7,11 @@ hero: '/img/hero/obje-el-sikisma.webp'
 
 2021'de Codecov adlı bir CI/CD aracı tedarik zinciri saldırısına uğradı. Saldırgan, Codecov'un betiğini değiştirdi ve onu kullanan şirketlerin pipeline'larından gizli anahtarları çaldı. Saldırı yaklaşık 2 ay fark edilmedi. Ders: pipeline'ında güvenlik testi olabilir ama pipeline'ın kendisi de korunmalı.
 
-Güvenli kod yazmak yetmez. Yazılan kodun güvenli olduğunu otomatik olarak kanıtlamak da şarttır. DevSecOps, güvenliği geliştirme sürecinin doğal bir parçası yapar: geliştirici kod yazarken, CI/CD hattı çalışırken, üretime dağıtırken güvenlik testleri otomatik çalışır.
+Güvenli kod yazmak yetmez. Onu sürekli sınayan otomatik kontroller de gerekir. DevSecOps, güvenliği geliştirme sürecinin doğal bir parçası yapar: geliştirici kod yazarken, CI/CD hattı çalışırken, üretime dağıtırken güvenlik testleri otomatik çalışır.
 
-**Özlü kural:** Güvenlik testi, "bitti" deyince başlayan bir denetim değil, "başladı" deyince çalışan bir sürece gömülmeli. Geliştirici kod gönderdiği an, güvenlik testi çalışmalı ve açık varsa dağıtım durmalı.
+**Özlü kural:** Güvenlik testi, "bitti" deyince başlayan bir denetim olmasın. Onu "başladık" dediğin andan itibaren sürecin içine yerleştir. Geliştirici kod gönderdiği an testler çalışmalı, ciddi bir açık varsa dağıtım durmalı.
 
-**Hızlı ipucu:** `pip install bandit && bandit -r src/` komutunu bugün çalıştır. HIGH seviyeli bulgular, düzeltilmeyi bekliyor.
+**Hızlı ipucu:** `pip install bandit && bandit -r src/` komutunu bugün çalıştır. HIGH seviyeli bulgu çıkarsa ilk onları düzelt.
 
 ## 67.1 SAST (Statik Uygulama Güvenlik Testi, İng. Static Application Security Testing)
 
@@ -44,7 +44,7 @@ Issue: [B602:subprocess_popen_with_shell_equals_true] subprocess call with shell
 45  subprocess.call("convert " + filename, shell=True)
 ```
 
-Bu bulgu, "satır 45'te `shell=True` ile kullanıcı girdisi kullanılıyor, command injection riski var" der. Severity (önem) ve Confidence (güven) dereceleri, hangi bulguların öncelikli düzeltilmesi gerektiğini gösterir.
+Bu bulgu, 45. satırda `shell=True` ile bir kabuk komutu kurulduğunu söyler. `filename` kullanıcıdan geliyorsa bu bir command injection açığıdır. Severity (önem) ve Confidence (güven) dereceleri, hangi bulguların öncelikli düzeltilmesi gerektiğini gösterir.
 
 {{< alert level="tip" >}}
 SAST araçları false positive (yanlış alarm) üretir. Bandit'in her bulgusu gerçek bir açık değildir. Önemli olan: HIGH severity + HIGH confidence bulgularını öncelikli düzelt. LOW confidence bulguları incele ama panik yapma. False positive oranını zamanla azaltmak için baseline dosyası oluştur ve bilinen false positive'leri dışla.
@@ -58,7 +58,7 @@ SAST araçları false positive (yanlış alarm) üretir. Bandit'in her bulgusu g
 | Semgrep | Çoklu | Açık kaynak | Özel kural yazılabilir |
 | SonarQube | Çoklu | Ücretsiz/Ücretli | Code quality + security |
 | Fortify | Çoklu | Ücretli | Kurumsal, detaylı |
-| CodeQL | Çoklu | GitHub | GitHub Advanced Security |
+| CodeQL | Çoklu | GitHub | GitHub code scanning |
 
 ## 67.2 DAST (Dinamik Uygulama Güvenlik Testi, İng. Dynamic Application Security Testing)
 
@@ -82,9 +82,9 @@ docker run -v "$(pwd)":/zap/wrk/:rw -t zaproxy/zap-stable zap-full-scan.py \
 Temel tarama pasiftir: siteyi gezer, yanıtlara bakar, saldırı göndermez. Tam tarama gerçekten saldırı dener. İkisi birlikte şunları bulabilir:
 - SQL injection açıkları (forma `' OR 1=1` gönderir, yanıtı analiz eder)
 - XSS açıkları (forma `<script>alert(1)</script>` gönderir)
-- Missing security headers (HSTS, X-Frame-Options, CSP)
-- Broken authentication
-- Session management zafiyetleri (vulnerability)
+- Eksik güvenlik başlıkları (HSTS, X-Frame-Options, CSP)
+- Bazı kimlik doğrulama zayıflıkları
+- Oturum yönetimi zafiyetleri
 
 **SAST vs DAST:**
 
@@ -92,7 +92,7 @@ Temel tarama pasiftir: siteyi gezer, yanıtlara bakar, saldırı göndermez. Tam
 |---------|------|------|
 | Ne tarar | Kaynak kod | Çalışan uygulama |
 | Ne zaman | Commit/push anında | Staging/pre-prod |
-| Hız | Saniyeler/dakikalar | Saatler |
+| Hız | Saniyeler/dakikalar | Saatler sürebilir |
 | False positive | Yüksek | Düşük |
 | Açık tipi | Kod kalıbı | Çalışan zafiyet |
 | Dil gerekli | Evet | Hayır (kara kutu) |
@@ -101,7 +101,7 @@ Temel tarama pasiftir: siteyi gezer, yanıtlara bakar, saldırı göndermez. Tam
 
 ## 67.3 SCA (Yazılım Bileşen Analizi, İng. Software Composition Analysis)
 
-SCA, projenin kullandığı üçüncü parti kütüphanelerdeki bilinen açıkları tarar. Modern bir uygulamadaki kodun büyük bölümü açık kaynak kütüphanelerden gelir. Senin yazdığın kod güvenli olabilir ama bağımlılıklarında bilinen bir açık varsa, tüm sistemin tehlikededir.
+SCA, projenin kullandığı üçüncü parti kütüphanelerdeki bilinen açıkları tarar. Modern bir uygulamadaki kodun büyük bölümü açık kaynak kütüphanelerden gelir. Senin yazdığın kod güvenli olabilir ama bağımlılıklarında bilinen bir açık varsa, bütün sistemin tehlikededir.
 
 ### Python Bağımlılık Tarama
 
@@ -139,12 +139,12 @@ cyclonedx-py requirements requirements.txt -o sbom.json
 ```
 
 {{< alert level="info" >}}
-Log4Shell (CVE-2021-44228) krizinde asıl soru "bu kütüphane bizde nerede var?" idi. SBOM'un varsa bu soruyu dakikalar içinde yanıtlarsın. Yoksa bütün projeleri tek tek taraman gerekir. SBOM, bağımlılık kriz anında hayati önem taşır. Ayrıntısı [Tedarik Zinciri Güvenliği](/tr/tedarik-zinciri-guvenligi/) bölümünde.
+Log4Shell (CVE-2021-44228) krizinde asıl soru "bu kütüphane bizde nerede var?" idi. SBOM'un varsa bu soruyu dakikalar içinde yanıtlarsın. Yoksa bütün projeleri tek tek taraman gerekir. Ayrıntısı [Tedarik Zinciri Güvenliği](/tr/tedarik-zinciri-guvenligi/) bölümünde.
 {{< /alert >}}
 
 ## 67.4 Fuzzing
 
-Fuzzing, programa rastgele (veya yarı-rastgele) veri gönderip çökme veya beklenmeyen davranış bulma tekniğidir. SAST ve DAST bulamayan açıkları bulur çünkü "bunu denemek kimse aklına gelmez" türünden girdileri otomatik üretir.
+Fuzzing, programa rastgele (veya yarı-rastgele) veri gönderip çökme veya beklenmeyen davranış bulma tekniğidir. SAST ve DAST bulamayan açıkları bulur çünkü kimsenin denemeyi akıl etmeyeceği türden girdileri otomatik üretir.
 
 ```python
 # Basit fuzzing ornegi (atheris kutuphanesi)
@@ -176,7 +176,7 @@ atheris.Fuzz()
 | Coverage-guided | Hangi girdi yeni kod yolu açar, onu takip eder | AFL, libFuzzer |
 | Grammar-based | Dilbilgisi kurallarına göre üretir | SQL ifadeleri |
 
-AFL (American Fuzzy Lop) ve libFuzzer, en bilinen coverage-guided fuzzing araçlarıdır. Güvenlik açığı araştırmacıları, fuzzing ile sıfırıncı gün (zero-day) açıklar bulur.
+AFL (American Fuzzy Lop), onun devamı AFL++ ve libFuzzer, en bilinen coverage-guided fuzzing araçlarıdır. Güvenlik açığı araştırmacıları, fuzzing ile sıfırıncı gün (zero-day) açıklar bulur.
 
 {{< accordion question="Fuzzing production'da mı, test'te mi çalışır?" id="fuzz-prod" >}}
 Asla production'da. Fuzzing, programa kasıtlı olarak geçersiz/bozuk veri gönderir. Bu, production veritabanını bozabilir, hizmet çökertebilir. Fuzzing her zaman test/staging ortamında, izole edilmiş bir sanal makinede çalıştırılır. CI pipeline'ına eklenebilir ama her zaman ayrı bir job olarak, uzun süreli (gece boyu) çalışacak şekilde.
@@ -327,7 +327,7 @@ checkov -d src/terraform/
 ```
 
 {{< accordion question="Distroless image nedir, neden daha güvenli?" id="distroless" >}}
-Distroless image, içinde işletim sistemi paket yöneticisi (apt, yum), shell, debug araçları BARINDIRMAYAN minimal Docker image'dir. Sadece uygulama çalışması için gereken paylaşılan kütüphaneler ve uygulamanın kendisi vardır. Avantajı: saldırgan container'a girse bile shell yok, package manager yok, yeni araç indiremez. Saldırı yüzeyi (attack surface) minimumdadır. Google Distroless ve Chainguard Images en bilinen sağlayıcılardır.
+Distroless image, içinde işletim sistemi paket yöneticisi (apt, yum), shell, debug araçları BARINDIRMAYAN minimal Docker image'dir. Sadece uygulama çalışması için gereken paylaşılan kütüphaneler ve uygulamanın kendisi vardır. Avantajı: saldırgan container'a girse bile shell yok, paket yöneticisi yok; komut çalıştırması ve yeni araç indirmesi çok zorlaşır. Saldırı yüzeyi (attack surface) minimumdadır. Google Distroless ve Chainguard Images en bilinen sağlayıcılardır.
 {{< /accordion >}}
 
 {{< accordion question="SBOM'u pipeline'a nasıl eklerim?" id="sbom-pipeline" >}}
@@ -346,7 +346,7 @@ CI/CD pipeline'ında her build'de SBOM üret ve artifact olarak sakla. Syft (con
 {{< /dodont >}}
 
 {{< scenario label="Senaryo: Pipeline Olmasaydı" >}}
-Bir geliştirici, yeni bir özellik için bir görüntü işleme kütüphanesinin eski bir sürümünü ekledi. Bu sürümde uzaktan kod çalıştırmaya izin veren, bilinen bir kritik açık var. Ekip hızlı shipping için pipeline'ı atladı, kodu direkt main branch'e merge etti. 1 hafta sonra otomatik bir tarayıcı, şirketin public API'sinde (Uygulama Programlama Arayüzü, İng. Application Programming Interface) bu açığı buldu. Saldırgan, açığı sömürerek sunucuda kod çalıştırdı. SCA pipeline olsaydı, merge anında "bu sürümde CRITICAL açık var, güncel sürüme yükselt" derdi ve merge'i engellerdi. Pipeline, birkaç dakikalık gecikmeye mal olur ama çok daha pahalı bir ihlali önler.
+Bir geliştirici, yeni bir özellik için bir görüntü işleme kütüphanesinin eski bir sürümünü ekledi. Bu sürümde uzaktan kod çalıştırmaya izin veren, bilinen bir kritik açık var. Ekip yayına yetişmek için pipeline'ı atladı, kodu doğrudan main'e merge etti. 1 hafta sonra otomatik bir tarayıcı, şirketin public API'sinde (Uygulama Programlama Arayüzü, İng. Application Programming Interface) bu açığı buldu. Saldırgan, açığı sömürerek sunucuda kod çalıştırdı. Pipeline'da SCA adımı çalışsaydı, merge anında "bu sürümde CRITICAL açık var, güncel sürüme yükselt" derdi ve merge'i engellerdi. Pipeline, birkaç dakikalık gecikmeye mal olur ama çok daha pahalı bir ihlali önler.
 {{< /scenario >}}
 
 {{< checklist title="DevSecOps Pipeline Kontrol Listesi" >}}
@@ -363,9 +363,11 @@ Bir geliştirici, yeni bir özellik için bir görüntü işleme kütüphanesini
 - False positive'ler için baseline tanımlı
 {{< /checklist >}}
 
-**Gerçek olay:** 2021'de Codecov adlı bir CI/CD aracı tedarik zinciri saldırısına (supply chain attack) uğradı. Saldırgan, Codecov'un bash uploader betiğini değiştirdi. Betiği çalıştıran müşterilerin CI/CD ortamındaki gizli bilgiler saldırganın sunucusuna gönderildi. Sızan veriler arasında API anahtarları, token'lar ve gizli değişkenler vardı. Saldırı yaklaşık 2 ay fark edilmedi. Ders: CI/CD pipeline'ı güvenlik testi yapan bir araç bile olsa, kendisi de saldırı hedefidir. Tedarik zinciri güvenliği şarttır.
+Düzenli test, kanunun da beklediği bir şey. KVKK Madde 12, veri sorumlusunun gerekli denetimleri yapmasını veya yaptırmasını ister. GDPR Madde 32 de aldığın tedbirlerin işe yarayıp yaramadığını düzenli olarak sınamayı örnek tedbirler arasında sayar. AB'de yazılım veya bağlantılı ürün satıyorsan Siber Dayanıklılık Yasası da (Cyber Resilience Act) devreye girer; tarihleri [Tedarik Zinciri Güvenliği](/tr/tedarik-zinciri-guvenligi/) bölümünde.
 
-**Benzetme:** DevSecOps, bir otomobil fabrikasının kalite kontrol bandına benzer. Her parça (kod) monte edilirken (commit), kalite kontrol (SAST) kontrol eder. Boya sonrası (test), denetmen (DAST) aracı test eder. Yola çıkmadan (dağıtım), son muayene (secret scan) yapılır. Hiçbir adım atlanamaz. Atlanan adım, yolda kalmanın garantisidir.
+**Gerçek olay:** Baştaki Codecov olayına dönelim. Saldırganın değiştirdiği dosya Bash Uploader betiğiydi ve müşteriler onu kendi CI/CD ortamlarında çalıştırıyordu. O ortamda hangi gizli bilgi varsa (API anahtarı, token, ortam değişkenindeki parola) saldırganın sunucusuna gidebiliyordu. Fark edilmesi yaklaşık 2 ay sürdü. Ders: işi kodunu iyileştirmek olan bir araç bile hedeftir. Tedarik zinciri güvenliği bu yüzden şart.
+
+**Benzetme:** DevSecOps, bir otomobil fabrikasının kalite kontrol bandına benzer. Her parça (kod) takılırken (commit) kontrol edilir (SAST). Araba tamamlanınca (staging) test sürücüsü yola çıkarır (DAST). Fabrikadan ayrılmadan (dağıtım) son muayenesi yapılır (container taraması). Hiçbir adım atlanmaz. Birini atlarsan araba er geç yolda kalır.
 
 ## İlgili Bölümler
 

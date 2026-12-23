@@ -96,7 +96,7 @@
     - 'Yedekleri aynı ağda tutma, fidye yazılımı onları da şifreler'
     - 'İhlal bildirimini 72 saatin ötesine bırakma'
     - 'Fidyeyi hemen ödeme'
-    - 'Etkilenen sistemi kapatma, RAM''deki kanıt kaybolur'
+    - 'Etkilenen sistemi kapatma, ağdan ayır: kapatırsan RAM''deki kanıt kaybolur'
 - slug: zero-trust-mimarisi
   do:
     - 'SSO + MFA''yı tüm uygulamalarda zorunlu yap'

@@ -59,7 +59,7 @@ Find "Inactive Account Manager" in your Google Account settings. Choose how long
 Give a phone number for each person, because Google uses it to check that the right person downloads the data. Without a plan, Google may delete an account that has been inactive for two years.
 
 **Apple: Legacy Contact**
-On an iPhone, go to Settings > [your name] > Sign-In & Security > Legacy Contact. The person you choose gets an access key. After your death they need two things: the key and a death certificate. They can then reach photos, messages, notes, files and device backups. They can't reach purchased films, music, books and subscriptions, or anything in iCloud Keychain. **That means your passwords and passkeys aren't included.** Plan for those separately (see 32.3).
+On an iPhone, go to Settings > [your name] > Sign-In & Security > Legacy Contact. The person you choose gets an access key. After your death they need two things: the key and a death certificate. They can then reach photos, messages, notes, files and device backups. They can't reach purchased films, music, books and subscriptions, or anything in iCloud Keychain. **That means your passwords and passkeys aren't included.** Plan for those separately (see 33.3).
 
 **Meta: Facebook and Instagram**
 On Facebook you can choose a legacy contact to look after your profile once it is memorialized, which means kept as a place to remember you. Or you can ask for the account to be deleted after your death. A legacy contact can't sign in as you or read your messages. For Instagram, relatives can ask for the account to be memorialized or removed. Check Accounts Center to see whether a legacy contact is offered for your Instagram account as well.

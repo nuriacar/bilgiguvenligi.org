@@ -56,7 +56,7 @@ Do this once a week, even if nothing looks suspicious:
 - Go through the full list under Settings > Apps, not only your home screen.
 - Is there anything you don't recognize or don't remember installing?
 - If so, look up its name online, take a screenshot, then delete it. If you think you're being targeted, ask an expert before you delete it. Spyware may hide behind names such as "System Service" or "Update".
-- Install waiting updates while you're here. This is the most useful minute of the whole check.
+- Install waiting updates while you're here. This is the most useful minute of the whole check. (If you seriously suspect spyware, don't update. Ask an expert first.)
 
 ## 16.6 Location and Movement History
 

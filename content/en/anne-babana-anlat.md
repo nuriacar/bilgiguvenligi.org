@@ -74,7 +74,7 @@ A notebook at home is much safer than using the same password everywhere. A thie
 {{< /accordion >}}
 
 {{< accordion question="They've already sent the money. What now?" id="money-already-sent" >}}
-A hug first, then the bank. Say "fraud" and ask them to stop the payment. Then follow the steps in [Online Scams](/en/online-scams/). A few days later someone may call and offer to "get the money back". That's a scam too, so warn them now.
+Call the bank first, because every minute counts. Say "fraud" and ask them to stop the payment. Then give them a hug, and don't be angry. Don't delete any messages. Then follow the steps in [Online Scams](/en/online-scams/). A few days later someone may call and offer to "get the money back". That's a scam too, so warn them now.
 {{< /accordion >}}
 
 **Analogy:** When you were small, they taught you to cross the road: look one way, look the other, don't run. No scaring, holding your hand, over and over. Now it's your turn. Use the same patience.

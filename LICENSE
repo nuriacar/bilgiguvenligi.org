@@ -1,16 +1,47 @@
-Copyright © 2026 Nuri ACAR. All rights reserved.
-Tüm hakları saklıdır.
+PROPRIETARY LICENSE — NURİ ACAR ŞAHSİ MÜLKÜ
+Copyright © 2026 Nuri ACAR (bundan böyle "Sahip"). Tüm hakları saklıdır.
+SPDX-License-Identifier: LicenseRef-Proprietary-NuriACAR
 
-Bu depo (kaynak kodu, tasarım, yazılı içerik, görseller ve tüm dillerdeki
-çevirileri dahil olmak üzere tüm türev eserler) yalnızca GitHub web arayüzü
-üzerinden kişisel, ticari olmayan okuma için sağlanmıştır.
+1. MÜLKİYET: Bu deponun tüm içeriğinin (kaynak kodu, tasarım, yazılı içerik,
+   görseller, yapılandırma, veri dosyaları, tüm dillerdeki çeviriler ve
+   türevlerin tamamı) mülkiyeti ve telif hakkı Şahıs'a AİTTİR. Timurg ve
+   bağlı tüm tüzel kişilikler (bundan böyle "Şirket") yalnızca Şahıs'ın
+   yazılı izniyle yetkilendirilen KULLANICI'dır; mülkiyet, ortaklık veya
+   haciz hakkı iddia edemez; Şirket'in alacaklıları bu içerik üzerinde
+   hiçbir hak kazanamaz.
 
-İçeriğin herhangi bir şekilde kopyalanması, dağıtılması, değiştirilmesi,
-yayınlanması veya türev eser oluşturulması önceden yazılı izin olmaksızın
-yasaktır.
+2. VERİLEN TEK HAK: Bu belge, açıkça yazılı olarak verilmedikçe HİÇBİR
+   lisans, hak veya yetki vermez. Bu belge açık kaynak lisansı DEĞİLDİR;
+   MIT, Apache, BSD, GPL, AGPL, LGPL, MPL, SSPL veya herhangi bir SPDX
+   lisansıyla uyumluluk veya türev geçiş (GPL/AGPL "compatibility" veya
+   "sui generis" hakkı) iddiası baştan geçersizdir ve reddedilir.
 
-This repository (source code, design, written content, images, and all
-derivative works including translations into any language) is provided only
-for personal non-commercial reading via the GitHub web interface. Copying,
-distributing, modifying, publishing, or creating derivative works without
-prior written permission from the copyright holder is strictly prohibited.
+3. YASAKLAR: Önceden yazılı izin olmaksızın kopyalama, dağıtım, değiştirme,
+   yayınlama, türev eser oluşturma, alt lisanslama, satış, kiraya verme,
+   tersine mühendislik ve kaynak kodunun tamamının/bir kısmının üçüncü
+   kişiye açılması YASAKTIR.
+
+4. PATENT VE MARKA: Bu belge hiçbir patent lisansı vermez. Timurg, Keyik,
+   Zülüflü, 5GraphiTe, Enfiye, Lefteris, DrRepo, Mühür ve tüm ürün adları
+   Şahıs'ın markalarıdır; kullanım yalnızca ayrı yazılı izinle mümkündür.
+
+5. KATKI: Bu depoya yapılan her katkı (varsa) katkı yapan tarafından Şahıs'a
+   DEVREDİLMİŞ sayılır; katkı mülkiyet, lisans veya ortaklık hakkı doğurmaz.
+
+6. DAĞITILAN ÜRÜNLER: Derlenmiş ikililer ve konteyner imajları ayrı EULA ve
+   lisans anahtarları (z anahtarı sistemi) altında, yalnızca YÜRÜTME hakkı
+   tanınarak dağıtılır; kaynak kodu asla dağıtılmaz.
+
+7. MUAFİYET: İçerik "OLDUĞU GİBİ" sunulur; hiçbir garanti verilmez.
+
+8. YÜRÜRLÜK: Türk hukuku (5846 sayılı FSEK dahil) uygulanır. Bir hükmün
+   geçersiz sayılması diğer hükümleri etkilemez.
+
+English: This repository is the exclusive personal property of Nuri ACAR.
+No license, right, or title is granted except by explicit written
+permission. Timurg and all legal entities are licensees, never owners;
+their creditors acquire no rights herein. This is NOT an open-source
+license; any GPL/AGPL/SPDX compatibility or conveyance claim is void and
+rejected. No patent or trademark grant. Contributions are assigned to the
+owner. Distributed binaries/images run under a separate EULA and license
+keys; source is never distributed. Turkish law (FSEK no. 5846) governs.

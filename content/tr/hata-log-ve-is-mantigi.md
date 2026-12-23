@@ -5,7 +5,7 @@ lastmod: 2026-12-23
 hero: '/img/hero/haftalik-kontrol.webp'
 ---
 
-Bir alışveriş sitesinde 100 TL'lik indirim kuponu var, tek kullanımlık. Biri aynı anda yirmi sekmeden "uygula" düğmesine basıyor. Kupon yirmi kez işliyor. SQL injection yok, XSS yok, tarayıcı araçların hepsi yeşil. Kod tam olarak yazıldığı gibi çalıştı. Sorun, kimsenin "ya aynı anda gelirse?" diye sormamış olması.
+Bir alışveriş sitesinde 100 TL'lik indirim kuponu var, tek kullanımlık. Biri aynı anda yirmi sekmeden "uygula" düğmesine basıyor. Kupon yirmi kez işliyor. SQL injection yok, XSS yok, tarama araçlarının hepsi yeşil. Kod tam olarak yazıldığı gibi çalıştı. Sorun, kimsenin "ya aynı anda gelirse?" diye sormamış olması.
 
 **Özlü kural:** Güvenlik açıklarının bir kısmı yanlış kodda değil, düşünülmemiş durumdadır. "Ya hata olursa? Ya iki kez gelirse? Ya sırayı atlarsa?" diye sor.
 
@@ -139,7 +139,7 @@ Güvenlik sorusu kullanma. "Annenizin kızlık soyadı" gizli bir bilgi değildi
 
 ## 61.6 İş Mantığı Açıkları
 
-Bunları tarayıcı bulamaz, çünkü kuralı yalnızca sen bilirsin.
+Bunları hiçbir tarama aracı bulamaz, çünkü kuralı yalnızca sen bilirsin.
 
 - **Fiyat istekten geliyor:** `{"urun": 5, "fiyat": 1}`. Fiyatı her zaman sunucuda hesapla.
 - **Eksi adet:** Sepete -3 adet koyunca toplam düşüyor. Alt sınırı kontrol et.

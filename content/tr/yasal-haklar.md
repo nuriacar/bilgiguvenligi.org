@@ -5,9 +5,11 @@ lastmod: 2026-12-23
 hero: '/img/hero/yasal-haklar.webp'
 ---
 
-Siber saldırıya uğradın. Telefonunda casus yazılım (spyware) var, hesapların çalındı ya da şantaj yapılıyor. İlk içgüdün her şeyi silmek, telefonu fabrika ayarlarına döndürmek, her şeyden kurtulmak. Ama dur. Silmeden önce bir dakika düşün: o deliller, senin en büyük hukuki silahın. Onları silersen, saldırganın sana neler yaptığını kanıtlayamazsın. Dijital saldırıya uğradığında ilk yapman gereken şey teknik değil, hukukidir.
+Siber saldırıya uğradın. Telefonunda casus yazılım (spyware) var, hesapların çalındı ya da şantaj yapılıyor. İlk içgüdün her şeyi silmek, telefonu fabrika ayarlarına döndürmek, her şeyden kurtulmak. Ama dur. Silmeden önce bir dakika düşün: o deliller, senin en büyük hukuki silahın. Onları silersen, saldırganın sana neler yaptığını kanıtlaman çok zorlaşır.
 
-**Özlü kural:** Dijital saldırıya uğradığında yapman gereken ilk şey teknik değil hukukidir. Delili koru, savcılığa git, konuş.
+**Özlü kural:** Temizlemeden önce delili kaydet. Sonra hesaplarını güvene al, başvurunu yap ve güvendiğin biriyle konuş.
+
+Delilden de önce gelen tek şey var: can güvenliğin tehlikedeyse önce 112'yi, hesabından o anda para çıkıyorsa önce bankanı ara. Bu sayfadaki diğer her şey on dakika bekleyebilir.
 
 Siber saldırıya uğradığında yasal haklarını bilmek, doğru kuruma başvurmak ve delilleri korumak en az teknik önlemler kadar önemli. Bu bölümde Türk Ceza Kanunu, KVKK ve başvuru yolları var.
 
@@ -16,7 +18,7 @@ Siber saldırıya uğradığında yasal haklarını bilmek, doğru kuruma başvu
 {{< alert level="critical" >}}Delilleri silme. Şüpheli mesajları, ekran görüntülerini, e-posta başlıklarını ve log kayıtlarını koru. Silinen deliller savcılık sürecini zorlaştırır.{{< /alert >}}
 
 {{< scenario label="Senaryo: Hesabım çalındı, savcılığa başvuruyorum" >}}
-Sabah uyandığında Instagram hesabına giremiyorsun. Parolan değiştirilmiş, e-posta adresi başka bir adrese yönlendirilmiş. Takipçilerine sahte gönderiler yapılmış. Hemen ekran görüntülerini alıyorsun. Instagram destek formunu dolduruyorsun. Ardından en yakın savcılığa gidip suç duyurusunda bulunuyorsun. Dilekçene hesap çalınma tarihini, saldırganın kullandığı e-posta adresini ve ekran görüntülerini ekliyorsun. Savcılık soruşturma numarası veriyor. Bu numarayla siber suçlar birimine başvuruyorsun.
+Sabah uyandığında Instagram hesabına giremiyorsun. Parolan değiştirilmiş, e-posta adresi başka bir adrese yönlendirilmiş. Takipçilerine sahte gönderiler yapılmış. Hemen ekran görüntülerini alıyorsun. Instagram'ın hesap kurtarma adımlarını başlatıyorsun. Ardından en yakın savcılığa gidip suç duyurusunda bulunuyorsun. Dilekçene hesap çalınma tarihini, saldırganın kullandığı e-posta adresini ve ekran görüntülerini ekliyorsun. Savcılık soruşturma numarası veriyor. Bu numarayla siber suçlar birimine başvuruyorsun.
 {{< /scenario >}}
 
 ## 32.1 Temel Haklar ve İlgili Kanun Maddeleri
@@ -41,6 +43,14 @@ Bilişim sistemine hukuka aykırı olarak giren veya orada kalmaya devam eden ki
 Kişiler arasındaki haberleşmenin gizliliğini ihlal eden kişi cezalandırılır. Başkasının mesajlarını okumak veya e-postalarını izinsiz incelemek bu maddeye girer. Cezası 1 yıldan 3 yıla kadar hapistir. İçerik kaydedilirse ceza bir kat artar. İçeriği hukuka aykırı olarak ifşa etmenin cezası 2 yıldan 5 yıla kadar hapistir. Kamu görevlisi yetkisini kötüye kullanarak işlerse ceza yarı oranında artırılır (TCK 137). Bu suç şikayete bağlıdır.
 {{< /accordion >}}
 
+{{< accordion question="TCK 134 ve 123/A: Özel Hayatın Gizliliği ve Israrlı Takip" id="tck134" >}}
+Özel hayatın gizliliğini ihlal etmenin (TCK 134) cezası 1 yıldan 3 yıla kadar hapistir. İhlal görüntü veya ses kaydıyla yapılırsa ceza bir kat artar. Özel hayatına ait görüntü veya sesleri hukuka aykırı olarak ifşa etmenin cezası 2 yıldan 5 yıla kadar hapistir. Mahrem görüntülerin izinsiz paylaşılması bu maddeye girer.
+
+Israrlı takip (TCK 123/A), birinin seni ısrarla fiziken izlemesi ya da mesaj, arama, sosyal medya veya başkaları üzerinden temas kurmaya çalışmasıdır. Bunun sende ciddi huzursuzluk ya da güvenlik endişesi yaratması gerekir. Cezası 6 aydan 2 yıla kadar hapistir. Çocuğa, boşandığı veya ayrılık kararı verilen eşe karşı ya da uzaklaştırma kararına rağmen işlenirse 1 yıldan 3 yıla kadar çıkar.
+
+İki suç da şikayete bağlıdır, aşağıdaki süreye dikkat et.
+{{< /accordion >}}
+
 {{< accordion question="KVKK 6698: Kişisel Verilerin Korunması Kanunu" id="kvkk6698" >}}
 Kişisel verilerin işlenmesinde kişinin temel hak ve özgürlüklerini korumak amacıyla çıkarılmıştır. Veri sorumlusu (data controller), kişisel verileri hukuka uygun, doğru ve gerektiğinde güncel olarak işlemek zorundadır. Kişisel verilerinin hukuka aykırı işlenmesine karşı başvuru hakkın vardır. Sıra önemlidir:
 
@@ -54,9 +64,9 @@ Kişisel verilerin işlenmesinde kişinin temel hak ve özgürlüklerini korumak
 
 ## 32.2 KVKK İdari Tedbirler
 
-KVKK, veri sorumlularından hem idari hem teknik tedbirler almasını bekler. İdari tedbirler, organizasyonel ve prosedürel önlemlerdir.
+KVKK, veri sorumlularından hem idari hem teknik tedbirler almasını bekler. İdari tedbirler insan, süreç ve sözleşmeyle ilgili önlemlerdir. Bu bölüm ve bir sonraki, bir işletme veya kurum yönetiyorsan senin yapacaklarını özetler. Vatandaş olarak okuyorsan, verini tutan kurumdan bunları bekleyebilirsin. Ayrıntısı: [KVKK: İdari Tedbirler](/tr/kvkk-idari-tedbirler/) ve [KVKK: Teknik Tedbirler](/tr/kvkk-teknik-tedbirler/).
 
-**Risk ve tehditlerin belirlenmesi:** Kurum, kişisel veriler için risk analizi yapmalıdır. Hangi veriler saklanıyor, hangi tehditler var, olası sonuçlar nelerdir. Bu analizi düzenli olarak güncelle.
+**Risk ve tehditlerin belirlenmesi:** Kişisel veriler için risk analizi yap. Hangi verileri saklıyorsun, hangi tehditler var, olası sonuçlar neler? Bu analizi düzenli olarak güncelle.
 
 **Çalışanların eğitimi:** Veriye erişimi olan her personel KVKK eğitimi almalıdır. Eğitimde veri güvenliği, siber tehditler ve ihlal prosedürleri yer almalıdır. Personel değişikliğinde eğitimi tekrarla.
 
@@ -118,14 +128,14 @@ Her kurum farklı konularda yetkilidir. Doğru kuruma başvurmak süreci hızlan
 <tr>
   <td><strong>E-Devlet Güvenlik</strong></td>
   <td>E-Devlet hesabına izinsiz giriş, kimlik bilgilerinin kötüye kullanımı</td>
-  <td>turkiye.gov.tr destek hattı veya online form</td>
-  <td>Hesap askıya alınır. Kimlik doğrulama yapılarak hesap iade edilir.</td>
+  <td>160 numaralı e-Devlet Kapısı çağrı merkezini ara veya turkiye.gov.tr'deki iletişim formunu doldur. Parolanı hemen yenile</td>
+  <td>Hesabını nasıl güvene alacağını anlatırlar. Senin adına işlem yapıldıysa ayrıca savcılığa başvur.</td>
 </tr>
 <tr>
   <td><strong>Operatör Müşteri Hizmetleri</strong></td>
   <td>SIM kart değiştirme (SIM swap) saldırısı, hattın kötüye kullanımı</td>
   <td>Operatör müşteri hattını ara, kimlik doğrulama yap, işlemi engelle</td>
-  <td>SIM kart değişimi iptal edilir. Geçmiş işlemler incelenir.</td>
+  <td>Hattını kapattırıp yeni SIM kart çıkartırsın. İşlemin nasıl yapıldığının incelenmesini yazılı olarak iste.</td>
 </tr>
 </tbody>
 </table>
@@ -218,11 +228,11 @@ Sonradan görüşme ayarlayıp karşı tarafı konuşturarak yapılan kayıt bu 
 - **Ekran görüntüsü:** Telefonun yerleşik ekran görüntüsü özelliğini kullan. Üçüncü parti uygulama kullanma.
 - **E-posta başlıkları:** Gmail'de "Orijinali göster", Outlook'ta "İleti kaynağını görüntüle" seçeneğini kullan.
 - **Dosya bütünlüğü:** Delil dosyalarını orijinal haliyle sakla, üzerinde hiçbir değişiklik yapma. Dosyayı düzenlemen gerekirse orijinalini ayrı bir yerde yedekle.
-- **Sayfa arşivi:** web.archive.org üzerinden şüpheli sayfaların arşiv kaydını oluştur.
+- **Sayfa arşivi:** Herkese açık sayfayı PDF olarak kaydet. web.archive.org bağımsız bir kopya da saklar ama arşivi herkese açıktır. Özel bilgilerinin veya mahrem görüntünün olduğu sayfayı oraya kaydetme.
 
 {{< dodont >}}
 + Delilleri derhal kaydet: ekran görüntüsü, mesaj kayıtları, IP bilgileri
-+ Savcılığa suç duyurusunda bulun, geciktirme
++ Savcılığa vakit kaybetmeden suç duyurusunda bulun
 + KVKK başvuru hakkını kullan: verilerinin silinmesini veya düzeltilmesini iste
 + Dijital kanıtları yedekle: bulut ve fiziksel kopya
 - Olayı görmezden gelme
@@ -253,8 +263,9 @@ Sonradan görüşme ayarlayıp karşı tarafı konuşturarak yapılan kayıt bu 
 Bu zinciri kırmak için:
 
 - Operatöründe SIM kart değişikliği için ek güvenlik önlemi (ek parola veya yüz yüze başvuru) talep et.
-- Bankalarda SIM swap koruması aktif et.
-- Düzenli olarak hesap hareketlerini kontrol et.
+- Önemli hesaplarında SMS kodu yerine doğrulama uygulaması, geçiş anahtarı (passkey) veya güvenlik anahtarı kullan.
+- Bankanda her işlem için bildirimi aç, hesap hareketlerini düzenli kontrol et.
+- Telefonun sebepsiz yere çekmez olduysa bunu alarm say, başka bir telefondan hemen operatörünü ara.
 
 Saldırıya uğrarsan bu bölümdeki başvuru kanallarını sırayla kullan.
 

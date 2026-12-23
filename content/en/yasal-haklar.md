@@ -250,7 +250,7 @@ Platforms have to follow the law too. So go to them as well as to the police.
 
 ### Steps for Going to the Police
 
-1. Write a one-page timeline first (see section 31.5).
+1. Write a one-page timeline first (see section 32.5).
 2. Bring your evidence on a USB stick and, for the most important items, on paper.
 3. Bring ID and any reference numbers from your bank, operator or platform.
 4. Ask for a copy of the report or a reference number, and the name of the unit handling it.

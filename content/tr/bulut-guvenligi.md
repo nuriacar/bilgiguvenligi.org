@@ -31,6 +31,8 @@ Bulut sağlayıcısı (AWS/GCP/Azure) ve müşteri arasında sorumluluk paylaş�
 Serverless (Lambda, Cloud Functions) veya yönetilen servis (S3, DynamoDB) kullanırsan, OS sorumluluğu sağlayıcıya kayar. Ama "veriye kim erişiyor", "policy nasıl" yine senin sorumluluğun. Sorumluluk kaybolmaz, sadece katman değiştirir.
 {{< /alert >}}
 
+Hukuk da benzer bir çizgi çeker. Kişisel veri işliyorsan bulut sağlayıcının sertifikaları senin yükümlülüğünü ortadan kaldırmaz. KVKK (Madde 12) ve GDPR (Madde 32), uygun teknik ve idari tedbirleri almayı verinin neden ve nasıl işlendiğine karar verene, yani sana yükler. İki kanun ayrıdır, ayrıntıları farklıdır. Veriyi yurt dışındaki bir bölgede (region) tutuyorsan KVKK'nın yurt dışına aktarım kurallarına da (Madde 9) bak.
+
 ## 64.2 IAM (Kimlik ve Erişim Yönetimi, İng. Identity and Access Management)
 
 Bulut güvenliğinin en zayıf noktalarından biri IAM'dir. Yanlış yazılmış bir policy, tüm hesabı savunmasız bırakır.
@@ -75,20 +77,20 @@ Buradaki `//` satırları açıklama içindir. JSON yorum kabul etmez; policy'yi
 
 ### IAM Best Practices
 
-- **Service account kullan:** Uygulama, kullanıcı credential'ı değil, IAM role kullanır
-- **Role-based, user-based değil:** "developer-ahmet" değil "dev-role" + "ahmet" ayrı
+- **Uygulamaya kendi kimliğini ver:** Uygulama IAM role kullanır, bir insanın credential'ını kullanmaz
+- **Yetkiyi kişiye değil role ver:** Ahmet'e özel yetkili bir "developer-ahmet" açma; "dev-role" oluştur, Ahmet o role geçsin
 - **MFA (Çok Faktörlü Doğrulama, İng. Multi-Factor Authentication) tüm insan kullanıcılarda:** AWS root dahil
 - **Policy'leri audit et:** IAM Access Analyzer ile kullanılmayan yetkileri tespit et
 - **Permission boundary:** Kritik role'ler için ikinci sınır
 - **Kısa süreli credential:** IAM user + long-lived access key yerine STS session
 
 {{< scenario label="Örnek Senaryo: Sızma Testinde IAM Sömürüsü" >}}
-Sızma testçisi bir web açığı (SSRF) buluyor. Sunucudan AWS metadata çekiyor: `http://169.254.169.254/latest/meta-data/iam/security-credentials/web-app-role`. Eğer IMDSv1 açıksa, credential doğrudan geliyor. Sızmacı bu credential ile AWS API'sine (Uygulama Programlama Arayüzü, İng. Application Programming Interface) gidiyor: `aws s3 ls` — tüm bucket'lar. `aws iam list-roles` — tüm role'ler. `aws lambda list-functions` — tüm fonksiyonlar. Eğer `web-app-role` geniş yetkiliyse, sızmacı tüm hesabı dakikalar içinde ele geçirir. IMDSv2 bu saldırıyı büyük ölçüde engeller, least privilege ise başarılı olursa zararı sınırlar.
+Sızma testçisi bir web açığı (SSRF) buluyor. Sunucudan AWS metadata çekiyor: `http://169.254.169.254/latest/meta-data/iam/security-credentials/web-app-role`. Eğer IMDSv1 açıksa, credential doğrudan geliyor. Sızmacı bu credential ile AWS API'sine (Uygulama Programlama Arayüzü, İng. Application Programming Interface) gidiyor. `aws s3 ls` bütün bucket'ları, `aws iam list-roles` bütün role'leri, `aws lambda list-functions` bütün fonksiyonları listeliyor. Eğer `web-app-role` geniş yetkiliyse, sızmacı tüm hesabı dakikalar içinde ele geçirir. IMDSv2 bu saldırıyı büyük ölçüde engeller, least privilege ise başarılı olursa zararı sınırlar.
 {{< /scenario >}}
 
 ## 64.3 Storage Güvenliği (S3 / Blob / GCS)
 
-Storage bucket'ları, bulut ihlallerinde en sık görülen kaynaklardandır. Bir public bucket = tüm veri sızdı.
+Storage bucket'ları, bulut ihlallerinde en sık görülen kaynaklardandır. Bucket public ise içindeki her şeyi sızmış say.
 
 ### S3 Bucket Policy
 
@@ -147,9 +149,9 @@ AWS S3 için Account-level ve Bucket-level Block Public Access mutlaka açık. B
 
 ### Encryption
 
-- **At-rest:** SSE-S3 (AWS managed), SSE-KMS (customer managed key), SSE-C (customer provided key)
-- **In-transit:** HTTPS zorunlu (PreSignedURL ile distribution)
-- **KMS:** Customer managed key + key rotation policy + key usage audit
+- **At-rest:** SSE-S3 (anahtarı S3 yönetir), SSE-KMS (anahtar AWS KMS'te durur), SSE-C (anahtarı sen verirsin; Nisan 2026'dan beri yeni bucket'larda varsayılan olarak kapalı)
+- **In-transit:** HTTPS zorunlu (dosya paylaşırken süreli bağlantı, yani pre-signed URL kullan)
+- **KMS:** Kendi yönettiğin anahtar (customer managed key), düzenli anahtar değişimi ve anahtarı kimin kullandığının kaydı
 
 ## 64.4 Misconfiguration Tipleri
 
@@ -158,7 +160,7 @@ Bulut güvenlik olaylarının önemli bir bölümü misconfiguration (yanlış y
 ### Yaygın misconfiguration örnekleri
 
 1. **Public S3 bucket:** Birçok büyük sızıntının nedeni. 2017'de ABD'de Cumhuriyetçi Parti için çalışan bir veri şirketi, 198 milyon seçmenin kaydını herkese açık bir S3 bucket'ında bıraktı
-2. **Açık yönetim paneli:** RDP (3389), SSH (22), database portları internete açık
+2. **Açık yönetim portları:** RDP (3389), SSH (22) ve veritabanı portları internete açık
 3. **Default credentials:** Veritabanı "admin/admin", Redis parolasız, Elasticsearch public
 4. **Geniş Security Group:** `0.0.0.0/0` tüm portlar — saldırgana "hoş geldin" demek
 5. **Cloud credential sızması:** Geliştiricinin laptop'ındaki `~/.aws/credentials` dosyası GitHub'a commit edilmiş
@@ -175,18 +177,19 @@ Bulut güvenlik olaylarının önemli bir bölümü misconfiguration (yanlış y
 + **MFA'yı tüm IAM user'larda aç:** AWS root dahil, hardware MFA tercih et
 + **Block Public Access:** Account ve bucket seviyesinde
 + **Pre-signed URL:** Public bucket yerine, süreli erişim URL'i
++ **Harcama alarmı:** Beklenmedik fatura, çalınan anahtarın ilk işareti olabilir
 - **AWS access key'i koda yazma:** Sızan anahtar dakikalar içinde sömürülür
 - **AWS credentials'ı GitHub'a commit etme:** Silsen bile git geçmişinde kalır
 - **Yönetim portlarını 0.0.0.0/0'a açma:** SSH, RDP ve veritabanı portları internetten görünmemeli
-- **S3 bucket'ı public yapma:** Static site için bile bucket'ı doğrudan açma
+- **S3 bucket'ı public yapma:** Static site için bile önüne CDN koy, bucket kapalı kalsın
 - **Logging'i kapatma:** İhlalden sonra ne olduğunu bilemezsin
-- **Root user'ı günlük işte kullanma:** Ele geçirilirse durduracak bir üst yetki yok
+- **Root user'ı günlük işte kullanma:** Ele geçirilirse hesabın içinde onu durdurabilecek neredeyse hiçbir şey yok
 - **Uzun ömürlü access key oluşturma:** Sızarsa sen fark edene kadar geçerli kalır
 {{< /dodont >}}
 
 ## 64.5 CSPM (Bulut Güvenliği Duruş Yönetimi, İng. Cloud Security Posture Management)
 
-CSPM araçları, bulut hesabınızı sürekli tarar ve misconfiguration'ları raporlar.
+CSPM araçları, bulut hesabını sürekli tarar ve misconfiguration'ları raporlar.
 
 **Açık kaynak:**
 - **Prowler** (multi-cloud) — CIS (İnternet Güvenliği Merkezi, İng. Center for Internet Security) benchmark ve yüzlerce kontrol
@@ -194,7 +197,7 @@ CSPM araçları, bulut hesabınızı sürekli tarar ve misconfiguration'ları ra
 - **CloudSploit** (Azure/AWS/GCP)
 
 **Ticari:**
-- Wiz, FortiCNAPP (eski adı Lacework), Palo Alto Prisma Cloud, CheckPoint CloudGuard, Microsoft Defender for Cloud
+- Wiz (artık Google Cloud'un parçası), FortiCNAPP (eski adı Lacework), Palo Alto Networks Cortex Cloud ve Prisma Cloud, Check Point CloudGuard, Microsoft Defender for Cloud
 
 CSPM'nin tipik bulguları:
 - "S3 bucket X public erişilebilir"
@@ -226,6 +229,7 @@ Bulut için yeniden düşün:
 - AWS IMDSv2 zorunlu (metadata servisi token gerektirir)
 - Security Group'larda yönetim portları internete kapalı, sadece gereken IP'ler tanımlı
 - CloudTrail / Cloud Audit Logging açık
+- Harcama alarmı kurulu
 - CSPM aracı (Prowler, ScoutSuite veya ticari) sürekli veya en az haftalık çalışıyor
 - Veri at-rest şifreli (S3 SSE-KMS, EBS, RDS)
 - Secret'lar Secrets Manager / Key Vault'ta, kodda credential yok
@@ -249,7 +253,7 @@ Bulut bir "otel zinciri" gibidir. Otelin fiziksel güvenliğini (bina, kapıcı,
 - [Tedarik Zinciri Güvenliği →](/tr/tedarik-zinciri-guvenligi/) — SBOM, dependency
 
 {{< accordion question="AWS root hesabı hiç kullanmayacak mıyım?" id="cloud-root" >}}
-Root sadece onun yapabildiği birkaç iş için gerekir: hesabı kapatmak, root e-postasını veya parolasını değiştirmek, tek yönetici kendi yetkisini sildiğinde IAM iznini geri vermek, herkesi reddeden bir S3 bucket policy'sini kurtarmak. Tam liste AWS belgelerindedir. Root'un MFA'sı hardware (YubiKey) olmalı, parolası uzun ve rastgele olmalı, parola yöneticisinde (password manager) saklanmalı. Root'a ait access key olmasın (long-lived). Günlük işler için "admin role" + MFA + STS session kullan.
+Root sadece onun yapabildiği birkaç iş için gerekir: hesabı kapatmak, root e-postasını veya parolasını değiştirmek, tek yönetici kendi yetkisini sildiğinde IAM iznini geri vermek, herkesi reddeden bir S3 bucket policy'sini kurtarmak. Tam liste AWS belgelerindedir. Root'u donanım anahtarıyla (YubiKey gibi) MFA'ya bağla. Parolası uzun ve rastgele olsun, parola yöneticisinde (password manager) dursun. Root'un access key'i hiç olmasın. Günlük işler için "admin role" + MFA + STS session kullan.
 {{< /accordion >}}
 
 {{< accordion question="Cloudflare/WAF kullanınca bulut güvenliği tamam mı?" id="cloud-waf" >}}
@@ -257,5 +261,5 @@ Hayır. WAF, ön savunma; arkadaki uygulama hâlâ senin sorumluluğun. WAF bypa
 {{< /accordion >}}
 
 {{< accordion question="Multi-cloud (AWS + GCP + Azure) kullanıyoruz, güvenlik yönetimi nasıl?" id="cloud-multi" >}}
-Multi-cloud güvenlik karmaşıktır, her bulutun farklı SDK'sı (Yazılım Geliştirme Kiti, İng. Software Development Kit), farklı terimleri (IAM vs IAM vs IAM), farklı policy dili. Strateji: (1) Merkezi IAM (Okta/Entra ID → SAML → tüm bulutlar). (2) Multi-cloud CSPM (Wiz, FortiCNAPP, Orca). (3) Infrastructure as Code (Terraform) — tek manifestten tüm bulutlar. (4) Tag policy (cost-allocation + security). (5) Audit'de CIS Benchmark'lar her bulut için. Multi-cloud'un avantajı (vendor lock-in yok) maliyetli — ekip yetkinliği, multi-tool, karmaşıklık.
+Multi-cloud güvenlik karmaşıktır. Her bulutun SDK'sı (Yazılım Geliştirme Kiti, İng. Software Development Kit) ve policy dili ayrıdır; aynı kelime bile farklı anlama gelir ("IAM" iyi bir örnek). Strateji: (1) Merkezi IAM (Okta/Entra ID → SAML → tüm bulutlar). (2) Multi-cloud CSPM (Wiz, FortiCNAPP, Orca). (3) Infrastructure as Code (Terraform): bütün bulutlar tek araçla ve tek inceleme süreciyle yönetilir. (4) Tag policy (cost-allocation + security). (5) Her bulutu kendi CIS Benchmark'ına göre denetle. Tek sağlayıcıya bağlı kalmamak gerçek bir avantajdır ama bedelini ekip yetkinliği, araç sayısı ve karmaşıklıkla ödersin.
 {{< /accordion >}}

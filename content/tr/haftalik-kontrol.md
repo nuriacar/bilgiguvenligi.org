@@ -7,7 +7,7 @@ hero: '/img/hero/haftalik-kontrol.webp'
 
 {{< alert level="warning" >}}En iyisi haftada bir kontrol yapmak. Ama ayda bir bile yapsan hiç yapmamaktan iyidir, önemli olan düzenli olmak.{{< /alert >}}
 
-Haftalık kontrol, dijital güvenliğin temel taşıdır. Neden haftada bir? Çünkü saldırganlar haftalar içinde yavaşça sızar. Bir casus yazılımı pazartesi yüklenip cumaya kadar veri toplamış olabilir. Ayda bir yapılan kontrol, bu tür bir saldırıyı ancak 30 gün sonra fark eder. Bu süre zarfında parolalar, mesajlar, fotoğraflar çoktan ele geçirilmiş olur. Hiç kontrol yapmamak ise kendini korumasız bir evde, açık kapıyla yaşamak gibidir.
+Haftalık kontrol, dijital güvenliğin temel taşıdır. Neden haftada bir? Çünkü saldırganlar haftalar içinde yavaşça sızar. Pazartesi yüklenen bir casus yazılım cumaya kadar bir sürü veri toplamış olabilir. Ayda bir yapılan kontrol, bu tür bir saldırıyı ancak 30 gün sonra fark eder. Bu süre zarfında parolalar, mesajlar, fotoğraflar çoktan ele geçirilmiş olur. Hiç kontrol yapmamak ise kapısı açık bir evde yaşamak gibidir.
 
 Dijital tehditler sabit kalmaz. Her hafta yeni bir güvenlik açığı keşfedilir, yeni bir oltalama (phishing) yöntemi ortaya çıkar. Haftalık kontrol, bu değişen tehdit ortamında güvende kalmanın en pratik yoludur. Beş dakika süren bir kontrol, haftalarca süren bir temizlik sürecinden kurtulmanı sağlar. Düzenli kontrol alışkanlığı, farkındalığını da artırır. Neyin normal, neyin şüpheli olduğunu her hafta gözden geçirdikçe algılama yeteneğin keskinleşir.
 
@@ -19,15 +19,15 @@ Dijital tehditler sabit kalmaz. Her hafta yeni bir güvenlik açığı keşfedil
 
 Üçü temizse iyi bir işaret, ama kesin güvence değil: gelişmiş casus yazılımlar bu listelerde görünmez.
 
-**Benzetme:** Haftalık kontrol, evin önünü süpürmek gibidir. Her gün yapmazsan birikir. Biriken her gün, kapıya dayanan davetsiz misafir için bir fırsattır.
+**Benzetme:** Haftalık kontrol, evin önünü süpürmek gibidir. Aksatırsan kir birikir, davetsiz misafirin ayak izini de kimse fark etmez.
 
 Şüphe yoksa bile haftada bir yap:
 
 ## 16.1 Bağlı Cihazlar
 
-- WhatsApp / Telegram / Signal > Ayarlar > Bağlı Cihazlar
-- Senin bilgisayarın haricinde tanımadığın bir cihaz aktif mi?
-- Varsa: "Tüm cihazlardan çıkış yap" de.
+- WhatsApp / Signal > Ayarlar > Bağlı Cihazlar, Telegram > Ayarlar > Cihazlar
+- Tanımadığın bir cihaz aktif mi?
+- Varsa: Oturumunu hemen kapat, sonra iki adımlı doğrulamanı kontrol et.
 
 ## 16.2 Erişilebilirlik İzinleri (Android)
 
@@ -35,7 +35,7 @@ Dijital tehditler sabit kalmaz. Her hafta yeni bir güvenlik açığı keşfedil
 - Senin yüklemediğin veya şüpheli görünen hiçbir uygulama "Açık" olmamalı.
 - Tanımadığın sıradan bir uygulamaysa: ekran görüntüsünü al, iznini kapat, uygulamayı sil.
 - Hedefli bir casus yazılımdan şüpheleniyorsan silme: kanıt kaybolur. Temiz bir cihazdan uzmana ulaş. (bkz. [Casus Yazılım Teşhis ve Temizlik](/tr/casus-yazilim-teshisi/))
-- Telefonunu yakının (eş, partner) takip ediyor olabilirse, uygulamayı kaldırmak onu uyarabilir. Önce kendi güvenliğini planla.
+- Telefonunu yakının (eş, partner) takip ediyor olabilirse, uygulamayı kaldırmak onu uyarabilir. Önce kendi güvenliğini planla, yardımı onun ulaşamadığı bir cihazdan ara.
 
 ## 16.3 Bilinmeyen Profiller (iPhone)
 
@@ -47,7 +47,7 @@ Dijital tehditler sabit kalmaz. Her hafta yeni bir güvenlik açığı keşfedil
 
 - Google: myaccount.google.com > Güvenlik > Cihazlar
 - iCloud: account.apple.com > Cihazlar
-- Sen İstanbul'dayken İzmir'den veya yurtdışından biri giriş yapmış mı?
+- Sen İstanbul'dayken İzmir'den veya yurtdışından biri giriş yapmış mı? Konum tahminidir, cihaza ve saate de bak.
 - Tanımadığın bir giriş varsa: Parolayı derhal değiştir, iki adımlı doğrulama (two-factor authentication, 2FA) aç, tüm cihazlardan çıkış yap.
 
 ## 16.5 Uygulama Listesi Kontrolü
@@ -55,11 +55,13 @@ Dijital tehditler sabit kalmaz. Her hafta yeni bir güvenlik açığı keşfedil
 - Ayarlar > Uygulamalar listesine göz at.
 - Tanımadığın, yüklemediğini hatırlamadığın bir uygulama var mı?
 - Varsa: Adını İnternette araştır, ekran görüntüsünü al, sonra sil. Hedef alındığını düşünüyorsan silmeden önce uzmana sor. Casus yazılımlar (spyware) kendini "Sistem Servisi", "Güncelleme" gibi isimlerle gizleyebilir.
+- Hazır buradayken bekleyen güncellemeleri yükle. Kontrolün en faydalı dakikası budur. (Casus yazılımdan ciddi olarak şüpheleniyorsan güncelleme, önce uzmana sor.)
 
 ## 16.6 Konum ve Hareket Geçmişi
 
 - Telefonda Google Haritalar > profil fotoğrafın > Zaman Çizelgesi (kayıtlar artık telefonda tutulur, bilgisayardan açılmaz)
 - Kullanmıyorsan Zaman Çizelgesi kapalı mı? Bulut yedeği açık mı, istiyor musun?
+- iPhone'da Bul uygulamasını, Android'de Google Haritalar'daki konum paylaşımını aç: konumunu kimler görebiliyor?
 
 ## 16.7 Parola Gözden Geçirme Takvimi
 
@@ -68,7 +70,7 @@ Dijital tehditler sabit kalmaz. Her hafta yeni bir güvenlik açığı keşfedil
 - **Kural:** Herhangi bir şüpheli durumda (bilinmeyen giriş, tuhaf mesaj, cihaz tuhaflığı) beklemeden ilgili parolaları temiz bir cihazdan değiştir.
 
 {{< scenario label="Senaryo: Cuma akşamı haftalık kontrol" >}}
-Cuma akşamı geldin. Hafta yorgunsun, kanepede dizi izlemek istiyorsun. Ama telefonun üzerinde biriken bir haftalık risk var. Ayarlara giriyorsun: önce WhatsApp bağlı cihazlar. Tanımadığın bir bilgisayardı, hemen çıkış yaptın. Sonra Google hesap girişleri. Bakıyorsun, dün Ankara'dan bir giriş var. Ama sen Ankara'da değilsin. Parolayı değiştiriyorsun, iki adımlı doğrulamayı açıyorsun. Üç dakika sürdü. Eğer bu kontrolü yapmasaydın, saldırgan bir hafta boyunca hesabında dolaşmaya devam edecekti.
+Cuma akşamı geldin. Yorgunsun, kanepede dizi izlemek istiyorsun. Ama telefonunda bir haftalık risk birikti. Ayarlara giriyorsun: önce WhatsApp bağlı cihazlar. Listede tanımadığın bir bilgisayar var, oturumunu hemen kapatıyorsun. Sonra Google hesap girişleri. Dün Ankara'dan, sana ait olmayan bir cihazla giriş yapılmış. Parolayı değiştiriyorsun, tüm cihazlardan çıkış yapıyorsun, iki adımlı doğrulamayı açıyorsun. Birkaç dakika sürüyor. Eğer bu kontrolü yapmasaydın, saldırgan bir hafta boyunca hesabında dolaşmaya devam edecekti.
 {{< /scenario >}}
 
 {{< dodont >}}
@@ -89,6 +91,7 @@ Cuma akşamı geldin. Hafta yorgunsun, kanepede dizi izlemek istiyorsun. Ama tel
 - Bilinmeyen profiller kontrol edildi (iPhone)
 - Hesap giriş geçmişi kontrol edildi (Google, iCloud)
 - Uygulama listesi kontrol edildi
+- Güncellemeler yüklendi
 - Konum ve hareket geçmişi kontrol edildi
 - Zayıf, tekrar kullanılan veya sızmış parola olmadığı kontrol edildi
 {{< /checklist >}}
@@ -97,7 +100,7 @@ Cuma akşamı geldin. Hafta yorgunsun, kanepede dizi izlemek istiyorsun. Ama tel
 
 {{< accordion question="Her kontrol detayı" id="weekly-detail" >}}
 
-**Bağlı cihazlar:** WhatsApp, Telegram ve Signal ayarlarında "Bağlı Cihazlar" bölümünü aç. Sadece senin bilgisayarların görünmeli. Yabancı cihaz varsa hemen tüm oturumları kapat.
+**Bağlı cihazlar:** WhatsApp ve Signal ayarlarında "Bağlı Cihazlar", Telegram'da "Cihazlar" bölümünü aç. Sadece senin bilgisayarların ve tabletlerin görünmeli. Yabancı cihaz varsa oturumunu hemen kapat.
 
 **Erişilebilirlik (Android):** Ayarlar > Erişilebilirlik yolunu izle. Senin yüklemediğin hiçbir uygulama açık olmamalı. Şüpheli bir şey varsa önce ekran görüntüsünü al. Hedefli saldırı şüphesinde silmeden uzmana danış.
 

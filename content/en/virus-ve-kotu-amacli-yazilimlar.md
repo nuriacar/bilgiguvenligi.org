@@ -88,7 +88,7 @@ These steps are for ordinary malware. If you think someone is after you personal
 - **Step 6: Restore from a backup (last resort).** If you can't clean it, do a factory reset and restore from a backup. The backup may be infected too, so choose one from before the trouble started.
 
 {{< alert level="warning" >}}
-If you've been hit by ransomware, don't pay. Paying doesn't guarantee you'll get your files back. Talk to a cybersecurity expert first, and report it to the police. If you have regular backups, restore from them.
+**If you've been hit by ransomware, first stop it spreading:** pull out the network cable, turn off Wi-Fi, and unplug any backup drives and USB sticks. Take a photo of the note on the screen. Don't pay, because nobody can promise you'll get your files back. Before you delete anything, talk to a cybersecurity expert, and report it to the police. Connect your backup and restore from it only once the computer is clean.
 {{< /alert >}}
 
 ## 25.6 Do You Need Antivirus Software?

@@ -125,6 +125,8 @@ if response.action == "transfer":
     require_mfa(customer)
 ```
 
+Treat the output as untrusted when you display it too. Don't render it as raw HTML, or you open the door to XSS (LLM10:2026). Don't load images from a response automatically either: a hidden instruction can make the model append data from the chat to an image address and send it to the attacker's server.
+
 ### 3. Limits on Tool Use
 
 If the LLM uses tools (function calling), limit what each tool is allowed to do.
@@ -310,7 +312,7 @@ A pseudonymized log can still be personal data. Set a retention period, and limi
 
 {{< dodont >}}
 + **Structured prompt:** Clear system, user and tool roles
-+ **Output validation:** Check the LLM's response before acting on it
++ **Output validation:** Check the LLM's response before acting on it or displaying it
 + **Tool limits:** Only the functions it needs, with least privilege
 + **Guardrail tool:** NeMo Guardrails, Lakera or similar
 + **RAG ACLs:** Document access per user

@@ -252,7 +252,7 @@ You work in a campaign office. Supporter lists, strategy documents and internal 
 {{< /scenario >}}
 
 {{< scenario label="Scenario: Politician" >}}
-It's the most critical week of your campaign. What you don't know is that zero-click spyware was placed on your personal phone months ago. Your messages, calls and location have been watched ever since, and your strategy meetings may have been overheard. To reduce this risk, keep your devices fully updated, turn on the strongest protection your phone offers (Lockdown Mode on iPhone, Advanced Protection on recent Android versions), keep phones out of sensitive meetings and get professional support.
+It's the most critical week of your campaign. What you don't know is that zero-click spyware was placed on your personal phone months ago. Your messages, calls and location have been watched ever since, and your strategy meetings may have been overheard. To reduce this risk, keep your devices fully updated, turn on the strongest protection your phone offers (Lockdown Mode on iPhone, Advanced Protection on recent Android versions), keep phones out of sensitive meetings and get professional support. If you suspect something like this, don't delete anything on the phone, and contact an expert from another device: see [Spyware](/en/spyware/).
 {{< /scenario >}}
 
 {{< scenario label="Scenario: Journalist" >}}

@@ -188,7 +188,7 @@ def download_file(filename):
 2. Resolve `..` parts and symbolic links with `Path.resolve()`
 3. Check with `is_relative_to()` that the resolved path is inside the base directory (Python 3.9+)
 
-These layers keep the attacker inside the folder. They don't decide whose file it is. If the uploads belong to different users, you need the ownership check from section 58.2 as well.
+These layers keep the attacker inside the folder. They don't decide whose file it is. If the uploads belong to different users, you need the ownership check from section 60.2 as well.
 
 ## 60.4 CORS Security
 

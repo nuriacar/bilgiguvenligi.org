@@ -53,7 +53,7 @@ Güvenli bir yerdeysen ve planın hazırsa sırayla git.
 - **iPhone:** Ayarlar > Gizlilik ve Güvenlik > Güvenlik Denetimi (Safety Check). Buradaki acil sıfırlama, kişilerle ve uygulamalarla paylaştığın her şeyi tek seferde kapatır. Adım adım gitmek istersen aynı ekranda paylaşımları tek tek de yönetebilirsin. Parola paylaşımını ve sosyal medyayı kapsamaz, onları ayrıca kapat.
 - **Android:** Google Haritalar'da konum paylaşımını, Google hesabında "Cihazlarınız" listesini ve aile grubunu kontrol et.
 
-**3. Parolaları değiştir.** Önce e-posta, sonra banka, sonra gerisi. Onun tahmin edemeyeceği yeni parolalar olsun: evcil hayvanın adı, doğum günü, eski parolanın sonuna eklenen rakam olmaz. Her hesapta "tüm cihazlardan çıkış yap" de.
+**3. Parolaları değiştir.** Bunu güvenli cihazdan yap: telefonda casus yazılım varsa yeni parolanı da görür. Önce e-posta, sonra banka, sonra gerisi. Onun tahmin edemeyeceği yeni parolalar olsun: evcil hayvanın adı, doğum günü, eski parolanın sonuna eklenen rakam olmaz. Her hesapta "tüm cihazlardan çıkış yap" de.
 
 **4. İki adımlı doğrulamayı kontrol et.** Kod onun telefonuna gidiyor olabilir. Kurtarma numarası ve e-postası artık senin yeni adresin olsun.
 
@@ -61,7 +61,7 @@ Güvenli bir yerdeysen ve planın hazırsa sırayla git.
 
 **6. Hattını kontrol et.** Hat onun üzerineyse arama dökümünü görebilir ve hattı kapattırabilir. Kendi adına yeni hat al.
 
-**7. Takip cihazı ara.** iPhone, yanında gezen yabancı bir takip cihazını çoğu zaman kendisi haber verir. Android'de Ayarlar > Güvenlik ve acil durum > Bilinmeyen izleyici uyarıları bölümünden elle tarayabilirsin. Uyarı çıkmaması temiz olduğun anlamına gelmez: GPS'li ve SIM kartlı cihazlar bu taramada görünmez. Arabayı bir ustaya göster.
+**7. Takip cihazı ara.** iPhone, yanında gezen yabancı bir takip cihazını çoğu zaman kendisi haber verir. Android'de Ayarlar > Güvenlik ve acil durum > Bilinmeyen izleyici uyarıları bölümünden elle tarayabilirsin. Uyarı çıkmaması temiz olduğun anlamına gelmez: GPS'li ve SIM kartlı cihazlar bu taramada görünmez. Arabayı bir ustaya göster. Planın hazır olmadan bir cihaz bulursan yerinden oynatma: fotoğrafını çek, olduğu gibi bırak, polise veya destek hattına danış.
 
 **8. Telefonda casus yazılım varsa:** En temizi, yeni bir telefona sıfırdan başlamak. Eski telefonun yedeğini yeni telefona yükleme, casusu da taşıyabilirsin. Eski telefonu kanıt olarak sakla.
 

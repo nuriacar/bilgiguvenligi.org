@@ -17,12 +17,12 @@ You don't need a computer expert for any of this. One afternoon is enough. If yo
 ## Do These Five Things First
 
 1. **Protect your business email.** It's the key to everything else. Give it a long password you use nowhere else, and two-step verification.
-2. **Turn on two-step verification for Instagram and WhatsApp Business.** Print the backup codes and put them in the safe.
+2. **Turn on two-step verification for Instagram and WhatsApp Business.** Print Instagram's backup codes and put them in the safe. WhatsApp has no backup codes: set a PIN and add a recovery email address.
 3. **Back up.** Customer list, accounts, photos. Copy them to an external drive once a week, then **unplug it**. A drive that stays plugged in gets encrypted along with everything else.
 4. **Switch on automatic updates.** Include the computer at the till and the router.
 5. **Check changed bank details by phone.** Never send money because an email says "our account has changed". Call your supplier on the number you already have.
 
-{{< scenario label="Scenario: The Blue Tick Message" >}}
+{{< scenario label="Scenario: The Fake Copyright Notice" >}}
 Ellie sells jewelry and has 40,000 followers. A message arrives: "Your account will be closed within 24 hours for copyright infringement." There's an appeal form below it. The form looks like Instagram, so Ellie types in her password and the code she receives. Five minutes later the account is gone. That evening, someone uses it to collect money from her followers for a "special offer". Ellie hasn't just lost an account. She has lost her customers' trust.
 {{< /scenario >}}
 
@@ -55,10 +55,11 @@ Keep the Wi-Fi you offer customers separate from the network your till, card ter
 The moment you keep names and phone numbers, data protection law can apply to you. In Europe that's the GDPR, in Turkey it's the KVKK. You don't have to be a big company.
 
 - **Don't collect what you don't need.** Nobody needs an ID number to cut hair.
+- **Say why you're collecting it.** Both laws require you to tell people what you do with their data. A short notice is enough to start.
 - **Don't pile up photos of IDs in WhatsApp.** Delete them when the job is done.
 - **Never write down card numbers,** on paper or on your phone. Use a payment link or a card terminal.
 - **Get permission before sending offers.** "I already had the number" isn't permission.
-- **Don't hide a breach.** Under both the GDPR and the KVKK you may have to tell the data protection authority within 72 hours. Details: [Data Protection: Organizational Measures](/en/data-protection-organizational-measures/)
+- **Don't hide a breach.** Under both the GDPR and the KVKK you may have to tell the data protection authority within 72 hours, and the customers affected as well. Details: [Data Protection: Organizational Measures](/en/data-protection-organizational-measures/)
 
 ## Your Electronic Signature
 
@@ -68,7 +69,7 @@ In many countries a qualified electronic signature counts as much as one in ink.
 - Unplug the USB key when you're done.
 - If someone else handles your paperwork, give them **formal authorization**, not your signature.
 - If it's lost or stolen, call the company that issued the certificate at once and have it revoked.
-- If you suspect someone obtained a signature in your name, contact the certificate providers and the police.
+- If you suspect someone obtained a signature in your name, contact the certificate providers and the police. In Turkey, the e-Government portal (e-Devlet) shows the certificates issued in your name.
 
 {{< dodont >}}
 + See the money in your own banking app, then hand over the goods
@@ -84,7 +85,7 @@ In many countries a qualified electronic signature counts as much as one in ink.
 ## If It Has Already Happened
 
 - **Your account was stolen:** [Hacked Account: Emergency Protocol](/en/hacked-account-recovery/). Tell your customers straight away through another channel: "Our account was stolen. Please don't send money."
-- **Your files are encrypted:** Unplug the network cable but leave the computer on. Take the other computers off the network. Get expert help before you touch your backup.
+- **Your files are encrypted:** Unplug the network cable and turn off Wi-Fi, but leave the computer on. Take the other computers off the network. Get expert help before you touch your backup.
 - **Money went to the wrong place:** Call your bank at once, then report it to the police. Minutes matter.
 
 {{< checklist title="Shop Checklist" >}}

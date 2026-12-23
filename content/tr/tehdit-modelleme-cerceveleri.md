@@ -28,7 +28,7 @@ Başlıca çerçeveler:
 
 ## 50.2 Microsoft SDL
 
-SDL (Security Development Lifecycle), geliştirmenin her aşamasında güvenliği savunan bir çerçevedir. Temel parçalarından biri tehdit modellemedir. Microsoft tehdit modellemeyi beş adımda anlatır; adımlar döngüsel olarak tekrar eder:
+SDL (Security Development Lifecycle), geliştirmenin her aşamasına güvenliği katan bir çerçevedir. Temel parçalarından biri tehdit modellemedir. Microsoft tehdit modellemeyi beş adımda anlatır; adımlar döngüsel olarak tekrar eder:
 
 1. **Tanımla (Define):** Programın güvenlik gereksinimlerini ve kapsamını belirle.
 2. **Diyagramla (Diagram):** Uygulamanın veri akış diyagramını çıkar. Sınırları ve güven seviyelerini netleştir.
@@ -53,7 +53,7 @@ DREAD (Damage, Reproducibility, Exploitability, Affected Users, Discoverability)
 - **Discoverability (Keşfedilebilirlik):** Saldırı yüzeyi (attack surface) ne kadar görünür?
 
 {{< alert level="warning" >}}
-DREAD, 2008'den beri Microsoft tarafından resmi olarak terk edilmiştir. Verdiği risk değerlendirmesi tutarlı ve objektif değildir. Endüstride hala kullanılır, ancak tek başına güvenilir bir ölçüt değildir. STRIDE veya PASTA ile birlikte kullanılması önerilir.
+Microsoft 2008'e gelindiğinde DREAD'i kullanmayı bırakmıştı. Verdiği puanlar tutarlı ve nesnel değildir: iki uzman aynı tehdide çok farklı puan verebilir. Sektörde hâlâ kullanılır ama tek başına güvenilir bir ölçüt değildir. STRIDE veya PASTA ile birlikte kullanılması önerilir.
 {{< /alert >}}
 
 ## 50.4 Hangi Çerçeveyi Seçmeli?
@@ -97,7 +97,7 @@ d. **Bir sistemin gerçek halini diyagramlarla görselleştirerek nesnelleştirm
 
 {{< /accordion >}}
 
-{{< accordion question="S12. Geliştirme sürecinin her aşamasına güvenliği katan çerçeveyi, risk odaklı ve saldırgan bakışlı çerçeveyle birlikte kullanmak istiyorsun. Hangi ikiliyi seçersin?" id="test-46-s12" >}}
+{{< accordion question="S9. Geliştirme sürecinin her aşamasına güvenliği katan çerçeveyi, risk odaklı ve saldırgan bakışlı çerçeveyle birlikte kullanmak istiyorsun. Hangi ikiliyi seçersin?" id="test-46-s12" >}}
 
 a. SDL - DREAD  
 b. DREAD - STRIDE  

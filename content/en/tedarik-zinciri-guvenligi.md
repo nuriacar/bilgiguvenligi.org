@@ -30,6 +30,8 @@ your-app
 
 An attacker who takes over a small library like `bytes` reaches a huge number of applications that use it indirectly. This is known as transitive dependency risk.
 
+**Shai-Hulud (September 2025):** A worm began spreading by itself through npm. It stole the npm token of any developer who installed an infected package and used it to add itself to that person's other packages. CISA, the US cybersecurity agency, reported that more than 500 packages were affected. The malicious code could run while the package was still being installed. That's why two of the settings we suggest below matter: turning off install scripts and waiting a few days before taking a new version.
+
 ### 2. Dependency Confusion
 
 In 2021, security researcher Alex Birsan published this technique and showed that it worked against more than 35 major companies. It exploits name clashes between public and private packages.
@@ -115,7 +117,7 @@ grype sbom:./sbom.json
 
 **What does the law say?** It depends on where you sell:
 
-- **European Union:** The Cyber Resilience Act (Regulation (EU) 2024/2847) covers products with digital elements, including software. Since 11 September 2026, manufacturers have had to report actively exploited vulnerabilities and severe security incidents. The main obligations apply from 11 December 2027. They include drawing up an SBOM in a commonly used, machine-readable format that covers at least the top-level dependencies. Aim for more than that minimum: attacks often come through transitive dependencies.
+- **European Union:** The Cyber Resilience Act (Regulation (EU) 2024/2847) covers products with digital elements, including software. It applies to makers outside the EU too, if they sell there. Since 11 September 2026, manufacturers have had to report actively exploited vulnerabilities and severe security incidents. The main obligations apply from 11 December 2027. These include drawing up an SBOM in a commonly used, machine-readable format that covers at least the top-level dependencies. Aim for more than that minimum: attacks often come through transitive dependencies.
 - **United States:** Executive Order 14028 of 2021 put SBOMs on the agenda for federal procurement. With OMB memorandum M-26-05, issued in January 2026, it is up to each agency whether to ask for one.
 
 Other countries have their own rules. This is general information, not legal advice.
@@ -138,9 +140,13 @@ npm and PyPI can also show which repository and which workflow a package came fr
 **Best practices:**
 - Commit the lock file (`package-lock.json`, `poetry.lock`)
 - Stick to the lock file: `npm ci` / `pip install -r requirements.txt --require-hashes`
+- Turn off install scripts: `npm ci --ignore-scripts`, and `--only-binary :all:` with pip. Allow them one by one for the packages that really need them
+- Wait a few days before taking a new version: `min-release-age` in npm (11.10 and later), `minimumReleaseAge` in Renovate. Dependabot already holds version updates for 3 days, and you can change that with `cooldown`. Malicious versions are usually spotted and removed in the first days. Don't delay updates that fix a vulnerability
 - Use a private registry (Artifactory, Nexus, GitHub Packages)
 - Go through a proxy and block direct access to public registries
 - Scan dependencies on every build, and review them by hand once a year
+
+**If you installed a malicious package,** deleting it isn't enough. Treat that machine or CI environment as compromised and take it off the network. From a clean device, replace every key and token that was reachable from it. Then follow the steps in [Incident Response](/en/incident-response/).
 
 **A vulnerability scan doesn't show everything.** A package can have no known vulnerability and still cause you trouble. Check three more things (we develop all three of the tools linked here):
 
@@ -256,6 +262,7 @@ In GitHub Actions, use a commit SHA instead of `@v4`. A `@v4` tag can be moved: 
 - Containers and binaries are signed with Cosign
 - SLSA Build L2 or L3 provenance is generated
 - A private registry or proxy is in use, and package names are scoped
+- Install scripts are off by default, and new versions wait a few days
 - Dependabot or Renovate handles automatic updates
 - Dependencies are audited once a year, with a maintainer check for critical packages
 {{< /checklist >}}

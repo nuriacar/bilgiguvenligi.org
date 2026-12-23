@@ -54,11 +54,14 @@ Kişisel veri güvenliğine ilişkin doğru ve tutarlı politika ve prosedürler
 - **Denetim yükümlülüğü (Madde 12/3):** Kişisel veri içeren sistemlerde denetim yap veya yaptır, raporları değerlendir
 - Geliştirilmesi gereken noktaları belirle
 - Her veri kategorisi için risk yönetimi tanımla
-- Olay yönetimi planını önceden hazırla
+- Olay yönetimi planını önceden hazırla. İhlali öğrendiğin andan itibaren en geç 72 saat içinde Kurula bildirmen gerekir
+- **Hukuki dayanağını yaz:** Her işleme faaliyetinin Madde 5'te, özel nitelikli veride Madde 6'da bir karşılığı olmalı. Açık rıza bunlardan yalnızca biridir
+- **Aydınlatma metni hazırla (Madde 10):** Veriyi alırken kim olduğunu, veriyi neden topladığını, kime aktarabileceğini, nasıl topladığını ve kişinin haklarını söyle
+- **Yurt dışına aktarımı kontrol et (Madde 9):** Yurt dışındaki bir bulut hizmeti de aktarım sayılabilir. Standart sözleşme kullanıyorsan imzadan sonraki beş iş günü içinde Kuruma bildir
 
 ## 43.5 Veri Minimizasyonu
 
-Kişisel veriler, gerektiğinde doğru ve güncel olmalı, işlendikleri amaç için gerekli olan süre kadar muhafaza edilmelidir.
+Yalnızca işin için gereken veriyi topla, doğru ve güncel tut, gerekenden uzun saklama (Madde 4).
 
 {{< alert level="warning" >}}
 Uzun süredir faaliyet gösteren kurumlar çok fazla veri toplar. Zamanla bu verilerin bir kısmı güncelliğini yitirir ve hiçbir amaca hizmet etmez. Gereksiz veri, gereksiz risktir. İhtiyaç olmayan verileri güvenli şekilde imha et.

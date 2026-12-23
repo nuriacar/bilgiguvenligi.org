@@ -209,6 +209,8 @@ window.setFlags(WindowManager.LayoutParams.FLAG_SECURE,
                WindowManager.LayoutParams.FLAG_SECURE)
 ```
 
+iOS has no setting like `FLAG_SECURE` that protects the whole screen. Hide sensitive fields yourself when a recording starts. Cover the screen when the app goes to the background too, because the system keeps a snapshot of it for the app switcher.
+
 ## 65.6 Deep Link and URL Scheme Security
 
 Apps can be opened through `myapp://` schemes or through Universal Links and App Links. An attacker can trigger your app with a forged deep link and abuse its parameters.

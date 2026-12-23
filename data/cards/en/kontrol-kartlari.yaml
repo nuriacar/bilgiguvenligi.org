@@ -80,7 +80,7 @@
     - 'Use a different password for every account'
     - 'Use a password manager (e.g. Bitwarden)'
     - 'Turn on two-factor authentication (all accounts)'
-    - 'Write your recovery codes on paper'
+    - 'Write your recovery codes on paper and keep them somewhere safe'
   dont:
     - 'Don''t use the same password in more than one place'
     - 'Don''t give anyone the password to your government or tax account'
@@ -130,7 +130,7 @@
   dont:
     - 'Don''t share sensitive files unprotected in a WhatsApp group'
     - 'Don''t set Google Drive links to "Anyone with the link"'
-    - 'Don''t use free VPNs'
+    - 'Don''t use free VPN apps you know nothing about'
     - 'Don''t browse on hotel or cafe Wi-Fi without a VPN'
     - 'Don''t send the password with the file or in the same message'
 - slug: sosyal-medya
@@ -191,8 +191,9 @@
   do:
     - 'Use your own mobile data'
     - 'Carry your phone on you (in an inside pocket)'
-    - 'Keep faces and ballots out of photos'
+    - 'Keep faces, ballots and ID documents out of photos'
   dont:
+    - 'Don''t photograph a marked ballot or take a phone into the booth unless the law allows it'
     - 'Don''t connect to Wi-Fi without a password'
     - 'Don''t scan QR codes of unknown origin'
     - 'Don''t sign in to accounts on a shared computer'
@@ -205,7 +206,7 @@
   dont:
     - 'Don''t let the phone out of your sight'
     - 'Don''t skip the checks, even if it was factory reset'
-    - 'Don''t hand your unlocked phone to anyone'
+    - 'Don''t hand over your phone unlocked without pinning the screen first'
 - slug: yedekleme-ve-veri-kurtarma
   do:
     - 'Follow the 3-2-1 rule: 3 copies, 2 media, 1 in another location'
@@ -245,6 +246,7 @@
     - 'Don''t waste time calling the phone'
     - 'Don''t remove a stolen iPhone from your account'
     - 'Don''t delay suspending the SIM card'
+    - 'Don''t tap links in "your phone was found" messages or give anyone a code'
 - slug: tehdit-santaj
   do:
     - 'Send a screenshot of any suspicious message to your security contact'
@@ -266,6 +268,7 @@
   dont:
     - 'Don''t panic and pay'
     - 'Don''t bargain with or threaten the blackmailer'
+    - 'Don''t copy an intimate image of a child or send it to anyone'
     - 'Don''t delete messages that are evidence'
     - 'Don''t make a statement without consulting your lawyer'
     - 'Don''t ignore what happened'
@@ -306,7 +309,8 @@
     - 'Stay calm, act fast'
     - 'Try to sign in and change the password'
     - 'If you can''t get in, use the platform''s official recovery process'
-    - 'Sign out on all devices and turn on two-factor authentication'
+    - 'Sign out on all devices'
+    - 'Check your recovery email and phone number, then turn on two-factor authentication'
   dont:
     - 'Don''t put off taking action'
     - 'Don''t use the same password again'
@@ -409,7 +413,7 @@
   do:
     - 'Note down suspicious accounts and take screenshots'
     - 'Report them together as a coordinated network of fake accounts'
-    - 'Complain to your election authority, and to the police if a crime is involved'
+    - 'If it concerns an election, tell your election authority; if a crime is involved, go to the police'
   dont:
     - 'Don''t spread bot content with reposts or likes'
     - 'Don''t believe something without evidence because "so many people say it"'

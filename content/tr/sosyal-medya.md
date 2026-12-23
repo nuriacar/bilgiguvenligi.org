@@ -7,9 +7,9 @@ hero: '/img/hero/sosyal-medya.webp'
 
 Bir sabah uyanıp kendi yüzünü tanımadığın bir hesapta görmek... Instagram'da gezinirken karşına çıkıyor. Aynı fotoğraflar, aynı isim, hatta aynı profil yazısı. Ama o hesabı sen açmadın. Biri, senin kimliğini kopyalamış. Arkadaşlarına mesaj atıyor, adına bir şeyler paylaşıyor. O an midene bir ağrı saplanıyor: "Ben değilim" diyorsun ama kanıtlaması sana düşüyor.
 
-Veya daha basit bir senaryo: Geçen yıl tatile gittiğin bir fotoğrafı paylaştın. Tatildeydin, yani evde yoktun. O fotoğraftan evinin önünü, arabanı, çocuğunun okul kıyafetini gören biri, senin hakkında senin bilmediğin kadar çok şey biliyor olabilir.
+Veya daha basit bir senaryo: Geçen yıl tatile gittiğin bir fotoğrafı paylaştın. Tatildeydin, yani evde yoktun. Paylaşımlarına şöyle bir bakıp evinin önünü, arabanı, çocuğunun okul kıyafetini gören biri, senin hakkında senin bilmediğin kadar çok şey biliyor olabilir.
 
-Bu sadece siyasetçiler için değil. Kritik bir kurumda çalışıyorsan, yani kamu görevlisi, hakim, savcı, polis, diplomat veya hastane çalışanı, sosyal medyadaki bir fotoğrafın saldırgana sana nasıl ulaşacağı, hangi kurumda çalıştığın, hangi saatlerde evde olmadığın gibi bilgiler verir. En masum paylaşım bile bir saldırgan için ipucudur.
+Bu sadece siyasetçiler için değil. Kritik bir kurumda çalışıyorsan, yani kamu görevlisi, hakim, savcı, polis, diplomat veya hastane çalışanı, sosyal medyadaki tek bir fotoğraf bile saldırgana nerede çalıştığını, sana nasıl ulaşacağını, hangi saatlerde evde olmadığını söyleyebilir. En masum paylaşım bile bir saldırgan için ipucudur.
 
 **Özlü kural:** Sosyal medyada paylaştığın her şey, bir gün sana karşı kullanılabilir. Paylaşmadan önce dur ve düşün: "Bunu bir yabancı görse ne olurdu?"
 
@@ -25,7 +25,7 @@ Bu sadece siyasetçiler için değil. Kritik bir kurumda çalışıyorsan, yani 
   - Fazla ek: `osce.org` → `login-osce.org`
   - Farklı uzantı: `ornekhaber.com` → `ornekhaber.info`
 - **Tetikleyici kelimelere dikkat:** "acil", "skandal", "ücretsiz", "ifşa", "en iyiler" gibi kelimeler tıklama dürtüsü yaratmak için özel seçilir. Bu kelimelerle gelen mesaj ve linklere karşı ekstra dikkatli ol.
-- **Otomatik çevrilmiş mesajlar:** Tanımadığın birinden dil bilgisi bozuk, otomatik çevrilmiş gibi görünen "Filana sayfa bıraktı, görmek için tıkla" tarzı mesajlar gelirse bunlar bot hesaplardan gönderilen oltalamadır. Tıklama.
+- **Otomatik çevrilmiş mesajlar:** Tanımadığın birinden dil bilgisi bozuk, otomatik çevrilmiş gibi görünen "Filana sayfa bıraktı, görmek için tıkla" tarzı mesajlar gelirse bunlar bot hesaplardan gönderilen oltalamadır. Tıklama. Düzgün Türkçe de güvence değildir: yapay zekâ kusursuz dolandırıcılık mesajı yazar.
 - **Kural:** Giriş yapmadan önce adres çubuğunu harf harf oku. Mobilde ekran küçük olduğunda sahte adresleri fark etmek zordur. Mümkünse masaüstü bilgisayarda kontrol et.
 - **Daha fazla örnek ve detay için [İnternet Tarayıcı Güvenliği →](/tr/internet-tarayici-guvenligi/).**
 
@@ -40,7 +40,7 @@ Sosyal medya hesabın için tarayıcıdan giriş yapmaya zorlayan sayfalara asla
   - **Facebook/Instagram:** Ayarlar > Hesaplar Merkezi > Parola ve güvenlik > Giriş yaptığın yerler
   - **X (Twitter):** Ayarlar > Güvenlik ve hesap erişimi > Uygulamalar ve oturumlar
   - **Google:** myaccount.google.com > Güvenlik > Cihazlar
-- **Kural:** Tanımadığın şehir, cihaz veya tarayıcı görürsen "Tüm cihazlardan çıkış yap" de.
+- **Kural:** Tanımadığın şehir, cihaz veya tarayıcı görürsen "Tüm cihazlardan çıkış yap" de ve parolanı değiştir. Görünen şehir tahminidir, cihaza ve saate de bak.
 
 ## 12.3 Gizlilik Ayarları
 
@@ -72,7 +72,7 @@ Birisi senin adına, fotoğrafınla sahte hesap açar. Arkadaşlarına "Benim, e
 
 ## 12.5 Konum Paylaşımı ve Takip
 
-- **Kural:** Sosyal medyadan anlık konumunu paylaşma. "Şu an buradayım" paylaşımı senin evde olmadığını, nerede olduğunu ifşa eder.
+- **Kural:** Sosyal medyadan anlık konumunu paylaşma. "Şu an buradayım" paylaşımı senin evde olmadığını, nerede olduğunu ifşa eder. Fotoğrafı oradan ayrıldıktan sonra paylaş.
 - **Yap:** Konum etiketlemeyi kapat. Fotoğraf paylaşırken konum ekleme.
 - **Yapma:** Google Maps, WhatsApp gibi uygulamalarda "Canlı Konum" paylaşımını unutup açık bırakma.
 - **Siyasetçi için detaylı konum güvenliği: [Tehdit ve Şantaj](/tr/tehdit-santaj/).**
@@ -82,6 +82,7 @@ Birisi senin adına, fotoğrafınla sahte hesap açar. Arkadaşlarına "Benim, e
 - **Kural:** Çektiğin her fotoğraf ve videoda konum, tarih, saat, cihaz bilgisi gibi gizli veriler (üst veri, EXIF) saklanır.
 - **Yap:** Fotoğrafı sosyal medyaya atmadan önce üst verileri (metadata) temizle. Bazı platformlar bunu otomatik yapar, ama mesajla gönderirken yapmaz.
 - **Dikkat:** WhatsApp'ta fotoğrafı "Belge" olarak gönderirsen konum dahil tüm üst veriler karşı tarafa gider. Normal fotoğraf olarak gönderince çoğu silinir, ama buna güvenme. En sağlamı konum bilgisini göndermeden önce telefonunda kaldırmaktır.
+- **Fotoğrafın kendisine de bak:** Sokak tabelası, pencereden görünen manzara, yaka kartı veya uçak biletin de üst veri kadar bilgi verir.
 
 {{< checklist title="Hesap Güvenlik Kontrol Listesi" >}}
 - Tüm sosyal medya hesaplarında iki adımlı doğrulama açık
@@ -94,6 +95,8 @@ Birisi senin adına, fotoğrafınla sahte hesap açar. Arkadaşlarına "Benim, e
 {{< /checklist >}}
 
 {{< accordion question="Platform bazlı gizlilik adımları" id="platform-privacy" >}}
+Menüler sık değişir. Bulamazsan uygulama ayarlarındaki arama kutusunu kullan.
+
 **Instagram:**
 1. Ayarlar ve gizlilik > Hesap gizliliği > "Hesabı gizli yap" aç
 2. Hesaplar Merkezi > Parola ve güvenlik > İki faktörlü kimlik doğrulama > Kimlik doğrulama uygulaması seç
@@ -106,8 +109,8 @@ Birisi senin adına, fotoğrafınla sahte hesap açar. Arkadaşlarına "Benim, e
 
 **Facebook:**
 1. Ayarlar > Hesaplar Merkezi > Parola ve güvenlik > İki faktörlü kimlik doğrulama aç
-2. Ayarlar > Gizlilik > "Kimler gelecekteki gönderilerini görebilir" > Yalnızca ben veya Arkadaşlar
-3. Ayarlar > Gizlilik > "Telefon numaranı kimler görebilir" > Yalnızca ben
+2. Ayarlar ve gizlilik > Hedef kitle ve görünürlük > Gönderiler > varsayılan hedef kitleni "Arkadaşlar" yap
+3. Aynı bölümde profil bilgilerini ve insanların seni nasıl bulduğunu kontrol et, telefon numaranı kimin görebileceğini ve numarandan seni kimin bulabileceğini sınırla
 {{< /accordion >}}
 
 **Saldırı zinciri:** Saldırgan senin profilini klonlayarak arkadaşlarına "Bu fotoğrafa baktın mı?" diye doğrudan mesaj gönderir. Mesajdaki link tıklandığında sosyal medya giriş sayfasına benzer sahte bir sayfaya yönlendirilirler ve parolalarını oraya girerler. Hesabı ele geçiren saldırgan, iz bırakmamak için oltalama mesajlarını konuşmadan siler. Linke tıklamadan önce göndereni ayrı bir kanaldan doğrula.

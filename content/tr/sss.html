@@ -20,11 +20,11 @@ plain: true
     {{< /accordion >}}
 
     {{< accordion question="Teknik bilgim yok, uygulayabilir miyim?" id="genel-2" >}}
-      <p>Evet. Her adım "Bunu yap / Bunu yapma" formatında, adım adım yazılmış. Teknik terimler açıklanıyor.</p>
+      <p>Evet. Her adım "Bunu yap / Bunu yapma" formatında, adım adım yazılmış. Teknik terimleri açıklıyoruz, <a href="/tr/sozluk/" class="link">Sözlük</a>'te de bulabilirsin.</p>
     {{< /accordion >}}
 
     {{< accordion question="Hangi bölümden başlamalıyım?" id="genel-3" >}}
-      <p><a href="/tr/temel-kavramlar/" class="link">Temel Kavramlar</a>'dan başla. Temel kavramları ve tehdit modelini anlamadan diğer adımlar anlamsız gelir.</p>
+      <p><a href="/tr/temel-kavramlar/" class="link">Temel Kavramlar</a>'dan başla. Temel kavramları ve kendi tehdit modelini (neyi, kimden koruyacağını) bilince diğer adımlar yerine oturur.</p>
     {{< /accordion >}}
   </section>
 
@@ -36,27 +36,27 @@ plain: true
     {{< /accordion >}}
 
     {{< accordion question="Halka açık şarj istasyonlarından nasıl şarj olayım?" id="cihaz-2" >}}
-      <p>Kendi şarj adaptörünü ve kablonu kullan. Ya da "USB veri koruyucu" adı verilen ucuz bir adaptör tak.</p>
+      <p>Kendi şarj adaptörünü ve kablonu kullan, prize tak. Ya da "USB veri koruyucu" adı verilen ucuz bir adaptör tak.</p>
     {{< /accordion >}}
 
     {{< accordion question="BadUSB nedir, neden tehlikeli?" id="cihaz-3" >}}
-      <p>Normal USB bellek gibi görünen bir cihazın, bilgisayara bağlandığında otomatik olarak zararlı yazılım yüklemesi. Kaynağını bilmediğin USB'yi asla bağlama.</p>
+      <p>Normal USB bellek gibi görünen bir cihazın, takıldığı anda bilgisayarına saldırması. Örneğin kendini klavye gibi tanıtıp komut yazar. Kaynağını bilmediğin USB'yi asla bağlama.</p>
     {{< /accordion >}}
   </section>
 
   <section class="i-mb-6">
     <h2 class="i-h2-section-title">Hesap ve Parola</h2>
 
-    {{< accordion question="Tüm hesaplara farklı parola nasıl hatırlanır?" id="parola-1" >}}
+    {{< accordion question="Her hesap için ayrı parolayı nasıl hatırlarım?" id="parola-1" >}}
       <p>Ücretsiz bir parola yöneticisi kullan. Tek bir ana parola hatırla, gerisini o tutsun.</p>
     {{< /accordion >}}
 
     {{< accordion question="İki adımlı doğrulama (2FA) nedir?" id="parola-2" >}}
-      <p>Parolandan sonra telefonuna bir kod gelir. O kodu girmeden kimse hesabına giremez. SMS yerine doğrulama uygulaması (authenticator) daha güvenli.</p>
+      <p>Paroladan sonraki ikinci adımdır, genelde telefonundaki bir koddur. Yalnızca parolanı çalan biri hesabına giremez. SMS yerine doğrulama uygulaması (authenticator) daha güvenli. Kodu isteyen hiç kimseye söyleme.</p>
     {{< /accordion >}}
 
     {{< accordion question="E-Devlet parolamı sekreterime verebilir miyim?" id="parola-3" >}}
-      <p>Hayır. Vermek zorundaysan, iş bittiği an hemen değiştir.</p>
+      <p>Hayır. E-Devlet parolan kişiye özeldir. İşlemi kendin yap veya o iş için vekâlet ver. Parolanı daha önce verdiysen hemen değiştir.</p>
     {{< /accordion >}}
   </section>
 
@@ -68,7 +68,7 @@ plain: true
     {{< /accordion >}}
 
     {{< accordion question=`"Bana kod geldi" diyen biri var, ne yapayım?` id="mesaj-2" >}}
-      <p>Kodu asla söyleme. Arkadaşının hesabı çalınmış olabilir. Kodu veren kendi hesabını teslim eder.</p>
+      <p>Kodu asla söyleme. Arkadaşının hesabı çalınmış olabilir. O kod senin hesabını açar: verirsen hesabını teslim edersin.</p>
     {{< /accordion >}}
 
     {{< accordion question="Telegram neden güvenli değil?" id="mesaj-3" >}}
@@ -84,7 +84,7 @@ plain: true
     {{< /accordion >}}
 
     {{< accordion question="Seçim ofisindeki Wi-Fi'ye bağlanayım mı?" id="secim-2" >}}
-      <p>Hayır. Parolasız Wi-Fi'de tüm trafiğin görülebilir. Kendi mobil verini kullan.</p>
+      <p>Parolasızsa hayır. Açık ağda yakındakiler bağlantılarını izleyebilir, aynı adla sahte bir ağ da kurulabilir. Kendi mobil verini kullan.</p>
     {{< /accordion >}}
   </section>
 
@@ -99,21 +99,23 @@ plain: true
       <p>6 belirti:</p>
       <ul>
         <li>Aşırı ısınma</li>
-        <li>Batarya hızlı bitme</li>
-        <li>Ekran kendi açılma</li>
-        <li>Kamera/mikrofon ışığı yanıp sönme</li>
-        <li>İnternet kotası hızlı erime</li>
-        <li>Telefon yavaşlama</li>
+        <li>Bataryanın hızlı bitmesi</li>
+        <li>Ekranın kendi kendine açılması</li>
+        <li>Kamera veya mikrofon ışığının sebepsiz yanması</li>
+        <li>İnternet kotasının hızlı bitmesi</li>
+        <li>Telefonun yavaşlaması</li>
       </ul>
+      <p>Her birinin eski batarya gibi masum bir sebebi de olabilir. Gelişmiş casus yazılım ise hiç belirti vermeyebilir.</p>
     {{< /accordion >}}
 
     {{< accordion question="Casus yazılım bulaştığını düşünüyorum, ne yapayım?" id="casus-3" >}}
       <ol>
         <li>Panik yapma. O telefonda hassas konuşma ve işlem yapmayı bırak.</li>
         <li>Uygulama silme, güncelleme yapma, fabrika ayarlarına dönme: kanıt kaybolur.</li>
-        <li>Temiz, başka bir cihazdan güvenilir bir uzmana ulaş. Kapatma ve yedek alma kararını onunla birlikte ver.</li>
-        <li>Parolalarını temiz cihazdan değiştir.</li>
+        <li>Temiz, başka bir cihazdan güvenilir bir uzmana ulaş. Kapatma, yeniden başlatma ve yedek alma kararını onunla birlikte ver.</li>
+        <li>Parolalarını temiz cihazdan değiştir, oturumları kapat.</li>
       </ol>
+      <p>Seni izleyen eşin veya partnerin olabilirse önce güvenliğini planla: uygulamayı kaldırmak onu uyarabilir.</p>
       <p>Ayrıntı: <a href="/tr/casus-yazilim-teshisi/" class="link">Casus Yazılım Teşhis ve Temizlik</a></p>
     {{< /accordion >}}
   </section>
@@ -129,6 +131,7 @@ plain: true
         <li>Tüm cihazlardan çıkış yap.</li>
         <li>Kurtarma e-postanı ve telefonunu kontrol et, iki adımlı doğrulamayı aç.</li>
       </ol>
+      <p>Saldırganın paylaşımlarını silmeden önce ekran görüntüsü al. Ayrıntı: <a href="/tr/hesap-calma/" class="link">Hesap Çalındığında Acil Protokol</a></p>
     {{< /accordion >}}
   </section>
 
@@ -162,11 +165,11 @@ plain: true
     <h2 class="i-h2-section-title">Seçim Yasakları</h2>
 
     {{< accordion question="Seçim yasakları sosyal medyayı da kapsar mı?" id="yasak-1" >}}
-      <p>Evet. Yasak saatlerinde sosyal medyadan paylaşım yapma. Kişisel hesap bile olsa.</p>
+      <p>Evet, öyle davran. Propaganda oy gününden önceki gün saat 18.00'de biter. Oy günü de seçimle ilgili haber, tahmin ve yorum yayını sınırlıdır. Bu saatlerde kişisel hesabından bile seçim paylaşımı yapma. Ayrıntı: <a href="/tr/secim-ihlalleri/" class="link">Seçim İhlalleri</a></p>
     {{< /accordion >}}
 
     {{< accordion question="Sandık sonuçlarını paylaşabilir miyim?" id="yasak-2" >}}
-      <p>Sadece resmi kanallardan (YSK/SCS). Resmi olmayan sonuçları "kesin sonuç" gibi sunma.</p>
+      <p>Oy günü yayın yasağı kalkana kadar bekle (en geç saat 21.00'de kalkar). Sonra YSK'nın açıkladığı sonuçları paylaş. Resmi olmayan sonuçları "kesin sonuç" gibi sunma.</p>
     {{< /accordion >}}
   </section>
 

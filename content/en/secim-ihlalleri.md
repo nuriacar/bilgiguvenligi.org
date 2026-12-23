@@ -139,7 +139,7 @@ The names and penalties are different everywhere, but the law often has somethin
 
 1. **Preserve the evidence:** Take a screenshot showing the date, time, URL and account name. Record the video if there is one.
 2. **Report it to the platform:** Choose the most accurate category. Some platforms have specific rules against false information about how to vote. In the EU, the Digital Services Act requires platforms to let users report illegal content.
-3. **Report it to your election authority:** Use the official complaint channel and keep the reference number. At a polling station, raise the problem with the official in charge first and ask for it to be recorded.
+3. **Report it to your election authority:** Use the official complaint channel and keep the reference number. At a polling station, raise the problem with the official in charge first and ask for it to be recorded. Deadlines can be only days: in Turkey, objections to polling station procedures must reach the district election board by 3 p.m. on the Tuesday after the vote.
 4. **Go to the police or prosecutor:** Do this for threats, bribery, intimidation, fraud and other crimes. In the United States, for example, voter intimidation can be reported to the Justice Department's Voting Section on 1-800-253-3931 as well as to state or local election officials.
 5. **Use your data protection rights:** If a company, institution or party misused your personal data, write to it first. If that doesn't help, complain to your data protection authority. Under GDPR you can go straight to the authority. Under KVKK you must apply to the data controller first.
 6. **Speak up:** If you're the target, don't stay silent. Say what is true, quickly and clearly.

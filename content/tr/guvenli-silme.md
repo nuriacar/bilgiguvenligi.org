@@ -15,9 +15,9 @@ Telefonunu satacaksın. Ya da çocuğuna vereceksin. Belki iş yerindeki eski bi
 
 1. **İçindekileri yedekle.** Fotoğraflar, rehber, notlar. Buluta veya bilgisayarına al. Bir daha göremeyeceğini varsay.
 
-2. **Hesabından çıkış yap.** iPhone'da "iPhone'umu Bul"u kapat, Android'de Google hesabını kaldır. Unutursan yeni sahibi telefonu açamaz, sana geri getirmek zorunda kalır.
+2. **Hesabından çıkış yap.** iPhone'da "iPhone'umu Bul"u kapat, Android'de Google hesabını kaldır. Unutursan yeni sahibi telefonu kullanamaz, sana geri getirmek zorunda kalır. Akıllı saatinin eşleşmesini kaldır, eSIM'ini yeni telefonuna taşı.
 
-3. **Fabrika ayarlarına döndür.** iPhone: Ayarlar > Genel > Aktar veya Sıfırla > Tüm İçerikleri ve Ayarları Sil. Android: Ayarlar > Sistem > Sıfırla > Fabrika ayarlarına sıfırla.
+3. **Fabrika ayarlarına döndür.** iPhone: Ayarlar > Genel > Aktar veya Sıfırla > Tüm İçerikleri ve Ayarları Sil. Android: Ayarlar > Sistem > Sıfırla > Fabrika ayarlarına sıfırla (bazı markalarda "Genel yönetim" altındadır).
 
 Telefon kutusundan çıkmış gibi "Merhaba" ekranı gösteriyorsa tamamdır.
 
@@ -30,7 +30,7 @@ Telefon kutusundan çıkmış gibi "Merhaba" ekranı gösteriyorsa tamamdır.
 
 ## 20.2 Bilgisayarı Satmadan veya Vermeden Önce
 
-1. **Hesabından çıkış yap.** Windows: Microsoft hesabını kaldır. Mac: iCloud'dan çıkış yap.
+1. **Yedekle, sonra hesabından çıkış yap.** Dosyalarını harici diske veya buluta al. Windows: Microsoft hesabını kaldır. Mac: iCloud'dan çıkış yap.
 
 2. **Disk şifrelemeyi kapatma.** BitLocker (Windows) veya FileVault (Mac) açıksa öyle kalsın. Şifreli disk sıfırlanınca eski verilerin okunması çok zorlaşır, yeni sahibi de bilgisayarı sorunsuz kullanır.
 
@@ -42,17 +42,17 @@ Bilgisayar ilk açılışta "Bölge Seçin" ekranına geliyorsa tamamdır.
 
 Aynı üç adımı uygula (yedek, çıkış, sıfırla). Ardından:
 
-4. **Çocuğuna kendi hesabını aç.** iPhone'da Aile Paylaşımı ile 13 yaş altı Apple ID'si oluşturabilirsin. Android'de Google Family Link ile çocuk hesabı aç.
+4. **Çocuğuna kendi hesabını aç.** iPhone'da Aile Paylaşımı ile çocuk hesabı oluşturabilirsin. Android'de Google Family Link ile çocuk hesabı aç.
 
 5. **Kısıtlama koy.** Ekran süresi, uygulama izinleri, satın alma onayı. iPhone'da "Ekran Süresi", Android'de "Family Link" üzerinden ayarlayabilirsin.
 
-{{< alert level="tip" >}}Çocuğuna verdiğin telefonda kendi fotoğraflarının, mesajlarının veya banka uygulamalarının kalıntısı kalmadığından emin ol. Sıfırlama sonrası telefonu kurmadan önce depolamada dosya kalıntısı var mı kontrol edebilirsin.{{< /alert >}}
+{{< alert level="tip" >}}Çocuğuna verdiğin telefonda kendi fotoğraflarının, mesajlarının veya banka uygulamalarının kalıntısı kalmadığından emin ol. Sıfırladıktan sonra yalnızca çocuğunun hesabıyla giriş yap. Kendi hesabınla girersen fotoğrafların ve mesajların geri gelebilir.{{< /alert >}}
 
 ## 20.4 "Sildim, Yine de Kurtarılır mı?"
 
 Kafan rahat olsun diye:
 
-- **Telefon ve tablette** fabrika ayarlarına döndürmek yeterli. Veriler şifrelenir ve anahtar atılır. Profesyonel kurtarma firmaları bile okuyamaz.
+- **Telefon ve tablette** fabrika ayarlarına döndürmek yeterli. Güncel telefonlarda veriler zaten şifreli durur, sıfırlama anahtarı yok eder. Profesyonel kurtarma firmaları bile okuyamaz.
 
 - **Bilgisayarda** sadece "Çöp Kutusu"nu boşaltmak yetmez. Ama "Bu bilgisayarı sıfırla" derken veri temizleme (sürücüyü temizle) seçeneğini de açarsan evdeki kullanım için yeterlidir.
 
@@ -64,9 +64,7 @@ Kafan rahat olsun diye:
 
 ## 20.5 İş Yerinde Toplu Cihaz Devri
 
-Bu bölüm özellikle **kamu görevlileri** için:
-
-Kurum eski bilgisayarları bağışlıyor veya satıyorsa:
+Bu bölüm **kamu kurumları, şirketler, okullar ve dernekler** için. Kurumun eski bilgisayarları bağışlıyor veya satıyorsa:
 
 1. **Kurumsal profili kaldır.** Cihazda "Bu cihaz kurum tarafından yönetiliyor" uyarısı kalırsa yeni sahibi kullanamaz. BT birimi MDM (Mobil Cihaz Yönetimi, İng. Mobile Device Management) profilini kaldırmalı.
 
@@ -74,7 +72,9 @@ Kurum eski bilgisayarları bağışlıyor veya satıyorsa:
 
 3. **Envanter tut.** Hangi cihaz kime gitti, seri numarası ne, silme işlemi yapıldı mı? Bir tabloya yazmak yeterli.
 
-4. **Çok gizli veri varsa depolamayı fiziksel imha et.** Harddiski söküp deldirmek veya kırdırmak en kesin yöntem. Sertifikalı e-atık firmaları bu hizmeti verir.
+4. **Çok gizli veri varsa depolamayı fiziksel imha et.** En kesin yöntem parçalatmaktır. Delmek harddiskte işe yarar, SSD'de bellek çiplerini ıskalayabilir. Sertifikalı e-atık firmaları bu hizmeti verir, belgesini de düzenler.
+
+**Kayıt neden önemli:** O bilgisayarlar başkalarının verisiyle dolu. KVKK'nın (6698 sayılı Kanun) 7. maddesi, işleme sebebi ortadan kalkan kişisel verinin silinmesini, yok edilmesini veya anonim hale getirilmesini ister. İlgili yönetmelik bu işlemlerin kaydını en az üç yıl saklamanı da şart koşar. İçinde müşteri listesi okunabilen bir hurda bilgisayar, veri ihlali sayılabilir.
 
 {{< scenario label="Senaryo: İkinci El Telefonda Kalıntı" >}}
 Telefonunu İnternette sattın. Alıcı geldi, telefona baktı, parasını verdi, gitti. Bir hafta sonra alıcıdan mesaj: "Telefonda eski fotoğrafların duruyor." Nasıl? Çünkü telefonu sıfırlamamış, yalnızca birkaç uygulamayı silmiştin. Galerideki klasörlerden biri gözünden kaçmıştı. Alıcı senin aile fotoğraflarını gördü. Çözüm basitti: yedekle, hesaptan çıkış yap, sonra fabrika ayarlarına dön. Sıra önemli.
@@ -85,7 +85,7 @@ Ayarlardaki "Tüm verileri sil (fabrika ayarlarına sıfırla)" seçeneği yeter
 {{< /accordion >}}
 
 {{< accordion question="Eski bilgisayarın harddiskini nasıl yok etmeliyim?" id="disk-imha" >}}
-Eğer bilgisayarda çok hassas veri varsa ve sıfırlamaya güvenmiyorsan, fiziksel imha en garantili yöntemdir. Harddiski sök, plakalarını birkaç yerinden del veya kır. Evdeki mıknatıslar işe yaramaz; manyetik silme (degaussing) özel cihaz gerektirir. SSD'lerde manyetik silme işe yaramaz; fiziksel kırmak veya sertifikalı e-atık firmasına vermek gerekir. Şirket ortamında sertifikalı imha belgesi düzenleyen firmaları kullan.
+Eğer bilgisayarda çok hassas veri varsa ve sıfırlamaya güvenmiyorsan, fiziksel imha en garantili yöntemdir. Harddiski sök, plakalarını birkaç yerinden del veya kır. Koruyucu gözlük tak. Evdeki mıknatıslar işe yaramaz; manyetik silme (degaussing) özel cihaz gerektirir. SSD'lerde manyetik silme işe yaramaz; fiziksel kırmak veya sertifikalı e-atık firmasına vermek gerekir. Şirket ortamında sertifikalı imha belgesi düzenleyen firmaları kullan.
 {{< /accordion >}}
 
 {{< accordion question="Çocuğuma verdiğim telefonda kendi verilerim nasıl kalmasın?" id="cocuk-telefon" >}}
@@ -96,10 +96,11 @@ Telefonu fabrika ayarlarına döndür. Ardından çocuğun için yeni bir hesap 
 - Veriler yedeklendi
 - Hesaplardan çıkış yapıldı (Apple ID, Google, Microsoft)
 - iPhone'umu Bul / Cihazımı Bul kapatıldı
+- eSIM taşındı veya silindi, SIM ve hafıza kartı çıkarıldı
 - Fabrika ayarlarına dönüldü
 - Cihaz ilk açılışta "Merhaba" ekranını gösteriyor
 - (Çocuğa verilirse) Ebeveyn kontrolü kuruldu
-- (Kurumsal) MDM profili kaldırıldı
+- (Kurumsal) MDM profili kaldırıldı, silme işlemi kayda geçti
 {{< /checklist >}}
 
 ## İlgili Bölümler

@@ -13,7 +13,7 @@ Bu yalnızca siyasetçiler için geçerli değil. Bir hakimin, bir polis müdür
 
 {{< alert level="warning" >}}Çocukların dijital güvenliği aile güvenliğinin en kritik parçasıdır. Saldırganlar çocukların hesaplarından aileye sızabilir.{{< /alert >}}
 
-**Saldırı zinciri:** Saldırganlar için bir siyasetçinin ailesi, doğrudan kendisinden daha kolay bir hedeftir. Çünkü aile üyeleri genelde siyasetçi kadar dikkatli değildir. Saldırgan önce siyasetçinin eşinin, çocuğunun veya ebeveyninin sosyal medya hesabını araştırır. Açık paylaşımlardan (tatil, okul, hobiler) bir profil çıkarır. Sonra o kişiye siyasetçinin adını kullanarak bir mesaj gönderir: "Babamın danışmanıyım, acil bir şey söyleyecek". Aile üyesi güvenir, linki tıklar. Saldırgan artık ailenin cihazındadır. Oradan siyasetçiye ait fotoğraflara, mesajlara, konum bilgisine erişir. Aile güvenliği teknik önlemler kadar, farkındalıkla da sağlanır.
+**Saldırı zinciri:** Saldırganlar için bir siyasetçinin ailesi, doğrudan kendisinden daha kolay bir hedeftir. Çünkü aile üyeleri genelde siyasetçi kadar dikkatli değildir. Saldırgan önce siyasetçinin eşinin, çocuğunun veya ebeveyninin sosyal medya hesabını araştırır. Açık paylaşımlardan (tatil, okul, hobiler) bir profil çıkarır. Sonra o kişiye siyasetçinin adını kullanarak bir mesaj gönderir: "Merhaba, babanın danışmanıyım. Bunu sana iletmemi istedi, acil." Aile üyesi güvenir, linke tıklar. Parolasını girer veya bir şey yüklerse saldırgan içeridedir. Oradan siyasetçiye ait fotoğraflara, mesajlara, konum bilgisine erişir. Aile güvenliği teknik önlemler kadar, farkındalıkla da sağlanır.
 
 ## 34.1 Neden Hedef?
 
@@ -29,13 +29,16 @@ Bu yalnızca siyasetçiler için geçerli değil. Bir hakimin, bir polis müdür
   - Oltalama (phishing) ve sosyal mühendislik (social engineering) farkındalığı.
   - WhatsApp Web ve bağlı cihaz kontrolü.
 - **Kural:** Aile üyeleri siyasetçinin programını, konumunu ve özel hayatını sosyal medyada paylaşmamalıdır.
-- **Kural:** Aile üyelerine tanınmayan kişilerden gelen "Siyasetçinin adına" telefon, mesaj veya e-postalara itibar edilmemeli. Doğrulama siyasetçinin kendisinden yapılmalı.
+- **Kural:** Aile üyelerine tanınmayan kişilerden gelen "Siyasetçinin adına" telefon, mesaj veya e-postalara itibar edilmemeli. Doğrulama siyasetçinin kendisinden, bilinen numaradan yapılmalı.
+- **Kural:** Bir aile sözü belirleyin. Birkaç saniyelik kayıttan ses taklit edilebiliyor. Telefondaki ses başı dertte bir yakının gibi geliyorsa sözü sor ([nasıl seçilir](/tr/anne-babana-anlat/)).
 
 ## 34.3 Eş ve Ortak Hesap Tehlikesi
 
 - **Kural:** Siyasetçi ve eşinin ortak iCloud, Google veya sosyal medya hesabı olmamalıdır. Ortak hesap, birinin ele geçirilmesiyle diğerinin de ele geçirilmesi demektir.
 - **Kural:** Eşin telefonunda siyasetçinin iş belgeleri, strateji mesajları veya program bilgisi bulunmamalıdır.
-- **Kural:** Eş, siyasetçinin telefonuna veya bilgisayarına erişimi olsa bile, bu cihazları kendi sosyal medyasından veya arkadaş çevresinden paylaşmamalıdır. "Eşim toplantıda" şeklinde bir paylaşım bile konum ve program ifşasıdır.
+- **Kural:** Eş, siyasetçinin telefonunda veya bilgisayarında gördüklerini sosyal medyada ya da arkadaş çevresinde paylaşmamalıdır. "Eşim toplantıda" şeklinde bir paylaşım bile konum ve program ifşasıdır.
+
+{{< alert level="info" >}}Güvenlik, eşini kontrol etmenin bahanesi olamaz. Rızası olmadan mesajlarını okumak, hesabına girmek veya onu takip etmek suçtur. Bunu yaşayan sensen: [Eşin veya Eski Sevgilin Seni Takip Ediyorsa](/tr/takip-edilmek/){{< /alert >}}
 
 ## 34.4 Hizmetliler ve Ev Çalışanları
 
@@ -63,11 +66,12 @@ Bu yalnızca siyasetçiler için geçerli değil. Bir hakimin, bir polis müdür
 - Ev Wi-Fi parolası güçlü ve misafir ağı ayrı
 - Akıllı cihazların varsayılan parolaları değiştirildi
 - Ortak hesap kullanımı sonlandırıldı
-- Hizmetlilerin cihazları güvenlik kontrolünden geçti
+- Aile sözü belirlendi
+- Evde çalışanlarla kurallar konuşulup yazıya döküldü
 {{< /checklist >}}
 
 {{< scenario label="Senaryo: Çocuğun Telefonunda Casus Yazılım" >}}
-Çocuğunun telefonunda son günlerde pil hızla bitiyor, veri kullanımı artmış ve telefondan anlık bildirim sesleri geliyor ama mesaj yok. Çocuğunun "arkadaşından" gelen şüpheli bir mesajla telefona bir bağlantıya tıklamış olabilir. Bu bağlantı casus yazılım (spyware) yüklemiş olabilir. Saldırgan artık çocuğunun mikrofonunu, kamerasını ve konumunu izliyor olabilir. Bu yolla saldırgan siyasetçinin ev içi konuşmalarını, konumunu ve programını elde edebilir. Ne yaparsın?
+Çocuğunun telefonunda son günlerde pil hızla bitiyor, veri kullanımı artmış ve telefondan anlık bildirim sesleri geliyor ama mesaj yok. Çocuğun, "arkadaşından" gelen bir bağlantının ondan bir şey yüklemesini istediğini hatırlıyor. Önemsiz olabilir: eski bir pil, arkada çalışan bir oyun. Ama mikrofonu, kamerayı ve konumu kullanan bir casus yazılım (spyware) da olabilir, o zaman biri evde konuştuklarınızı dinliyordur. Ne yaparsın? Bağırmazsın, hiçbir şeyi silmezsin. Telefonu başka bir odaya koyar, başka bir cihazdan yardım ararsın ve [Casus Yazılım](/tr/casus-yazilim/) bölümündeki adımları izlersin.
 {{< /scenario >}}
 
 ## 34.5 Yaşlı Aile Üyelerinin Dijital Güvenliği
@@ -120,21 +124,21 @@ Yaşlı kullanıcılar, dijital güvenlik konusunda en kırılgan gruptur. Tekno
 
 **6. Acil durum protokolü:**
 Yaşlı kullanıcı dolandırıldığını veya hesabının ele geçirildiğini fark ederse:
-1. Panik yapma, durumu hemen sana bildir.
-2. Banka hesabıysa müşteri hizmetlerini ara ve hesabı dondur.
-3. E-postaysa parolayı değiştir, bağlı cihazlardan çıkış yap.
-4. Telefonsa SIM kartı askıya aldır, operatörü ara.
-5. Savcılığa suç duyurusunda bulun ([Yasal Haklar](/tr/yasal-haklar/)).
-6. Tüm hesapların parolalarını değiştir.
+1. Panik yapmadan seni veya güvendiği birini hemen arasın. Onu suçlama.
+2. Para veya kart bilgisi gittiyse bankayı kartın arkasındaki numaradan arayın, işlemi ve kartı durdurun.
+3. Biri cihaza uzaktan bağlandıysa cihazın İnternetini kesin.
+4. Temiz bir cihazdan önce e-posta parolasını, sonra diğerlerini değiştirin. Açık oturumları kapatın.
+5. Telefon aniden çekmez olduysa başka bir telefondan operatörü arayın.
+6. Mesajları silmeden savcılığa veya karakola başvurun ([Yasal Haklar](/tr/yasal-haklar/)).
 
 ### Yaşlı Kullanıcılar İçin Özet: Cüzdan Kartı
 
 Aşağıdaki kuralları büyük puntoyla yazıp telefonun arkasına veya mutfak panosuna asın:
 
-1. **Telefonla arayan "polisi, savcıyı, bankayı" asla tanıma.** Kapat, resmi numarayı ara.
+1. **Telefonda "polisim, savcıyım, bankadanım" diyene inanma.** Kapat, resmi numarayı ara.
 2. **Hiçbir linke tıklama.** Tanıdığın biri bile göndermiş olsa, önce ara.
-3. **Parolanı kimseye söyleme.** "Resmi görevli" dese bile.
-4. **Bir şey "bedava" ise, sen ödersin.** Hediye çeki, ödül, kupon bunlar tuzak.
+3. **Parolanı ve telefonuna gelen kodu kimseye söyleme.** "Resmi görevli" dese bile.
+4. **Bir şey "bedava" ise, sen ödersin.** Hediye çeki, ödül, kupon: bunlar tuzak.
 5. **Arayıp "torunun kaza yaptı, para gönder" derlerse,** önce torununu sen ara.
 
 ## 34.6 Akıllı Ev (IoT) Güvenliği
@@ -157,24 +161,24 @@ Evdeki İnternete bağlı cihazlar saldırganlar için kolay hedeflerdir. Akıll
 
 **Gençler (13-17):**
 - 15 yaşından küçükse sosyal medya hesabı açma: sosyal ağların bu yaşa hizmet vermesi yasak. Daha büyükse gizlilik ayarlarını birlikte gözden geçir
-- Siber zorbalık (cyberbullying) belirtilerini tanı: okumak istemeyen çocuk, ani ruh hali değişimleri, okul başarısında düşüş
-- Yabancılardan gelen mesajlara karşı farkındalık kazandırın
-- Gönderdikleri fotoğrafların dijital ayak izi (digital footprint) bıraktığını açıklayın
+- Siber zorbalık (cyberbullying) belirtilerini tanı: okula gitmek istememe, ani ruh hali değişimleri, okul başarısında düşüş
+- Yabancılardan gelen mesajlara ve mahrem görüntüyle şantaja (sextortion) karşı onu uyar
+- Gönderdikleri fotoğrafların dijital ayak izi (digital footprint) bıraktığını, gönderilen fotoğrafın geri alınamadığını anlat
 
 **Yaşlılar (65+):**
-- Oltalama (phishing) farkındalığı eğitimi ver: "Bedava telefon kazandın", "Hesabın kilitlendi" gibi mesajlara kanmayın
+- Oltalama (phishing) farkındalığı eğitimi ver: "Bedava telefon kazandın", "Hesabın kilitlendi" gibi mesajları birlikte tanıyın
 - Telefon dolandırıcılığına karşı uyar: "Polisten arıyorum", "Bankadan arıyorum" şeklindeki aramalarda bilgi verme, telefonu kapatıp kurumun resmi numarasını ara
 - Güçlü parola ve iki adımlı doğrulama kullanımlarını sağla
 - Güncellemelerin otomatik açık olduğundan emin ol
 {{< /accordion >}}
 
-**Örnek senaryo:** Bir siyasetçinin annesine WhatsApp'tan "Oğlun kaza geçirdi, acil para lazım" mesajı gelir (kriz anında sahte yardım çağrısı). Anne panikler, "telefonu meşgul" dendiği için oğlunu aramaz, parayı gönderir. Mesajı gönderen numara aslında SIM swap saldırısıyla ele geçirilmiş bir hattır. Saldırgan, aile bireylerini bulmak için sosyal medyayı taramıştır. Bu saldırı türüne "acil durum dolandırıcılığı" (emergency scam) denir. Siyasetçi bu senaryoyu ailesine önceden anlatmış olsaydı, anne parayı göndermeyebilirdi. Aile güvenliği sadece siyasetçiyi değil, onun aracılığıyla tüm kampanyayı korur.
+**Örnek senaryo:** Bir siyasetçinin annesine WhatsApp'tan "Oğlun kaza geçirdi, acil para lazım" mesajı gelir (kriz anında sahte yardım çağrısı). Anne panikler, "telefonu meşgul" dendiği için oğlunu aramaz, parayı gönderir. Saldırgan, aile bireylerini bulmak için sosyal medyayı taramıştır. Bu saldırı türüne "acil durum dolandırıcılığı" (emergency scam) denir. Aile bunu önceden konuşup bir aile sözü belirlemiş olsaydı, tek bir soru dolandırıcılığı bitirebilirdi. Aile güvenliği sadece siyasetçiyi değil, onun aracılığıyla tüm kampanyayı korur.
 
 ## 34.7 Çocuk Fotoğraflarını Paylaşırken Dikkat Edilmesi Gerekenler
 
 Çocuğunun fotoğraflarını sosyal medyada paylaşmak birçok ebeveyn için doğaldır. Ama siyasetçi, hakim, polis müdürü veya kritik bir kurumda çalışıyorsan, çocuğunun fotoğrafı bir güvenlik riski olabilir.
 
-- **Kural:** Çocuğunun yüzünü net gösteren fotoğrafları sosyal medyada paylaşma. Fotoğraf düzenleme uygulamalarıyla yüzünü bulutla, emojiyle veya bulanıklıkla kapat.
+- **Kural:** Çocuğunun yüzünü net gösteren fotoğrafları sosyal medyada paylaşma. Arkadan veya uzaktan çekilmiş bir kare seç ya da yüzünü düz bir şekille, emojiyle kapat. Hafif bulanıklık bazen geri açılabilir.
 - **Neden:** Çocuğunun fotoğrafı bir saldırgan için altın değerindedir. Fotoğraftan okul formasını, çevredeki mekanları, evin önünü, hatta güneş gözlüğündeki yansımayı analiz ederek konumunu bulabilir.
 - **Yapma:** Çocuğunun okulunun adını, sınıfını, öğretmeninin adını paylaşma.
 - **Yapma:** Çocuğunun hobileri ve günlük rutini hakkında detay verme. "Her cumartesi saat 10'da yüzme dersi" bilgisi bir saldırgan için öngörülebilir rutin demektir.

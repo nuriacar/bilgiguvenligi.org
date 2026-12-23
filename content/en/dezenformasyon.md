@@ -192,24 +192,6 @@ Fact-checkers can make mistakes too. A good one shows its evidence and links to 
 On election day, an unverified message is going around in WhatsApp groups: "Party Y is stuffing ballot boxes in district X, send observers now!" Group members panic and forward it to other groups. Later it turns out that there was no problem at that polling station. But the damage is done: voters in that area have lost confidence. What would you do if this message reached you?
 {{< /scenario >}}
 
-{{< accordion question="How do I do a reverse image search?" id="reverse-image" >}}
-**On a computer (Google Images):**
-1. Go to images.google.com
-2. Click the camera icon in the search bar
-3. Upload the photo from your computer
-4. See where the same photo has been used before
-
-**On an Android phone (Chrome):**
-1. Touch and hold the image on the page
-2. Tap "Search image with Google Lens"
-3. Check the results
-
-**Checking the date with TinEye:**
-1. Go to tineye.com
-2. Upload the photo
-3. Sort the results by "Oldest" to find the earliest copy
-{{< /accordion >}}
-
 **Attack chain:** False stories usually spread in four stages. First, the attacker sets up a fake news site or uses a hijacked account. Second, they make the story look real by borrowing a real media outlet's logo, an expert's photo or an old picture. Third, bot accounts push the story until it trends. Fourth, people take it as fact, and even some media outlets quote it without checking. By then it is very hard to correct, because first impressions stick. Your protection: don't believe the first thing you hear, and don't share what you haven't verified.
 
 **Think of it this way:** A false story is like a snowflake. Alone it weighs nothing, but thousands of them become an avalanche. Don't be the one who adds the next flake.

@@ -5,9 +5,9 @@ lastmod: 2026-12-23
 hero: '/img/hero/tehdit-modelleme.webp'
 ---
 
-Bir siyasetçisin. Telefonunda bir mesaj: "Miting saatini değiştirdik, yeni yer şurada." Mesajı gönderen, ekibinden biri gibi görünüyor. Ama aslında değil. Bu mesajın sahte olduğunu nasıl anlarsın? Daha önce bu senaryoyu hiç düşünmediysen, anlayamazsın. İşte tehdit modelleme budur: kimin, neden, nasıl sana saldırabileceğini önceden düşünmek. Paranoyak olmak değil, akıllı olmaktır.
+Bir siyasetçisin. Telefonunda bir mesaj: "Miting saatini değiştirdik, yeni yer şurada." Mesajı gönderen, ekibinden biri gibi görünüyor. Ama aslında değil. Bu mesajın sahte olduğunu nasıl anlarsın? Daha önce bu senaryoyu hiç düşünmediysen, anlayamazsın. İşte tehdit modelleme budur: kimin, neden, nasıl sana saldırabileceğini önceden düşünmek.
 
-**Özlü kural:** Tehdit modelleme paranoyak olmak değil, akıllı olmaktır. Önceden düşünen sonradan pişman olmaz.
+**Özlü kural:** Tehdit modelleme paranoyak olmak değil, akıllı olmaktır. Şimdi beş dakika düşünmek, sonra aylarca pişman olmaktan iyidir.
 
 {{< alert level="info" >}}
 Bu bölüm, seçim dönemlerinde karşılaşabileceğin dijital tehditleri sistematik olarak analiz etmeni sağlar. Kendi tehdit profilini belirle, buna göre önlem al. Herkesin tehdit profili farklıdır; standart çözüm yoktur.
@@ -23,8 +23,8 @@ Tehdit modelleme, pahalı bir araç veya teknik bilgi gerektirmez. Kağıt kalem
 
 Tehdit modelini oluşturmak için şu dört soruyu yanıtla:
 
-1. **Neyi korumak istiyorsun?** Hesapların, mesajların, fotoğrafların, toplu listeler, parti içi iletişim, strateji belgeleri. Önce değerli olanı belirle.
-2. **Kim hedefleyebilir?** Siyasi rakipler, organize suç grupları, devlet destekli aktörler, troll orduları, fırsatçı dolandırıcılar. Senin rollerine göre tehdit aktörleri değişir.
+1. **Neyi korumak istiyorsun?** Hesapların, mesajların, fotoğrafların, kişi ve destekçi listeleri, parti içi iletişim, strateji belgeleri. Önce değerli olanı belirle.
+2. **Kim hedefleyebilir?** Siyasi rakipler, organize suç grupları, devlet destekli aktörler, troll orduları, fırsatçı dolandırıcılar, seni tanıyan öfkeli biri. Senin rollerine göre tehdit aktörleri değişir.
 3. **Nasıl saldırabilirler?** Hesap ele geçirme, kimlik avı, casus yazılım (spyware), sosyal mühendislik, deepfake, sızdırılan belgeler, DDoS (Dağıtık Hizmet Engelleme, İng. Distributed Denial of Service) saldırısı, fiziksel cihaz ele geçirme.
 4. **Saldırı gerçekleşirse sonuç ne olur?** İtibar kaybı, seçim yenilgisi, yargı süreçleri, fiziksel tehlike, ailenin hedef olması, sır niteliğindeki bilgilerin açığa çıkması.
 
@@ -36,7 +36,7 @@ Seçim dönemlerinde beş ana tehdit aktörü ile karşılaşırsın:
 
 **Siyasi Rakipler**
 
-Seçim yarışındaki doğal muhataplar ve danışmanları. Kampanya stratejilerini öğrenmek, iletişimi dinlemek, zararlı belge elde etmek isteyebilirler. Kaynakları sınırlı ama hedefleri net olan rakipler, en yaygın tehdit kaynağıdır.
+Seçim yarışındaki doğal muhataplar ve danışmanları. Kampanya stratejilerini öğrenmek, iletişimi dinlemek, zararlı belge elde etmek isteyebilirler. Kaynakları sınırlıdır ama ne aradıklarını iyi bilirler.
 
 **Organize Suç Grupları**
 
@@ -50,11 +50,15 @@ Yabancı veya yerel istihbarat birimleri. Gelişmiş casus yazılımlar (Pegasus
 
 **Troll Orduları**
 
-Sosyal medyada organize biçimde hareket eden, dezenformasyon (disinformation) yayan, linç kampanyası düzenleyen gruplar. Teknik açıdan basit ama toplumsal etkisi yüksek saldırılar yaparlar. Hedefleri genelde kamuoyunu etkilemek ve sessizliği sağlamaktır.
+Sosyal medyada organize biçimde hareket eden, dezenformasyon (disinformation) yayan, linç kampanyası düzenleyen gruplar. Teknik açıdan basit ama toplumsal etkisi yüksek saldırılar yaparlar. Hedefleri genelde kamuoyunu etkilemek ve birilerini susturmaktır.
 
 **Fırsatçı Dolandırıcılar**
 
 Seçim dönemlerinde siyasetçilerin adını kullanarak bağış toplayan, sahte hesaplar açan, kimlik bilgileri çalan kişiler. Kurumsal yapıları yoktur ama sayıları çoktur. Vatandaşları hedef alırlar.
+
+{{< alert level="tip" >}}
+Siyasetle işin yoksa liste daha kısadır ve daha yakındadır. Çoğu insan için önce dolandırıcılar gelir, sonra tanıdık biri: kıskanç bir eş veya sevgili, öfkeli bir eski iş arkadaşı, evdeki bilgisayarı kullanan bir akraba. Seni tanıyan kişi ekran kilidini ve güvenlik sorularını çoğu zaman tahmin edebilir. Onları da listene yaz.
+{{< /alert >}}
 
 ## 2.4 Kişisel Tehdit Profili
 
@@ -86,11 +90,11 @@ Başkasının kimliğine bürünerek yetkisiz erişim sağlama girişimidir. Se�
 Veri veya sistemin yetkisiz şekilde değiştirilmesidir. Seçim bağlamında yaygın örnekleri:
 
 - Kampanya web sitesine sızılarak içerik değiştirilmesi
-- Toplu listelerdeki seçmen bilgilerinin bozulması veya silinmesi
-- E-posta yönlendirme kurallarının değiştirilerek mesajların kopyalanması
-- WhatsApp grubundaki sahte anket veya bilgi ekleme
+- Listelerdeki seçmen veya destekçi bilgilerinin bozulması veya silinmesi
+- E-posta kutusuna gizli bir yönlendirme kuralı eklenip her mesajın saldırgana kopyalanması
+- WhatsApp grubuna sahte anket veya değiştirilmiş belge sokulması
 
-**Önlem:** Veri yedekleme al, erişim kontrollerini sıkılaştır, değişiklik geçmişini aktif et.
+**Önlem:** Veri yedekleme al, erişim kontrollerini sıkılaştır, sürüm geçmişini aç ki neyin değiştiğini görüp geri dönebilesin.
 {{< /accordion >}}
 
 {{< accordion question="İnkar (Repudiation) nedir?" id="stride-repudiation" >}}
@@ -119,7 +123,7 @@ Yetkisiz kişilerin gizli bilgilere erişmesidir. Seçim bağlamında yaygın ö
 Sistemin kullanılamaz hale getirilmesidir. Seçim bağlamında yaygın örnekleri:
 
 - Kampanya web sitesine DDoS saldırısı ile erişimin engellenmesi
-- Telefon hattının süreli olarak işgal edilmesi
+- Telefon hattının otomatik aramalarla sürekli meşgul edilmesi
 - SMS bombardımanı ile iletişim kanalının tıkanması
 - Seçim günü sandık sonuçlarını iletmek için kullanılan uygulamanın çökertilmesi
 
@@ -139,7 +143,7 @@ Düşük yetkili bir hesabın yüksek yetki kazanmasıdır. Seçim bağlamında 
 
 ## 2.6 PASTA Yöntemi
 
-PASTA (Process for Attack Simulation and Threat Analysis), saldırıyı adım adım simüle eden yedi aşamalı bir tehdit modelleme çerçevesidir. STRIDE tehditleri sınıflandırırken PASTA saldırıyı gerçeğe yakın bir şekilde modeller.
+PASTA (Process for Attack Simulation and Threat Analysis), saldırıyı adım adım simüle eden yedi aşamalı bir tehdit modelleme çerçevesidir. STRIDE tehditleri sınıflandırırken PASTA saldırıyı gerçeğe yakın bir şekilde modeller. Yalnızca kendini ve aileni koruyorsan yukarıdaki dört soru yeter, bu bölümü atlayabilirsin.
 
 Yedi aşama şöyledir:
 
@@ -165,11 +169,11 @@ Saldırı ağacı, bir hedefe ulaşmak için izlenebilecek tüm yolları ağaç 
   - Sahte parti e-postası ile zararlı link gönder
   - WhatsApp'ta sahte anket bağlantısı paylaş
 - **Dal 2: Fiziksel erişim**
-  - Telefonu nöbetteyken çal
-  - Şarj aleti görünümlü casus USB tak
+  - Telefonu kalabalık bir etkinlikte çal
+  - Şarj aleti görünümlü zararlı bir USB cihazı bırak
 - **Dal 3: Casus yazılım**
   - Sıfır tıklama (zero-click) açığından yararlan
-  - Uygulama mağazasındaki sahte uygulamayla bulaştır
+  - Sahte bir uygulamayla bulaştır
 - **Dal 4: Ağ üzerinden**
   - Aynı Wi-Fi ağından ortadaki adam saldırısı yap
   - Sahte baz istasyonuyla (IMSI catcher) dinle
@@ -185,7 +189,7 @@ Tehdit modelini oluşturduktan sonra somut bir eylem planı çıkar. Aşağıdak
 
 - Tüm hesaplarında iki adımlı doğrulama aç
 - Her hesap için farklı, güçlü parola belirle
-- Telefonunda ekran kilidi ve biyometrik güvenlik aktif et
+- Telefonunda ekran kilidi ve biyometrik güvenlik aç
 - İşletim sistemi güncellemelerini 24 saat içinde yükle
 - Şüpheli linklere ve dosyalara tıklama
 - Düzenli olarak hesap etkinlik loglarını kontrol et
@@ -203,7 +207,7 @@ Tehdit modelini oluşturduktan sonra somut bir eylem planı çıkar. Aşağıdak
 
 - Orta düzeyin tamamını uygula
 - Çift telefon sistemi kur
-- Kozmik oda kuralını uygula
+- Kozmik oda kuralını uygula: hassas toplantıda telefon ve akıllı saat odanın dışında kalır
 - Profesyonel dijital güvenlik danışmanlığı al
 - Acil durum kriz protokolü oluştur
 - Aile üyelerinin dijital güvenliğini sağla
@@ -235,19 +239,19 @@ Tehdit modelini oluşturduktan sonra somut bir eylem planı çıkar. Aşağıdak
 ## 2.9 Senaryolar
 
 {{< scenario label="Senaryo: Vatandaş" >}}
-Seçim günü yaklaşıyor. Telefonuna WhatsApp'tan bir mesaj geldi: "Seçmen Listesi güncellendi, bilgilerini doğrula." Mesajda bir link var. Linki tıkladığında telefonuna zararlı yazılım (malware) yükleniyor ve tüm kişisel bilgilerin ele geçiriliyor. Bu basit bir kimlik avı saldırısıydı. İki adımlı doğrulaman açık olsaydı ve şüpheli linklere tıklamasaydın bu saldırı işe yaramazdı.
+Seçim günü yaklaşıyor. Telefonuna WhatsApp'tan bir mesaj geldi: "Seçmen listesi güncellendi, oy kullanabilmek için bilgilerini doğrula." Mesajda bir link var. Açılan sayfa resmî görünüyor, formu dolduruyor, e-posta parolanı da yazıyorsun. Birkaç dakika sonra hesabında başkası var. Bu basit bir oltalama saldırısıydı. Seçmen kaydına YSK'nın sitesine veya e-Devlet'e kendin girerek baksaydın orada biterdi. İki adımlı doğrulaman açık olsaydı, çalınan parola tek başına yetmezdi.
 {{< /scenario >}}
 
 {{< scenario label="Senaryo: Müşahit" >}}
-Sandık müşahidi olarak görev yapıyorsun. Sandık sonuçlarını iletmek için telefonunu kullanıyorsun. Sandık çevresinde tartışma çıkıyor, telefonun elinden alınıyor. Eğer telefonunda ekran kilidi yoksa veya mesajlar şifreli değilse, tüm sandık verileri ve iletişim geçmişi tehlikeye girer. Ekran kilidi, şifreli mesajlaşma ve uzaktan silme özelliği bu senaryoda hayat kurtarır.
+Sandık müşahidi olarak görev yapıyorsun. Sandık sonuçlarını iletmek için telefonunu kullanıyorsun. Sandık çevresinde tartışma çıkıyor, telefonun elinden alınıyor. Ekran kilidin yoksa notların, fotoğrafların ve yazışmaların ortaya dökülür. Ekran kilidi, şifreli mesajlaşma ve uzaktan kilitleme varsa kaybın bir telefonla sınırlı kalır.
 {{< /scenario >}}
 
 {{< scenario label="Senaryo: Parti Çalışanı" >}}
-Kampanya ofisinde çalışıyorsun. Toplu listeleri, strateji belgelerini ve iç iletişimi tek telefon üzerinden yürütüyorsun. Bir gün Google hesabın ele geçiriliyor. Saldırgan Drive'daki tüm belgelere, takvim etkinliklerine ve e-posta geçmişine erişiyor. İki adımlı doğrulama kapalıydı ve parolan zayıftı. Çift telefon sistemi kullansaydın ve hassas belgeleri şifreli depolama alanında tutsaydın bu sızıntı engellenirdi.
+Kampanya ofisinde çalışıyorsun. Destekçi listelerini, strateji belgelerini ve iç iletişimi tek telefon üzerinden yürütüyorsun. Bir gün Google hesabın ele geçiriliyor. Saldırgan Drive'daki tüm belgelere, takvim etkinliklerine ve e-posta geçmişine erişiyor. İki adımlı doğrulama kapalıydı ve parolan zayıftı. Güçlü bir parola ve iki adımlı doğrulama bunu büyük ihtimalle önlerdi. İş ve özel hayatı ayrı telefonlarda, hassas belgeleri şifreli depolamada tutmak da zararı azaltırdı.
 {{< /scenario >}}
 
 {{< scenario label="Senaryo: Siyasetçi" >}}
-Seçim kampanyanının en kritik haftasındasın. Özel telefonuna sıfır tıklama casus yazılımı gönderiliyor. Telefondaki tüm mesajlar, aramalar ve konum bilgisi aylardır izleniyor. Strateji toplantılarının içeriği rakiplerin eline geçmiş olabilir. Bu tehditle karşılaşmamak için cihaz güvenliğini en üst seviyede tutmalı, kozmik oda kuralını uygulamalı ve profesyonel güvenlik desteği almalısın.
+Seçim kampanyanının en kritik haftasındasın. Bilmediğin şey şu: özel telefonuna aylar önce sıfır tıklama casus yazılımı bulaştırıldı. O günden beri mesajların, aramaların ve konumun izleniyor. Strateji toplantılarının içeriği rakiplerin eline geçmiş olabilir. Riski azaltmak için telefonunu güncel tut, en güçlü koruma modunu aç (iPhone'da Kilit Modu, yeni Android sürümlerinde Gelişmiş Koruma), kozmik oda kuralını uygula ve profesyonel destek al. Böyle bir şeyden şüpheleniyorsan telefonda hiçbir şeyi silme, başka bir cihazdan uzmana ulaş: [Casus Yazılım](/tr/casus-yazilim/).
 {{< /scenario >}}
 
 {{< scenario label="Senaryo: Gazeteci" >}}
@@ -256,15 +260,15 @@ Seçim haberleri için kaynaklarla görüşüyorsun. Kaynaklarının kimliği gi
 
 Tehdit modelleme, tek seferlik bir işlem değildir. Seçim süreci ilerledikçe tehditler de değişir. Modelini haftada bir gözden geçir, yeni gelişmelere göre güncelle. Hazırlıklı olmak, korkmak demek değildir. Bilinçli olmak, güvenli olmak demektir.
 
-**Gerçek olay:** 2016'da ABD'de Demokratik Ulusal Komite'nin (DNC) e-posta sistemine sızıldı. On binlerce e-posta ve belge kamuoyuna sızdırıldı, iç yazışmalar açığa çıktı ve seçim kampanyasının gündemine oturdu. Bu tür bir saldırı önceden öngörülebilirdi. Dört temel soruya cevap verilseydi: "Neyi korumalıyız? (Strateji e-postaları) Kim hedefleyebilir? (Rakip kampanya ekipleri, yabancı istihbarat) Nasıl saldırabilirler? (Oltalama, zayıf parola) Sonuç ne olur? (Kampanyanın çökmesi, seçim kaybı)". Sorular cevaplansa, gerekli önlemler alınırdı. Kısacası, tehdit modelleme sadece bir teori değil, seçim kaybetmekle kazanmak arasındaki farktır.
+**Gerçek olay:** 2016'da ABD'de Demokratik Ulusal Komite'nin (DNC) e-posta sistemine sızıldı. On binlerce e-posta ve belge kamuoyuna sızdırıldı, iç yazışmalar açığa çıktı ve seçim kampanyasının gündemine oturdu. Dört temel soru bu olaya birebir oturuyor: "Neyi korumalıyız? (Strateji e-postaları) Kim hedefleyebilir? (Rakip kampanya ekipleri, yabancı istihbarat) Nasıl saldırabilirler? (Oltalama, çalınan giriş bilgileri) Sonuç ne olur? (Kampanyanın ortasında itibar kaybı)". Bu soruları önceden sormak seni dokunulmaz yapmaz ama gücünü nereye harcayacağını gösterir.
 
-**Saldırı zinciri:** ABD'nin 2018 tarihli iddianamesine göre saldırı üç aşamalıydı:
+**Saldırı zinciri:** ABD'nin 12 Rus askerî istihbarat görevlisini suçlayan 2018 tarihli iddianamesine göre saldırı üç aşamalıydı. Bunlar mahkemede karara bağlanmamış iddialardır.
 
 1. **Birinci aşama:** Saldırganlar, kampanya ve parti çalışanlarına oltalama e-postaları gönderdi. Bazıları Google güvenlik uyarısı gibi görünüyordu.
 2. **İkinci aşama:** Bağlantılı bir parti komitesinin (DCCC) ağına girildi. Orada çalınan giriş bilgileriyle DNC ağına geçildi.
 3. **Üçüncü aşama:** Binlerce e-posta tarandı, seçildi ve sızdırıldı.
 
-İki adımlı doğrulama açık olsaydı ve personele düzenli oltalama tatbikatı yapılsaydı, bu zinciri kırma şansı çok daha yüksek olurdu. Tehdit modelleme, bu korumanın neden gerekli olduğunu önceden gösterir.
+Oltalamaya dayanıklı iki adımlı doğrulama (geçiş anahtarı, yani passkey, ya da donanım anahtarı) kullanılsaydı ve personele düzenli oltalama tatbikatı yapılsaydı, bu zinciri kırma şansı çok daha yüksek olurdu. Tehdit modelleme, bu korumanın neden gerekli olduğunu önceden gösterir.
 
 **Benzetme:** Tehdit modelleme, yağmur yağmadan şemsiye almak gibidir. Yağmur başladıktan sonra şemsiye aramaya çıkan, sırılsıklam olur.
 

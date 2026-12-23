@@ -5,11 +5,11 @@ lastmod: 2026-12-23
 hero: '/img/hero/obje-maske.webp'
 ---
 
-Telefonun çalıyor. Arayan, bir yakınının sesi. "Çok acil, başım dertte, hemen para gönder." Ses o kadar gerçek ki, tereddüt etmiyorsun. Oysa o ses, senin yakınına ait değil. Yapay zekâ, sadece 30 saniyelik bir konuşma kaydından bir insanın sesini birebir kopyalayabiliyor. Bir röportaj, bir telefon konuşması, bir toplantı kaydı... Hepsi, sesini kopyalamak için yeterli malzeme. Deepfake artık bir bilim kurgu değil; her gün kullanılan bir manipülasyon aracı.
+Telefonun çalıyor. Arayan, bir yakınının sesi. "Çok acil, başım dertte, hemen para gönder." Ses o kadar gerçek ki, tereddüt etmiyorsun. Oysa o ses, senin yakınına ait değil. Yapay zekâ, kısa bir konuşma kaydından bir insanın sesini seni inandıracak kadar iyi kopyalayabiliyor. Bir röportaj, bir telefon konuşması, bir toplantı kaydı... Hepsi, sesini kopyalamak için yeterli malzeme. Deepfake artık bir bilim kurgu değil; her gün kullanılan bir manipülasyon aracı.
 
-{{< alert level="tip" >}}Aile üyeleri ve yakın çalışma arkadaşlarıyla önceden gizli bir güven kelimesi (safe word) kararlaştır. Telefonla acil talep geldiğinde arayan kişiye güven kelimesini sor. Bilemezse ses deepfake olabilir.{{< /alert >}}
+{{< alert level="tip" >}}Aile üyeleri ve yakın çalışma arkadaşlarıyla önceden gizli bir güven kelimesi (safe word) kararlaştır. Telefonla acil talep geldiğinde arayan kişiye güven kelimesini sor. Bilemezse kapat ve o kişiyi sende kayıtlı numaradan kendin ara.{{< /alert >}}
 
-**Saldırgan gözüyle:** Deepfake için sesinin 30 saniyesi yeter. Telefon konuşmaların, videoların, hatta bir röportajın: hepsi senin sesini kopyalamak için malzeme. Arkadaşın arar, "çok acil para gönder" derse duyguna değil, önceden belirlediğin güven kelimesine güven.
+**Saldırgan gözüyle:** Deepfake için sesinin kısa bir kaydı yeter. Telefon konuşmaların, videoların, hatta bir röportajın: hepsi senin sesini kopyalamak için malzeme. Arkadaşın arar, "çok acil para gönder" derse duyguna değil, önceden belirlediğin güven kelimesine güven.
 
 ## 42.1 Nedir?
 
@@ -23,11 +23,11 @@ Rusya-Ukrayna Savaşı'nın en kritik günlerinde, Ukrayna Devlet Başkanı Volo
 
 Neyse ki video hızlıca tespit edildi: Başın hareketleri doğal değildi, dudak senkronizasyonu bozuktu ve ses tonu Zelensky'ninkine uymuyordu. Zelensky kendi kanalından kısa sürede yalanladı. Video saatler içinde kaldırıldı.
 
-Ama bu bir "ön deneme"ydi. Gelecekteki deepfake'ler çok daha kusursuz olacak.
+Bu video acemiceydi. Sonrakiler çok daha iyi.
 
 **Biden Ses Deepfake Robocall (Ocak 2024)**
 
-ABD'nin New Hampshire eyaletinde, Demokratik parti ön seçimlerinden iki gün önce, binlerce seçmen telefonla arandı (tahminler 5.000 ile 25.000 arasında). Arayan kişi ABD Başkanı Joe Biden'dı (en azından öyle düşünülüyordu). Ses, seçmenlere ön seçimde oy kullanmamalarını söylüyordu. Ancak bu ses tamamen yapay zekâ ile üretilmişti. Aramaları siyasi bir danışman yaptırdı. ABD İletişim Komisyonu (FCC) Şubat 2024'te, otomatik aramalarda izinsiz yapay zekâ sesinin yasa dışı olduğuna karar verdi. Eylül 2024'te danışmana 6 milyon dolar ceza kesti. Danışman 2025'te New Hampshire'daki ceza davasında beraat etti.
+ABD'nin New Hampshire eyaletinde, Demokratik parti ön seçimlerinden iki gün önce, binlerce seçmen telefonla arandı (tahminler 5.000 ile 25.000 arasında). Arayan, ABD Başkanı Joe Biden gibi konuşuyordu. Ses, seçmenlere ön seçimde oy kullanmamalarını söylüyordu. Ancak bu ses tamamen yapay zekâ ile üretilmişti. Aramaları siyasi bir danışman yaptırdı. ABD İletişim Komisyonu (FCC) Şubat 2024'te, otomatik aramalarda izinsiz yapay zekâ sesinin yasa dışı olduğuna karar verdi. Eylül 2024'te danışmana 6 milyon dolar ceza kesti. Danışman 2025'te New Hampshire'daki ceza davasında beraat etti.
 
 **Slovakya Seçimi Ses Deepfake (Eylül 2023)**
 
@@ -37,9 +37,13 @@ Slovakya'da seçime iki gün kala, muhalefet lideri Michal Šimečka'nın sesind
 
 Almanya merkezli bir enerji şirketinin CEO'sunun sesi kopyalandı. Sahte sesle İngiltere'deki yan kuruluşun CEO'su arandı ve 220.000 euro havale istendi. Çünkü ses birebir aynıydı, para aktarıldı.
 
+**Sahte Görüntülü Toplantı (2024)**
+
+Mühendislik şirketi Arup'un Hong Kong'daki bir çalışanı, mali işler direktörü ve birkaç iş arkadaşıyla görüntülü toplantıya katıldı. Hepsi sahteydi. Çalışan toplantıdan sonra toplam 200 milyon Hong Kong doları (yaklaşık 25 milyon ABD doları) havale etti. Ekranda yüzünü görmek artık bir şey kanıtlamıyor.
+
 **Hindistan 2024 Seçimleri**
 
-Hindistan'da genel seçimlerde deepfake teknolojisi geniş çapta kullanıldı. Özellikle ölmüş politikacıların seslerinden deepfake mesajlar yayınlandığı, bunların seçmen üzerinde etkili olduğu rapor edildi.
+Partiler ve destekçileri genel seçimde yapay zekâ içeriğini yaygın biçimde kullandı. Bazı videolarda ölmüş siyasetçiler seçmene seslendi, kimi zaman kendi partilerinin onayıyla. Her yapay zekâ videosu gizli bir saldırı değildir ama seçmenin ne izlediğini bilmeye hakkı var.
 
 **Örnek senaryo:** Seçimden bir gün önce parti gruplarına bir liderin sesiyle kısa bir mesaj düşer: "Yarın sandığa gitmeyin, itiraz edeceğiz." Ses yapay zekâ ile kopyalanmıştır. Sadece birkaç saniyelik ses örneğiyle inandırıcı sahte mesajlar üretmek artık mümkün. Bu tür saldırılar özellikle seçim dönemlerinde siyasetçilerin sesini taklit ederek seçmenleri yanıltmak, sahte talimatlar vermek veya kriz çıkarmak için kullanılabilir. Ses kopyalama teknolojisi her geçen gün daha erişilebilir hale geliyor.
 
@@ -70,6 +74,10 @@ Hindistan'da genel seçimlerde deepfake teknolojisi geniş çapta kullanıldı. 
   <td><strong>Sahte talimat</strong></td>
   <td>Parti genel merkezinden geldiği sanılan sesli mesajla yanlış yönlendirilirsin.</td>
 </tr>
+<tr>
+  <td><strong>Sahte mahrem görüntü</strong></td>
+  <td>Birinin yüzü çıplak bir bedene yerleştiriliyor, şantaj veya küçük düşürme için kullanılıyor.</td>
+</tr>
 </tbody>
 </table>
 
@@ -81,8 +89,9 @@ Hindistan'da genel seçimlerde deepfake teknolojisi geniş çapta kullanıldı. 
 - Bu kelimeyi asla mesajla, e-postayla veya yazılı olarak paylaşma.
 
 **Çapraz doğrulama yap:**
-- Telefonla bir talep geldiğinde, farklı bir kanaldan doğrula: Örneğin, arayan kişi telefonla istiyorsa, sen aynı kişiyi Signal veya yüz yüze teyit et.
+- Telefonla bir talep geldiğinde, farklı bir kanaldan doğrula: Telefonu kapat, kişiyi kayıtlı numarasından ara, Signal'dan yaz veya yüz yüze sor.
 - "Acil" diye telaşlandıran her aramaya şüpheyle yaklaş.
+- İş yerinde tek bir aramaya veya görüntülü toplantıya dayanarak ödeme yapma, hesap numarası değiştirme. İkinci bir kişi, ikinci bir yoldan kontrol etsin.
 
 **Ses tespit ipuçları:**
 - Doğal olmayan duraksamalar veya aşırı düz ses tonu.
@@ -94,6 +103,8 @@ Hindistan'da genel seçimlerde deepfake teknolojisi geniş çapta kullanıldı. 
 - Yüzde doğal olmayan titreşimler veya bulanık alanlar.
 - Işık ve gölge uyumsuzlukları.
 - Göz kırpma sayısının normalden az veya çok olması.
+
+{{< alert level="warning" >}}Bu ipuçları tek yönlü çalışır. Bulursan şüphelen. Bulamazsan bu, içeriğin gerçek olduğunu göstermez, çünkü iyi deepfake'lerde artık görünmezler. Kaynağına bak, mantıklı mı diye sor, başka yoldan doğrula.{{< /alert >}}
 
 **Kurumsal savunma:**
 - Siyasetçi ve ekip, her kritik açıklama için önceden belirlenmiş "doğrulama kanalları" kullanmalı. Vatandaş, açıklamayı sadece bu kanallardan teyit etmeli.
@@ -112,14 +123,16 @@ Hindistan'da genel seçimlerde deepfake teknolojisi geniş çapta kullanıldı. 
 {{< /dodont >}}
 
 {{< checklist title="Şüpheli Video Kontrol Listesi" >}}
+- İlk kimin yayımladığını buldum
+- Kişinin resmî kanallarında açıklama aradım
 - Dudak hareketleri ile sesin uyumunu kontrol ettim
 - Yüzde doğal olmayan titreşim ve bulanık alan aradım
 - Işık ve gölgelerin uyumunu kontrol ettim
 - Göz kırpmanın doğal olup olmadığına baktım
 - Ses tonunun kişiye özgü olup olmadığını dinledim
 - Yabancı kelimelerde telaffuz hatası aradım
-- Farklı bir kanaldan kişiyi teyit ettim
-- Güven kelimesini sordum
+- Tanıdığım biriyse farklı bir kanaldan teyit ettim
+- Telefon aramasıysa güven kelimesini sordum
 {{< /checklist >}}
 
 {{< scenario label="Senaryo: Zelensky Deepfake Videosu" >}}
@@ -139,16 +152,18 @@ Rusya-Ukrayna Savaşı'nın en kritik günlerinde, Ukrayna Devlet Başkanı Zele
 **Saldırı zinciri:** Deepfake saldırıları üç adımda gerçekleşir:
 
 1. **Birinci adım:** Saldırgan hedef kişinin yeterli miktarda ses, video veya fotoğraf verisini toplar (hedefin sosyal medyadaki açık kaynakları).
-2. **İkinci adım:** Yapay zeka modelini bu veriyle eğiterek inandırıcı sahte içerik üretir (mağdurun kendi verisini İnternette açık bırakması).
+2. **İkinci adım:** Bu malzemeyi bir yapay zekâ aracına verip inandırıcı sahte içerik üretir.
 3. **Üçüncü adım:** Sahte içerik yayılır: itibar zedelenir, seçmenler yanıltılır veya şantaj yapılır (zararın İnternete yayılması).
 
-Deepfake'in en korkutucu yanı, tamamen masum birinin bile saniyeler içinde sahte bir videonun kurbanı olabilmesidir. Korunma yolu:
+Deepfake'in en korkutucu yanı, tamamen masum birinin bile saniyeler içinde sahte bir videonun kurbanı olabilmesidir. Riski azaltmak için:
 
-- Dijital ayak izini (digital footprint) minimize etmek
-- Fotoğraflarını herkese açık paylaşmamak
-- Şüpheli video/görselleri tersine görsel arama (reverse image search) ile doğrulamak
+- Dijital ayak izini (digital footprint) küçült
+- Fotoğraflarını ve ses kayıtlarını gerekmedikçe herkese açık paylaşma
+- Şüpheli video ve görselleri ters görsel aramayla (reverse image search) kontrol et
 
-**Benzetme:** Deepfake, bir kukla tiyatrosuna benzer. Kuklanın ipini kimin oynattığını göremezsin ama kuklanın gerçek olmadığını bilirsin. Önemli olan, kuklaya değil, ipi oynatana bakmaktır.
+Biri seni sahte veya gerçek bir mahrem görüntüyle tehdit ediyorsa ödeme yapma, kanıtı sakla ve [Tehdit ve Şantaj](/tr/tehdit-santaj/) sayfasına git.
+
+**Benzetme:** Deepfake, bir kukla tiyatrosuna benzer. Kuklanın ipini kimin oynattığını göremezsin. Sadece kuklaya bakma, ipi kimin neden oynattığını sor.
 
 ## İlgili Bölümler
 

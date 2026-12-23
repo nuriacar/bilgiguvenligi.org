@@ -31,7 +31,7 @@ If the phone shows its welcome screen, as if it just came out of the box, you're
 
 ## 20.2 Before You Sell or Give Away a Computer
 
-1. **Sign out of your account.** Windows: remove the device from your Microsoft account. Mac: sign out of iCloud.
+1. **Back up, then sign out of your account.** Copy your files to an external drive or the cloud. Windows: remove the device from your Microsoft account. Mac: sign out of iCloud.
 
 2. **Don't turn off disk encryption.** If BitLocker (Windows) or FileVault (Mac) is on, leave it on. Once you reset an encrypted drive, the old data is very hard to read, and the new owner can still use the computer without any trouble.
 

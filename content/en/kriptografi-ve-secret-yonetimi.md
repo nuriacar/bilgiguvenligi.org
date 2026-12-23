@@ -32,6 +32,10 @@ Some algorithms are broken and no longer safe. Keep them out of production.
 Data encrypted in ECB (Electronic Codebook) mode shows its patterns. The famous example is the "ECB penguin": encrypt a picture of a penguin with ECB and you can still see the penguin's outline in the encrypted data. NEVER use ECB. Always use GCM (which encrypts and protects integrity) or CBC + HMAC.
 {{< /alert >}}
 
+**Don't encrypt passwords, hash them.** An encrypted password can be recovered by anyone who steals the key. SHA-256 alone isn't enough either: it is so fast that an attacker can try billions of guesses per second. For passwords, use a method that is slow on purpose, such as Argon2id or bcrypt.
+
+**Quantum computers:** A powerful enough quantum computer could break RSA and ECDSA. Encrypted traffic recorded today could be opened on that day. NIST published the first standards designed to resist this in 2024 (ML-KEM for key exchange, ML-DSA for signatures). If you hold data that must stay secret for many years, keep your TLS library up to date and ask about ML-KEM support. AES-256 is considered safe against this threat.
+
 ## 66.2 Encrypting Data (At Rest and In Transit)
 
 You need to encrypt data in two places: where it is stored (at rest) and while it moves (in transit).
@@ -340,11 +344,11 @@ repos:
 With this configuration, a secret scan runs automatically before every `git commit`. For detect-secrets, first run `detect-secrets scan > .secrets.baseline` once. If a secret is found, the commit is blocked. But the hook runs on the developer's machine and can be skipped (`--no-verify`), so run the same scan in CI and turn on GitHub push protection too.
 
 {{< accordion question="How do I remove a secret from Git history?" id="git-secret-remove" >}}
-If you committed a secret and deleted it later, it is still in the Git history. Neither `git rm` nor deleting it in a later commit removes it from there. To rewrite the history, use `git filter-repo` or `BFG Repo-Cleaner` (Git no longer recommends its old `filter-branch` command). This changes the commit hashes, so everyone has to clone the repo again. The first and most important step comes before any of that: rotate the secret right away (create a new key, revoke the old one). Then even if the old secret survives in the history, it is useless.
+First, rotate the secret right away: create a new key and revoke the old one. This is the step that matters most, because even if the old secret survives in the history, it is now useless. Then clean the history. Neither `git rm` nor deleting the secret in a later commit removes it from there. Use `git filter-repo` or `BFG Repo-Cleaner` (Git no longer recommends its old `filter-branch` command). This changes the commit hashes, so everyone has to clone the repo again.
 {{< /accordion >}}
 
 {{< scenario label="Scenario: A Leaked AWS Key" >}}
-A developer leaves an AWS access key in the code and pushes it to a public GitHub repo. 4 minutes later, a bot spots the key. It connects to the AWS API, launches 50 large EC2 instances and starts mining cryptocurrency. By the time an AWS alert arrives 6 hours later, the bill is $14,000. The cleanup: revoke the key in the AWS console (1 minute), shut down the instances (5 minutes), contact AWS Support (to ask for a billing adjustment). Far better to prevent it in the first place. A pre-commit hook with a secret scanner would have stopped this at the commit stage.
+A developer leaves an AWS access key in the code and pushes it to a public GitHub repo. 4 minutes later, a bot spots the key. It connects to the AWS API, launches 50 large EC2 instances and starts mining cryptocurrency. By the time an AWS alert arrives 6 hours later, the bill is $14,000. The cleanup: revoke the key in the AWS console (1 minute), shut down the instances in every region (5 minutes), check CloudTrail for new users or keys the attacker created and delete them, contact AWS Support (to ask for a billing adjustment). Far better to prevent it in the first place. A pre-commit hook with a secret scanner would have stopped this at the commit stage.
 {{< /scenario >}}
 
 {{< checklist title="Cryptography and Secrets Management Checklist" >}}

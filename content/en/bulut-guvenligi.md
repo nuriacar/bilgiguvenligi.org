@@ -32,7 +32,7 @@ Responsibility is split between the cloud provider and the customer. You need to
 If you use serverless (Lambda, Cloud Functions) or managed services (S3, DynamoDB), responsibility for the operating system shifts to the provider. "Who can access the data?" and "what does the policy say?" are still yours to answer. Responsibility doesn't disappear, it moves to another layer.
 {{< /alert >}}
 
-The law draws a similar line. If you handle personal data, your cloud provider's certificates don't discharge your own duties. Under the GDPR (Article 32) and Turkey's KVKK (Article 12), the organization that decides why and how the data is processed must take appropriate technical and organizational measures. The two laws are separate and their details differ, so check the rules in every country where you operate.
+The law draws a similar line. If you handle personal data, your cloud provider's certificates don't discharge your own duties. Under the GDPR (Article 32) and Turkey's KVKK (Article 12), the organization that decides why and how the data is processed must take appropriate technical and organizational measures. The two laws are separate and their details differ, so check the rules in every country where you operate. If you store data in a region abroad, look at the rules on international transfers too (GDPR Chapter V, KVKK Article 9).
 
 ## 64.2 IAM (Identity and Access Management)
 
@@ -178,6 +178,7 @@ A large share of cloud security incidents come from misconfiguration.
 + **MFA for all IAM users:** Including AWS root, preferably with a hardware key
 + **Block Public Access:** At the account and bucket level
 + **Presigned URLs:** Time-limited access links instead of a public bucket
++ **Billing alarm:** An unexpected bill can be the first sign of a stolen key
 - **Don't write AWS access keys in code:** A leaked key can be exploited within minutes
 - **Don't commit AWS credentials to GitHub:** Even if you delete them, they stay in the Git history
 - **Don't open management ports to 0.0.0.0/0:** SSH, RDP and database ports shouldn't be visible from the internet
@@ -229,6 +230,7 @@ Rethink your architecture for the cloud:
 - AWS IMDSv2 is required (the metadata service demands a token)
 - Security groups close management ports to the internet and list only the IPs that need access
 - CloudTrail / Cloud Audit Logs are on
+- A billing alarm is set up
 - A CSPM tool (Prowler, ScoutSuite or commercial) runs continuously, or at least weekly
 - Data is encrypted at rest (S3 SSE-KMS, EBS, RDS)
 - Secrets are in Secrets Manager or Key Vault, with no credentials in code

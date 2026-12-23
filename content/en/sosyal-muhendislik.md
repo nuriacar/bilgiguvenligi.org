@@ -206,13 +206,13 @@ One person's mistake can put everyone at risk. A single click on a phishing emai
 
 {{< checklist title="Social Engineering Defense Checklist" >}}
 - Verify requests through a different channel
-- Don't give in to urgency: stop and think
-- Don't give out personal information (passwords, codes, ID numbers, card details)
+- When you feel rushed, stop and think
+- Keep passwords, codes, ID numbers and card details to yourself
 - Check the source independently
 - Limit physical access (doors, computers, phones)
-- Shred documents instead of just throwing them away
+- Shred documents before you throw them away
 - Watch for shoulder surfers and shield your screen
-- Don't open links you don't recognize, and check the sender
+- Check the sender and the address before you open a link
 {{< /checklist >}}
 
 **Think of it this way:** Social engineering is like a polite pickpocket. He bumps into you, apologizes and helps you straighten your coat. While you're thinking how kind he was, your wallet is already gone.

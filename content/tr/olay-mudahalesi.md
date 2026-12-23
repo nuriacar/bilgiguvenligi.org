@@ -5,31 +5,33 @@ lastmod: 2026-12-23
 hero: '/img/hero/kriz.webp'
 ---
 
-Cuma akşamı 22:00. SOC (Güvenlik Operasyon Merkezi, İng. Security Operations Center) analisti bir uyarı görüyor: "Aşırı veri çıkışı, finans sunucusundan 50 GB". Logları açıyor — bilinmeyen bir IP, son 4 saattir veri çekiyor. Ne yapmalı? Kimi aramalı? Sistemi kapatmalı mı, izlemeli mi? Her saniye önemli. İşte olay müdahale (IR) tam budur: kriz anında soğukkanlı, planlı, disiplinli hareket etme disiplini.
+Cuma akşamı 22:00. SOC (Güvenlik Operasyon Merkezi, İng. Security Operations Center) analisti bir uyarı görüyor: "Aşırı veri çıkışı, finans sunucusundan 50 GB". Logları açıyor — bilinmeyen bir IP, son 4 saattir veri çekiyor. Ne yapmalı? Kimi aramalı? Sistemi kapatmalı mı, izlemeli mi? Her saniye önemli. İşte olay müdahalesi (IR, İng. incident response) tam budur: kriz anında soğukkanlı, planlı ve disiplinli hareket etmek.
 
-Olay müdahalesi (IR), bir siber saldırı tespit edildiğinde uygulanan planlı yanıt sürecidir. Sahada en çok kullanılan yol haritası, SANS'ın altı adımlı modelidir: Hazırlık, Tespit, İzolasyon, Temizlik, Kurtarma, Dersler. İyi bir IR planı, ihlalin süresini ve maliyetini düşürür.
+Olay müdahalesi, bir siber saldırı tespit edildiğinde uygulanan planlı yanıt sürecidir. Sahada en çok kullanılan yol haritası, SANS'ın altı adımlı modelidir: Hazırlık, Tespit, İzolasyon, Temizlik, Kurtarma, Dersler. İyi bir IR planı, ihlalin süresini ve maliyetini düşürür.
 
 ## 49.1 NIST ve SANS: IR Yaşam Döngüsü
 
-ABD Ulusal Standartlar ve Teknoloji Enstitüsü'nün (NIST) güncel rehberi **NIST SP 800-61 Rev. 3**'tür (Nisan 2025). Rev. 2'nin yerini aldı. Olay müdahalesini ayrı bir süreç olarak değil, Siber Güvenlik Çerçevesi'nin (CSF 2.0) altı işlevinin parçası olarak anlatır:
+ABD Ulusal Standartlar ve Teknoloji Enstitüsü'nün (NIST, İng. National Institute of Standards and Technology) güncel rehberi **NIST SP 800-61 Rev. 3**'tür (Nisan 2025). Rev. 2'nin yerini aldı. Olay müdahalesini ayrı bir süreç olarak değil, Siber Güvenlik Çerçevesi'nin (CSF 2.0) altı işlevinin parçası olarak anlatır:
 
 - **Yönet, Tanımla, Koru:** Olaydan önceki hazırlık
 - **Tespit Et, Müdahale Et, Kurtar:** Olay müdahalesinin kendisi
 
-Günlük pratikte ise SANS'ın altı adımlı modeli (PICERL) kullanışlıdır: Hazırlık, Tespit, İzolasyon, Temizlik, Kurtarma, Dersler. İki yaklaşım çelişmez; NIST (ABD Ulusal Standartlar ve Teknoloji Enstitüsü, İng. National Institute of Standards and Technology) çerçeveyi, SANS iş sırasını verir. Aşağıda bu altı adımı, iç içe geçen üçünü tek başlıkta toplayarak anlatıyoruz. KVKK (Kişisel Verilerin Korunması Kanunu) ve ISO 27001 belirli bir modeli şart koşmaz ama ikisi de ihlale hazırlıklı olmanı bekler.
+Günlük pratikte ise SANS'ın altı adımlı modeli (PICERL) kullanışlıdır. İki yaklaşım çelişmez; NIST çerçeveyi, SANS iş sırasını verir. Aşağıda bu altı adımı, iç içe geçen üçünü tek başlıkta toplayarak anlatıyoruz. KVKK (Kişisel Verilerin Korunması Kanunu) ve ISO 27001 belirli bir modeli şart koşmaz ama ikisi de ihlale hazırlıklı olmanı bekler.
 
 ### 1. Hazırlık (Preparation)
 
 Olay olmadan önce yapılması gerekenler. Bu olmadan diğer aşamalar çöker.
 
 - **IR ekibi tanımla:** Kim ne yapacak? (Teknik lider, iletişim sorumlusu, hukuk, yönetim)
-- **İletişim planı:** Kriz anında kim, hangi sırayla, hangi kanaldan haberdar edilecek? (Telefon, e-posta, sinyal)
+- **İletişim planı:** Kriz anında kim, hangi sırayla, hangi kanaldan haberdar edilecek? Kendi ağına bağlı olmayan bir kanal da belirle (telefon, Signal); saldırgan e-postanı okuyor olabilir
 - **Araçlar hazır:** Forensik disk imaging, log toplama, sandbox, MDR (Yönetilen Tespit ve Yanıt, İng. Managed Detection and Response) platformu
 - **Yetkilendirme:** Ekip neyi yapmaya yetkili? (Sistemi kapatma, hesap dondurma, dış müdahale)
 - **Eğitim ve tatbikat:** Yılda en az 2 tabletop egzersiz
 
 {{< alert level="info" >}}
 KVKK Madde 12'deki ihlal bildirimi yükümlülüğü, IR planının bir parçası olmak zorunda. İhlali öğrendiğin andan itibaren gecikmeden, en geç 72 saat içinde Kurul'a bildirim yapman gerekir. Etkilenen kişilere de en kısa sürede haber verirsin.
+
+7545 sayılı Siber Güvenlik Kanunu (Mart 2025) da bilişim sistemleriyle hizmet sunan, veri toplayan veya işleyenlerden, tespit ettikleri açıkları ve siber olayları gecikmeden Siber Güvenlik Başkanlığı'na bildirmelerini ister (Madde 7). Uymamanın idari para cezası vardır. Senin için ne gerektirdiğini hukukçunla olaydan önce netleştir.
 {{< /alert >}}
 
 ### 2. Tespit ve Analiz (Detection & Analysis)
@@ -40,21 +42,22 @@ Olayın fark edilmesi ve kapsamının belirlenmesi.
 - **İlk triyaj:** Gerçek pozitif mi, yanlış alarm (false positive) mı?
 - **Kapsam:** Hangi sistemler, hangi hesaplar, hangi veriler etkilendi?
 - **Önceliklendirme:** İş sürekliliği etkisi, KVKK kapsamı, finansal kayıp riski
+- **Olay günlüğü:** İlk dakikadan başlayarak her bulguyu ve kararı saatiyle yaz. Kişisel veri ihlalini öğrendiğin anı ayrıca not et
 
 ### 3. İzolasyon, Temizlik, Kurtarma (Containment, Eradication, Recovery)
 
 Bu üç aşama pratikte iç içe geçer.
 
-**İzolasyon (Containment):** Kan akışını durdur. Ama kanı tamamen kesme — saldırganın ne yaptığını görmek için bazen "honey pot" tarzı izleme yapılır.
-- Hesapları dondur (parola sıfırla, oturumları kapat)
+**İzolasyon (Containment):** Kanamayı durdur. Bunu ekipçe, tek seferde yap; planı saldırganın okuyor olabileceği e-posta veya sohbette konuşma. Bazen saldırganın nereye kadar yayıldığını görmek için kısa süre izlenir. Bu, deneyimli kişilerin bilerek verdiği bir karardır, beklemek için bahane değil.
+- Hesapları dondur (parola sıfırla, oturumları kapat, token'ları iptal et)
 - Etkilenen cihazları ağdan ayır (ama KAPATMA, RAM'deki kanıt kaybolur. Tek istisna: ağdan başka türlü ayıramıyorsan ve fidye yazılımı yayılıyorsa kapat)
 - Saldırganın C2 sunucusuna giden trafiği engelle
 
-**Temizlik (Eradication):** Saldırganın geri dönüş yollarını yok et.
+**Temizlik (Eradication):** Saldırganın geri dönüş yollarını yok et. Önce kanıtı güvenceye al (49.5).
 - Kötü amaçlı yazılımı (malware) temizle
 - Açıkları yama
 - Saldırganın oluşturduğu hesapları sil
-- Sızdırılan parolaları sıfırla
+- Sızdırılan parolaları, anahtarları ve token'ları sıfırla
 
 **Kurtarma (Recovery):** Sistemi güvenli şekilde yeniden aç.
 - Temiz yedekten geri yükle
@@ -85,7 +88,8 @@ Fidye yazılımı, 2020'den beri en yıkıcı siber tehdit. Özel IR playbook'u 
 + **Forensik image al:** Temizlik ve geri yüklemeden önce RAM ve disk görüntüsü, adli delil ve kök neden için
 + **Saldırganla iletişimi kayda al:** Bazı durumlarda müzakere gerekir; uzmanla yap
 + **Segmentasyonu doğrula:** Saldırganın yayılma yolunu kes (Active Directory, SMB)
-+ **Yasal bildirimleri yap:** KVKK Kurulu (72 saat), BDDK (bankacılık), etkilenen kişiler (en kısa sürede)
++ **Yasal bildirimleri yap:** KVKK Kurulu (72 saat), Siber Güvenlik Başkanlığı, sektörünün düzenleyicisi (bankacılıkta BDDK), etkilenen kişiler (en kısa sürede)
++ **Suç duyurusunda bulun:** Savcılığa veya siber suçlarla mücadele birimine başvur, kanıtı teslim et
 - **Fidyeyi hemen ödeme:** Ödeme suçu teşvik eder, veri geri gelmeyebilir, ikinci şantaj olabilir
 - **Tüm sistemi aynı anda açma:** Saldırgan kalıcılık (persistence) sağladıysa tekrar şifreler
 - **Zararlıyı silip geçme:** Girdiği açık duruyorsa saldırgan geri döner
@@ -99,15 +103,17 @@ Olay anında iletişim, teknik müdahaleden daha zor olabilir.
 
 **İç iletişim:** Yönetim kurulu, çalışanlar, hukuk ekibi, İK (bazı çalışanlar soruşturma kapsamına girebilir).
 
-**Dış iletişim:** 
+**Dış iletişim:**
 - **KVKK Kurulu** (kişisel veri ihlalleri, 72 saat)
+- **Siber Güvenlik Başkanlığı** (siber olaylar, gecikmeden)
 - **Sektörel regülatörler** (BDDK, SPK, EPDK, BTK)
+- **Savcılık veya kolluk** (siber suçlarla mücadele birimi)
 - **Sigorta şirketi** (siber sigorta varsa)
 - **Kamuoyu** (kontrollü, hukuk onaylı)
 - **Kullanıcılar/müşteriler** (KVKK Madde 12 gereği etkilendilerse)
 
 {{< alert level="warning" >}}
-İletişimde "ifade vermek" yerine "bilgilendirmek" dili kullan. "Saldırgan X sistemi ele geçirdi" yerine "bir güvenlik olayı tespit edildi, müdahale ediliyor". Her cümle hukuk tarafından onaylanmalı.
+Bilgi ver, tahmin yürütme. "Saldırgan X sistemi ele geçirdi" yerine "Bir güvenlik olayı tespit ettik, müdahale ediyoruz" de. Her cümleyi hukuka onaylat. Dikkatli olmak yanıltmak değildir: doğru olduğunu bildiğin bir şeyi inkâr etme, küçümseme. Etkilenen kişilere sade dille yaz, kendilerini nasıl koruyacaklarını da söyle.
 {{< /alert >}}
 
 ## 49.4 Tabletop Egzersizleri
@@ -122,7 +128,7 @@ Her çeyrekte bir senaryo: fidye yazılımı, içeriden sızma, tedarikçi ihlal
 
 Adli dava ihtimali için delil zinciri (chain of custody) sağlam olmalı.
 
-- **Delil toplama:** Disk image (Write Blocker ile), RAM dump, log export
+- **Delil toplama:** Disk image (Write Blocker ile), RAM dump, log export. Her parçanın hash (özet) değerini kaydet
 - **Zincir:** Kim, ne zaman, nerede, neyi topladı, kime devretti (imzalı tutanak)
 - **Saklama:** Şifreli, erişim kontrollü, yazmaya karşı korumalı depolama
 - **Raporlama:** Türk mahkemesinde geçerli, bilirkişi tarafından hazırlanabilir rapor
@@ -144,16 +150,17 @@ SOAR (Security Orchestration, Automation and Response), tekrarlayan müdahale ad
 [Risk Yanıtları ve İzleme →](/tr/risk-yanitlari-ve-izleme/) bölümünde "risk transferi" altında değinmiştik. IR açısından siber sigorta:
 - İhlal sonrası IR maliyetini (uzman ekip, forensik, hukuk) karşılayabilir
 - Poliçe genelde "first-party" (kendi zararın) + "third-party" (başkasının zararı) bölümlerinden oluşur
-- Underwriting süreci mevcut IR planınızı değerlendirir — zayıfsa poliçe pahalı veya yok
-- İhlal anında sigorta şirketinin onayladığı IR firmasıyla çalışmak zorunda kalabilirsiniz
+- Underwriting süreci mevcut IR planına bakar; plan zayıfsa poliçe pahalı olur veya hiç verilmez
+- İhlal anında sigorta şirketinin onayladığı IR firmasıyla çalışmak zorunda kalabilirsin
 
 {{< checklist title="IR Hazırlık Kontrol Listesi" >}}
 - Yazılı IR planı var (hazırlıktan derslere altı adım)
 - IR ekibi tanımlı (teknik, iletişim, hukuk, yönetim)
 - İletişim planı yazılı (iç + dış, KVKK 72 saat)
+- İletişim listesi ağ dışında, kâğıtta veya ayrı bir cihazda da duruyor
 - Yıllık en az 2 tabletop egzersizi planlandı
 - Çevrimdışı/immutable yedek var (fidye yazılımına karşı)
-- SOAR/MDR aracı kurulu veya hizmet alıyor
+- SOAR/MDR aracı kurulu veya hizmet olarak alınıyor
 - Forensik araç ve yetkili personel tanımlı
 - Siber sigorta poliçesi mevcut ve kapsam anlaşıldı
 - IR planı tatbikatta denendi, çıkan eksikler giderildi
@@ -163,7 +170,7 @@ SOAR (Security Orchestration, Automation and Response), tekrarlayan müdahale ad
 
 **Gerçek olay:** Mart 2017'de Apache Struts'ta kritik bir açık (CVE-2017-5638) duyuruldu. Equifax, bir sistemindeki bu açığı yamamadı. Saldırganlar yaklaşık 147 milyon kişinin verisini çaldı (sosyal güvenlik numarası, ad, adres, doğum tarihi). Saldırı 76 gün boyunca fark edilmedi. Bunun bir nedeni, ağ trafiğini inceleyen cihazın sertifikasının süresinin aylar önce dolmuş olmasıydı. Şirket 2019'da ABD makamlarıyla, tutarı 700 milyon dolara kadar çıkabilen bir uzlaşma yaptı. Acı olan şu: açık biliniyordu, sadece kapatılmamıştı.
 
-**Benzetme:** Olay müdahale, bir hastanenin acil servisi gibidir. Hazırlık = doktor/hemşire eğitimi, ekipman kontrolü. Tespit = triyaj (hasta içeri girince durum değerlendirme). İzolasyon = karantina (bulaşıcı hastayı ayırma). Temizlik = tedavi. Kurtarma = taburcu. Dersler = mortality toplantısı (gelecek vakalar için öğrenme). Acil servisi olmayan bir hastane, ilk gerçek acil vakada felç olur.
+**Benzetme:** Olay müdahalesi, bir hastanenin acil servisi gibidir. Hazırlık = doktor/hemşire eğitimi, ekipman kontrolü. Tespit = triyaj (hasta içeri girince durum değerlendirme). İzolasyon = karantina (bulaşıcı hastayı ayırma). Temizlik = tedavi. Kurtarma = taburcu. Dersler = vaka toplantısı (gelecek hastalar için öğrenme). Acil servisi olmayan bir hastane, ilk gerçek acil vakada felç olur.
 
 ## İlgili Bölümler
 
@@ -175,7 +182,7 @@ SOAR (Security Orchestration, Automation and Response), tekrarlayan müdahale ad
 - [Hata Yönetimi, Loglama ve İş Mantığı →](/tr/hata-log-ve-is-mantigi/)
 
 {{< accordion question="Fidye yazılımına yakalandık, fidyeyi ödemeli miyiz?" id="ir-fidye" >}}
-Ödeme son çaredir, çünkü: (1) Veriyi geri alacağınız garanti değil. (2) İkinci şantaj ("double extortion") gelebilir. (3) Ödeme suçu teşvik eder ve bazı ülkelerde yasadışı olabilir. (4) OFAC (ABD Hazinesi yaptırım dairesi, İng. Office of Foreign Assets Control) yaptırım listesindeki gruplara ödeme ABD'de suç. Önce: çevrimdışı yedek kontrolü, forensik analiz, özel kurtarma araçları (NoMoreRansom.org), IR firmasıyla görüşme. Şirket iflas riski altındaysa ve son çareyse, uzman müzakereciyle çalış.
+Ödeme son çaredir, çünkü: (1) Veriyi geri alacağın garanti değil. (2) İkinci bir talep gelebilir, örneğin çalınan veriyi yayımlama tehdidi ("double extortion"). (3) Ödeme suçu teşvik eder ve bazı ülkelerde yasadışı olabilir. (4) OFAC (ABD Hazinesi yaptırım dairesi, İng. Office of Foreign Assets Control) yaptırım listesindeki gruplara ödeme ABD'de suç. Önce: çevrimdışı yedek kontrolü, forensik analiz, ücretsiz çözme araçları (nomoreransom.org), savcılığa veya kolluğa başvuru, IR firmasıyla görüşme. Şirket iflas riski altındaysa ve son çareyse, uzman müzakereci ve avukatla çalış.
 {{< /accordion >}}
 
 {{< accordion question="KVKK'ya ihlali 72 saat içinde bildirmek tam olarak ne gerektirir?" id="ir-kvkk-72" >}}

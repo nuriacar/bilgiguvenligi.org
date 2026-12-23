@@ -54,7 +54,7 @@ If you're somewhere safe and your plan is ready, go in order.
 - **iPhone:** Settings > Privacy & Security > Safety Check. Emergency Reset there stops everything you share with people and apps in one go. If you'd rather go step by step, the same screen lets you manage sharing one by one. It doesn't cover shared passwords or social media, so handle those separately.
 - **Android:** Check location sharing in Google Maps, plus "Your devices" and the family group in your Google account.
 
-**3. Change your passwords.** Email first, then the bank, then the rest. Pick ones they can't guess: no pet names, no birthdays, no old password with a new number on the end. On every account, choose "sign out of all devices".
+**3. Change your passwords.** Do it on the safe device: if there's spyware on your phone, it will see the new ones too. Email first, then the bank, then the rest. Pick ones they can't guess: no pet names, no birthdays, no old password with a new number on the end. On every account, choose "sign out of all devices".
 
 **4. Check your two-step verification.** The codes may be going to their phone. Set the recovery number and email to your own new ones.
 
@@ -62,7 +62,7 @@ If you're somewhere safe and your plan is ready, go in order.
 
 **6. Check your phone line.** If the contract is in their name, they may see your call records and can have the line cut off. Get a new number in your own name.
 
-**7. Look for a tracker.** An iPhone will often warn you by itself when an unknown tracker is moving with you. On Android you can scan by hand under Settings > Safety and emergency > Unknown tracker alerts. No warning doesn't mean you're clear: GPS trackers with their own SIM card don't show up in this scan. Have a mechanic look over your car.
+**7. Look for a tracker.** An iPhone will often warn you by itself when an unknown tracker is moving with you. On Android you can scan by hand under Settings > Safety and emergency > Unknown tracker alerts. No warning doesn't mean you're clear: GPS trackers with their own SIM card don't show up in this scan. Have a mechanic look over your car. If you find a tracker before your plan is ready, don't move it: photograph it, leave it where it is, and ask the police or a helpline what to do.
 
 **8. If there is spyware on the phone:** The cleanest way out is a new phone, set up from scratch. Don't load the old phone's backup onto it, because the spyware can come along. Keep the old phone as evidence.
 

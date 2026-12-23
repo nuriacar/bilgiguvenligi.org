@@ -5,17 +5,19 @@ lastmod: 2026-12-23
 hero: '/img/hero/tehdit-santaj.webp'
 ---
 
-Bir akşam telefonuna tanımadığın bir numaradan mesaj geliyor. Senin adına kayıtlı bir hesaptan, kendi fotoğrafını görüyorsun. Yanında bir not: "Bunu herkese göndermemi istemiyorsan..." O an kalbin duracak gibi oluyor. Nefes alamıyorsun. Düşünceler birbirine giriyor: "Nasıl?", "Ne yapmalıyım?", "Ya yayarlarsa?"
+Bir akşam telefonuna tanımadığın bir numaradan mesaj geliyor. Açıyorsun, karşında kendi fotoğrafın. Altında bir not: "Bunu herkese göndermemi istemiyorsan..." O an kalbin duracak gibi oluyor. Nefes alamıyorsun. Düşünceler birbirine giriyor: "Nasıl?", "Ne yapmalıyım?", "Ya yayarlarsa?"
 
 İşte tam o anda verdiğin karar, her şeyi belirler. Panikle para göndermek mi? Yoksa durup düşünmek mi? Şantajcının en büyük silahı korkundur. O korkuyu yendiğin anda silahı elinden almış olursun.
 
 **Özlü kural:** Ödeme yapma, boyun eğme. Kanıtı kaydet, engelle, bildir.
 
+**Şu an şantaja uğruyorsan** buradan başlama: ilk 10 dakikanın adımları bu sayfanın sonunda, tamamı [Şantaj ve Kriz Yönetimi](/tr/santaj-ve-kriz/) bölümünde. Aşağıdaki kurallar daha çok göz önündeki kişiler ve ekipleri içindir, şantajı baştan önlemeye yarar.
+
 ## 23.1 Oltalama Bağlantılarına Karşı Sıfır Tolerans
 
 - **Senaryo:** "Sayın Başkan, hakkında böyle bir haber var: [Link]" veya "Parti genel merkezinden acil talimat: [Link]"
 - **Kural:** Kaynağı ne olursa olsun mesajla gelen linklere asla tıklanmaz. Tıklandığı an telefona casus yazılım (spyware) sızabilir; galeri, mikrofon, kamera saldırganın eline geçer.
-- **Uygulama:** Şüpheli mesajlar ekran görüntüsü alınarak güvenlik sorumlusuna iletilir, doğrulama ondan geçmeden hiçbir linke dokunulmaz.
+- **Uygulama:** Şüpheli mesajlar ekran görüntüsü alınarak güvenlik sorumlusuna iletilir, doğrulama ondan geçmeden hiçbir linke dokunulmaz. Güvenlik sorumlun yoksa siteyi adresini kendin yazarak aç veya göndereni bildiğin numaradan ara.
 
 {{< alert level="critical" >}}Oltalama (phishing) linklerine karşı sıfır tolerans. Kaynağı ne olursa olsun mesajla gelen linklere asla tıklanmaz. Tek bir tıklama casus yazılım bulaşmasına yeter.{{< /alert >}}
 
@@ -57,6 +59,8 @@ Bir akşam telefonuna tanımadığın bir numaradan mesaj geliyor. Senin adına 
 - **Yap:** Fotoğraf makinesi/telefon kamerası için GPS etiketleme (geotagging) kapatılır.
 - **Kural:** Özel toplantı ve görüşme noktalarına giderken navigasyon uygulaması kullanılmaz veya kullanıldıktan sonra geçmiş silinir.
 - **Kural:** Araçta GPS takip cihazı olup olmadığı düzenli kontrol ettirilir.
+- **Yap:** Çanta ve montlarda küçük Bluetooth takip cihazlarına da bak. iPhone ve Android, yanında gezen yabancı bir takip cihazını haber verebilir, bu uyarıları açık tut.
+- **Takip cihazı bulursan sökmeden önce dur.** Sökersen veya kapatırsan koyan kişi fark edebilir. Eşin, eski sevgilin veya seni takip eden biri olabileceğini düşünüyorsan onunla yüzleşme. Cihazın olduğu yerde fotoğrafını çek, güvenli ve kalabalık bir yere git, polise haber ver. Tehlikedeysen 112'yi ara. Plan için: [Eşin veya Eski Sevgilin Seni Takip Ediyorsa](/tr/takip-edilmek/)
 
 {{< checklist title="Dijital Temizlik Kontrol Listesi" >}}
 - iCloud / Google Photos otomatik yedekleme kapatıldı
@@ -66,6 +70,7 @@ Bir akşam telefonuna tanımadığın bir numaradan mesaj geliyor. Senin adına 
 - Gereksiz uygulamaların mikrofon erişimi kapatıldı
 - Navigasyon geçmişi düzenli siliniyor
 - Araç GPS takip cihazı kontrolü yapıldı
+- Bilinmeyen takip cihazı uyarıları açık
 {{< /checklist >}}
 
 {{< scenario label=`Senaryo: "Sayın Başkan..." SMS` >}}
@@ -75,7 +80,7 @@ Telefona "Sayın Başkan, hakkında böyle bir haber çıktı: [link]" mesajı g
 {{< accordion question="Şantaj geldiğinde ilk 10 dakikada ne yapmalısın?" id="santaj-first-10" >}}
 **1. Panik yapma.** Şantajın amacı korkutmak. Korku anında mantıklı düşünemezsin. Önce derin nefes al, 10 saniye bekle.
 
-**2. Asla para gönderme.** Para gönderdiğin an şantajcı elini güçlendirir. Ödedikçe daha çok ister. Bitmez.
+**2. Asla para gönderme.** Para gönderdiğin an şantajcının elini güçlendirirsin. Ödedikçe daha çok ister. Bitmez. Ödediysen orada dur ve bankanı ara.
 
 **3. Kanıt topla.** Mesajları silme. Tüm yazışmanın ekran görüntüsünü al. Tehdit eden hesabın adını, profil adresini (URL), tarih ve saati kaydet. Mesajların aslı telefonunda kalsın, savcılık onu inceleyebilir. Mahrem görüntüdeki kişi 18 yaşından küçükse görüntünün kendisini kopyalama ([çocuk mağdur için adımlar](/tr/santaj-ve-kriz/#cocuk-magdur)).
 

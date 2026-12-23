@@ -44,8 +44,8 @@ var store = {
       var res = await fetch(input.dataset.index);
       var pages = await res.json();
       pages.forEach(function (p) {
-        p.nt = normalize(p.title);
-        p.nc = normalize(p.title + ' ' + p.content);
+        p.nt = normalize(p.title + ' ' + p.keywords);
+        p.nc = normalize(p.title + ' ' + p.keywords + ' ' + p.content);
       });
       index = pages;
       return true;
@@ -55,7 +55,7 @@ var store = {
   }
 
   function normalize(s) {
-    return s.replace(/[çÇ]/g, 'c').replace(/[ğĞ]/g, 'g').replace(/[ıİ]/g, 'i').replace(/[öÖ]/g, 'o').replace(/[şŞ]/g, 's').replace(/[üÜ]/g, 'u').toLowerCase();
+    return s.replace(/[âÂ]/g, 'a').replace(/[îÎ]/g, 'i').replace(/[ûÛ]/g, 'u').replace(/[çÇ]/g, 'c').replace(/[ğĞ]/g, 'g').replace(/[ıİ]/g, 'i').replace(/[öÖ]/g, 'o').replace(/[şŞ]/g, 's').replace(/[üÜ]/g, 'u').toLowerCase();
   }
 
   function excerpt(text, q) {

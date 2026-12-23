@@ -4,25 +4,25 @@ description: 'BT yöneticileri, sistem uzmanları, KVKK sorumluları ve karar ve
 lastmod: 2026-12-23
 ---
 
-Kurumunda binlerce kişisel veri işleniyor. Müşteri kimlikleri, çalışan kayıtları, sözleşmeler, finansal veriler. Bir gün bir çalışan, "kargonuzu takip edin" başlıklı bir e-postadaki linke tıklıyor. Tek tıklama. O tıklama, tüm ağa zararlı yazılım (malware) sızdıran bir kapı açıyor. Veriler karaborsada satılıyor. KVKK Kurumu kapınızda. Gazetelerde kurumunuzun adı. Müşteriler güvenini kaybediyor. Bu senaryo kurgu değil: her gün bir kurumda yaşanıyor.
+Kurumunda binlerce kişisel veri işleniyor. Müşteri kimlikleri, çalışan kayıtları, sözleşmeler, finansal veriler. Bir gün bir çalışan, "kargonuzu takip edin" başlıklı bir e-postadaki linke tıklıyor. Tek tıklama. O tıklama, tüm ağa zararlı yazılım (malware) sızdıran bir kapı açıyor. Veriler karaborsada satılıyor. Kişisel Verileri Koruma Kurumu kapında. Gazetelerde kurumunun adı. Müşteriler güvenini kaybediyor. Bu sahne bir örnek, ama benzerleri sürekli yaşanıyor.
 
 **Özlü kural:** Kurumsal güvenlik bir BT projesi değil, yönetişim meselesidir. Yazılım ve donanım, insan ve süreç olmadan hiçbir şey ifade etmez.
 
 {{< alert level="info" >}}
-Bu sayfa, BT ve kurumsal güvenlik sorumluluğu taşıyan herkes için role özgü rehberdir. Risk yönetimi, tehdit modelleme ve KVKK'nın ayrıntılı anlatımı ana kılavuz bölümlerinde bulunur (KVKK: 41-42, risk ve tehdit modelleme: 44-54).
+Bu sayfa, BT ve kurumsal güvenlik sorumluluğu taşıyan herkes için role özgü rehberdir. Risk yönetimi, tehdit modelleme ve KVKK'nın ayrıntılı anlatımı ana kılavuz bölümlerinde bulunur (KVKK: 43-44, risk, olay müdahalesi ve tehdit modelleme: 46-55).
 {{< /alert >}}
 
 ## Tehdit Profilin
 
-Bir kurumun tehdit yüzeyi, bireysel tehdit yüzünden çok daha geniştir. Sadece senin cihazların değil, yüzlerce çalışanın cihazları, sunucular, bulut servisleri, üçüncü taraf tedarikçiler, hatta çalışanların kişisel telefonları birer saldırı vektörüdür (attack vector).
+Bir kurumun saldırıya açık yüzü, tek bir kişininkinden çok daha geniştir. Sadece senin cihazların değil, yüzlerce çalışanın cihazları, sunucular, bulut servisleri, üçüncü taraf tedarikçiler, hatta çalışanların kişisel telefonları birer saldırı vektörüdür (attack vector).
 
-**İnsider tehditleri:** Kötü niyetli bir çalışan veri sızdırabilir. Ama daha yaygın olanı: iyi niyetli ama bilinçsiz bir çalışanın hatasıdır. Parolasını paylaşan, yetkisiz bulut servisi kullanan (Shadow IT), şüpheli e-postaya tıklayan çalışan kurumun en zayıf halkasıdır.
+**İç tehdit (insider threat):** Kötü niyetli bir çalışan veri sızdırabilir. Daha yaygın olanı, iyi niyetli bir çalışanın hatasıdır: parolasını paylaşır, onaysız bir bulut servisi kullanır (Shadow IT), şüpheli bir e-postaya tıklar. Suçu ona yıkma. İnsan hata yapar; düzeni öyle kur ki tek bir hata her şeyi devirmesin.
 
-**Dışsal saldırılar:** Fidye yazılımı (ransomware), tedarik zinciri saldırıları, kimlik avı kampanyaları, DDoS (Dağıtık Hizmet Engelleme, İng. Distributed Denial of Service) saldırıları. Kurumların finansal kaynakları ve veri miktarı, saldırganlar için prim hedef oluşturur.
+**Dışsal saldırılar:** Fidye yazılımı (ransomware), tedarik zinciri saldırıları, kimlik avı kampanyaları, DDoS (Dağıtık Hizmet Engelleme, İng. Distributed Denial of Service) saldırıları. Kurumların finansal kaynakları ve veri miktarı, onları saldırganlar için cazip hedef yapar.
 
 **Yasal ve düzenleyici tehditler:** KVKK (Kişisel Verilerin Korunması Kanunu) uyumsuzluğu, idari para cezaları, itibar kaybı, lisans iptali. Teknik bir güvenlik açığı kadar, yasal bir boşluk da kurumu yıkabilir.
 
-**Shadow IT:** Çalışanların BT departmanından habersiz kullandığı bulut servisleri, uygulamalar ve araçlar. Gölge BT, kurumun veri akışını görmezden geldiği ve denetleyemediği alanlar yaratır. Detaylı bilgi: [Shadow IT](/tr/shadow-it/)
+**Shadow IT:** Çalışanların BT departmanından habersiz kullandığı bulut servisleri, uygulamalar ve araçlar. Gölge BT, kurumun göremediği ve denetleyemediği alanlar yaratır. Detaylı bilgi: [Shadow IT](/tr/shadow-it/)
 
 ## Kimler Bu Kategoride?
 
@@ -60,13 +60,13 @@ KVKK Madde 12(5): Kişisel veri ihlalini (data breach) en kısa sürede Kurula v
 
 Bir güvenlik olayı olduğunda panik yapmamak için önceden bir planın olsun:
 
-1. **Tespit:** İzleme sistemleri (SIEM, EDR) sayesinde anormal aktiviteyi fark et
-2. **Kontrol:** Sızıntıyı durdur, etkilenen sistemleri izole et
-3. **İyileştirme:** Sistemleri güvenli duruma geri yükle, yedekten dön
-4. **Bildirim:** İhlali en geç 72 saat içinde Kurula, makul olan en kısa sürede ilgili kişilere bildir. Gerekirse kamuyu bilgilendir
+1. **Tespit:** İzleme sistemlerinden (SIEM, EDR) veya bir çalışanın haber vermesiyle anormal durumu fark et
+2. **Kontrol:** Sızıntıyı durdur, etkilenen sistemleri ağdan ayır. Kayıtları ve kanıtı koru
+3. **Kurtarma:** Sebebi ortadan kaldır, sistemleri güvenli hale getir, temiz yedekten dön
+4. **Bildirim:** Kurtarmanın bitmesini bekleme, aynı anda yürüt. Kişisel veri ihlalini en geç 72 saat içinde Kurula, makul olan en kısa sürede ilgili kişilere bildir. 7545 sayılı Siber Güvenlik Kanunu kapsamındaysan siber olayı gecikmeden Siber Güvenlik Başkanlığı'na da bildir. Gerekirse kamuyu bilgilendir
 5. **Sonuç Çıkarma:** Olay sonrası analiz, kök neden (root cause) tespiti, iyileştirme
 
-Detaylı bilgi: [KVKK: İdari Tedbirler](/tr/kvkk-idari-tedbirler/) ve [KVKK: Teknik Tedbirler](/tr/kvkk-teknik-tedbirler/)
+Detaylı bilgi: [Olay Müdahalesi](/tr/olay-mudahalesi/), [KVKK: İdari Tedbirler](/tr/kvkk-idari-tedbirler/) ve [KVKK: Teknik Tedbirler](/tr/kvkk-teknik-tedbirler/)
 
 ## KVKK Uyumunda Kritik Noktalar
 
@@ -121,6 +121,7 @@ Temel tehdit modelleme kavramları için: [Tehdit Modelleme](/tr/tehdit-modellem
 - VERBİS kaydı tamam veya istisna kapsamında olduğumuz doğrulandı
 - Veri ihlali bildirim süreci tanımlı, 72 saat kuralı biliniyor
 - Erişim yetkileri rol bazlı, ayrılan çalışanların yetkileri hemen geri alınıyor
+- E-posta, uzaktan erişim ve yönetici hesaplarında çok faktörlü doğrulama (MFA) açık
 - Yedekleme çalışıyor, geri yükleme testi yapıldı
 - Çalışan güvenlik eğitimi son bir yıl içinde yapıldı
 - Shadow IT taraması yapıldı
@@ -149,7 +150,7 @@ Tüm bölümler bu kılavuzda herkes için geçerlidir. BT ve kurumsal güvenlik
 15. **[Kriptografi ve Secret Yönetimi →](/tr/kriptografi-ve-secret-yonetimi/)**: AES, Fernet, Vault, anahtar rotasyonu
 16. **[Güvenlik Testi ve DevSecOps →](/tr/guvenlik-testi-ve-devsecops/)**: SAST, DAST, SCA, CI/CD pipeline
 
-Ayrıca bireysel güvenlik bölümleri (1-40 ve 43) tüm çalışanlar için geçerlidir. Kurumunuzu korumak için önce kendinizi ve ekibinizi koruyun.
+Bireysel güvenlik bölümleri (1-42) de tüm çalışanlar için geçerlidir. Kurumunu korumak için önce kendini ve ekibini koru.
 
 ## İlgili Kaynaklar
 

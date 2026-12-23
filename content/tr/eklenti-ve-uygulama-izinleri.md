@@ -19,15 +19,15 @@ Uygulama izinleri, cihazının kapılarıdır. Her uygulamaya tüm kapıları a�
 
 ## 10.2 Android Uygulama İzinleri
 
-- **Nereden bakılır:** Ayarlar > Uygulamalar > [Uygulama adı] > İzinler (veya Android'de Ayarlar > Gizlilik > İzin Yöneticisi)
+- **Nereden bakılır:** Ayarlar > Uygulamalar > [Uygulama adı] > İzinler. Hepsini türüne göre görmek için gizlilik ayarlarındaki İzin yöneticisi'ni aç. Menü adları markaya göre biraz değişir.
 - **Nasıl kontrol edilir:**
   - Her uygulamanın izin listesine gir
   - "Yalnızca uygulamayı kullanırken izin ver" veya "Her zaman sor" seçeneğini tercih et
   - Gereksiz izinleri "Reddet" veya "İzin verme"
-- **Dikkat edilecek izinler:** Kamera, mikrofon, konum, rehber, SMS, arama kaydı, telefon durumu
+- **Dikkat edilecek izinler:** Kamera, mikrofon, konum, rehber, SMS, arama kaydı, telefon ve erişilebilirlik. Erişilebilirlik izni alan uygulama ekranını okuyabilir, senin yerine dokunabilir; sahte banka uygulamaları en çok bunu ister.
 
 {{< alert level="warning" >}}
-Bir uygulama sürekli arka planda konumunu takip ediyorsa bu şüphelidir. Ayarlar > İzinler > Konum'dan hangi uygulamaların "Her zaman" erişimi olduğunu kontrol et. Sadece harita ve navigasyon uygulamaları için gerekli olabilir.
+Bir uygulama sürekli arka planda konumunu takip ediyorsa bu şüphelidir. İzin yöneticisi'nde Konum'a gir, hangi uygulamalara "her zaman" izin verdiğine bak. Buna çok az uygulamanın ihtiyacı vardır: aile konumu veya cihaz bulma uygulaması olabilir, oyun veya alışveriş uygulaması olamaz.
 {{< /alert >}}
 
 ## 10.3 iPhone (iOS) Uygulama İzinleri
@@ -36,7 +36,7 @@ Bir uygulama sürekli arka planda konumunu takip ediyorsa bu şüphelidir. Ayarl
 - **Her izin türü ayrı listelenir:** Konum, Kamera, Mikrofon, Fotoğraflar, Rehber, Bluetooth, Yerel Ağ...
 - **Konum ayarı:** Bir uygulamanın konumuna erişmesi için "Uygulamayı Kullanırken" seçeneğini tercih et, "Her Zaman" seçme.
 - **Fotoğraflar ayarı:** "Sınırlı Erişim" seçeneği ile sadece belirli fotoğrafları paylaş, tüm arşivini değil.
-- **Kamera/Mikrofon:** Uygulama kullanılmadığında bu izinlerin kapalı olduğundan emin ol. Bir uygulama arka planda kamera veya mikrofon kullanıyorsa, iPhone üst kısmında yeşil/turuncu nokta yanar.
+- **Kamera/Mikrofon:** Bir uygulama kamerayı kullanırken ekranın üstünde yeşil, yalnızca mikrofonu kullanırken turuncu nokta yanar. Beklemediğin anda nokta görürsen Denetim Merkezi'ni aç, hangi uygulama olduğu orada yazar.
 
 {{< dodont >}}
 + [asgari] Her uygulamanın izinlerini düzenli kontrol et
@@ -61,21 +61,21 @@ Bir uygulama sürekli arka planda konumunu takip ediyorsa bu şüphelidir. Ayarl
 <tr><td>KONUM</td><td>Uygulama her an nerede olduğunu bilir</td><td>Sadece harita/navigasyon için, "Her zaman" değil "Kullanırken"</td></tr>
 <tr><td>REHBER</td><td>Uygulama tüm kişi listeni toplar</td><td>Sadece mesajlaşma uygulamaları (WhatsApp, Signal)</td></tr>
 <tr><td>FOTOĞRAFLAR</td><td>Tüm fotoğraflarına erişebilir</td><td>"Sınırlı erişim" ile, tüm arşiv değil</td></tr>
-<tr><td>SMS</td><td>Mesajlarını okuyabilir</td><td>Neredeyse hiçbir uygulama için gerekmez</td></tr>
+<tr><td>SMS</td><td>Giriş kodların dahil mesajlarını okuyabilir</td><td>Mesaj uygulaman dışında neredeyse hiçbir zaman</td></tr>
 </tbody>
 </table>
 
 ## 10.5 Bilinmeyen Kaynaklardan Uygulama Yükleme (Sideload)
 
 - **Kural:** Sadece resmi uygulama mağazalarından (App Store, Google Play) uygulama indir.
-- **Neden:** Resmi mağazalar uygulamaları güvenlik taramasından geçirir. Dışarıdan indirilen uygulamalar denetlenmez.
-- **Android:** "Bilinmeyen kaynaklar" ayarını kapalı tut. Bir uygulamayı APK (Android kurulum dosyası, İng. Android Package) dosyası olarak indirip kurmak çok risklidir.
+- **Neden:** Resmi mağazalar uygulamaları güvenlik taramasından geçirir. Kusursuz değiller, ama bir siteden veya mesajdan gelen dosyayı hiç kimse denetlememiş olabilir.
+- **Android:** "Bilinmeyen kaynaklar" ayarını kapalı tut. Bir uygulamayı APK (Android kurulum dosyası, İng. Android Package) dosyası olarak indirip kurmak çok risklidir. Sahte banka ve kargo uygulamaları tam da böyle yayılır.
 - **iPhone:** Sadece App Store'dan indir. "Kurumsal Uygulama" profillerine dikkat et; biri seni bilmediğin bir profili yüklemeye ikna ediyorsa bu bir saldırı olabilir.
 
 ## 10.6 Tarayıcı Eklentileri (Uzantılar) İzinleri
 
 Tarayıcı eklentileri de birer uygulamadır. Onların da izinleri vardır:
-- **Yap:** Eklenti yüklemeden önce hangi izinleri istediğini oku. "Tüm sitelerdeki verilerine eriş" istiyorsa şüphelen.
+- **Yap:** Eklenti yüklemeden önce hangi izinleri istediğini oku. "Tüm sitelerdeki verilerine eriş" istiyorsa şüphelen. Reklam engelleyici veya parola yöneticisi bunu haklı olarak ister, duvar kağıdı veya kupon eklentisi istemez.
 - **Yapma:** Az bilinen eklentilere "Okuma ve değiştirme" izni verme.
 - **Yap:** Kullanmadığın eklentileri kaldır. Eklenti sayısını az tut.
 
@@ -99,7 +99,7 @@ Telefonuna bir el feneri uygulaması indirdin. Kurarken "Kamera, rehber, konum v
 {{< /scenario >}}
 
 {{< accordion question="Bir uygulamanın izinlerini nasıl geri alırım?" id="izin-geri-al" >}}
-Ayarlar > Uygulamalar > [Uygulama adı] > İzinler yolunu izle (iPhone'da Ayarlar > [Uygulama adı]). Oradan her izni tek tek kapatabilir veya "Yalnızca uygulamayı kullanırken izin ver" seçeneğine geçebilirsin. Bir izni kapatınca uygulamanın bir özelliği çalışmazsa, o iznin gerçekten gerekli olup olmadığını düşün. Fener uygulaması rehber izni olmadan da çalışmalıdır. Çalışmıyorsa izin başka bir amaca hizmet ediyordur; uygulamayı sil.
+Ayarlar > Uygulamalar > [Uygulama adı] > İzinler yolunu izle (iPhone'da Ayarlar > Uygulamalar > [Uygulama adı] veya Ayarlar > Gizlilik ve Güvenlik). Oradan her izni tek tek kapatabilir veya "Yalnızca uygulamayı kullanırken izin ver" seçeneğine geçebilirsin. Bir izni kapatınca uygulamanın bir özelliği çalışmazsa, o iznin gerçekten gerekli olup olmadığını düşün. Fener uygulaması rehber izni olmadan da çalışmalıdır. Çalışmıyorsa izin başka bir amaca hizmet ediyordur; uygulamayı sil.
 {{< /accordion >}}
 
 {{< accordion question="Tarayıcı eklentilerini nasıl denetlerim?" id="eklenti-denetim" >}}
@@ -111,7 +111,7 @@ Chrome'da `chrome://extensions`, Firefox'ta `about:addons` adresine git. Yüklü
 {{< /accordion >}}
 
 {{< accordion question="Tarayıcı eklentilerinde nelere dikkat etmeliyim?" id="eklenti-guvenlik" >}}
-Sadece tanınmış geliştiricilerin eklentilerini yükle. Eklenti sayısını minimal tut. Eklentiler tarayıcıdaki tüm sayfalara erişebilir; parolan, kredi kartın, gezdiğin siteler hepsi görünür. Düzenli olarak kullanmadığın eklentileri kaldır. Eklenti mağazasında düşük puanlı veya yeni açılmış geliştiricilerden uzak dur.
+Sadece tanınmış geliştiricilerin eklentilerini yükle. Eklenti sayısını minimal tut. Eklentiler tarayıcıdaki tüm sayfalara erişebilir; parolan, kredi kartın, gezdiğin siteler hepsi görünür. Düzenli olarak kullanmadığın eklentileri kaldır. Eklenti mağazasında düşük puanlı veya kim olduğu belirsiz geliştiricilerden uzak dur. Yıllardır kullandığın bir eklenti birden yeni izin isterse de dikkat et: başkasına satılmış olabilir.
 {{< /accordion >}}
 
 ## İlgili Bölümler

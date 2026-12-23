@@ -27,11 +27,13 @@ Bir siyasetçinin telefonu düşün. Sabah kahvaltıda aile grubuna mesaj atar, 
 
 Çift telefon kullanmanın temel mantığı "bölümlendirme" ilkesidir (compartmentalization). Bir telefon ele geçirilirse veya casus yazılım (spyware) bulaşırsa, diğer telefon güvende kalır. İki dünyanı fiziksel olarak ayırarak riski azaltırsın. Örneğin bir siyasetçinin tek telefonuna sıradan bir WhatsApp grubundaki link yüzünden casus yazılım bulaştığını düşün. Saldırgan aynı anda strateji görüşmelerini, günlük programı ve özel yazışmaları izler. Kişisel ve iş yaşamının aynı cihazda buluşması bu yüzden tehlikelidir.
 
+**Ayrım gerçek olsun.** Aynı Apple veya Google hesabına bağlı iki telefon, saldırgan için neredeyse tek telefondur: mesajlar, fotoğraflar, rehber ve parolalar ikisi arasında eşitlenir. Ayrı hesap, ayrı parola, ayrı numara kullan.
+
 ## 30.2 "Kozmik Oda" Kuralı
 
 - **Kural:** Kritik ve gizli toplantıların yapıldığı odalara özel kalem dahil hiç kimsenin telefonu, akıllı saati, tableti sokulmaz.
-- **Uygulama:** Toplantı öncesi tüm cihazlar kapıda toplanır. Kural siyasetçi için de geçerlidir. Bir cihaz mutlaka gerekiyorsa yalnızca o içeri alınır ve odadaki herkes bunu bilir.
-- **Neden:** Ortam dinlemesi ve gizli kayıtlar çoğunlukla "bizden" denen kişilerin sızdırılan cihazlarıyla yapılır.
+- **Uygulama:** Toplantı öncesi tüm cihazlar toplanır, odanın dışında, sesi duyamayacak uzaklıkta kilitli bir kutuda tutulur. Kural siyasetçi için de geçerlidir. Bir cihaz mutlaka gerekiyorsa yalnızca o içeri alınır ve odadaki herkes bunu bilir.
+- **Neden:** Odadaki tek bir ele geçirilmiş telefon her şeyi dinleyebilir, sahibi bile bilmez. Bilerek kayıt alan biri varsa o da çoğu zaman odadaki "bizden" biridir.
 
 {{< alert level="warning" >}}Kozmik oda kuralı ihlal edildiğinde, toplantı içeriği anında sızdırılabilir. Özel kalem dahil hiç kimsenin cihazı kritik toplantı odasına sokulmaz.{{< /alert >}}
 
@@ -50,14 +52,15 @@ Bir siyasetçinin telefonu düşün. Sabah kahvaltıda aile grubuna mesaj atar, 
 ## 30.5 Şarj ve Temin Güvenliği
 
 - **Kural:** Siyasetçinin telefonunu şarja takacak ve cihazına dokunacak tek kişi kendisidir.
-- **Yapma:** Şoförün, sekreterin veya herhangi bir personelin telefonu şarja takıp odasında/arasında bırakmasına izin verilmez.
+- **Yapma:** Şoförün, sekreterin veya herhangi bir personelin telefonu şarja takıp odasında veya araçta bırakmasına izin verilmez.
 - **Kural:** Yedek şarj aleti, kablo ve güç bankası güvenilir kaynaktan temin edilir. Hediye edilen veya kutusuz güç bankaları kullanılmaz. İçine casus cihaz yerleştirilmiş olabilir.
 - **Kural:** Telefon herkesin erişebildiği bir prize değil, siyasetçinin kendi kontrolünde bir noktada şarj olur.
 
 {{< checklist title="İkinci Telefon Kurulum Kontrol Listesi" >}}
 - Özel telefon SIM kartı aktif ve PIN korumalı
 - İş telefonu ayrı SIM kart ile yapılandırıldı
-- Özel telefonda otomatik yedekleme kapatıldı
+- Özel telefonda bulut yedeği kapalı veya uçtan uca şifreli, şifreli bir yedek ayrı yerde duruyor
+- İki telefon ayrı Apple veya Google hesabı kullanıyor
 - İş telefonuna sadece iş amaçlı uygulamalar yüklendi
 - Her iki telefonda fiziksel kamera kapatıcı takıldı
 - Akıllı saat toplantı odasının dışında bırakılıyor
@@ -65,7 +68,7 @@ Bir siyasetçinin telefonu düşün. Sabah kahvaltıda aile grubuna mesaj atar, 
 {{< /checklist >}}
 
 {{< scenario label="Senaryo: Kameralı Toplantı" >}}
-Siyasetçi önemli bir strateji toplantısına video konferans ile katılacak. Toplantı öncesi dizüstü bilgisayarın kamerası fiziksel kapatıcı ile açılıyor. Toplantı bittikten sonra kapatıcı tekrar kapatılıyor. Özel telefon toplantı süresince başka odada, kapalı ve kilitli bir çekmecede. İş telefonu sadece gerekli uygulama açık şekilde masada, arka kamera zemine bakacak şekilde konumlandırılmış.
+Siyasetçi önemli bir strateji toplantısına video konferans ile katılacak. Toplantı öncesi dizüstü bilgisayarın kamera kapatıcısı açılıyor, toplantı bitince yeniden kapatılıyor. Özel telefon toplantı süresince başka odada, kapalı ve kilitli bir çekmecede. İş telefonu sadece gerekli uygulama açık şekilde masada, arka kamera zemine bakacak şekilde konumlandırılmış.
 {{< /scenario >}}
 
 {{< accordion question="Çift Telefon Kurulum Rehberi" id="cift-telefon-rehber" >}}
@@ -79,10 +82,12 @@ Siyasetçi önemli bir strateji toplantısına video konferans ile katılacak. T
 
 **5. Kişisel telefonu kontrolünde tut.** İş telefonu elden ele dolaşabilir ama kişisel telefon asla başkasının eline geçmemeli. Hassas toplantılarda kişisel telefonu kapat, başka odada kilitli bir yerde tut.
 
-**6. Yüksek risk durumunda özel telefona GrapheneOS kur.** En üst düzey koruma için özel telefona, Google Pixel donanımında çalışan GrapheneOS işletim sistemi kurulabilir. Bu sistem, Google servislerini sandbox'ta çalıştırır, varsayılan olarak hiçbir telemetri göndermez ve Pegasus benzeri sıfır tıklama (zero-click) saldırılarına karşı ek katmanlar sunar. Ön ödemeli bir SIM kartla kullanılması önerilir. Not: Tüm uygulamalar uyumlu olmayabilir, bu nedenle yedek iletişim kanalı olarak düşünülmelidir.
+**6. Yüksek risk altındaysan ek korumayı aç.** iPhone'da Kilit Modu'nu, yeni Android sürümlerinde Gelişmiş Koruma'yı aç. İkisi de casus yazılımların sevdiği özellikleri kapatır.
+
+**7. Daha fazlası gerekiyorsa GrapheneOS'u düşün.** Google Pixel telefonlarda çalışan, güvenliği sertleştirilmiş bir Android'dir. Google servisleri içinde hazır gelmez, gerekirse özel yetkisi olmayan sıradan uygulamalar gibi kurarsın. Pegasus benzeri sıfır tıklama (zero-click) saldırılarına karşı ek katmanlar sunar. Bazı uygulamalar, örneğin bazı banka uygulamaları çalışmayabilir. Güvenmeden önce dene.
 {{< /accordion >}}
 
-**Savunma perspektifi:** İki telefon kullanmak, siber güvenlikte "ağ segmentasyonu" (network segmentation) kavramının günlük hayata uygulanmış halidir. Saldırgan bir sisteme sızmayı başarıp oradan diğer sistemlere geçmeye çalışır. İş telefonun ele geçirilirse saldırgan özel telefonuna geçemez çünkü arada fiziksel bir ayrım vardır (network segmentation / ağ segmentasyonu). Bir cihaz ele geçirilirse diğeri güvende kalır. Aynı mantık bilgisayarlar, tabletler ve akıllı saatler için de geçerlidir: hassas işlemler için ayrı cihaz, gündelik kullanım için ayrı cihaz.
+**Savunma perspektifi:** İki telefon kullanmak, siber güvenlikte "ağ segmentasyonu" (network segmentation) kavramının günlük hayata uygulanmış halidir. Saldırgan bir sisteme sızınca oradan diğerlerine geçmeye çalışır. İş telefonun ele geçirilirse saldırgan özel telefonuna geçemez çünkü ikisi fiziksel olarak ayrıdır ve ortak hesapları yoktur. Aynı mantık bilgisayarlar, tabletler ve akıllı saatler için de geçerlidir: hassas işlemler için ayrı cihaz, gündelik kullanım için ayrı cihaz.
 
 **Örnek senaryo:** Bir siyasetçinin iş telefonuna bir mesajla casus yazılım bulaşıyor. Saldırgan mesajları okuyor, konumu takip ediyor, ortamı dinliyor. Ama siyasetçi ailesiyle ve yakın danışmanlarıyla özel telefonundan görüştüğü için o yazışmalar güvende kalıyor. Çift telefon saldırıyı önlemez, zararı sınırlar.
 

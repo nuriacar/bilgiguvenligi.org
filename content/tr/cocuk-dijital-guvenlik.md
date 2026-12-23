@@ -9,7 +9,7 @@ hero: '/img/hero/cocuk-dijital-guvenlik.webp'
 
 **Özlü kural:** Çocuğun İnternette yaptığı her şey, ailenin güvenliğini etkiler.
 
-{{< alert level="warning" >}}Çocukların dijital güvenliği aile güvenliğinin en kritik parçasıdır. Saldırganlar çocukların hesaplarından aileye sızabilir.{{< /alert >}}
+{{< alert level="warning" >}}Çocukların dijital güvenliği aile güvenliğinin en kritik parçasıdır. Saldırganlar çocukların hesaplarından aileye sızabilir. Çocuk tehlikedeyse veya kendine zarar vermekten söz ediyorsa bekleme, 112'yi ara. Çocuk ve aile desteği için ALO 183.{{< /alert >}}
 
 ## 36.1 Yaş Grubuna Göre Yaklaşım
 
@@ -22,7 +22,7 @@ hero: '/img/hero/cocuk-dijital-guvenlik.webp'
 **İlkokul (7-12 yaş):**
 - Çocuğa temel dijital güvenlik kurallarını yaşına uygun dille anlat: "İnternette tanımadığın biri sana şeker, hediye veya oyun vaat ederse bana söyle."
 - Çocuğun oynadığı oyunlarda (Roblox, Minecraft, Fortnite) yabancılarla mesajlaşma özelliğini kapat.
-- Çocuğun kullandığı cihazlarda ebeveyn kontrolü yazılımı (Qustodio, Family Link) kur.
+- Çocuğun kullandığı cihazlarda ebeveyn kontrolünü aç: Android'de Family Link, Apple cihazlarda Ekran Süresi, Windows ve Xbox'ta Family Safety.
 - Okul çıkışı, etüt saati gibi rutin bilgileri sosyal medyada paylaşma. Bu bilgiler çocuğun takip edilmesini kolaylaştırır.
 - Sosyal medya hesabı açma. 1 Kasım 2026'dan beri sosyal ağların 15 yaşını doldurmamış çocuklara hizmet vermesi yasak (5651 sayılı Kanun, ek madde 4). Çocuğun yaşını büyük göstererek hesap açma.
 
@@ -31,6 +31,7 @@ hero: '/img/hero/cocuk-dijital-guvenlik.webp'
 - 15 yaşını doldurana kadar sosyal medya hesabı açtırma. Doldurduysa gizlilik ayarlarını birlikte gözden geçir, profili gizli yap, konum paylaşımını kapat. Platformlar ebeveyn kontrol araçları sunmak zorunda, bunları kullan.
 - Siber zorbalık (cyberbullying) belirtilerini tanı: okuldan soğuma, içe kapanma, uyku düzeninde bozulma, okul başarısında ani düşüş.
 - Cinsel içerikli şantaj (sextortion) riskini anlat. "Tanımadığın biriyle özel fotoğraf paylaşma, karşındaki kişi göründüğü gibi olmayabilir. Başına gelirse bana söyle, kızmam." Olduysa: [Mağdur çocuksa](/tr/santaj-ve-kriz/#cocuk-magdur).
+- Yapay zekâyı da konuş: sıradan bir fotoğraf bir uygulamayla sahte çıplak görüntüye çevrilebiliyor. Bir sınıf arkadaşının böyle görüntüsünü yapmak veya paylaşmak şaka değildir, suç olabilir.
 - Çocuğun arkadaş listelerini düzenli kontrol et. Tanımadığın profil varsa sor.
 - İki adımlı doğrulamayı (two-factor authentication, 2FA) çocuğun tüm hesaplarında aktif et. Parola yöneticisi (password manager) kullanmasını teşvik et.
 - Okul, kurs, tatil bilgilerini sosyal medyada paylaşmaması gerektiğini öğret.
@@ -39,27 +40,29 @@ hero: '/img/hero/cocuk-dijital-guvenlik.webp'
 
 **Oyun içi oltalama (phishing):** Çocuğun oynadığı oyunda "ücretsiz kostüm" veya "hile kodu" vaadiyle zararlı bağlantı gönderilir. Tıklandığında casus yazılım (spyware) bulaşır veya hesap bilgileri çalınır.
 
-**Sahte arkadaşlık:** Saldırgan, çocuğun yaşında biri gibi davranarak güven kazanır, zamanla aile bilgilerini toplar. Uzun vadeli sosyal mühendislik (social engineering) saldırısıdır.
+**Sahte arkadaşlık:** Saldırgan, çocuğun yaşında biri gibi davranarak güven kazanır, zamanla aile bilgilerini toplar ya da özel sohbete geçmek, sır saklamak, fotoğraf göndermek ister. Uzun vadeli sosyal mühendislik (social engineering) saldırısıdır.
 
-**Yankesici uygulamalar:** Çocukların indirdiği ücretsiz oyun uygulamaları, rehber, kamera, mikrofon gibi izinler isteyerek aile cihazlarına sızabilir.
+**Fazla izin isteyen uygulamalar:** Ücretsiz oyunlar rehber, kamera, mikrofon ve konum izni isteyip gerekenden fazla veri toplayabilir.
 
 **Siber zorbalık:** Çocuğu hedef alan toplu mesaj, dışlama veya tehdit kampanyaları. Kamu görevlisi veya tanınmış ailelerin çocukları özellikle hedef alınabilir.
 
 ## 36.3 Çocuklar İçin Acil Durum Protokolü
 
-Çocuğun cihazında aşağıdaki belirtiler varsa hemen harekete geç:
+Çocuğun cihazında aşağıdaki belirtiler varsa daha yakından bak:
 - Pil hızla bitiyor, veri kullanımı aniden arttı
 - Tanımadığı uygulamalar çıkıyor
 - Ekran kendi kendine açılıp kapanıyor
 - Çocuk "biri beni izliyor" gibi endişeler dile getiriyor
 
+Tek bir belirti bir şey kanıtlamaz. Eski bir pil veya kötü yazılmış bir oyun da aynısını yapar.
+
 **Yapılacaklar:**
 1. Çocuğu sakinleştir, suçlamadan dinle.
-2. Şüpheli uygulamaları tespit et, ekran görüntüsü al. Henüz silme.
-3. Çocuğun hesaplarının parolalarını başka, güvenli bir cihazdan değiştir ve açık oturumları kapat.
-4. Sıradan bir reklam veya oyun uygulamasıysa kaldır, cihazı tara ve güncelle. Düzelmezse sıfırla.
-5. Birinin çocuğu bilerek izlediğinden şüpheleniyorsan hiçbir şeyi silme, cihazı sıfırlama: kanıt kaybolur. O telefonun yanında hassas konuşma yapma. Başka bir cihazdan bir adli bilişim (digital forensics) uzmanına ve savcılığa ulaş.
-6. Durumu aile güvenlik planı kapsamında değerlendir.
+2. Şüpheli uygulamaları tespit et, ekranı başka bir cihazla fotoğrafla. Henüz silme.
+3. Sıradan bir reklam veya oyun uygulamasıysa kaldır, cihazı tara ve güncelle. Düzelmezse sıfırla.
+4. Sonra çocuğun hesaplarının parolalarını başka, güvenli bir cihazdan değiştir ve açık oturumları kapat.
+5. Birinin çocuğu bilerek izlediğinden şüpheleniyorsan 3. ve 4. adımı şimdilik atla. Hiçbir şeyi silme, cihazı sıfırlama: kanıt kaybolur, izleyen kişi de fark edebilir. O telefonun yanında hassas konuşma yapma. Başka bir cihazdan bir adli bilişim (digital forensics) uzmanına ve savcılığa ulaş.
+6. Cihaza kimlerin dokunduğunu düşün. Takip yazılımını (stalkerware) çoğu zaman aileyi tanıyan biri kurar.
 
 {{< dodont >}}
 + Çocuğun yaşına uygun ebeveyn kontrolü yazılımı kur
@@ -88,7 +91,7 @@ Denge önemli. Çocuğun yaşına göre ayarla. Küçük çocuklarda (7-10 yaş)
 {{< /accordion >}}
 
 {{< accordion question="Çocuğum tanımadığı biriyle oyun içi sohbet ediyor, ne yapayım?" id="yabanci-sohbet" >}}
-Oyunlarda "arkadaş" dediği kişinin bir yetişkin dolandırıcı olabileceğini çocuğa anlat. Oyunun gizlilik ayarlarından yabancılarla mesajlaşmayı kapat. Çocuk sana "ama o çok iyi biri" diyebilir. "Evet, belki öyledir ama İnternetten birinin gerçek kim olduğunu asla tam olarak bilemeyiz" de. Yabancılarla sesli veya görüntülü konuşmaya izin verme. Çocuk düzenli olarak aynı kişiyle konuşuyorsa, kim olduğunu öğrenmeye çalış.
+Oyunlarda "arkadaş" dediği kişinin bir yetişkin dolandırıcı olabileceğini çocuğa anlat. Oyunun gizlilik ayarlarından yabancılarla mesajlaşmayı kapat. Çocuk sana "ama o çok iyi biri" diyebilir. "Evet, belki öyledir ama İnternetten birinin gerçek kim olduğunu asla tam olarak bilemeyiz" de. Yabancılarla sesli veya görüntülü konuşmaya, başka uygulamaya geçmeye izin verme. Bir çocuktan ailesinden sır saklamasını isteyen kişi niyetini belli etmiştir. Çocuk düzenli olarak aynı kişiyle konuşuyorsa, kim olduğunu öğrenmeye çalış.
 {{< /accordion >}}
 
 {{< checklist title="Çocuklar İçin Dijital Güvenlik Kontrol Listesi" >}}

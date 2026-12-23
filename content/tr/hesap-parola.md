@@ -1,6 +1,6 @@
 ---
 title: 'Hesap ve Parola Güvenliği'
-description: 'Parola kuralları, e-Devlet güvenliği, iki adımlı doğrulama, kurtarma seçenekleri, e-posta ve tarayıcı güvenliği.'
+description: 'Parola kuralları, geçiş anahtarı (passkey), e-Devlet güvenliği, iki adımlı doğrulama, kurtarma seçenekleri, e-posta ve tarayıcı güvenliği.'
 lastmod: 2026-12-23
 hero: '/img/hero/hesap-parola.webp'
 ---
@@ -20,13 +20,15 @@ Kısa bir parola, tüm olası karakter kombinasyonları sırayla denenerek (**de
 ## 7.2 Parola Kuralları
 
 - **Yapma:** Aynı parolayı birden fazla yerde kullanma. E-Devlet, e-posta, sosyal medya parolaları birbirinden farklı olsun. Biri patlarsa hepsi gider.
-- **Yap:** Parolaların en az 12 karakter, harf+rakam+özel karakter içersin.
+- **Yap:** Parolaların en az 12 karakter, harf+rakam+özel karakter içersin. Mümkünse 15 ve üzerine çık: uzunluk ve rastgelelik, "a" yerine "@" yazmaktan daha çok işe yarar.
 - **Yap:** Parola yöneticisi (password manager) kullan (Bitwarden, 1Password vb.). Tek bir ana parola hatırla, gerisini o tutsun.
+- **Yap:** Ezberlemen gereken birkaç parola için birbiriyle ilgisiz, rastgele birkaç kelimeyi yan yana diz. Şarkı sözü, atasözü veya kedinin adı rastgele değildir.
+- **Yap:** Site sunuyorsa **geçiş anahtarı (passkey)** kullan. Bu, parolanın yerini alan dijital bir anahtardır; cihazında veya parola yöneticinde durur, parmak izin, yüzün ya da PIN'inle açılır. Yalnızca gerçek sitede çalışır, bu yüzden sahte giriş sayfasının çalacağı bir şey kalmaz.
 
 {{< dodont >}}
 + [asgari] Her hesap için farklı parola kullan
 + En az 12 karakter, harf+rakam+özel karakter kullan
-+ [en iyisi] Parola yöneticisi kullan (Bitwarden, 1Password)
++ [en iyisi] Parola yöneticisi (Bitwarden, 1Password) ve sunulan her yerde geçiş anahtarı kullan
 - Aynı parolayı birden fazla yerde kullanma
 - Ad, soyad, doğum tarihi içeren parola belirleme
 - Parolayı kağıda yazıp monitöre yapıştırma
@@ -34,7 +36,7 @@ Kısa bir parola, tüm olası karakter kombinasyonları sırayla denenerek (**de
 
 ## 7.3 E-Devlet Güvenliği
 
-- **Kural:** E-Devlet parolanı kimseye verme. Sekreter, yardımcı, aile fark etmez.
+- **Kural:** E-Devlet parolanı kimseye verme. Bu hesaba giren, hakkındaki hemen her şeyi görür ve senin adına başvuru yapabilir. Sekreter, yardımcı, aile fark etmez.
 - **İstisna:** Vermek zorunda kaldıysan, iş bittiği an hemen parolayı değiştir.
 - **Yap:** E-Devlet üzerinde iki adımlı doğrulama (two-factor authentication, 2FA) aç. Parolanı bilseler bile telefonuna kod gelmeden giremezler.
 
@@ -42,13 +44,14 @@ Kısa bir parola, tüm olası karakter kombinasyonları sırayla denenerek (**de
 E-Devlet parolanı kimseye verme. Sekreter, yardımcı, aile fark etmez. Vermek zorunda kaldıysan iş bittiği an hemen değiştir.
 {{< /alert >}}
 
-## 7.4 İki Aşamalı Doğrulama
+## 7.4 İki Adımlı Doğrulama
 
-- **Ne demek:** Parolandan sonra telefonuna bir onay kodu gelir. O kodu girmeden kimse hesabına giremez.
+- **Ne demek:** Parolandan sonra site bir şey daha ister: bir kod, telefonunda bir onay veya fiziksel bir anahtar. Çalınan parola tek başına kapıyı açmaz.
 - **Yap:** Google, Facebook, X (Twitter), Instagram, WhatsApp, e-Devlet üzerinde iki adımlı doğrulamayı hemen aç.
-- **Yöntem:** SMS yerine mümkünse "doğrulayıcı uygulaması" (authenticator app) tercih et (Google Authenticator, Authy vb.). Numaran başka bir SIM karta taşınırsa SMS kodları saldırgana gider; doğrulayıcı uygulaması daha güvenlidir.
+- **Yöntem:** SMS yerine mümkünse "doğrulayıcı uygulaması" (authenticator app) tercih et (Google Authenticator, Authy vb.). Numaran başka bir SIM karta taşınırsa SMS kodları saldırgana gider; doğrulayıcı uygulaması daha güvenlidir. Yine de SMS, hiç olmamasından çok daha iyidir.
+- **En güçlüsü:** Geçiş anahtarı (passkey) ve donanım güvenlik anahtarı. Doğrulayıcı uygulamasının kodunu sahte sayfaya yazabilirsin, bunlar ise sahte sayfada çalışmaz.
 
-### Nasıl Yapılır: İki Aşamalı Doğrulama Açma
+### Nasıl Yapılır: İki Adımlı Doğrulama Açma
 
 **Google Hesabı:**
 1. myaccount.google.com > Güvenlik
@@ -70,13 +73,13 @@ E-Devlet parolanı kimseye verme. Sekreter, yardımcı, aile fark etmez. Vermek 
 **X (Twitter):**
 1. Ayarlar ve destek > Ayarlar ve gizlilik > Güvenlik ve hesap erişimi
 2. Güvenlik > İki adımlı doğrulama
-3. "Doğrulayıcı uygulaması" seç
+3. "Doğrulayıcı uygulaması" veya "Güvenlik anahtarı" seç (SMS yalnızca ücretli abonelere açık)
 
-{{< checklist title="İki Aşamalı Doğrulama Açma" >}}
+{{< checklist title="İki Adımlı Doğrulama Açma" >}}
 - Google hesabında iki adımlı doğrulama açıldı
-- Instagram'da doğrulayıcı uygulaması aktif
-- WhatsApp iki adımlı doğrulama aktif
-- X (Twitter) doğrulayıcı uygulaması aktif
+- Instagram'da doğrulayıcı uygulaması açık
+- WhatsApp iki adımlı doğrulama açık
+- X (Twitter) doğrulayıcı uygulaması açık
 - E-Devlet iki adımlı doğrulama açık
 - E-posta hesabında iki adımlı doğrulama açık
 - Kurtarma kodları güvenli yere kaydedildi
@@ -84,12 +87,12 @@ E-Devlet parolanı kimseye verme. Sekreter, yardımcı, aile fark etmez. Vermek 
 
 ## 7.5 Kurtarma Seçenekleri
 
-- **Yap:** Hesaplarına kurtarma telefon numarası ve yedek e-posta ekle.
+- **Yap:** Hesaplarına kurtarma telefon numarası ve yedek e-posta ekle. Arada bir ikisinin de hâlâ sana ait olduğuna bak.
 - **Yapma:** Kurtarma kodlarını (recovery codes) telefonda not olarak tutma.
 - **Yap:** Kurtarma kodlarını kağıda yaz, kasa gibi güvenli bir yere koy.
 
-{{< scenario label="Senaryo: Parolamı Unuttum Dolandırıcılığı" >}}
-Birisi seni arar: "Ben Google destek ekibinden arıyorum, hesabında şüpheli giriş tespit ettik, parolanı sıfırlamak için sana bir kod gönderiyoruz, lütfen kodu söyle." Aslında saldırgan senin hesabına giriş yapmaya çalışıyor, Google sana doğrulama kodu gönderiyor. Saldırgan bu kodu istiyor. SMS ile gelen kodu asla kimseye söyleme.
+{{< scenario label="Senaryo: Sahte Destek Araması" >}}
+Birisi seni arar: "Ben Google destek ekibinden arıyorum, hesabında şüpheli giriş tespit ettik, parolanı sıfırlamak için sana bir kod gönderiyoruz, lütfen kodu söyle." Aslında saldırgan senin hesabına giriş yapmaya çalışıyor, Google da sana gerçek doğrulama kodunu gönderiyor. Saldırganın tek eksiği o kod. Kim olduğunu söylerse söylesin, gelen kodu kimseye okuma.
 {{< /scenario >}}
 
 ## 7.6 E-Posta Güvenliği
@@ -99,12 +102,13 @@ Birisi seni arar: "Ben Google destek ekibinden arıyorum, hesabında şüpheli g
 - **Yap:** E-postada iki adımlı doğrulama mutlaka açık olsun.
 - **Yapma:** E-postana gelen "Hesabın askıya alındı, tıklayın" gibi maillerdeki linklere tıklama. Doğru olabileceğini düşünüyorsan siteye adresini kendin yazarak gir ve oradan kontrol et.
 - **Yap:** Gelen kutunu düzenli kontrol et. Tanımadığın göndericilerden gelen ekleri (özellikle .exe, .zip, .pdf) indirme.
+- **Yap:** Arada bir yönlendirme kurallarına bak. Hesaba giren kişi, postanın bir kopyasını sessizce kendine gönderen bir kural bırakmayı sever.
 
 ## 7.7 Tarayıcı ve Otomatik Giriş Güvenliği
 
-- **Kural:** Tarayıcıda (Chrome, Safari vb.) "Parolayı hatırla / otomatik doldur" özelliğini kapat. Bilgisayarı başkası açtığında tüm hesaplarına doğrudan girer.
-- **Yap:** Tarayıcıda kayıtlı parolaların varsa sil. Parola yöneticisi kullan.
-- **Yap:** "Giriş yapıldı" / "Oturum açık" bırakılan hesaplardan çıkış yap. Sadece tarayıcıyı kapatmak yetmez.
+- **Kural:** Tarayıcıda (Chrome, Safari vb.) "Parolayı hatırla / otomatik doldur" özelliğini kapat. Kilidi açık bilgisayarının başına oturan biri tüm hesaplarına doğrudan girer.
+- **Yap:** Tarayıcıda kayıtlı parolaların varsa önce ayrı bir parola yöneticisine taşı, sonra tarayıcıdan sil. Yine de cihazı yalnız sen kullanıyorsan tarayıcıya kaydetmek, her yerde aynı parolayı kullanmaktan iyidir.
+- **Yap:** "Giriş yapıldı" / "Oturum açık" bırakılan hesaplardan çıkış yap. Ortak bilgisayarda sadece tarayıcıyı kapatmak yetmez.
 
 {{< accordion question="Parola yöneticisi karşılaştırma" id="pwd-mgr" >}}
 **Ücretsiz seçenekler:**
@@ -120,7 +124,7 @@ Birisi seni arar: "Ben Google destek ekibinden arıyorum, hesabında şüpheli g
 
 **Örnek senaryo:** Bir gazetecinin Twitter hesabı ele geçirilir. Gazeteci, bir alışveriş sitesinden sızan parolasını başka sitelerde de kullanıyordur. Saldırgan bu parolayı elindeki listeye ekler. Ardından otomatik bir araçla farklı platformlarda dener (credential stuffing). Twitter'da denediğinde hesap açılır, çünkü parola aynıdır. Saldırgan hemen parolayı değiştirir, iki adımlı doğrulama ekler ve gazeteciyi hesabından tamamen kilitler. Gazeteci takipçilerini ve yılların birikimini bir anda kaybeder. Hesabı geri almak haftalar sürer. Sebep basit: aynı parolayı birden fazla yerde kullanmak.
 
-**Saldırı zinciri:** Saldırgan önce parolanı tahmin eder veya İnternette sızdırılmış parola listelerinden bulur. Parolanı ele geçirdikten sonra hesabına normal bir kullanıcı gibi girer. Giriş yaptıktan sonra oturum çerezlerini (session cookies) çalarak başka bir cihazdan hesabında kalıcı olur. Parolanı sonradan değiştirsen bile bazı oturumlar açık kalabilir. Bu yüzden parolayı değiştirince "Tüm cihazlardan çıkış yap" de. İki adımlı doğrulama açıksa saldırgan parolayı bilse bile çoğu zaman ikinci adımda takılır.
+**Saldırı zinciri:** Saldırgan önce parolanı tahmin eder veya İnternette sızdırılmış parola listelerinden bulur. Parolanı ele geçirdikten sonra hesabına normal bir kullanıcı gibi girer. İçeri girince oturumu açık kalır. Cihazına bulaşan zararlı yazılım da seni girişte tutan küçük dosyaları, yani oturum çerezlerini (session cookies) çalabilir. Parolanı değiştirmek bu oturumları her zaman kapatmaz. Bu yüzden parolayı değiştirince "Tüm cihazlardan çıkış yap" de. İki adımlı doğrulama açıksa saldırgan parolayı bilse bile çoğu zaman ikinci adımda takılır.
 
 **Gerçek olay:** 2019'da güvenlik şirketi UpGuard, üçüncü taraf uygulamalardan kalma 540 milyondan fazla Facebook kaydını açıkta buldu. Bunlar parola değil; yorum, beğeni ve hesap adı gibi kayıtlardı. Ama aynı anda bulunan daha küçük bir dosyada, eski bir uygulamanın yaklaşık 22.000 parolası düz metin olarak duruyordu. Uyarı şuydu: o parolayı başka yerde de kullananlar risk altındaydı.
 

@@ -64,7 +64,7 @@
     - '1234, doğum tarihi veya telefon numarasını parola yapma'
     - 'Halka açık USB ile şarj olma'
     - 'Bilinmeyen USB''yi bilgisayara bağlama'
-    - 'Bluetooth "Herkes" modunda bırakma'
+    - 'AirDrop ve Bluetooth paylaşımını "Herkes" modunda bırakma'
 - slug: ag-ve-wifi-guvenligi
   do:
     - 'Modem yönetici parolasını değiştir (varsayılanı kullanma)'
@@ -80,7 +80,7 @@
     - 'Her hesaba farklı parola'
     - 'Parola yöneticisi kullan (Bitwarden)'
     - 'İki adımlı doğrulama aç (tüm hesaplar)'
-    - 'Kurtarma kodlarını kağıda yaz'
+    - 'Kurtarma kodlarını kağıda yaz, güvenli yerde sakla'
   dont:
     - 'Aynı parolayı birden fazla yerde kullanma'
     - 'E-Devlet parolanı kimseye verme'
@@ -91,7 +91,7 @@
     - 'Güncel bir tarayıcı kullan (Firefox, Brave)'
     - 'Adres çubuğundaki site adını harf harf kontrol et'
     - 'Eklenti sayısını 5 ile sınırla, güvenilir kaynaklardan yükle'
-    - 'Reklam engelleyici kullan (uBlock Origin)'
+    - 'Reklam engelleyici kullan (uBlock Origin; Chrome''da uBlock Origin Lite)'
     - 'Üçüncü taraf çerezlerini engelle'
   dont:
     - 'Bilinmeyen eklentiler yükleme'
@@ -108,7 +108,7 @@
     - 'SMS kodunu kimseye söyleme'
     - '"Şok haber" linklerine tıklama'
     - 'Banka arıyor diye parola verme'
-    - 'Kalabalıkta açık telefonla parola girme'
+    - 'Kalabalıkta parolanı herkesin görebileceği şekilde girme'
 - slug: eklenti-ve-uygulama-izinleri
   do:
     - 'Her uygulamanın izinlerini düzenli kontrol et'
@@ -130,7 +130,7 @@
   dont:
     - 'Hassas dosyaları WhatsApp grubunda korumasız paylaşma'
     - 'Google Drive linkini "linki bilen herkes" olarak ayarlama'
-    - 'Ücretsiz VPN kullanma'
+    - 'Tanımadığın ücretsiz VPN uygulamalarını kullanma'
     - 'Otel veya kafe kablosuz ağında VPN''siz gezinme'
     - 'Parolayı dosyanın ekinde veya aynı mesajda iletme'
 - slug: sosyal-medya
@@ -168,7 +168,7 @@
     - 'Ailenle bir "güvenli kelime" belirle, acil para talebinde sor'
     - 'Telefonla para talebinde farklı numaradan geri ara'
     - 'Kişiselleştirilmiş e-postalarda göndereni farklı kanaldan doğrula'
-    - 'Kurumda hangi verilerin yapay zekaya verilebileceğini yazılı kurala bağla'
+    - 'Kurumda hangi verilerin yapay zekâya verilebileceğini yazılı kurala bağla'
   dont:
     - 'Sesini tanıdın diye telefondaki para talebine hemen uyma'
     - 'ChatGPT, Claude, Gemini gibi araçlara şirket kodu, parola veya müşteri verisi yapıştırma'
@@ -185,14 +185,15 @@
   dont:
     - 'Kontrolü bir hafta atlayıp sonraya bırakma'
     - 'Kontrol için bir şeyden şüphelenmeyi bekleme'
-    - 'Kontrol listesini hızlıca göz atıp detayları atlama'
+    - 'Kontrol listesine hızlıca göz atıp detayları atlama'
     - 'Şüpheli bir uygulama veya giriş bulunca görmezden gelme'
 - slug: secim-gunu
   do:
     - 'Kendi mobil verini kullan'
     - 'Telefonu üstünde (iç cepte) taşı'
-    - 'Yüzleri, oy pusulalarını gizle'
+    - 'Fotoğrafta yüz, oy pusulası ve kimlik görünmemesine dikkat et'
   dont:
+    - 'Oy pusulasının fotoğrafını çekme, oy verme kabinine telefonla girme'
     - 'Parola koruması olmayan Wi-Fi''ye bağlanma'
     - 'Kaynağı belirsiz QR kod tarama'
     - 'Ortak bilgisayardan hesaba girme'
@@ -200,12 +201,12 @@
 - slug: emanet-guvenligi
   do:
     - 'Ekran sabitleme aç, sonra telefonu ver'
-    - 'Vermeden önce çıkış yap ve SIM kartı çıkar'
+    - 'Tamire veya emanete bırakmadan önce hesaplardan çıkış yap, SIM kartı çıkar'
     - 'Geri alınca uygulama listesini kontrol et'
   dont:
     - 'Telefonu gözünden ayırma'
     - 'Fabrika ayarlarına dönmüş olsa bile kontrolleri atlama'
-    - 'Kilit ekranı açıkken telefonu herhangi birine verme'
+    - 'Ekranı sabitlemeden kilidi açık telefonu kimseye verme'
 - slug: yedekleme-ve-veri-kurtarma
   do:
     - '3-2-1 kuralını uygula: 3 kopya, 2 ortam, 1 farklı konum'
@@ -245,6 +246,7 @@
     - 'Telefonu aramakla vakit kaybetme'
     - 'Çalınan iPhone''u hesabından kaldırma'
     - 'SIM kartı askıya aldırmayı geciktirme'
+    - '"Telefonun bulundu" diyen mesajlardaki linke tıklama, kimseye kod verme'
 - slug: tehdit-santaj
   do:
     - 'Şüpheli mesajı ekran görüntüsü ile güvenlik sorumlusuna ilet'
@@ -265,7 +267,7 @@
     - 'Kriz iletişim danışmanıyla birlikte hareket et (kamuoyu figürüysen)'
   dont:
     - 'Paniğe kapılıp ödeme yapma'
-    - 'Şantajcıyla pazarlık yapma veya tehdit etme'
+    - 'Şantajcıyla pazarlık yapma, onu tehdit etme'
     - 'Çocuğa ait mahrem görüntüyü kopyalama veya kimseye gönderme'
     - 'Kanıt olan mesajları silme'
     - 'Avukatına danışmadan açıklama yapma'
@@ -273,7 +275,7 @@
 - slug: virus-ve-kotu-amacli-yazilimlar
   do:
     - 'İşletim sistemini ve uygulamaları güncel tut'
-    - 'Windows Defender kullan, yeterlidir'
+    - 'Microsoft Defender kullan, yeterlidir'
     - 'Düzenli yedekleme al (fidye yazılımına karşı)'
     - 'Şüpheli bağlantılara tıklamadan önce düşün'
   dont:
@@ -307,7 +309,8 @@
     - 'Sakin kal, hızlı hareket et'
     - 'Hesaba girmeyi dene, parola değiştir'
     - 'Erişemiyorsan platformun resmî kurtarma akışını kullan'
-    - 'Tüm cihazlardan çıkış yap, iki adımlı doğrulamayı aç'
+    - 'Tüm cihazlardan çıkış yap'
+    - 'Kurtarma e-postanı ve telefonunu kontrol et, sonra iki adımlı doğrulamayı aç'
   dont:
     - 'Harekete geçmeyi erteleme'
     - 'Aynı parolayı tekrar kullanma'
@@ -340,7 +343,7 @@
     - 'Olayı görmezden gelme'
     - 'Kanıt olan mesajları, e-postaları veya dosyaları silme'
     - 'Sosyal medyadan açıkça suçlama yapma (hukuki süreç zarar görebilir)'
-    - 'Şüpheliyle doğrudan iletişime geçme veya tehdit etme'
+    - 'Şüpheliyle doğrudan iletişime geçme, onu tehdit etme'
 - slug: dijital-miras
   do:
     - 'Google Etkin Olmayan Hesap Yöneticisi''ni şimdi ayarla'
@@ -362,7 +365,7 @@
     - 'Ailenin konumunu ve programını sosyal medyada paylaşma'
     - 'Eşle ortak iCloud veya Google hesabı kullanma'
     - 'Eşin telefonunda iş belgeleri veya strateji mesajları taşıma'
-    - 'Tanınmayan kişilerden gelen siyasetçi adına mesajlara itibar etme'
+    - 'Tanımadığın kişilerden siyasetçi adına gelen mesajlara itibar etme'
 - slug: cocuk-dijital-guvenlik
   do:
     - 'Çocuğun fotoğrafını sosyal medyada paylaşırken yüzünü gizle'
@@ -410,7 +413,7 @@
   do:
     - 'Şüpheli hesapları not et ve ekran görüntüsü al'
     - 'Koordineli sahte hesap ağı olarak toplu bildirim yap'
-    - 'Seçim kuruluna itiraz et, suç varsa savcılığa başvur'
+    - 'Seçimle ilgiliyse YSK''ya, suç varsa savcılığa başvur'
   dont:
     - 'Botların paylaştığı içeriği "retweet" veya "beğeni" ile yayma'
     - '"Bu kadar kişi söylüyorsa doğrudur" diyerek kanıt aramadan inanma'
@@ -419,14 +422,14 @@
 - slug: secim-ihlalleri
   do:
     - 'Paylaşımlarında seçim kanunlarına aykırı ifadeden kaçın'
-    - 'Sandık sonuçlarını resmi kanallardan (YSK/SCS) paylaş'
+    - 'Sandık sonuçlarını resmi kanaldan (YSK) paylaş'
     - 'Kişisel verileri KVKK''ya uygun kullan'
     - 'İhlal tespit ettiğinde kanıtı koru ve yetkili kurumlara bildir'
   dont:
-    - 'Yasak saatlerinde sosyal medyadan paylaşım yapma'
+    - 'Yasak saatlerinde sosyal medyadan propaganda, tahmin veya sonuç paylaşma'
     - 'Adayın özel hayatına ilişkin içerik paylaşma'
     - 'Doğrulanmamış "son dakika" iddialarını iletme'
-    - 'Sandık çevresinde fotoğraf veya canlı yayın yapma'
+    - 'Sandık çevresinde başkalarının yüzünü ve pusulaları çekme, canlı yayın açma'
 - slug: deepfake
   do:
     - 'Ailenle ve ekiple güven kelimesi (safe word) belirle'
@@ -440,7 +443,7 @@
     - 'Hakkında sahte video yayılırken sessiz kalma'
 - slug: kvkk-idari-tedbirler
   do:
-    - 'Kişisel veri envanterini çıkar ve VERBİS''e bildir'
+    - 'Kişisel veri envanterini çıkar; istisna değilsen işlemeye başlamadan önce VERBİS''e kaydol'
     - 'Personele düzenli veri güvenliği eğitimi ver'
     - 'Hizmet aldığın firmalarla yazılı veri işleme sözleşmesi yap'
     - 'İzin verilmedikçe her şey yasaktır prensibini benimse'
@@ -448,7 +451,7 @@
   dont:
     - 'Gereksiz veriyi "bir gün lazım olur" diye saklama'
     - 'Verilere erişimi herkese açık bırakma'
-    - 'VERBİS bildirimini erteleme'
+    - 'VERBİS kaydını erteleme'
     - 'İşten ayrılan personelin veri erişimini açık bırakma'
 - slug: kvkk-teknik-tedbirler
   do:

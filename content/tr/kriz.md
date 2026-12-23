@@ -5,12 +5,12 @@ lastmod: 2026-12-23
 hero: '/img/hero/kriz.webp'
 ---
 
-Fark ettin. Hesabına giremiyorsun. Ya da telefonunda hiç tanımadığın bir uygulama var. Ya da bir arkadaşın aradı "bana garip bir mesaj atmışsın." O an kalbin hızlanır. Ellerin terler. Ne yapacağını bilemezsin. İşte bu sayfa tam o an için. Panik yapma. Aşağıdaki seçeneklerden durumunu bul ve adımları sırayla takip et. Her şey düzelecek.
+Fark ettin. Hesabına giremiyorsun. Ya da telefonunda hiç tanımadığın bir uygulama var. Ya da bir arkadaşın aradı "bana garip bir mesaj atmışsın." O an kalbin hızlanır. Ellerin terler. Ne yapacağını bilemezsin. İşte bu sayfa tam o an için. Panik yapma. Aşağıdaki seçeneklerden durumunu bul ve adımları sırayla takip et. Bunun üstesinden gelebilirsin.
 
 **Özlü kural:** Kriz anında panik yerine plan yap. Aşağıdaki seçeneklerden durumunu bul ve adımları takip et.
 
 {{< alert level="critical" >}}
-Panik yapma. Doğru yere yönlendirileceksin.
+Panik yapma. Bu sayfa seni doğru yere götürür. Senin veya bir başkasının canı tehlikedeyse önce 112'yi ara.
 {{< /alert >}}
 
 ## Durumunu seç
@@ -39,6 +39,18 @@ Senden bilgi veya para talep eden, korkutucu mesajlar alıyorsan:
 4. Platforma ve savcılığa ya da en yakın karakola bildir. Can güvenliğin tehlikedeyse 112'yi ara.
 
 Ne yapacağını öğren: [Tehdit ve Şantaj](/tr/tehdit-santaj/)
+
+## Dolandırıldım, para gönderdim
+
+Para gönderdiysen, kart bilgini veya bir kodu verdiysen her dakika önemli:
+
+1. Bankanı hemen ara. "Dolandırıcılık" de, işlemi durdurmalarını ve kartını kapatmalarını iste.
+2. Dolandırıcıya cevap verme, bir daha para gönderme.
+3. Yazışmaları, tutarı ve karşı hesabın bilgilerini kaydet. Mesajları silme.
+4. Verdiğin parolaları başka cihazdan değiştir. Telefonuna veya bilgisayarına uzaktan bağlandılarsa o cihazın İnternetini kes.
+5. Savcılığa veya en yakın karakola başvur.
+
+"Paranı kurtarırız" diye arayanlar da dolandırıcıdır. Tüm adımlar: [Çevrimiçi Dolandırıcılık](/tr/cevrimici-dolandiricilik/)
 
 ## Telefonum çalındı veya kayboldu
 
@@ -71,7 +83,7 @@ Tüm adımlar: [Casus Yazılım Teşhis ve Temizlik](/tr/casus-yazilim-teshisi/)
 **Sıradan bir reklam yazılımı veya zararlı uygulama gibi görünüyorsa:**
 
 1. Uygulamanın ekran görüntüsünü al, sonra kaldır.
-2. Play Protect ile tara, telefonu güncelle.
+2. Android'de Play Protect ile tara. Telefonu güncelle.
 3. Parolalarını başka cihazdan değiştir.
 4. Düzelmezse fabrika ayarlarına dön.
 
@@ -94,7 +106,7 @@ Seçim döneminde iletişim ve veri güvenliği için:
 
 1. Konum paylaşımını kapat.
 2. Mesajlaşma uygulamalarını kilitle.
-3. Fotoğraf ve video paylaşımına dikkat et.
+3. Fotoğraf ve video çekmeden, paylaşmadan önce kurallara bak.
 4. Yanlış bilgiye karşı tetikte ol.
 
 Tam rehber: [Seçim Günü Sahra Güvenliği](/tr/secim-gunu/)
@@ -115,9 +127,11 @@ Mücadele yöntemleri: [Dezenformasyon](/tr/dezenformasyon/)
 Ses veya görüntünün sahte olduğunu düşünüyorsan:
 
 1. Paylaşma, dur.
-2. Teknik işaretleri kontrol et.
-3. Orijinal kaynağı bul.
+2. Orijinal kaynağı bul.
+3. Teknik işaretlere bak, ama iyi bir sahtede işaret olmayabilir.
 4. İlgili kişiyi bilgilendir.
+
+Arayan biri şu an senden para istiyorsa kapat, o kişiyi bildiğin numaradan geri ara.
 
 Deepfake rehberi: [Derin Sahte (Deepfake)](/tr/deepfake/)
 
@@ -125,9 +139,9 @@ Deepfake rehberi: [Derin Sahte (Deepfake)](/tr/deepfake/)
 
 Hesabına veya çevrene yönelik toplu sahte hesap saldırısı varsa:
 
-1. Şüpheli hesapları engelle.
-2. Hesabını gizli moda al.
-3. Raporla.
+1. Ekran görüntüsü al.
+2. Hesapları platforma bildir, sonra engelle.
+3. Hesabını bir süre gizliye al.
 4. Kişisel bilgilerini koru.
 
 Bot savunma: [Bot Hesaplar](/tr/bot-hesaplar/)
@@ -166,6 +180,7 @@ Dijital güvenliğe yeni başlıyorsan temel terim ve kavramları öğren:
 
 - [Hesap Çalındığında Acil Protokol](/tr/hesap-calma/)
 - [Tehdit ve Şantaj](/tr/tehdit-santaj/)
+- [Çevrimiçi Dolandırıcılık](/tr/cevrimici-dolandiricilik/)
 - [Çalıntı veya Kayıp Telefon](/tr/calinti-kayip/)
 - [Casus Yazılım](/tr/casus-yazilim/)
 - [Casus Yazılım Teşhis ve Temizlik](/tr/casus-yazilim-teshisi/)

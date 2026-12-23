@@ -136,6 +136,8 @@ $ok = password_verify($password, $hash);
 
 Which one should you pick? For a new project, use Argon2id, the variant this library uses by default and the first choice in OWASP's guidance. If your system already uses bcrypt with a sensible cost factor, there is no emergency.
 
+**How do you move away from old hashes?** Don't wait for users to sign in. Hash plain-text passwords right away. Run existing MD5 or SHA-1 values through bcrypt or Argon2 today as well, and delete the old values. The next time a user signs in and the password checks out, hash the password itself with the new algorithm and save that. Remember the old backups too. If the passwords have already leaked, changing the hash isn't enough: make users change their passwords.
+
 {{< alert level="critical" >}}
 Whichever algorithm you use, NEVER log the user's password, NEVER display it, NEVER put it in an error message. Don't even log the hash. If you have to debug, work with "password correct/wrong" and never print the password itself.
 {{< /alert >}}

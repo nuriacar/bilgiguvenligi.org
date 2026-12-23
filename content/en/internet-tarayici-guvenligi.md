@@ -72,6 +72,7 @@ If your browser warns you that a site isn't safe, leave right away. No warning d
 - **Why:** Ads can be worse than annoying. Some spread malware, some show fake download buttons, some lead to scam sites. Fake ads also appear above the real results in search engines, dressed up as your bank or a well-known app.
 - **Do:** Install uBlock Origin (uBlock Origin Lite on Chrome). It blocks ads, trackers and many known malicious sites.
 - **Do:** Block ads on your phone too. Brave does it by default.
+- **Don't:** Click "Allow" when a site asks to send you notifications, unless you really want them. Fake virus alerts often arrive this way. If you already said yes, remove the site under Notifications in your browser settings.
 
 ## 8.7 Autofill and Saved Passwords
 

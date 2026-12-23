@@ -39,7 +39,7 @@ Bilerek ve tasarlayarak yayılan yanlış veya çarpıtılmış bilgiye dezenfor
   <td>Öfke, korku veya aşırı umut uyandıran içeriklerle rasyonel düşünme engellenir.</td>
 </tr>
 <tr>
-  <td><strong>Kuşku toplama</strong></td>
+  <td><strong>Kuşku yayma</strong></td>
   <td>Gerçek belgelerin bile "bu deepfake olabilir" diyerek itibarsızlaştırılması.</td>
 </tr>
 <tr>
@@ -49,6 +49,10 @@ Bilerek ve tasarlayarak yayılan yanlış veya çarpıtılmış bilgiye dezenfor
 <tr>
   <td><strong>Coğrafi hedefleme</strong></td>
   <td>Belirli bölgelerdeki seçmenlere özel yalan haber gönderilmesi.</td>
+</tr>
+<tr>
+  <td><strong>Yanlış oy bilgisi</strong></td>
+  <td>İnsanları sandıktan uzak tutmak için yanlış tarih, yanlış sandık yeri veya uydurma kimlik kuralı yayılması.</td>
 </tr>
 <tr>
   <td><strong>Tersine psikoloji</strong></td>
@@ -63,7 +67,7 @@ Bilerek ve tasarlayarak yayılan yanlış veya çarpıtılmış bilgiye dezenfor
 - **Eski deprem veya yangın görüntüsünün yeni gibi sunulması:** Yıllar önce çekilmiş bir deprem veya yangın görüntüsü, "Seçim bölgesindeki adayın ihmali sonucu..." diye paylaşılarak duygusal manipülasyon yapılır.
 - **Sahte gazete manşeti:** Gerçek bir gazetenin logosu kullanılarak tamamen uydurma bir manşet görseli üretilir. "Aday X hakkında şok iddia" başlığıyla paylaşılır. Ters görsel arama ile hemen anlaşılabilir.
 
-**Gerçek olay:** 2016 ABD başkanlık seçimlerinde Rusya destekli troll çiftlikleri (İnternet Araştırma Ajansı), sosyal medyada toplumsal kutuplaşma yaratan içerikler yayımladı. 3.000'den fazla sahte hesap, her iki tarafı da kışkırtan paylaşımlar yaparak milyonlarca insana ulaştı. ABD Senatosu İstihbarat Komitesi'ne göre amaç hem bir adayı destekleyip diğerine zarar vermek hem de toplumdaki ayrışmayı derinleştirmekti. Bu kampanyanın toplam erişiminin 126 milyon Facebook kullanıcısına ulaştığı tahmin ediliyor. Yalan haber sadece bir ülkenin değil, tüm dünyanın sorunudur.
+**Gerçek olay:** 2016 ABD başkanlık seçimlerinde Rusya destekli troll çiftlikleri (İnternet Araştırma Ajansı), sosyal medyada toplumsal kutuplaşma yaratan içerikler yayımladı. 3.000'den fazla sahte hesap, her iki tarafı da kışkırtan paylaşımlar yaparak milyonlarca insana ulaştı. ABD Senatosu İstihbarat Komitesi'ne göre amaç hem bir adayı destekleyip diğerine zarar vermek hem de toplumdaki ayrışmayı derinleştirmekti. Facebook, bu içeriklerin 126 milyona kadar kişiye ulaşmış olabileceğini tahmin etti. Yalan haber sadece bir ülkenin değil, tüm dünyanın sorunudur.
 
 ## 39.3 Doğrulama Yöntemleri (Herkes İçin)
 
@@ -71,8 +75,8 @@ Bilerek ve tasarlayarak yayılan yanlış veya çarpıtılmış bilgiye dezenfor
 
 Bir fotoğraf gerçekten o haberle mi alakalı, yoksa yıllar önce çekilmiş başka bir fotoğraf mı? Kontrol et:
 - **Google Görseller:** images.google.com → kamera ikonuna tıkla, fotoğrafı yükle.
-- **TinEye:** tineye.com → Fotoğrafın internetteki ilk kullanım tarihini ve yerini gösterir.
-- **Yandex Görseller:** yandex.com → Türkçe kaynaklarda özellikle etkili.
+- **TinEye:** tineye.com → Sonuçları tarihe göre sıralar, bulduğu en eski kopyayı gösterir.
+- **Bing ve Yandex Görseller:** Farklı arama motorları farklı kopyalar bulur. Biri sonuç vermezse diğerini dene.
 
 ### Nasıl Yapılır: Ters Görsel Arama
 
@@ -82,20 +86,27 @@ Bir fotoğraf gerçekten o haberle mi alakalı, yoksa yıllar önce çekilmiş b
 3. "Görsel yükle" seç > Fotoğrafı bilgisayarından seç
 4. Sonuçlarda aynı fotoğrafın daha önce nerelerde kullanıldığını gör
 
-**Telefonda (Chrome tarayıcı):**
+**Android telefonda (Chrome):**
 1. Görseli bulunduğu sayfada parmağınla basılı tut
-2. "Google ile görsel ara" seç
+2. Google Lens ile arama seçeneğine dokun
+3. Sonuçları kontrol et
+
+**iPhone'da (Chrome):**
+1. Görselin olduğu sayfayı aç, menüye dokun
+2. Ekranı Google Lens ile arama seçeneğine dokun ve görseli seç
 3. Sonuçları kontrol et
 
 **TinEye ile tarih kontrolü:**
 1. tineye.com adresine gir
 2. Fotoğrafı yükle
-3. "Sort by: Oldest" seçeneğiyle en eski kullanımı bul: fotoğrafın ne zamandır İnternette olduğunu gör
+3. Sonuçları en eskiye ("Oldest") göre sırala: fotoğrafın ne zamandır İnternette olduğunu gör
+
+En eski sonuç her zaman orijinal değildir. Yalnızca fotoğrafın o tarihte var olduğunu gösterir.
 
 **2. Ters video arama:**
 
-- **InVID/WeVerify:** Tarayıcı eklentisi. Videoyu karelere bölüp her kareyi ters görsel aramaya gönderir. Euronews ve diğer haber kuruluşlarının geliştirdiği profesyonel araç.
-- **YouTube DataViewer:** Amnesty International'ın aracı. YouTube videosunun gerçek yükleme tarihini gösterir. Bazen açılmıyor; o durumda InVID/WeVerify eklentisini kullan.
+- **InVID/WeVerify:** Tarayıcı eklentisi. Videoyu karelere böler, her kareyi ters görsel aramayla aratabilirsin. AFP haber ajansının Avrupalı araştırma ortaklarıyla geliştirdiği ücretsiz araç.
+- **Elle kontrol:** Videoyu net bir anında durdur, ekran görüntüsü al ve ters görsel arama yap. Birkaç farklı sahneyi dene.
 
 **3. Kaynak kontrolü:**
 
@@ -110,7 +121,7 @@ Bir fotoğraf gerçekten o haberle mi alakalı, yoksa yıllar önce çekilmiş b
 
 **5. Çapraz doğrulama:**
 
-- Aynı haberi en az iki bağımsız, güvenilir kaynakta ara.
+- Aynı haberi en az iki bağımsız, güvenilir kaynakta ara. Aynı paylaşımı kaynak gösteren iki site tek kaynak sayılır.
 - Sadece başlığı okuma, haberin tamamını oku.
 
 ## 39.4 Türkiye'ye Özel Doğrulama Kaynakları
@@ -126,12 +137,29 @@ Bir fotoğraf gerçekten o haberle mi alakalı, yoksa yıllar önce çekilmiş b
 </thead>
 <tbody>
 <tr>
-  <td><strong>Bağımsız doğrulama platformları</strong></td>
-  <td>Görsel, video ve haber doğrulayan, kurumsal veya bireysel bağımsız platformlar. Araştırarak güncel olanları bul.</td>
-  <td>Web'de "doğrulama platformu" ara</td>
+  <td><strong>Uluslararası Doğruluk Kontrolü Ağı (IFCN)</strong></td>
+  <td>İlkelerine uyup uymadığı denetlenmiş doğrulama platformlarını ülke ülke listeler. Türkiye'dekileri buradan bul.</td>
+  <td>ifcncodeofprinciples.poynter.org</td>
+</tr>
+<tr>
+  <td><strong>Avrupa Doğruluk Kontrolü Standartları Ağı (EFCSN)</strong></td>
+  <td>Avrupa'da standartlarına uyan doğrulama kuruluşlarını listeler.</td>
+  <td>efcsn.com</td>
+</tr>
+<tr>
+  <td><strong>Google Fact Check Explorer</strong></td>
+  <td>Yayımlanmış doğrulama yazılarında kelimeyle veya görselle arama yapar.</td>
+  <td>goo.gle/factcheck</td>
+</tr>
+<tr>
+  <td><strong>Yüksek Seçim Kurulu (YSK)</strong></td>
+  <td>Seçim tarihi, sandık yeri, oy verme kuralları ve resmî sonuçlar için başvuracağın yer.</td>
+  <td>ysk.gov.tr (adresi kendin yaz, mesajdaki linke tıklama)</td>
 </tr>
 </tbody>
 </table>
+
+Doğrulama platformları da hata yapabilir. İyi olanı kanıtını ve kaynağını gösterir, kararı sen verirsin.
 
 ## 39.5 Temel Kural
 
@@ -162,24 +190,6 @@ Bir fotoğraf gerçekten o haberle mi alakalı, yoksa yıllar önce çekilmiş b
 {{< scenario label="Senaryo: Sahte Sandık Mesajı" >}}
 Seçim günü WhatsApp gruplarında "X ilçesinde Y partisi sandığa fazladan oy atıyor, hemen müşahit gönderin" şeklinde doğrulanmamış bir mesaj dolaşıyor. Grup üyeleri panikle mesajı başka gruplara da iletiyor. Ama o sandıkta hiçbir sorun olmadığı daha sonra ortaya çıkıyor. Zarar verilmiştir: O bölgedeki seçmen güveni sarsılmıştır. Böyle bir mesaj sana ulaştığında ne yaparsın?
 {{< /scenario >}}
-
-{{< accordion question="Ters görsel arama nasıl yapılır?" id="reverse-image" >}}
-**Bilgisayarda (Google Görseller):**
-1. images.google.com adresine gir
-2. Arama çubuğundaki kamera ikonuna tıkla
-3. "Görsel yükle" seç > Fotoğrafı bilgisayarından seç
-4. Sonuçlarda aynı fotoğrafın daha önce nerelerde kullanıldığını gör
-
-**Telefonda (Chrome tarayıcı):**
-1. Görseli bulunduğu sayfada parmağınla basılı tut
-2. "Google ile görsel ara" seç
-3. Sonuçları kontrol et
-
-**TinEye ile tarih kontrolü:**
-1. tineye.com adresine gir
-2. Fotoğrafı yükle
-3. "Sort by: Oldest" seçeneğiyle en eski kullanımı bul
-{{< /accordion >}}
 
 **Saldırı zinciri:** Yalan haber yayma operasyonları dört aşamalıdır. İlk aşamada saldırgan sahte bir haber sitesi kurar veya ele geçirilmiş bir hesap kullanır (sahte domain açma). İkinci aşamada sahte habere inandırıcılık kazandırmak için bir gerçek medya kuruluşunun logosunu, bir uzmanın fotoğrafını veya eski bir görseli kullanır (sahte güvenilirlik işareti). Üçüncü aşamada haber bot hesaplar tarafından hızla yayılır, trend topic yapılır (botların otomatik paylaşımı). Dördüncü aşamada yalan haber gerçekmiş gibi algılanır, medya kuruluşları bile doğrulamadan alıntı yapar. Bu aşamada haberi düzeltmek neredeyse imkansızdır çünkü zihinlerdeki ilk izlenim silinmez. Korunma yolu: ilk duyduğuna inanma, doğrulamadan paylaşma.
 

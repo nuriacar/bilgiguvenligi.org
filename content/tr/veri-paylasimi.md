@@ -11,7 +11,7 @@ Bir seçim stratejisi belgesi hazırladığını düşün. Anket sonuçları, ad
 
 Mesajlaşma ve dosya paylaşımı, siyasetçinin günlük işleyişinin merkezindedir. Strateji belgeleri, anket sonuçları, aday belirleme listeleri ve iç yazışmalar sürekli el değiştirir. Bu bölümde, mesajlarını ve dosyalarını nasıl koruyacağını adım adım göreceksin.
 
-**Saldırı zinciri:** Güvenli mesajlaşma uygulamaları (Signal, WhatsApp) uçtan uca şifreli olsa da, saldırganlar bu korumayı aşmak için insanı hedef alır. Önce sahte bir profil oluşturup kendini tanıdığın biri gibi tanıtır. Sohbet ilerledikçe güven kazanır. Bir gün "Şu dosyaya bakar mısın?" diye link gönderir. Link tıklanır, cihaza casus yazılım (spyware) iner. Casus yazılım şifreli mesajları okumaz, okumasına gerek yoktur. Sadece ekran görüntüsü alır, tuş vuruşlarını kaydeder. Şifreleme bile bu noktada işe yaramaz. Çünkü zayıf halka protokol değil, insandır.
+**Saldırı zinciri:** Güvenli mesajlaşma uygulamaları (Signal, WhatsApp) uçtan uca şifreli olsa da, saldırganlar bu korumayı aşmak için insanı hedef alır. Önce sahte bir profil oluşturup kendilerini tanıdığın biri gibi tanıtırlar. Sohbet ilerledikçe güvenini kazanırlar. Bir gün "Şu dosyaya bakar mısın?" diye link gelir. Tıklarsın, cihazına casus yazılım (spyware) iner. Casus yazılım şifreli mesajları okumaz, okumasına gerek yoktur. Sadece ekran görüntüsü alır, tuş vuruşlarını kaydeder. Şifreleme bile bu noktada işe yaramaz. Çünkü zayıf halka protokol değil, insandır.
 
 **Saldırgan gözüyle:** Şifreleme kırmakla uğraşmayız. O kadar uğraşacağımıza senin ekranını görüntülemek daha kolay. En sağlam kasa bile içindekini fotoğraflayana kadar dayanır. Unutma: sistem değil, insan zayıf halkadır.
 
@@ -41,7 +41,7 @@ Signal'de yedekleme varsayılan olarak kapalıdır; Signal'in güvenli yedekleme
 
 ## 11.2 Ekran Görüntüsü Koruması
 
-Mesajların güvenliğini sağlasan bile, karşı tarafın ekran görüntüsü alması tüm önlemleri etkisiz kılar. Ekran görüntüsü koruması, dijital mesajlaşmanın temel zayıflığıdır ve tamamen çözülemez. Ancak riski azaltmak mümkündür.
+Mesajların güvenliğini sağlasan bile, karşı tarafın ekran görüntüsü alması tüm önlemleri etkisiz kılar. Bu, dijital mesajlaşmanın temel zayıflığıdır ve tam çözümü yoktur. Ama riski azaltabilirsin.
 
 **Signal "bir kez görüntüle" (View Once) modu:**
 
@@ -88,11 +88,13 @@ Strateji belgeleri, anket sonuçları, aday belirleme listeleri gibi hassas dosy
 
 **Bulut depolama paylaşım kuralları:**
 
-Google Drive veya Dropbox paylaşım linklerinde "yalnızca belirli kişiler" seçeneğini kullan. "Linki bilen herkes" seçeneğini kullanma. Paylaşım yapıldıktan sonra, dosya erişim günlüklerini düzenli olarak kontrol et.
+Google Drive veya Dropbox paylaşım linklerinde "yalnızca belirli kişiler" seçeneğini kullan. "Linki bilen herkes" seçeneğini kullanma. İşin bitince erişimi kaldır, dosyalarına kimlerin erişebildiğine ara sıra bak.
 
 ## 11.4 VPN ve İnternet Trafiği Güvenliği
 
 Siyasetçi ve ekip, ofis dışından İnternete bağlanırken sanal özel ağ (VPN) kullanır. VPN, İnternet trafiğini şifreler; İnternet servis sağlayıcısı ve ağdaki diğer kişiler hangi sitelere girildiğini göremez. VPN sağlayıcısı ise görebilir, bu yüzden güvenilir birini seç. Güvenmediğin her ağda VPN kullan: otel, kafe, havalimanı, komşu Wi-Fi'si, apartman ortak ağı. VPN yoksa mobil verini kullan.
+
+VPN seni görünmez yapmaz, oltalamayı ve zararlı yazılımı da durdurmaz. Bazı ülkeler VPN'i kısıtlar veya yasaklar, seyahatten önce kontrol et.
 
 ### Adım adım VPN kurulumu
 
@@ -119,7 +121,7 @@ Güvenilir VPN sağlayıcıları bağımsız güvenlik denetimlerinden geçmiş,
 - Böylece VPN'siz durumda farkında olmadan gezinmenin önüne geçilir
 
 {{< accordion question="VPN hızımı düşürür mü?" id="faq-vpn-hiz" >}}
-Evet, VPN trafiği şifrelediği ve başka bir sunucudan yönlendirdiği için bağlantı hızı bir miktar düşebilir. Yakın bir sunucu seçerek bu kaybı minimize edebilirsin. Güncel protokoller düşük gecikme süresi sunar. Güvenlik için küçük bir hız farkından ödün vermek kabul edilebilir bir bedeldir.
+Evet, VPN trafiği şifrelediği ve başka bir sunucudan yönlendirdiği için bağlantı hızı bir miktar düşebilir. Yakın bir sunucu seçerek bu kaybı minimize edebilirsin. Güncel protokoller düşük gecikme süresi sunar. Güvenlik için biraz hızdan vazgeçmeye değer.
 {{< /accordion >}}
 
 ## 11.5 Şifreli Dosya Paylaşım Araçları
@@ -128,7 +130,7 @@ Hassas dosyaları paylaşmanın güvenli yolları vardır. Hem dosyanın kendisi
 
 **Signal ile dosya paylaşımı:**
 
-Signal, mesajlaşmanın yanı sıra dosya paylaşımı için de güvenli bir kanaldır. Tüm dosyalar uçtan uca şifrelenir. Dosya boyutu sınırı 100 MB'dır. Kaybolan mesaj özelliğiyle birlikte kullanıldığında, dosya belirlenen süre sonra her iki taraftan da silinir.
+Signal, mesajlaşmanın yanı sıra dosya paylaşımı için de güvenli bir kanaldır. Tüm dosyalar uçtan uca şifrelenir. Dosya boyutu sınırı 100 MB'dır. Kaybolan mesaj özelliğiyle birlikte kullanıldığında, dosya belirlenen süre sonra iki taraftaki sohbetten de silinir. Karşı tarafın telefonuna kaydettiği kopya kalır.
 
 **Bitwarden Send ile güvenli paylaşım:**
 
@@ -165,7 +167,7 @@ Seçim stratejisi belgesini hazırladın ve beş danışmanına göndermen gerek
 - Signal'de kaybolan mesajlar açık
 - VPN bağlı ve bağlantı kesici etkin
 - Hassas dosyalar parolalı olarak paylaşıldı
-- Ekran görüntüsü koruması kontrol edildi
+- Kimin ekran görüntüsü alabileceği düşünüldü
 - Grup ayarları ve katılımcıları kontrol edildi
 - İki adımlı doğrulama tüm hesaplarda açık
 {{< /checklist >}}

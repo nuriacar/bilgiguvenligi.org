@@ -37,7 +37,7 @@ Yapay zekâ artık senin sesini taklit edebiliyor. "Anne kaza yaptım, para laz�
 
 **Korkutma.** "Hepsini kaptırırsın" dersen telefonu eline almaz, başına bir şey gelince de senden saklar.
 
-**Utandırma.** En önemli cümlen şu olsun: *"Başına gelirse bana hemen söyle, kızmam."* Dolandırılan insanların çoğu utandığı için geç söyler. Oysa ilk dakikalar parayı kurtarmak için en değerli zamandır.
+**Utandırma.** En önemli cümlen şu olsun: *"Başına gelirse bana hemen söyle, kızmam."* Dolandırılan birçok insan utandığı için geç söyler. Oysa ilk dakikalar parayı kurtarmak için en değerli zamandır.
 
 **Rolü tersine çevir.** "Sen bana anlat, böyle bir telefon gelse ne yaparsın?" diye sor. Dinleyerek değil, anlatarak öğrenilir.
 
@@ -69,11 +69,11 @@ Yarım saatlik iş. Telefonu elinden alıp kendin yapma, yanında otur, o yapsı
 {{< /dodont >}}
 
 {{< accordion question="Parolaları deftere yazmak güvenli mi?" id="deftere-yazmak" >}}
-Evde duran bir defter, her yerde aynı parolayı kullanmaktan çok daha güvenlidir. İnternetteki hırsız senin çekmeceni açamaz. Defterin üstüne "Parolalar" yazmayın, telefonla aynı çantada taşımasın, banka kartının PIN'ini oraya yazmasın.
+Evde duran bir defter, her yerde aynı parolayı kullanmaktan çok daha güvenlidir. İnternetteki hırsız senin çekmeceni açamaz. Defterin üstüne "Parolalar" yazmasın, telefonla aynı çantada taşımasın, banka kartının PIN'ini oraya yazmasın.
 {{< /accordion >}}
 
 {{< accordion question="Parayı gönderdi bile. Şimdi ne yapacağız?" id="gonderdi-bile" >}}
-Önce sarıl, sonra bankayı ara. "Dolandırıcılık" de, işlemi durdurmalarını iste. Ardından [Dolandırıldıysan Ne Yapmalısın?](/tr/cevrimici-dolandiricilik/) bölümündeki adımları izle. Birkaç gün sonra "paranı kurtarırız" diye arayanlar da dolandırıcıdır, onu da şimdiden söyle.
+Önce bankayı arayın, her dakika önemli. "Dolandırıcılık" deyin, işlemi durdurmalarını isteyin. Telefonu kapatınca ona sarıl, kızma. Mesajları silmeyin. Ardından [Dolandırıldıysan Ne Yapmalısın?](/tr/cevrimici-dolandiricilik/) bölümündeki adımları izle. Birkaç gün sonra "paranı kurtarırız" diye arayanlar da dolandırıcıdır, onu da şimdiden söyle.
 {{< /accordion >}}
 
 **Benzetme:** Küçükken sana karşıya geçmeyi öğrettiler: önce sola bak, sonra sağa, koşma. Korkutmadan, elini tutarak, defalarca. Şimdi sıra sende. Aynı sabırla.

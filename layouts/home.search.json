@@ -7,6 +7,6 @@
     {{- $body = delimit (after 1 $parts) "" -}}
   {{- end -}}
   {{- $text := $body | replaceRE `(?s)<svg\b.*?</svg>|<button\b.*?</button>` " " | replaceRE `<[^>]+>` " " | htmlUnescape | replaceRE `\s+` " " -}}
-  {{- $pages = $pages | append (dict "title" $title "url" .RelPermalink "content" (trim $text " ")) -}}
+  {{- $pages = $pages | append (dict "title" $title "url" .RelPermalink "keywords" (index hugo.Data.keywords .File.ContentBaseName site.Language.Lang | default "") "content" (trim $text " ")) -}}
 {{- end -}}
 {{- $pages | jsonify -}}

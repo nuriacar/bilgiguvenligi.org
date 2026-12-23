@@ -26,7 +26,7 @@ Tehdit modellemek için özel yazılım şart değildir. Ama dijital araçlar ka
 {{< /checklist >}}
 
 {{< alert level="tip" >}}
-Öneri: Başlangıç için IriusRisk (otomatik, kolay). Profesyonel kullanım için OWASP Threat Dragon (esnek, açık kaynak).
+Öneri: Başlangıç için IriusRisk (otomatik, kolay). Profesyonel kullanım için OWASP Threat Dragon (esnek, açık kaynak). Tehdit modeli zayıf noktalarını ayrıntısıyla anlatır. Çevrimiçi bir araç kullanmadan önce verinin nerede durduğuna ve kimin görebildiğine bak.
 {{< /alert >}}
 
 ## 52.2 2 Saatlik Pratik Oturum
@@ -80,7 +80,7 @@ Beş kişilik ekip toplantı odasında toplandı. Hedef: müşteri kimlik doğru
 {{< /scenario >}}
 
 {{< accordion question="Tehdit modellemesini ne sıklıkla tekrarlamalıyım?" id="tm-siklik" >}}
-Önemli bir sistem değişikliği olduğunda mutlaka. Yeni bir özellik eklendiğinde, dış dünya bağımlılığı (üçüncü parti API, kütüphane) devreye girdiğinde, mimari değiştiğinde veya büyük bir güvenlik olayı yaşandığında. Statik bir doküman olarak bir kenarda durmasın. Üç ayda bir gözden geçirme rutini oluşturman iyi bir başlangıçtır.
+Önemli bir sistem değişikliği olduğunda mutlaka. Yeni bir özellik eklendiğinde, dış bir bağımlılık (üçüncü parti API, kütüphane) devreye girdiğinde, mimari değiştiğinde veya büyük bir güvenlik olayı yaşandığında. Statik bir doküman olarak bir kenarda durmasın. Üç ayda bir gözden geçirme rutini oluşturman iyi bir başlangıçtır.
 {{< /accordion >}}
 
 {{< accordion question="Tehdit modelleme oturumunda kimlerin olması şart?" id="tm-katilimci" >}}

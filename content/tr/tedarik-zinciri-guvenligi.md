@@ -5,17 +5,17 @@ lastmod: 2026-12-23
 hero: '/img/hero/eklenti-ve-uygulama-izinleri.webp'
 ---
 
-2020'de SolarWinds'a sızmış saldırganlar, Orion yazılımının build sürecine kod enjekte etti. Şirketin tahminine göre 18.000'e yakın müşteri bu güncellemeyi kurmuş olabilir. Etkilenenler arasında ABD Ticaret, Hazine ve İç Güvenlik bakanlıkları, Microsoft ve FireEye vardı. Saldırgan, müşterilerin network'üne "legal" bir güncelleme aracılığıyla girdi. Bu, klasik "koda enjekte et" değil; "build pipeline'ı sömür" taktiği. Bu olay, "tedarik zinciri saldırısı" terimini herkesin diline soktu. Yazılımınız, binlerce third-party bileşenden oluşur. Hepsi güvenli mi? Build süreciniz güvenli mi? Bu bölüm bu sorulara cevap arıyor.
+2020'de SolarWinds'a sızmış saldırganlar, Orion yazılımının build sürecine kod enjekte etti. Şirketin tahminine göre 18.000'e yakın müşteri bu güncellemeyi kurmuş olabilir. Etkilenenler arasında ABD Ticaret, Hazine ve İç Güvenlik bakanlıkları, Microsoft ve FireEye vardı. Saldırganlar müşterilerin ağına "meşru" bir güncellemeyle girdi. Müşterinin koduna saldırmadılar, satıcının build pipeline'ını sömürdüler. "Tedarik zinciri saldırısı" sözü bu olaydan sonra herkesin diline yerleşti. Senin yazılımın da yüzlerce, belki binlerce üçüncü taraf bileşenden oluşuyor. Hepsi güvenli mi? Build sürecin güvenli mi? Bu bölüm bu sorulara cevap arıyor.
 
-Tedarik zinciri güvenliği, yazılımınızın yaşam döngüsü boyunca bütünlüğünü sağlamaktır — kaynak kodundan build'e, dağıtımdan son kullanıcıya. SLSA (Supply-chain Levels for Software Artifacts), Sigstore ve SBOM endüstri standardı haline gelmiştir.
+Tedarik zinciri güvenliği, yazılımının bütünlüğünü yaşam döngüsü boyunca korumaktır: kaynak koddan build'e, dağıtımdan son kullanıcıya. SLSA (Supply-chain Levels for Software Artifacts), Sigstore ve SBOM bu işin ortak araçları haline geldi.
 
 ## 68.1 Tedarik Zinciri Saldırı Tipleri
 
 ### 1. Dependency Saldırısı (Third-Party Library)
 
-En yaygın tedarik zinciri saldırısı (supply chain attack). Bağımlı olduğunuz kütüphane tehlikeye girer.
+En yaygın tedarik zinciri saldırısı (supply chain attack). Kullandığın bir kütüphane ele geçirilir.
 
-**event-stream olayı (2018):** Popüler npm kütüphanesi `event-stream`, yardım teklif eden bir gönüllüye devredildi. Bakımcı onu tanımıyordu. Yeni bakımcı, `flatmap-stream` adlı dependency ekledi. Bu dependency, BTC cüzdanı Copay'i hedefleyen kötü amaçlı kod içeriyordu. Haftalarca kimse fark etmedi. Milyonlarca indirme.
+**event-stream olayı (2018):** Popüler npm kütüphanesi `event-stream`, yardım teklif eden bir gönüllüye devredildi. Bakımcı onu tanımıyordu. Yeni bakımcı, `flatmap-stream` adlı bir dependency ekledi. Bu pakete sonradan, Copay adlı Bitcoin cüzdanını hedefleyen kötü amaçlı kod kondu. Haftalarca kimse fark etmedi, paket bu sürede milyonlarca kez indirildi.
 
 **Tehlike, doğrudan eklediğin pakette değil, bağımlılığın bağımlılığında olabilir (transitive dependency). Temsili örnek:**
 
@@ -28,6 +28,8 @@ your-app
 ```
 
 `bytes` gibi küçük bir kütüphaneyi ele geçiren saldırgan, onu dolaylı kullanan çok sayıda uygulamaya ulaşır. Bu, "transitive dependency riski" olarak bilinir.
+
+**Shai-Hulud (Eylül 2025):** npm'de kendi kendine yayılan bir solucan (worm) ortaya çıktı. Zararlı paketi kuran geliştiricinin npm token'ını çalıyor, onunla o kişinin diğer paketlerine de kendini ekliyordu. ABD'nin siber güvenlik kurumu CISA, 500'den fazla paketin etkilendiğini duyurdu. Zararlı kod daha paket kurulurken çalışabiliyordu. Bu yüzden aşağıda önerdiğimiz iki ayar önemli: kurulum betiklerini kapatmak ve yeni sürümü birkaç gün bekletmek.
 
 ### 2. Dependency Confusion
 
@@ -45,13 +47,13 @@ Yaygın kütüphane adlarına benzer sahte paketler. `requests` yerine `request`
 
 ### 4. Build Pipeline Saldırısı
 
-SolarWinds'in başına gelen. Saldırgan, build sunucusuna sızmış ve build çıktısına (legitim kaynak kodundan üretilen artifact'a) kötü amaçlı kod enjekte etmiş. Kaynak kod temiz, ama dağıtılan binary kirli.
+SolarWinds'in başına gelen buydu. Saldırgan build ortamına sızdı ve build çıktısına, yani temiz kaynak koddan üretilen dosyaya (artifact) kötü amaçlı kod ekledi. Kaynak kod temiz, dağıtılan dosya (binary) kirli.
 
-Bu saldırı tipi, "koda güveniyorum" varsayımını kırar — çünkü source'a baksanız bile tehlikeyi göremezsiniz. Bu yüzden **SLSA** (Supply-chain Levels for Software Artifacts) framework'ü ortaya çıktı.
+Bu saldırı "koda güveniyorum" varsayımını kırar, çünkü kaynak kodu okusan bile tehlikeyi göremezsin. Bu yüzden **SLSA** (Supply-chain Levels for Software Artifacts) framework'ü ortaya çıktı.
 
-### 5. Compromised Maintainer (İçeriden Sızma)
+### 5. Ele Geçirilen Bakımcı veya Yayın Süreci (Compromised Maintainer)
 
-Kütüphane bakımcısının hesabının ele geçirilmesi. Ya da yayınlama sürecinin. Aralık 2024'te popüler `ultralytics` Python paketinin GitHub Actions süreci ele geçirildi; PyPI'da kripto madencisi içeren sürümler yayınlandı. Mart 2022'de `node-ipc` yazarı, protesto amacıyla Rusya ve Belarus'taki bilgisayarlarda dosyaların üzerine yazan kod ekledi. Bakımcının iyi niyetine güvenmek, tek noktada başarısızlık (single point of failure).
+Biri, kütüphane bakımcısının hesabını ya da paketi yayınlayan süreci ele geçirir. Aralık 2024'te popüler `ultralytics` Python paketinin GitHub Actions süreci ele geçirildi; PyPI'da kripto madencisi içeren sürümler yayınlandı. Bazen sorun bakımcının kendisidir: Mart 2022'de `node-ipc` yazarı, protesto amacıyla Rusya ve Belarus'taki bilgisayarlarda dosyaların üzerine yazan kod ekledi. Yalnızca bakımcının iyi niyetine güvenirsen her şey tek noktaya bağlı kalır (single point of failure).
 
 ### 6. Malicious PR / Commit
 
@@ -110,7 +112,14 @@ syft dir:. -o cyclonedx-json > sbom.json
 grype sbom:./sbom.json
 ```
 
-**SBOM neden kritik?** Aralık 2021'de Log4Shell açıklandığında, SBOM'u olmayan kurumlar "hangi sistemlerimizde bu kütüphane var?" sorusunun cevabını elle aramak zorunda kaldı. SBOM varsa bu, tek bir sorgudur. ABD'de 2021 tarihli 14028 sayılı başkanlık kararnamesi SBOM'u federal alımların gündemine soktu. Ocak 2026'da yayınlanan OMB M-26-05 genelgesiyle, SBOM isteyip istememe kararı kurumlara bırakıldı.
+**SBOM neden kritik?** Aralık 2021'de Log4Shell açıklandığında, SBOM'u olmayan kurumlar "hangi sistemlerimizde bu kütüphane var?" sorusunun cevabını elle aramak zorunda kaldı. SBOM varsa bu, tek bir sorgudur.
+
+**Kanun ne diyor?** Nereye sattığına bağlı:
+
+- **Avrupa Birliği:** Siber Dayanıklılık Yasası (Cyber Resilience Act, 2024/2847 sayılı tüzük) yazılım dahil dijital ürünleri kapsar. Ürününü AB'ye satıyorsan Türkiye'de olsan da seni ilgilendirir. Üreticiler 11 Eylül 2026'dan beri, fiilen sömürülen açıkları ve ağır güvenlik olaylarını bildirmek zorunda. Asıl yükümlülükler 11 Aralık 2027'de başlıyor. Bunlardan biri, en azından doğrudan bağımlılıkları kapsayan, makinenin okuyabildiği yaygın bir formatta SBOM hazırlamak. Bu alt sınırla yetinme: saldırı çoğu zaman dolaylı bağımlılıktan gelir.
+- **ABD:** 2021 tarihli 14028 sayılı başkanlık kararnamesi SBOM'u federal alımların gündemine soktu. Ocak 2026'da yayınlanan OMB M-26-05 genelgesiyle, SBOM isteyip istememe kararı kurumlara bırakıldı.
+
+Bu genel bilgidir, hukuki danışmanlık değildir.
 
 ## 68.5 Package Manager Güvenliği
 
@@ -129,10 +138,14 @@ npm ve PyPI, paketin hangi depodan ve hangi workflow'dan çıktığını Sigstor
 
 **En iyi pratikler:**
 - Lock file'ı commit et (`package-lock.json`, `poetry.lock`)
-- `npm ci` / `pip install -r requirements.txt --require-hashes` — lock'a sadık kal
+- `npm ci` / `pip install -r requirements.txt --require-hashes` ile lock dosyasına sadık kal
+- Kurulum betiklerini kapat: `npm ci --ignore-scripts`, pip'te `--only-binary :all:`. Betiğe gerçekten ihtiyacı olan paketlere tek tek izin ver
+- Yeni çıkan sürümü birkaç gün beklet: npm'de `min-release-age` (11.10 ve sonrası), Renovate'te `minimumReleaseAge`. Dependabot sürüm güncellemelerini zaten 3 gün bekletir, süreyi `cooldown` ile değiştirebilirsin. Zararlı sürümler genellikle ilk günlerde fark edilip kaldırılır. Açık kapatan güncellemeyi ise bekletme
 - Private registry kullan (Artifactory, Nexus, GitHub Packages)
-- Proxy ile public internet'i kapat
+- Proxy üzerinden geç, public registry'lere doğrudan erişimi kapat
 - Dependency taramasını her build'de çalıştır, yılda bir de elle gözden geçir
+
+**Zararlı bir paket kurduysan** paketi silmek yetmez. O makineyi veya CI ortamını ele geçirilmiş say, ağdan ayır. Oradan erişilebilen bütün anahtar ve token'ları temiz bir cihazdan yenile. Sonra [Olay Müdahalesi](/tr/olay-mudahalesi/) bölümündeki adımları izle.
 
 **Açık taraması her şeyi göstermez.** Bir paketin bilinen açığı olmayabilir ama yine de başını ağrıtabilir. Üç şeye daha bak (bağlantı verdiğimiz üç aracı da biz geliştiriyoruz):
 
@@ -157,7 +170,7 @@ npm ve PyPI, paketin hangi depodan ve hangi workflow'dan çıktığını Sigstor
 }
 ```
 
-`npm install` yerine `npm ci` kullanın. `ci`, lockfile'a birebir sadık kalır; yeni sürüm çekmez. Reproducibility'nin temeli.
+CI'da `npm install` yerine `npm ci` kullan. `ci`, lockfile'da ne yazıyorsa onu kurar, yeni sürüm çekmez. Her seferinde aynı kurulumu elde etmenin (reproducibility) temeli budur.
 
 ## 68.7 CI/CD Pipeline Sertleştirme
 
@@ -217,7 +230,7 @@ gh attestation verify dist/app.tar.gz --repo ORG/REPO
 SHA'lar Aralık 2026'daki sürümlere aittir. Kopyalamadan önce güncel sürümü ve SHA'sını action'ın kendi deposundan kontrol et. Private repolarda artifact attestation için GitHub Enterprise Cloud gerekir.
 
 {{< alert level="info" >}}
-GitHub Actions'da `@v4` yerine commit SHA kullanın. `@v4` tag'i yeniden etiketlenebilir; saldırgan `v4` tag'ini kötü kodla işaretlerse pipeline'ınız sömürülür. Mart 2026'da `trivy-action` ile tam olarak bu yaşandı (CVE-2026-33634). SHA sabit. 3. parti action'lar için Dependabot kullanın — güncel sürümü önerir.
+GitHub Actions'da `@v4` yerine commit SHA kullan. `@v4` tag'i başka bir koda kaydırılabilir; saldırgan onu kötü koda yönlendirirse pipeline'ın o kodu çalıştırır. Mart 2026'da `trivy-action` ile tam olarak bu yaşandı (CVE-2026-33634). SHA değişmez. Üçüncü taraf action'lar için Dependabot kullan, yeni sürümleri sana önerir.
 {{< /alert >}}
 
 {{< dodont >}}
@@ -226,7 +239,7 @@ GitHub Actions'da `@v4` yerine commit SHA kullanın. `@v4` tag'i yeniden etiketl
 + **SBOM üret:** CycloneDX veya SPDX formatında
 + **Vulnerability taraması:** Trivy, Grype, Snyk — CI'da
 + **Action'ları commit SHA ile pin'le:** Tag değil, SHA
-+ **Private registry / proxy:** Public internet'i kapat
++ **Private registry / proxy:** Public registry'lere doğrudan erişimi kapat
 + **Cosign ile imzala:** Container, binary, package
 + **SLSA provenance üret:** Build sürecini kanıtla
 + **Automated dependency update:** Dependabot, Renovate
@@ -248,11 +261,12 @@ GitHub Actions'da `@v4` yerine commit SHA kullanın. `@v4` tag'i yeniden etiketl
 - Cosign ile container/binary imzalanıyor
 - SLSA Build L2 veya L3 provenance üretiliyor
 - Private registry veya proxy kullanılıyor, paket isimleri scope'lu
+- Kurulum betikleri varsayılan olarak kapalı, yeni sürümler birkaç gün bekletiliyor
 - Dependabot/Renovate ile otomatik güncelleme
 - Yıllık dependency audit + kritik paketlerde bakımcı doğrulama
 {{< /checklist >}}
 
-**Gerçek olay:** SolarWinds saldırısı Aralık 2020'de keşfedildi. Devlet destekli saldırgan, Orion yazılımının build sürecine girip Mart-Haziran 2020 arasında yayınlanan sürümlere arka kapı eklemişti. SolarWinds, 18.000'den az müşterinin bu sürümleri kurmuş olabileceğini, gerçekten hedef alınanların ise çok daha az olduğunu açıkladı. Saldırgan bazı müşteri ağlarında aylarca gizli kaldı ve temizlik aylar sürdü. Build süreci güvenliği olmayan bir vendor'a güvenmek = vendor'u savunmasız bulan saldırgana da güvenmek.
+**Gerçek olay:** SolarWinds saldırısı Aralık 2020'de keşfedildi. Devlet destekli saldırgan, Orion yazılımının build sürecine girip Mart-Haziran 2020 arasında yayınlanan sürümlere arka kapı eklemişti. SolarWinds, 18.000'den az müşterinin bu sürümleri kurmuş olabileceğini, gerçekten hedef alınanların ise çok daha az olduğunu açıkladı. Saldırgan bazı müşteri ağlarında aylarca gizli kaldı ve temizlik aylar sürdü. Build süreci güvensiz bir satıcıya güveniyorsan, o satıcıya sızan saldırgana da güveniyorsun demektir.
 
 **Benzetme:** Yazılım geliştirmek bir yemek pişirmek gibidir. Tarif (kaynak kod) senin; malzemeler (dependency'ler) dış kaynaklı. Malzemeleri marketten alıyorsun.
 
@@ -260,11 +274,11 @@ GitHub Actions'da `@v4` yerine commit SHA kullanın. `@v4` tag'i yeniden etiketl
 - **SBOM:** Yemeğin "içindekiler etiketi" — alerjisi olan (sömürülebilir sistemi olan) görebilir
 - **Sigstore:** Malzemenin güvenilir üreticiden geldiğinin mührü
 - **SLSA:** Mutfak hijyen sertifikası — yemeğin hazırlık sürecini denetler
-- **Private registry:** Markette sadece senin bildiğin reyon
-- **Dependency confusion:** Marketteki sahte ürün senin markanla raflarda
+- **Private registry:** Kendi kilitli kilerin
+- **Dependency confusion:** Market rafında senin etiketini taşıyan sahte ürün
 - **Typosquatting:** Ünlü bir markanın adını tek harf değiştirerek taklit eden ürün
 
-SolarWinds olayı, restoran'ın mutfak temizliğine güvenerek yiyen müşterilerin zehirlenmesine benzer. Tarif iyi, malzemeler iyi — ama mutfak sömürülmüş.
+SolarWinds olayı, güvendiği restoranda yemek yiyip zehirlenen müşterilere benzer. Tarif iyi, malzemeler iyi ama biri mutfağa girip yemeğe bir şey katmış.
 
 ## İlgili Bölümler
 
@@ -277,13 +291,13 @@ SolarWinds olayı, restoran'ın mutfak temizliğine güvenerek yiyen müşterile
 - [DevSecOps Araçları →](/tr/devsecops-araclari/) — Taramaları tek hatta toplayan araçlar
 
 {{< accordion question="Yüzlerce dependency'miz var, hepsini nasıl denetleyelim?" id="supply-audit" >}}
-Pratik yaklaşım: (1) **SBOM üret** (Syft ile). (2) **Vulnerability tara** (Grype, Trivy, Snyk). (3) **Popülerlik/bakım kontrolü:** 10+ yıldır güncellenmeyen veya 100 indirme/hafta'nın altındaki paketler riskli. (4) **Critical path analizi:** Ana fonksiyonu etkileyen dependency'leri derin denetle. (5) **License kontrolü:** GPL gibi lisansların yükümlülükleri vardır; ticari ürününüze uygunluğunu kontrol edin. (6) **Renovate/Dependabot:** Otomatik PR'lar ile güncel tut. (7) **Yıllık dış denetim:** Tüm dependency'lerin statik analizi. Hepsini manuel denetlemek imkansız — araçlar + önceliklendirme.
+Pratik yaklaşım: (1) **SBOM üret** (Syft ile). (2) **Vulnerability tara** (Grype, Trivy, Snyk). (3) **Popülerlik/bakım kontrolü:** Yıllardır güncellenmeyen veya çok az indirilen paketlere daha dikkatli bak. (4) **Critical path analizi:** Ana fonksiyonu etkileyen dependency'leri derin denetle. (5) **License kontrolü:** GPL gibi lisansların yükümlülükleri vardır; ticari ürününe uyup uymadığını kontrol et. (6) **Renovate/Dependabot:** Otomatik PR'lar ile güncel tut. (7) **Yıllık dış denetim:** En kritik dependency'lere odaklansın. Hepsini elle denetlemek imkânsız; araçlara dayan ve öncelik belirle.
 {{< /accordion >}}
 
 {{< accordion question="Log4Shell sonrası tüm sistemlerimizi taramamız gerekti, günlerce sürdü. SBOM bunu nasıl hızlandırır?" id="supply-sbom-cve" >}}
-SBOM varsa, tek komut: `grep -r "log4j" sbom/`. Birkaç saniye. Hangi uygulamada, hangi sürüm, hangi transitive path ile — hepsi SBOM'da. SBOM'u olmayan şirket, her ekibe "log4j kullanıyor musunuz?" diye sorar, insanlar hatırlamaya çalışır, haftalarca sürer. 2024'te CVE-2024-3094 (XZ Utils backdoor) duyurulduğunda da soru aynıydı: "5.6.0 veya 5.6.1 bizde var mı?" SBOM, sadece uyumluluk değil, operasyonel zorunluluk.
+SBOM varsa, tek komut: `grep -r "log4j" sbom/`. Birkaç saniye sonra hangi uygulamada, hangi sürümün olduğunu bilirsin. İyi bir SBOM, onu hangi bağımlılığın getirdiğini de gösterir. SBOM'u olmayan şirket, her ekibe "log4j kullanıyor musunuz?" diye sorar, insanlar hatırlamaya çalışır, haftalarca sürer. 2024'te CVE-2024-3094 (XZ Utils backdoor) duyurulduğunda da soru aynıydı: "5.6.0 veya 5.6.1 bizde var mı?" SBOM mevzuata uyum için de işe yarar ama asıl değeri böyle günlerde ortaya çıkar.
 {{< /accordion >}}
 
 {{< accordion question="Açık kaynak kütüphane kullanmaktan korkmalı mıyım?" id="supply-open-source" >}}
-Hayır, ama dikkatli olun. Açık kaynağın güvenlik açısından avantajları: şeffaflık (kod okunabilir), topluluk incelemesi, hızlı yama. Dezavantajları: bakımcı "free labor" olabilir, kimse uzun vadeli sahiplenmez. Strateji: (1) Kritik kütüphanelere destek olun (sponsorluk, katkı). (2) İş kritik dependency'leri fork'layın. (3) Kendi SBOM'unuzu tutun. (4) Health metrics: son commit, issue kapanma oranı, contributor sayısı. Açık kaynaktan kaçınmak çözüm değil; yönetmek çözüm.
+Hayır, ama dikkatli ol. Açık kaynağın güvenlik açısından avantajları var: şeffaflık (kodu herkes okuyabilir), topluluk incelemesi, hızlı yama. Zayıf yanları da var: bakımcılar çoğu zaman ücretsiz çalışan gönüllülerdir, projeyi uzun vadede sahiplenen kimse olmayabilir. Strateji: (1) En çok güvendiğin kütüphanelere destek ol (sponsorluk, katkı). (2) İşin için kritik dependency'lerin kendi kopyasını sakla, gerekirse fork'lamaya hazır ol. (3) Kendi SBOM'unu tut. (4) Projenin sağlığını izle: son commit, issue kapanma oranı, katkı veren sayısı. Çözüm açık kaynaktan kaçmak değil, onu yönetmek.
 {{< /accordion >}}

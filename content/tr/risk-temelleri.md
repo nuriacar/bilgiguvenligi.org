@@ -13,7 +13,7 @@ Bir kurumun en kritik sorusu: "Bize nasıl zarar verebilirler?" Cevabı bilen, s
 
 **Risk**, gelecekte gerçekleşme ihtimali olan belirsiz bir durumdur. Olabilir de olmayabilir de. Her risk kötü değildir; organizasyonlar kendilerini geliştirmek için bilinçli risk alabilir. Yeni bir teknolojiye geçmek, yeni bir pazar hedeflemek birer pozitif risk örneğidir. Bunlar birer fırsattır.
 
-**Sorun**, gerçekleşmiş veya şu anda gerçekleşen risktir. Artık belirsizlik yok; durum oldu.
+**Sorun**, gerçekleşmiş veya şu anda gerçekleşen risktir. Artık belirsizlik yok; olan oldu.
 
 {{< scenario label="Senaryo: Domain Düştü" >}}
 Kurumsal domainin yenileme süresi dolmak üzere. Bu bir risktir. Yenilersen risk ortadan kalkar. Ama envanterin yok, domain takibi yapmıyorsun. Süre doldu, fark etmedin. Domain düştü, bir başkası tarafından kaydedildi. Şimdi tüm itibarın o kişinin elinde! Risk, sorun oldu. Şimdi kriz yönetiyorsun.
@@ -60,7 +60,7 @@ Riskleri üç seviyede düşünmek pratik bir yoldur. İçten dışa doğru halk
 - **Kritik Riskler:** Toleransı da aşan, derhal müdahale gerektiren riskler.
 
 {{< alert level="info" >}}
-Sınırsız bütçe ve kaynak yok. Korunacak çok şey var ama her şeyi aynı öncelikle koruyamazsın. Risk iştahını net tanımlamak, kaynakları doğru yerlere harcamayı sağlar.
+İştah ve toleransın tanımı standarttan standarda değişir. Önemli olan kendininkini örnek ve rakamla yazman, yönetimin de imzalamasıdır. "İnternet mağazamız en fazla dört saat kapalı kalabilir" işe yarar. "Risk iştahımız düşük" yaramaz.
 {{< /alert >}}
 
 ## 46.5 Varlık Türleri

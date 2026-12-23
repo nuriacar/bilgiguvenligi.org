@@ -5,7 +5,7 @@ lastmod: 2026-12-23
 hero: '/img/hero/eklenti-ve-uygulama-izinleri.webp'
 ---
 
-2018'de USPS'nin (ABD Posta Servisi) bir API'sinde yaklaşık 60 milyon kullanıcının hesap bilgilerini açıkta bırakan bir hata ortaya çıktı. Sebep: siteye giriş yapmış herhangi bir kullanıcı, başka kullanıcıların hesap bilgilerini sorgulayabiliyordu. API "giriş yapmış mı?" diye soruyor, "bu veriye yetkisi var mı?" diye sormuyordu. Bu, IDOR (Güvenli Olmayan Doğrudan Nesne Referansı) ailesinden klasik bir yetkilendirme hatasıdır.
+2018'de USPS'nin (ABD Posta Servisi) bir API'sinde yaklaşık 60 milyon kullanıcının hesap bilgilerini açıkta bırakan bir hata ortaya çıktı. Sebep: siteye giriş yapmış herhangi bir kullanıcı, başka kullanıcıların hesap bilgilerini sorgulayabiliyordu. API "giriş yapmış mı?" diye soruyor, "bu veriye yetkisi var mı?" diye sormuyordu. Bu, IDOR (Güvensiz Doğrudan Nesne Erişimi, İng. Insecure Direct Object Reference) ailesinden klasik bir yetkilendirme hatasıdır.
 
 Kimlik doğrulama (authentication) "kimsin?" sorusunu sorar. Erişim kontrolü (authorization) "bunu yapmana izin var mı?" sorusunu sorar. Bir kullanıcı giriş yapmış olabilir ama her şeye erişemez. Sıradan bir kullanıcı admin panelini göremez. Bir departman çalışanı başka departmanın verisini okuyamaz. Bu sınırı çizen, erişim kontrolüdür.
 
@@ -23,9 +23,9 @@ Dört temel erişim kontrol modeli vardır:
 
 **RBAC (Role-Based Access Control):** Yetkiler rollere bağlıdır. Kullanıcılar rollere atanır. "Editor" rolü yazabilir, "Viewer" rolü okuyabilir. Kurumsal dünyanın en yaygın modelidir.
 
-**ABAC (Attribute-Based Access Control):** Yetkiler kurallara (policy) bağlıdır. Kullanıcının özellikleri (departman, lokasyon, saat), kaynağın özellikleri (duyarlılık seviyesi) ve ortam değişkenleri (saat, IP) birlikte değerlendirilir. "Pazartesi-Cuma 09:00-18:00 arası ofis IP'sinden finans raporlarına erişebilir" gibi.
+**ABAC (Attribute-Based Access Control):** Yetkiler kurallara (policy) bağlıdır. Kullanıcının özellikleri (departman, görev), kaynağın özellikleri (duyarlılık seviyesi) ve ortam değişkenleri (saat, IP) birlikte değerlendirilir. "Pazartesi-Cuma 09:00-18:00 arası ofis IP'sinden finans raporlarına erişebilir" gibi.
 
-### RBAC Implementasyonu (Python)
+### RBAC Uygulaması (Python)
 
 ```python
 from functools import wraps
@@ -36,7 +36,7 @@ class Role(Enum):
     EDITOR = "editor"
     VIEWER = "viewer"
 
-# Rol -> Yetki eslemesi
+# Rol -> Yetki eşlemesi
 ROLE_PERMISSIONS = {
     Role.ADMIN: {"read", "write", "delete", "manage_users"},
     Role.EDITOR: {"read", "write"},
@@ -44,33 +44,33 @@ ROLE_PERMISSIONS = {
 }
 
 def require_permission(permission: str):
-    """Decorator: Bu rotaya erismek icin belirli yetki gerekir"""
+    """Decorator: Bu rotaya erişmek için belirli yetki gerekir"""
     def decorator(func):
         @wraps(func)
         def wrapper(*args, **kwargs):
-            user = get_current_user()  # Istekten kullaniciyi al
+            user = get_current_user()  # İstekten kullanıcıyı al
             if not user:
-                return {"error": "Giris yapilmamis"}, 401
+                return {"error": "Giriş yapılmamış"}, 401
             
             user_permissions = ROLE_PERMISSIONS.get(user.role, set())
             if permission not in user_permissions:
-                return {"error": "Yetkisiz erisim"}, 403
+                return {"error": "Yetkisiz erişim"}, 403
             
             return func(*args, **kwargs)
         return wrapper
     return decorator
 
-# Kullanim
+# Kullanım
 @app.route('/api/users/<id>', methods=['DELETE'])
 @require_permission('delete')
 def delete_user(id):
-    # Sadece ADMIN rolune sahip kullanicilar buraya ulasabilir
+    # Sadece ADMIN rolüne sahip kullanıcılar buraya ulaşabilir
     User.delete(id)
     return {"status": "silindi"}
 ```
 
 {{< alert level="tip" >}}
-RBAC tasarımında "en az rol" prensibi uygula. Bir kullanıcıya "admin" vermek kolaydır, geri almak zordur. Önce "viewer" ver, ihtiyaç oldukça yetkiyi artır. Role escalation (yetki tırmanması) en yaygın insider tehdit vektörüdür.
+RBAC tasarımında "en az rol" prensibi uygula. Bir kullanıcıya "admin" vermek kolaydır, geri almak zordur. Önce "viewer" ver, ihtiyaç oldukça yetkiyi artır. Rolleri düzenli gözden geçir: insanlar görev değiştirir, eski yetkileri üstlerinde kalır.
 {{< /alert >}}
 
 ## 60.2 IDOR (Insecure Direct Object Reference)
@@ -82,8 +82,8 @@ IDOR, bir kullanıcının kendi yetkisi dışındaki kaynağa doğrudan erişmes
 ```python
 @app.route('/api/orders/<int:order_id>')
 def get_order(order_id):
-    # DIKKAT: Sadece order_id kontrol ediliyor
-    # Kullanici yetkisi kontrol EDILMIYOR
+    # DİKKAT: Sadece order_id kontrol ediliyor
+    # Kullanıcı yetkisi kontrol EDİLMİYOR
     order = Order.query.get(order_id)
     return order.to_dict()
 ```
@@ -100,17 +100,17 @@ def get_order(order_id):
     order = Order.query.get(order_id)
     
     if not order:
-        return {"error": "Siparis bulunamadi"}, 404
+        return {"error": "Sipariş bulunamadı"}, 404
     
-    # KULLANICININ BU SIPARISE ERISIM YETKISI VAR MI?
+    # KULLANICININ BU SİPARİŞE ERİŞİM YETKİSİ VAR MI?
     if order.user_id != user.id and user.role != Role.ADMIN:
-        return {"error": "Siparis bulunamadi"}, 404  # 403 degil 404: varlik sızıntısını onle
+        return {"error": "Sipariş bulunamadı"}, 404  # 403 değil 404: varlık sızıntısını önle
     
     return order.to_dict()
 ```
 
 {{< alert level="warning" >}}
-IDOR en yaygın API (Uygulama Programlama Arayüzü, İng. Application Programming Interface) güvenlik açığıdır. OWASP API Security Top 10'un birinci sırasındadır. Çünkü geliştirici "kimlik doğrulama yaptım, yetki kontrolü gerekmez" yanılgısına düşer. Her kaynağa erişimde: "bu kullanıcı bu kaynağa erişebilir mi?" sorusu ZORUNLU'dur.
+IDOR en yaygın API (Uygulama Programlama Arayüzü, İng. Application Programming Interface) güvenlik açığıdır. OWASP API Security Top 10'un birinci sırasındadır; orada adı BOLA'dır (Broken Object Level Authorization). Çok yaygındır, çünkü geliştirici "kimlik doğrulama yaptım, yetki kontrolü gerekmez" yanılgısına düşer. Her kaynağa erişimde: "bu kullanıcı bu kaynağa erişebilir mi?" sorusu ZORUNLU'dur.
 {{< /alert >}}
 
 **UUID kullanımı:** Artan sayısal ID'ler (1, 2, 3...) saldırgana tahmin etmesi kolay hedefler verir. UUID kullanmak, IDOR'u "kapatmaz" ama sömürülmeyi zorlaştırır:
@@ -121,14 +121,16 @@ import uuid
 class Order(db.Model):
     # int yerine UUID kullan
     # Saldırgan sırayla 1, 2, 3 deneyemez
-    # Rotayi da degistir: <int:order_id> yerine <uuid:order_id>, sorguda str(order_id)
+    # Rotayı da değiştir: <int:order_id> yerine <uuid:order_id>, sorguda str(order_id)
     id = db.Column(db.String(36), primary_key=True, default=lambda: str(uuid.uuid4()))
     user_id = db.Column(db.Integer, db.ForeignKey('users.id'))
 ```
 
+UUID kullansan da yetki kontrolünü kaldırma. UUID'ler paylaşılan bağlantılardan, loglardan ve e-postalardan sızar.
+
 ## 60.3 Path Traversal
 
-Path traversal, saldırganın dosya sisteminde yetkisiz dizinlere erişmesidir. Uygulama, kullanıcıdan dosya adı alır ve dosyayı okur. Saldırgan `../../etc/passwd` gönderirse, uygulama istemeden işletim sistemi dosyasını okur.
+Path traversal (dizin aşma), saldırganın dosya sisteminde girmemesi gereken dizinlere ulaşmasıdır. Uygulama, kullanıcıdan dosya adı alır ve dosyayı okur. Saldırgan `../../etc/passwd` gönderirse, uygulama istemeden işletim sistemi dosyasını okur.
 
 ### Kötü Kod (Kırılgan)
 
@@ -137,7 +139,7 @@ import os
 
 @app.route('/download/<filename>')
 def download_file(filename):
-    # DIKKAT: Kullanicidan gelen dosya adi dogrudan dosya yolunda kullaniliyor
+    # DİKKAT: Kullanıcıdan gelen dosya adı doğrudan dosya yolunda kullanılıyor
     filepath = os.path.join('/app/uploads', filename)
     with open(filepath, 'r') as f:
         return f.read()
@@ -149,7 +151,7 @@ Saldırgan `filename` parametresi olarak şunu gönderir:
 ../../../../etc/passwd
 ```
 
-`os.path.join` bunu `/app/uploads/../../../../etc/passwd` olarak birleştirir. İşletim sistemi `..`’yı "üst dizin" olarak yorumlar ve `/etc/passwd` dosyasını okur.
+`os.path.join` bunu `/app/uploads/../../../../etc/passwd` olarak birleştirir. İşletim sistemi `..` parçasını "üst dizin" olarak yorumlar ve `/etc/passwd` dosyasını okur.
 
 Bu örneği denersen 404 alabilirsin: Flask'ın düz `<filename>` rotası eğik çizgi kabul etmez. Rota `<path:filename>` olduğunda ya da dosya adı sorgu parametresinden, formdan veya JSON'dan geldiğinde saldırı çalışır. `/etc/passwd` gibi mutlak bir yol da çalışır, çünkü `os.path.join` o durumda `/app/uploads` kısmını atar.
 
@@ -162,35 +164,37 @@ from pathlib import Path
 
 @app.route('/download/<filename>')
 def download_file(filename):
-    # 1. Guvenli dosya adi kontrolu: sadece harf, rakam, nokta, tire
+    # 1. Güvenli dosya adı kontrolü: sadece harf, rakam, nokta, alt çizgi, tire
     if not re.fullmatch(r'[a-zA-Z0-9._-]+', filename):
-        return {"error": "Gecersiz dosya adi"}, 400
+        return {"error": "Geçersiz dosya adı"}, 400
     
-    # 2. Mutlak yolu coz ve sinirlar icinde oldugundan emin ol
+    # 2. Mutlak yolu çöz ve sınırlar içinde olduğundan emin ol
     base_dir = Path('/app/uploads').resolve()
     filepath = (base_dir / filename).resolve()
     
-    # 3. Cozulmus yol, taban dizin icinde mi?
-    # startswith KULLANMA: "/app/uploads_private" de "/app/uploads" ile baslar
+    # 3. Çözülmüş yol, taban dizin içinde mi?
+    # startswith KULLANMA: "/app/uploads_private" de "/app/uploads" ile başlar
     if not filepath.is_relative_to(base_dir):
-        return {"error": "Yetkisiz erisim"}, 403
+        return {"error": "Yetkisiz erişim"}, 403
     
     if not filepath.is_file():
-        return {"error": "Dosya bulunamadi"}, 404
+        return {"error": "Dosya bulunamadı"}, 404
     
     return send_file(filepath, as_attachment=True)  # from flask import send_file
 ```
 
 **Üç katmanlı savunma:**
-1. Whitelist input validation (sadece güvenli karakterler)
-2. `Path.resolve()` ile `..` simgelerini çöz
+1. Girdiyi beyaz listeyle doğrula (sadece güvenli karakterler)
+2. `Path.resolve()` ile `..` parçalarını ve sembolik bağlantıları çöz
 3. Çözülmüş yol taban dizin içinde mi, `is_relative_to()` ile kontrol et (Python 3.9+)
+
+Bu katmanlar saldırganı klasörün içinde tutar, dosyanın kime ait olduğuna bakmaz. Yüklenen dosyalar farklı kullanıcılara aitse 60.2'deki sahiplik kontrolü de gerekir.
 
 ## 60.4 CORS Güvenliği
 
-CORS (Cross-Origin Resource Sharing), bir tarayıcının başka bir alan adından API'ye istek göndermesine izin veren mekanizmadır. Varsayılan olarak tarayıcı, "same-origin policy" uygular: `app.com` sitesi sadece `app.com` API'sinin yanıtlarını okuyabilir. `evil.com` sitesindeki JavaScript, `app.com` API'sinin yanıtını okuyamaz. Dikkat: basit istekler (örneğin form POST) yine de sunucuya ulaşır, bu yüzden CORS CSRF (Siteler Arası İstek Sahteciliği, İng. Cross-Site Request Forgery) koruması değildir.
+CORS (Cross-Origin Resource Sharing), bir web sayfasının başka bir alan adındaki API'nin yanıtını okumasına izin veren mekanizmadır. Varsayılan olarak tarayıcı, "same-origin policy" uygular: `app.com` sitesi sadece `app.com` API'sinin yanıtlarını okuyabilir. `evil.com` sitesindeki JavaScript, `app.com` API'sinin yanıtını okuyamaz. Dikkat: basit istekler (örneğin form POST) yine de sunucuya ulaşır, bu yüzden CORS CSRF (Siteler Arası İstek Sahteciliği, İng. Cross-Site Request Forgery) koruması değildir.
 
-CORS bu kuralı gevşetir. Ama yanlış yapılandırılırsa, her site API'ye erişebilir.
+CORS bu kuralı gevşetir. Ama yanlış yapılandırılırsa, her site API'nden veri okuyabilir.
 
 ### Kötü Yapılandırma
 
@@ -198,20 +202,20 @@ CORS bu kuralı gevşetir. Ama yanlış yapılandırılırsa, her site API'ye er
 # KÖTÜ: Herkese açık
 @app.after_request
 def add_cors_headers(response):
-    response.headers['Access-Control-Allow-Origin'] = '*'  # TEHLIKELI!
-    response.headers['Access-Control-Allow-Credentials'] = 'true'  # DAHA TEHLIKELI!
+    response.headers['Access-Control-Allow-Origin'] = '*'  # TEHLİKELİ!
+    response.headers['Access-Control-Allow-Credentials'] = 'true'  # DAHA TEHLİKELİ!
     return response
 ```
 
-`Access-Control-Allow-Origin: *` + `Access-Control-Allow-Credentials: true` kombinasyonu tarayıcı tarafından reddedilir (spec yasak). Ama bazı geliştiriciler bunu bypass etmek için `Origin` header'ını yansıtır:
+`Access-Control-Allow-Origin: *` + `Access-Control-Allow-Credentials: true` kombinasyonu tarayıcı tarafından reddedilir, çünkü standart bunu yasaklar. Bazı geliştiriciler bunu aşmak için `Origin` header'ını yansıtır:
 
 ```python
 # KÖTÜ: Origin header'ini yansıtma
 origin = request.headers.get('Origin')
-response.headers['Access-Control-Allow-Origin'] = origin  # HER ORIGIN'I KABUL ET!
+response.headers['Access-Control-Allow-Origin'] = origin  # HER ORIGIN KABUL EDİLİR!
 ```
 
-Bu, her siteden credential içeren istek kabul eder. Felaket.
+Credentials header'ıyla birleşince her site, kullanıcının oturumuyla istek gönderip yanıtını okuyabilir. Felaket.
 
 ### Doğru Yapılandırma
 
@@ -225,25 +229,25 @@ ALLOWED_ORIGINS = {
 def add_cors_headers(response):
     origin = request.headers.get('Origin')
     
-    # SADECE guvenilir origin'lere izin ver
+    # SADECE güvenilir origin'lere izin ver
     if origin in ALLOWED_ORIGINS:
         response.headers['Access-Control-Allow-Origin'] = origin
         response.headers['Access-Control-Allow-Credentials'] = 'true'
         response.headers['Access-Control-Allow-Methods'] = 'GET, POST, PUT, DELETE'
         response.headers['Access-Control-Allow-Headers'] = 'Content-Type, Authorization'
     
-    # Izin verilmeyen origin'de de ekle: yoksa onbellek yanlis yaniti baskasina verir
+    # İzin verilmeyen origin'de de ekle: yoksa önbellek yanlış yanıtı başkasına verir
     response.vary.add('Origin')
     return response
 ```
 
 {{< alert level="info" >}}
-CORS, tarayıcı güvenlik mekanizmasıdır. Tarayıcı olmayan istemciler (curl, Postman, mobil uygulama) CORS'a takılmaz. CORS'u "API güvenliği" sanma; CORS sadece "başka sitenin JavaScript'i benim API'me istek atabilir mi?" sorusunu yanıtlar. Gerçek API güvenliği için kimlik doğrulama ve rate limiting şarttır.
+CORS, tarayıcı güvenlik mekanizmasıdır. Tarayıcı olmayan istemciler (curl, Postman, mobil uygulama) CORS'a takılmaz. CORS'u "API güvenliği" sanma; CORS sadece "başka sitenin JavaScript'i benim API'min yanıtını okuyabilir mi?" sorusunu yanıtlar. Gerçek API güvenliği için kimlik doğrulama, yetkilendirme ve rate limiting şarttır.
 {{< /alert >}}
 
 ## 60.5 API Rate Limiting ve Güvenliği
 
-Rate limiting, bir kullanıcının (veya IP'nin) belirli süre içinde yapabileceği istek sayısını sınırlar. Brute force, credential stuffing (kimlik bilgisi doldurma) ve DDoS (Dağıtık Hizmet Engelleme, İng. Distributed Denial of Service) saldırılarına karşı ilk savunma hattıdır.
+Rate limiting, bir kullanıcının (veya IP'nin) belirli süre içinde yapabileceği istek sayısını sınırlar. Deneme yanılmaya (brute force), başka sitelerden sızan parolaların denenmesine (credential stuffing) ve uygulamana yağan istek seline karşı ilk savunma hattıdır.
 
 ```python
 import time
@@ -254,12 +258,12 @@ from functools import wraps
 request_counts = defaultdict(list)
 
 def rate_limit(max_requests: int, window_seconds: int):
-    """Decorator: Belirli surede belirli sayida istek siniri"""
+    """Decorator: Belirli sürede belirli sayıda istek sınırı"""
     def decorator(func):
         @wraps(func)
         def wrapper(*args, **kwargs):
             user = get_current_user()
-            # Sayac her uc nokta icin ayri: yoksa gevsek limitli uc, siki limitin kaydini siler
+            # Sayaç her uç nokta için ayrı: yoksa gevşek limitli uç, sıkı limitin kaydını siler
             key = (func.__name__, user.id if user else request.remote_addr)
             
             now = time.time()
@@ -268,35 +272,37 @@ def rate_limit(max_requests: int, window_seconds: int):
             request_counts[key] = recent
             
             if len(recent) >= max_requests:
-                return {"error": "Cok fazla istek"}, 429  # Too Many Requests
+                return {"error": "Çok fazla istek"}, 429  # Too Many Requests
             
             request_counts[key].append(now)
             return func(*args, **kwargs)
         return wrapper
     return decorator
 
-# Kullanim: kullanici basina 60 istek/dakika
+# Kullanım: kullanıcı başına 60 istek/dakika
 @app.route('/api/data')
 @rate_limit(max_requests=60, window_seconds=60)
 def get_data():
     return {"data": "..."}
 ```
 
-**Üç katmanlı rate limiting:**
+**Üç katmanlı rate limiting** (sayılar başlangıç noktasıdır, kendi trafiğine göre ayarla):
 
 | Katman | Limit | Amaç |
 |--------|-------|------|
-| Global | 10.000 istek/dk/IP | DDoS koruması |
-| Kullanıcı | 60 istek/dk/kullanıcı | Haksız kullanım |
+| Global | 10.000 istek/dk/IP | İstek selini yavaşlatma |
+| Kullanıcı | 60 istek/dk/kullanıcı | Kötüye kullanımı önleme |
 | Hassas endpoint | 5 istek/dk/login | Brute force koruması |
+
+Büyük bir DDoS (Dağıtık Hizmet Engelleme, İng. Distributed Denial of Service) saldırısı, istek bu koda ulaşmadan hattını doldurur. Onun için sunucunun önünde koruma gerekir: barındırma sağlayıcından veya bir CDN'den.
 
 {{< dodont >}}
 + Her kaynağa erişimde yetki kontrolü yap
-+ ID yerine UUID kullan
++ Artan sayısal ID yerine UUID kullan
 + Path traversal için resolve() + is_relative_to() kontrolü yap
 + CORS'ta sadece güvenilir origin'lere izin ver
 + Hassas endpointlerde sıkı rate limiting uygula
-- Authentication'ı yaptım diye authorization'ı atlama
+- "Kimlik doğrulama var" diye yetki kontrolünü atlama
 - Access-Control-Allow-Origin: * ile credentials: true birlikte kullanma
 - Kullanıcı girdisini doğrudan dosya yolunda kullanma
 {{< /dodont >}}
@@ -306,11 +312,11 @@ Evet ve önerilir. RBAC ana çerçeve olarak (admin, editor, viewer), ABAC ince 
 {{< /accordion >}}
 
 {{< accordion question="API gateway nedir, rate limiting için şart mı?" id="api-gateway" >}}
-API gateway (Kong, AWS API Gateway, NGINX), tüm API isteklerinin tek noktadan geçtiği bir ters proxy'dir. Rate limiting, authentication, logging, request transformation gibi işleri API'den alıp gateway'e taşır. Şart değil ama mikro hizmet mimarisinde hayat kurtarır. Tek monolitik API'da uygulama içinde rate limiting yapabilirsin. Ama 10 mikro hizmetin varsa, her birinde ayrı rate limit yazmak yerine gateway'de tek noktadan yönetirsin.
+API gateway (Kong, AWS API Gateway, NGINX), tüm API isteklerinin tek noktadan geçtiği bir ters proxy'dir. Rate limiting, authentication, logging, request transformation gibi işleri API'den alıp gateway'e taşır. Şart değil ama mikro hizmet mimarisinde hayat kurtarır. Tek monolitik API'da uygulama içinde rate limiting yapabilirsin. Ama 10 mikro hizmetin varsa, her birinde ayrı rate limit yazmak yerine gateway'de tek noktadan yönetirsin. "Bu sipariş bu kullanıcının mı?" gibi kontroller yine servisin içinde kalır, çünkü gateway senin verini bilmez.
 {{< /accordion >}}
 
 {{< scenario label="Senaryo: IDOR ile Veri Sızıntısı" >}}
-Bir fintech uygulamasında kullanıcılar kendi hesap hareketlerini görebiliyor. URL: `/api/transactions/12345`. Geliştirici authentication yapmış ama authorization'ı unutmuş. Bir kullanıcı, URL'deki ID'yi değiştirerek başka kullanıcıların hesap hareketlerini görmeye başlıyor. 1'den 100.000'e kadar tüm transaction ID'lerini tarıyor. 50.000 kullanıcının finansal verisi sızıyor. KVKK (Kişisel Verilerin Korunması Kanunu) gereği 72 saat içinde bildirim zorunluluğu doğuyor. Çözüm tek satır: `if transaction.user_id != current_user.id: abort(404)`. Authentication yetmez, authorization şarttır.
+Bir fintech uygulamasında kullanıcılar kendi hesap hareketlerini görebiliyor. URL: `/api/transactions/12345`. Geliştirici authentication yapmış ama authorization'ı unutmuş. Bir kullanıcı, URL'deki ID'yi değiştirerek başka kullanıcıların hesap hareketlerini görmeye başlıyor. 1'den 100.000'e kadar tüm transaction ID'lerini tarıyor. 50.000 kullanıcının finansal verisi sızıyor. KVKK (Kişisel Verilerin Korunması Kanunu) kapsamında şirketin, ihlali öğrendiği andan itibaren 72 saat içinde Kişisel Verileri Koruma Kurulu'na bildirim yapması, etkilenen kişilere de en kısa sürede haber vermesi gerekiyor. AB'deki kullanıcılar için GDPR'ın bildirim kuralları ayrıca işler. Çözüm tek bir kontroldü: `if transaction.user_id != current_user.id: abort(404)`. Authentication yetmez, authorization şarttır.
 {{< /scenario >}}
 
 {{< checklist title="Erişim Kontrolü ve API Güvenliği Kontrol Listesi" >}}
@@ -320,13 +326,13 @@ Bir fintech uygulamasında kullanıcılar kendi hesap hareketlerini görebiliyor
 - Dosya yollarında path traversal koruması var
 - CORS sadece güvenilir origin'lere açık
 - Rate limiting: global + kullanıcı + hassas endpoint
-- Login endpoint'inde brute force (deneme yanılma) koruması var (5 deneme/kilitleme)
-- API key'ler düz metin değil, hash (özet)'lenerek saklanıyor
+- Login endpoint'inde brute force (deneme yanılma) koruması var (5 denemeden sonra geçici kilit veya bekleme)
+- API anahtarları düz metin değil, özetlenerek (hash) saklanıyor
 {{< /checklist >}}
 
 **Gerçek olay:** 2019'da saldırganlar, Facebook'un "kişi rehberini yükle, arkadaşlarını bul" özelliğini kötüye kullandı. Üretilmiş telefon numaralarını topluca yüklediler ve hangi numaranın hangi profile ait olduğunu öğrendiler. Facebook özelliği Ağustos 2019'da düzeltti ama toplanan veri Nisan 2021'de yayınlandı: 533 milyon kullanıcının telefon numarası ve profil bilgisi. Ders: "normal" görünen bir özellik bile toplu sorguya izin veriyorsa veri sızdırır. Yetki kontrolünün yanında rate limiting ve toplu kullanım tespiti şarttır.
 
-**Benzetme:** Erişim kontrolü, bir otelin kat görevlisi sistemine benzer. Herkes otel lobisinden geçebilir (kimlik doğrulama). Ama herkesin her odaya anahtarı yoktur (yetkilendirme). Senin anahtarın sadece senin odanı açar. IDOR, anahtarın üzerinde oda numarası yazıyorsa ve görevli numarayı kontrol etmeden her anahtarı kabul ediyorsa oluşur.
+**Benzetme:** Erişim kontrolü, bir otelin kartlı kapılarına benzer. Rezervasyonu olan herkes resepsiyonu geçer (kimlik doğrulama). Ama her misafirin kartı her odayı açmaz (yetkilendirme). Senin kartın sadece senin odanı açar. IDOR ise kilidin, kartın kime ait olduğuna bakmadığı oteldir: kartının üstüne başka bir oda numarası yazarsın, kapı açılır.
 
 ## İlgili Bölümler
 

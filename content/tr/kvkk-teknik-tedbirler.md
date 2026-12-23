@@ -13,7 +13,7 @@ KVKK'nın 12. maddesi teknik tedbirleri de zorunlu kılar. İdari tedbirler insa
 
 ## 44.1 Siber Güvenlik Temelleri
 
-{{< checklist title="Zorunlu Teknik Tedbirler" >}}
+{{< checklist title="Temel Teknik Tedbirler" >}}
 - Güvenlik duvarı (firewall) ile ağ trafiğini kontrol et
 - İşletim sistemi ve uygulamaları güncel tut
 - Erişim yetkilerini rol bazında tanımla (RBAC)
@@ -25,14 +25,16 @@ KVKK'nın 12. maddesi teknik tedbirleri de zorunlu kılar. İdari tedbirler insa
 - Şifreleme anahtarlarını güvenli şekilde yönet (anahtar yönetimi)
 {{< /checklist >}}
 
-Kullanılmayan yazılım ve servisleri güncellemek yerine silmek tercih edilmeli. Her yüklü uygulama, saldırgan için bir hedeftir.
+Kanun bu listeyi tek tek saymaz, riske uygun güvenlik düzeyi ister. İki kişilik bir muayenehaneye kurumsal IDS gerekmez. Ama güncelleme, çok faktörlü doğrulama, şifreli bilgisayar ve denenmiş yedek gerekir. Neyi neden seçtiğini yaz.
+
+Kullanmadığın yazılım ve servisleri güncellemek yerine kaldır. Her yüklü uygulama, saldırgan için bir hedeftir.
 
 ### Şifreleme
 
-Şifreleme, kişisel verilerin yetkisiz erişime karşı korunmasında en kritik tekniktir. İki durumda şifreleme şarttır:
+Şifreleme, kişisel verilerin yetkisiz erişime karşı korunmasında en kritik tekniktir. Veriyi iki durumda da şifrele:
 
 - **Bekleyen veri (data at rest):** Veritabanında, dosya sunucusunda, yedeklerde duran veri
-- **Hareket halindeki veri (data in transit):** Ağ üzerinden iletilen veri (TLS/SSL)
+- **Hareket halindeki veri (data in transit):** Ağ üzerinden iletilen veri (güncel sürüm TLS)
 
 {{< alert level="warning" >}}
 Özel nitelikli kişisel verileri (sağlık, biyometrik vb.) elektronik ortamda şifreleyerek sakla, anahtarları ayrı ve güvenli bir yerde tut. Bu bir tercih değil: Kurul'un 2018/10 sayılı kararı bunu yeterli önlemler arasında sayar.
@@ -66,7 +68,7 @@ Kurum veritabanına yapılan şüpheli bir sorgu log sistemi tarafından tespit 
 Kişisel verilerin bulutta depolanması, KVKK (Kişisel Verilerin Korunması Kanunu) kapsamında özel dikkat gerektirir.
 
 - Bulut hizmet sağlayıcısı ile **işleme sözleşmesi** imzala
-- Verinin bulutta **nerede** saklandığını (data residency) bil
+- Verinin bulutta **nerede** saklandığını (data residency) bil. Sunucu yurt dışındaysa bu bir yurt dışı aktarımdır, Madde 9'daki şartlar aranır
 - Bulut sağlayıcısının **sertifikalarını** (ISO 27001, SOC 2) doğrula
 - Bulut ortamında da **şifreleme** ve **erişim kontrolü** uygula
 - **Yedekleme stratejisini** bulut sağlayıcısına bırakma
@@ -107,7 +109,7 @@ Yedekleme, veri kaybına karşı son savunma hattıdır.
 - **3-2-1 kuralı:** 3 kopya, 2 farklı ortam, 1 off-site
 - Yedekleri **düzenli test et** (geri yükleme denemesi yap)
 - Yedekleri de **şifrele**
-- Yedekleri **ağ dışında tut** (sadece sistem yöneticisi erişebilmeli)
+- En az bir kopyayı **ağ dışında tut** (sadece sistem yöneticisi erişebilmeli)
 - **Fidye yazılımına karşı:** Ransomware (fidye yazılımı) hem canlı veriyi hem ağda duran yedekleri şifreleyebilir. Yedeklerin ağ dışında (offline) olması, son savunma hattıdır
 - **Olay müdahale (incident response) planı:** İhlal durumunda kim, ne yapacak? Zaman çizelgesi net olmalı
 - **İhlal bildirimi:** İhlali öğrendiğin andan itibaren en geç 72 saat içinde Kurula bildir. Etkilenen kişilere de makul olan en kısa sürede haber ver
@@ -121,15 +123,15 @@ Yedekleme, veri kaybına karşı son savunma hattıdır.
 - Antivirüs güncellemelerini ihmal etme
 - Tüm personelle aynı admin parolasını paylaşma
 - İhlal bildirimini "belki geçer" diye geciktirme
-- Yedekleri canlı ağa bağlı bırakma
+- Bütün yedeklerini canlı ağa bağlı bırakma
 {{< /dodont >}}
 
 {{< accordion question="DLP (Veri Kaybı Önleme) çözümü neden yeterli olmaz?" id="dlp-tek-basina" >}}
-DLP, kişisel verinin kurum dışına izinsiz çıkmasını engellemeye yarar ama tek başına koruma sağlamaz. Yanlış kural tanımlandıysa, çok geniş istisnalar yapıldıysa veya personel yetkili görünüp veriyi USB'ye atıyorsa DLP bypass edilir. DLP; erişim kontrolü, loglama, şifreleme ve eğitim ile birlikte çalıştığında anlamlıdır. Araç kurduk diye güvende değiliz; kural setini canlı tutmak ve uyarıları ciddiye almak şarttır.
+DLP, kişisel verinin kurum dışına izinsiz çıkmasını engellemeye yarar ama tek başına koruma sağlamaz. Yanlış kural tanımlandıysa, çok geniş istisnalar yapıldıysa veya yetkili bir personel veriyi USB'ye kopyalıyorsa DLP aşılır. DLP; erişim kontrolü, loglama, şifreleme ve eğitim ile birlikte çalıştığında anlamlıdır. Aracı kurmak seni güvende yapmaz; kural setini canlı tutmak ve uyarıları ciddiye almak şarttır.
 {{< /accordion >}}
 
 {{< accordion question="Yama yönetimi (patch management) KVKK açısından neden kritik?" id="yama-yonetimi" >}}
-Bilinen bir zafiyetin yaması çıktıktan sonra kapatılmaması, "gerekli teknik tedbirin alınmaması" olarak değerlendirilebilir. 2017'deki Equifax ihlali, yaması Mart'ta çıkmış bir zafiyetin aylarca kapatılmamasından kaynaklandı. Kritiklik sırasına göre yama SLA'sı (Hizmet Seviyesi Anlaşması, İng. Service Level Agreement) tanımla, uygulanmayı test et, doğrula. Yama yapılmadığı belgelendirilemezse, ihlal anında "elimizden gelmiyordu" savunması geçersizdir.
+Bilinen bir zafiyetin yaması çıktıktan sonra kapatılmaması, "gerekli teknik tedbirin alınmaması" olarak değerlendirilebilir. 2017'deki Equifax ihlali, yaması Mart'ta çıkmış bir zafiyetin aylarca kapatılmamasından kaynaklandı. Kritiklik sırasına göre yama SLA'sı (Hizmet Seviyesi Anlaşması, İng. Service Level Agreement) tanımla, yamaların gerçekten uygulandığını kontrol et. Bir yamayı uygulayamıyorsan nedenini ve yerine ne yaptığını yaz. Bunu gösteremezsen "elimizden bir şey gelmezdi" savunması kimseyi ikna etmez.
 {{< /accordion >}}
 
 ## İlgili Bölümler

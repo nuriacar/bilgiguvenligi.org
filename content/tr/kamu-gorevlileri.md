@@ -32,7 +32,7 @@ Yaygın bir saldırı deseni: saldırgan önce bir ekip üyesinin hesabını ça
 ### Kimler Bu Kategoride?
 
 <table>
-<caption>Kamu Görevlileri İçin Dijital Güvenlik — Özet Tablo</caption>
+<caption>Kamu Görevlileri İçin Dijital Güvenlik: Özet Tablo</caption>
 <thead>
 <tr><th scope="col">Seviye</th><th scope="col">Kimdir?</th><th scope="col">Erişim</th><th scope="col">Risk</th></tr>
 </thead>
@@ -63,7 +63,7 @@ Her ekip üyesi sadece işini yapabilecek kadar yetkiye sahip olmalıdır. Strat
 
 - Özel kalem, danışman veya sekreter kamu görevlisinin kişisel hesap parolalarını bilmez.
 - Acil durumda geçici erişim verildiyse iş bitiminde parola anında değiştirilir.
-- Sosyal medya yönetimi yapılacaksa, üçüncü taraf araçlar (Buffer, Hootsuite gibi) kullan. Parola paylaşma.
+- Sosyal medyayı ekip yönetecekse platformun kendi rol ve yetki özelliğini ya da bir yönetim aracını (Buffer, Hootsuite gibi) kullan. Parola paylaşma.
 
 {{< dodont >}}
 + Her ekip üyesine sadece işi için gerekli yetkiyi ver
@@ -71,7 +71,7 @@ Her ekip üyesi sadece işini yapabilecek kadar yetkiye sahip olmalıdır. Strat
 + Saha ekibine acil durumda kullanacağı yedek iletişim kanalı ver
 - Kamu görevlisinin parolalarını devralma, aynı hesabı kullanma
 - Kampanya hesaplarında iki adımlı doğrulamayı kapatma
-- Kampanya içi hassas haberleşmede SMS veya WhatsApp kullanma
+- Hassas bilgiyi SMS veya sıradan e-postayla gönderme
 {{< /dodont >}}
 
 {{< accordion question="Neden parola devretmek tehlikelidir?" id="password-sharing" >}}
@@ -88,7 +88,7 @@ Ekip üyesi olarak görevin sadece kendini değil, kamu görevlisini de korumakt
 
 1. **Verisini cihazında tutma:** Ses kaydını, fotoğrafını veya yazışmasını kişisel cihazlarında saklama. Bu veriler senin cihazından sızarsa kamu görevlisi zarar görür.
 2. **Kozmik oda kuralına uy:** Hassas toplantıya telefonsuz gir. Senin telefonun dinleniyor olabilir.
-3. **Şüpheli durumu hemen bildir:** Oltalama (phishing) mesajı aldıysan, telefonunda anormal davranış fark ettiysen, güvenlik danışmanına derhal haber ver.
+3. **Şüpheli durumu hemen bildir:** Oltalama (phishing) mesajı aldıysan, telefonunda anormal davranış fark ettiysen, güvenlik danışmanına derhal haber ver. Hatasını bildiren kimse cezalandırılmamalı.
 4. **Görevin bitince bağlantıyı kes:** İşten ayrıldığında, kampanya bittiğinde veya görevin sona erdiğinde tüm erişimlerini kapat. Hesapların açık kalırsa senden sonra sızdırılabilir.
 
 Detaylı bilgi: [Özel Kalem ve Ekip Güvenliği →](/tr/yakin-calisma-ekibi/)
@@ -109,6 +109,10 @@ Kozmik oda kuralını test et: bir toplantı öncesi ekip üyelerinin telefonlar
 - Hassas belgeler için şifreli harici disk kullan. Disk şifreleme: [Cihaz Güvenliği →](/tr/cihaz-guvenligi/)
 - Seçmen verilerini içeren dosyaları şifrele ve erişimi rol bazlı sınırla.
 - Kampanya içi iletişimde Signal kullan, kaybolan mesajları aktif et. Detaylı bilgi: [Güvenli Mesajlaşma →](/tr/mesajlasma/)
+
+{{< alert level="warning" >}}
+Kampanya işi ile kamu görevi aynı şey değildir. Kamu görevindeysen resmî yazışmalar için kayıt ve arşiv kuralları geçerli olabilir. Resmî işlerde kaybolan mesajları açmadan önce kurumunun hukuk veya yazı işleri birimine sor. Parti, özel ve resmî yazışmalarını ayrı hesaplarda tut.
+{{< /alert >}}
 
 ### Ekip Güvenliği
 
@@ -134,6 +138,8 @@ Deepfake teknolojisi, bir kamu görevlisinin ağzından hiç söylemediği sözl
 2. Sahte olduğu netleşince gecikmeden yalanla ve platformlardan kaldırılmasını iste.
 3. Teknik analiz iste (gölge, göz kırpma, ses frekansı analizi).
 4. Hukuki süreç başlat.
+
+Gerçek bir kayda asla "deepfake" deme. Doğrusu ortaya çıkarsa bir sonraki yalanlamana kimse inanmaz.
 
 Detaylı bilgi: [Derin Sahte (Deepfake) →](/tr/deepfake/) ve [Yalan Haber ve Dezenformasyon →](/tr/dezenformasyon/)
 
@@ -175,7 +181,7 @@ Saha ekibi (miting organizatörü, stant görevlisi, seçim günü koordinatör�
 **Fiziksel güvenlik:**
 - Saha ekipmanlarını (tablet, telefon, şarj aleti) gözünden ayırma.
 - Seçim günü sandık sonuçlarını iletirken şifreli kanal kullan. SMS'i ancak diğer kanallar çalışmıyorsa yedek olarak kullan.
-- Kalabalık ortamlarda telefonunu kilitli tut, biyometrik kilit açık olsun.
+- Kalabalık ortamlarda telefonunu kilitli tut. Parmak izi veya yüz kilidi, kodunu yazarken izlenmeni önler. Birinin seni zorla açtırma ihtimali varsa biyometrik kilidi önceden kapat.
 
 Detaylı bilgi: [Seçim Günü Sahra Güvenliği →](/tr/secim-gunu/) ve [Cihaz Güvenliği →](/tr/cihaz-guvenligi/)
 

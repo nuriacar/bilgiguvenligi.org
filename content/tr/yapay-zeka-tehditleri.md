@@ -1,21 +1,21 @@
 ---
-title: 'Yapay Zeka Tehditleri'
-description: 'AI destekli phishing, ses klonlama dolandırıcılığı, ChatGPT veri sızıntısı, yapay zeka ile güçlendirilmiş sosyal mühendislik ve savunma stratejileri.'
+title: 'Yapay Zekâ Tehditleri'
+description: 'AI destekli phishing, ses klonlama dolandırıcılığı, ChatGPT veri sızıntısı, yapay zekâ ile güçlendirilmiş sosyal mühendislik ve savunma stratejileri.'
 lastmod: 2026-12-23
 hero: '/img/hero/obje-maske.webp'
 ---
 
-Telefonun çalıyor. Arayan numara oğlunun numarası. "Baba, başım dertte, birine borcum var, hemen para göndermezsem başımı belaya sokacak." Ses birebir oğlunun sesi — aynı tonlama, aynı şive. Panikle parayı gönderirsin. Sonra oğlunu ararsın, her şey yolundadır. O ses oğlunun değildi; yapay zeka ile kısa bir ses kaydından kopyalanmıştı.
+Telefonun çalıyor. Arayan numara oğlunun numarası. "Baba, başım dertte, birine borcum var, hemen para göndermezsem başımı belaya sokacak." Ses birebir oğlunun sesi — aynı tonlama, aynı şive. Panikle parayı gönderirsin. Sonra oğlunu ararsın, her şey yolundadır. O ses oğlunun değildi; yapay zekâ ile kısa bir ses kaydından kopyalanmıştı.
 
-Bu senaryo artık hayal ürünü değil. Yapay zeka (AI), hayatımızı kolaylaştırırken saldırganların eline de benzeri görülmemiş bir güç veriyor. Deepfake videoları, klonlanmış sesler, otomatik oltalama mesajları — hepsi birkaç dakika içinde üretilebiliyor.
+Bu senaryo artık hayal ürünü değil. Yapay zekâ (AI), hayatımızı kolaylaştırırken saldırganların eline de benzeri görülmemiş bir güç veriyor. Deepfake videoları, klonlanmış sesler, otomatik oltalama mesajları — hepsi birkaç dakika içinde üretilebiliyor.
 
-Yapay zeka tehditleri iki kategoride toplanır: (1) AI ile güçlendirilmiş saldırılar (kişiselleştirilmiş phishing (oltalama), ses/video klonlama, otomatik sosyal mühendislik), (2) AI araçlarını kullanırken veri sızıntısı (ChatGPT'ye gizli kod/parola yazma). Her ikisi için de temel savunma: şüpheci ol, doğrulama yap, gizli veriyi AI'a verme.
+Yapay zekâ tehditleri iki kategoride toplanır: (1) AI ile güçlendirilmiş saldırılar (kişiselleştirilmiş phishing (oltalama), ses/video klonlama, otomatik sosyal mühendislik), (2) AI araçlarını kullanırken veri sızıntısı (ChatGPT'ye gizli kod/parola yazma). Her ikisi için de temel savunma: şüpheci ol, doğrulama yap, gizli veriyi AI'a verme.
 
 ## 15.1 AI ile Güçlendirilmiş Saldırılar
 
 ### Ses Klonlama Dolandırıcılığı
 
-Birkaç saniyelik bir ses kaydı, bir kişinin sesini inandırıcı biçimde kopyalamaya yetebilir. Sosyal medyadaki videolar, podcast'ler, konuşmalar — hepsi kaynak. Saldırgan bu sesi kullanarak aileni, arkadaşını veya iş yerini arayıp senden para, bilgi veya yetki istiyor.
+Birkaç saniyelik bir ses kaydı, bir kişinin sesini inandırıcı biçimde kopyalamaya yetebilir. Sosyal medyadaki videolar, podcast'ler, konuşmalar — hepsi kaynak. Saldırgan bu sesi kullanarak aileni, arkadaşını veya iş yerini arayıp para, bilgi veya yetki istiyor. Ekranda görünen numara da kanıt değildir, onu da taklit edebilirler.
 
 **Örnek senaryo:** Telefonda "avukatın" konuşuyor, acil para istiyor. Ses tanıdık. Oysa avukatının sesi, internetteki bir videosundan klonlanmış.
 
@@ -37,7 +37,7 @@ Yeni AI phishing: "Merhaba Ahmet Bey, dün görüştüğümüz KVKK projesi içi
 
 ### Otomatik Sosyal Mühendislik Botları
 
-AI chatbot'lar (LLM'ler) saatlerce seninle yazışabilir. Bir romantik dolandırıcılık senaryosunda, bot aylarca seninle mesajlaşıp güven kazanır. Bir "investment advisor" bot'u, yüksek getiri vaadiyle kripto dolandırıcılığı yapar. Bunlar artık binlerce kurbanla eş zamanlı çalışabilir; insan saldırganın aynı anda 5-10 kurbanı olurdu, AI'ın sınırsız.
+AI chatbot'lar (LLM'ler) saatlerce seninle yazışabilir. Bir romantik dolandırıcılık senaryosunda, bot aylarca seninle mesajlaşıp güven kazanır. "Yatırım danışmanı" kılığındaki bir bot, yüksek getiri vaadiyle kripto dolandırıcılığı yapar. Bunlar artık binlerce kurbanla eş zamanlı çalışabilir; insan dolandırıcı aynı anda ancak birkaç kurbanla ilgilenebilirdi.
 
 ## 15.2 AI Araçlarını Kullanırken Veri Sızıntısı
 
@@ -53,7 +53,9 @@ Bu sadece kod değil:
 - Stratejik belgeleri "özet çıkar" diye AI'a göndermek
 - Hastane kayıtlarını teşhis amaçlı AI'a yüklemek
 
-Hepsi veri sızıntısıdır. AI araçlarının gizlilik politikalarını okumadan gizli veriyi oraya gönderme.
+Hepsi veri sızıntısı olabilir. Başkasının kişisel verisiyse KVKK'yı da ihlal edebilirsin. Verine orada ne olduğunu bilmeden gizli bir şey gönderme.
+
+**Ayarlara bak:** Bazı sohbet botları, sen kapatmadıkça konuşmalarını modelini eğitmek için kullanabilir. ChatGPT'de bu ayar Ayarlar > Veri kontrolleri altındadır, diğer araçlarda da benzerini ara. Kapatman, konuşmanın hiç saklanmadığı anlamına gelmez.
 
 ## 15.3 Deepfake ve İçerik Üretimi
 
@@ -86,6 +88,7 @@ Hepsi veri sızıntısıdır. AI araçlarının gizlilik politikalarını okumad
 - Ailenle bir "güvenli kelime" (safe word) belirledin
 - Telefonla para/bilgi istenince kapatıp kişiyi kayıtlı numarasından geri arıyorsun
 - ChatGPT/Claude/Gemini gibi araçlara şirket kodu, parola, müşteri verisi göndermiyorsun
+- Kullandığın AI araçlarının eğitim ve gizlilik ayarlarına baktın
 - Kişiselleştirilmiş e-postalarda göndereni doğruluyorsun
 - Kurumda AI kullanım politikası var (kurumsal)
 - AI ile üretilen içeriklerin kaynağını sorguluyorsun
@@ -108,7 +111,7 @@ Ama fabrikanın bir zayıf noktası var: senin başka bir kanaldan yaptığın d
 - [Anne Babana Anlat: Buzdolabı Sayfası →](/tr/anne-babana-anlat/) — Anne baban için yazdırılabilir kart
 
 {{< accordion question="AI ile klonlanan sesi nasıl ayırt ederim?" id="ai-ses-ayirt" >}}
-Kulağınla güvenilir biçimde ayırt edemezsin. Güncel araçlar nefesi, duraksamayı ve vurguyu da taklit edebiliyor. Ses doğal geliyorsa bile güvenme. Şüphelenince: (1) Kapat ve kişiyi bildiğin numarasından kendin ara veya yüz yüze doğrula. (2) Sadece ikinizin bildiği bir detayı sor ("geçen hafta ne yemiştik?"). (3) Ailenle önceden bir "güvenli kelime" belirle ve acil para taleplerinde bu kelimeyi sor.
+Kulağınla güvenilir biçimde ayırt edemezsin. Güncel araçlar nefesi, duraksamayı ve vurguyu da taklit edebiliyor. Ses doğal geliyorsa bile güvenme. Şüphelenince: (1) Kapat ve kişiyi bildiğin numarasından kendin ara veya yüz yüze doğrula. (2) Sadece ikinizin bildiği ve sosyal medyada olmayan bir detayı sor ("geçen hafta ne yemiştik?"). (3) Ailenle önceden bir "güvenli kelime" belirle ve acil para taleplerinde bu kelimeyi sor.
 {{< /accordion >}}
 
 {{< accordion question="Hangi verileri ChatGPT'ye güvenle verebilirim?" id="ai-veri-guvenli" >}}
@@ -116,5 +119,5 @@ Genel kural: yayınlayamayacağın bir şeyi AI'a da verme. Kişisel notların, 
 {{< /accordion >}}
 
 {{< accordion question="AI dolandırıcılığına kurban gittim, ne yapmalıyım?" id="ai-dolandiricilik" >}}
-1) Parayı gönderdiğin bankayı hemen ara ve "dolandırıcılık" diyerek işlemi geri almaya çalış (ne kadar erken ararsan şansın o kadar yüksek). 2) Parolanı veya kodunu da paylaştıysan [Hesap Çalındığında Acil Protokol →](/tr/hesap-calma/) bölümündeki adımları izle. 3) Karşı tarafın "kanıt" olarak sunduğu ses/video dosyasını sakla (adli delil). 4) Cumhuriyet Başsavcılığı'na veya en yakın karakola suç duyurusunda bulun ([Siber Suçlarla Mücadele](https://www.egm.gov.tr/siber)). Zararlı bir link varsa ayrıca [USOM](https://www.usom.gov.tr)’a ihbar et. 5) KVKK kapsamında veri sızıntısı olduysa önce veriyi sızdıran kuruma, sonuç alamazsan [Kişisel Verileri Koruma Kurulu'na](https://www.kvkk.gov.tr) başvur.
+1) Parayı gönderdiğin bankayı hemen ara ve "dolandırıcılık" diyerek işlemi geri almaya çalış (ne kadar erken ararsan şansın o kadar yüksek). 2) Parolanı veya kodunu da paylaştıysan [Hesap Çalındığında Acil Protokol →](/tr/hesap-calma/) bölümündeki adımları izle. 3) Karşı tarafın "kanıt" olarak sunduğu ses ve video dosyasını, mesajları ve telefon numaralarını sakla. Bunlar delildir. 4) Cumhuriyet Başsavcılığı'na veya en yakın karakola suç duyurusunda bulun ([Siber Suçlarla Mücadele](https://www.egm.gov.tr/siber)). Zararlı bir link varsa ayrıca [USOM](https://www.usom.gov.tr)’a ihbar et. 5) KVKK kapsamında veri sızıntısı olduysa önce veriyi sızdıran kuruma, sonuç alamazsan [Kişisel Verileri Koruma Kurulu'na](https://www.kvkk.gov.tr) başvur.
 {{< /accordion >}}

@@ -5,7 +5,7 @@ lastmod: 2026-12-23
 hero: '/img/hero/yakin-calisma-ekibi.webp'
 ---
 
-Bir siyasetçinin en büyük gücü, ekibidir. Ama en büyük zafiyeti de ekibidir. Danışman, yakın çalışma ekibi, sekreter... Bu kişilerin her biri, siyasetçinin dijital dünyasının bir anahtarına sahiptir. O anahtarlardan biri koptu mu, tüm bina tehlikeye girer. Bir danışmanın telefonu ele geçirildiğinde, siyasetçinin programı, konumu, stratejileri ve özel yazışmaları anında saldırganın eline geçer. Zayıf halka siyasetçi değil, en az korunan ekip üyesidir.
+Bir siyasetçinin en büyük gücü, ekibidir. Ama en büyük zafiyeti de ekibidir. Danışman, yakın çalışma ekibi, sekreter... Bu kişilerin her biri, siyasetçinin dijital dünyasının bir anahtarına sahiptir. O anahtarlardan biri koptu mu, tüm bina tehlikeye girer. Bir danışmanın telefonu ele geçirildiğinde, siyasetçinin programı, konumu, stratejileri ve özel yazışmaları anında saldırganın eline geçer.
 
 **Saldırı zinciri:** Ekip üzerinden gelen saldırı en tehlikeli saldırı türlerinden biridir. Saldırgan önce yetkili bir hesap çalar, sonra rehberi ve mesajları tarayarak kimin kimle bağlantılı olduğunu keşfeder, ardından çaldığı hesap üzerinden başkalarına senin adına mesaj atar. Bu zincir böyle büyür: bir kişinin hesabı ele geçirilir, tüm ekip tehdit altına girer. En zayıf halka genelde siyasetçi değil, en az korunan ekip üyesidir.
 
@@ -28,9 +28,10 @@ Bir siyasetçinin en büyük gücü, ekibidir. Ama en büyük zafiyeti de ekibid
 ## 31.2 Rol Tabanlı Yetki Yönetimi
 
 - **Kural:** Sosyal medya hesaplarını yönetecek danışmanlara parola verilmez. Bunun yerine platformların resmi araçları kullanılır:
-  - **Facebook / Instagram:** Business Manager üzerinden kısmi erişim (yalnızca gereken görevler).
+  - **Facebook / Instagram:** Business Manager (yeni adıyla Meta işletme portföyü) üzerinden kısmi erişim (yalnızca gereken görevler).
   - **X (Twitter):** Yetki devri (Delegate) özelliği.
 - **Avantaj:** Danışman ayrıldığında yetkisi tek tıkla geri alınır. Parola değiştirmeye gerek kalmaz.
+- **Kural:** Önemli sayfalarda tam kontrol en az iki güvenilir kişide olsun. Tek kişideyse kaybolan bir telefon herkesi dışarıda bırakabilir.
 
 {{< accordion question="Yetki matrisi" id="auth-matrix" >}}
 **Sosyal Medya Yetki Matrisi:**
@@ -43,13 +44,15 @@ Bir siyasetçinin en büyük gücü, ekibidir. Ama en büyük zafiyeti de ekibid
 ## 31.3 Ekibin Cihaz Güvenliği
 
 - **Kural:** Siyasetçinin yanındaki tüm ekibin telefonları en az siyasetçinin telefonu kadar korunur.
-- **Neden:** Danışmanın telefonu ele geçirilirse siyasetçinin programı, konumu, mesajlaşmaları ve stratejileri sızar. Zayıf halka siyasetçi değil, ekibidir.
+- **Neden:** Danışmanın telefonu ele geçirilirse siyasetçinin programı, konumu, mesajlaşmaları ve stratejileri sızar.
+- **Kural:** Mümkünse ekibe iş telefonu ver. Kişisel telefonda asgari kurallar isteyebilirsin ama telefonu karıştıramazsın. Kuralları işe başlamadan yazılı konuş.
 
 {{< checklist title="Ekip Cihaz Denetim Kontrol Listesi" >}}
 - Ekibin tüm telefonlarında ekran kilidi aktif
-- Danışman telefonlarında casus yazılım taraması yapıldı
-- WhatsApp ve Signal mesajlaşmalarında otomatik silme açık
-- Ekip cihazlarında bulut yedekleme kapatıldı
+- WhatsApp ve Signal'de bağlı cihazlar her ay kontrol ediliyor
+- Hassas sohbetlerde otomatik silme açık (yazışmayı saklama yükümlülüğü yoksa)
+- Sohbet yedekleri kapalı veya uçtan uca şifreli
+- Telefon kaybolursa kimin aranacağını herkes biliyor
 - Ekibin sosyal medya hesaplarında iki adımlı doğrulama aktif
 - Danışman cihazları düzenli güvenlik güncellemesi alıyor
 {{< /checklist >}}
@@ -60,12 +63,14 @@ Bir siyasetçinin en büyük gücü, ekibidir. Ama en büyük zafiyeti de ekibid
   1. Tüm sosyal medya hesaplarındaki yetkileri kaldırılır (Business Manager, X yetki devri).
   2. Paylaşılan e-posta gruplarından, WhatsApp gruplarından çıkarılır.
   3. Ortak belge depolarına (Google Drive, Dropbox vb.) erişimi kesilir.
-  4. Bildiği veya bilebileceği tüm parolalar derhal değiştirilir.
-  5. Fiziksel erişim (ofis anahtarı, araç, vb.) geri alınır.
-- **Kural:** Ayrılan personelin cihazı kurum verileriyle doluysa, cihaz kuruma iade edilir ve fabrika ayarlarına döndürülür.
-- **Yapma:** "Güvenilir" biri ayrılıyor diye bu adımlar atlanmaz. En zararlı sızıntılar çoğu zaman ayrılan eski çalışanlardan gelir.
+  4. Kendi iş hesabı kapatılır, açık oturumları sonlandırılır.
+  5. Bildiği veya bilebileceği tüm parolalar derhal değiştirilir (Wi-Fi parolası ve alarm kodu dahil).
+  6. Fiziksel erişim (ofis anahtarı, araç, vb.) geri alınır.
+- **Kural:** Kuruma ait cihaz iade edilir. Saklanması gereken veri alınır, sonra cihaz sıfırlanır. Kötüye kullanım şüphesi varsa sıfırlama: önce avukata ve adli bilişim uzmanına danış, yoksa kanıt gider.
+- **Kural:** Kişisel telefondan yalnızca iş verisi ve iş hesapları, kişiyle birlikte kaldırılır. Onun telefonunu sıfırlamaya hakkın yok.
+- **Yapma:** "Güvenilir" biri ayrılıyor diye bu adımlar atlanmaz. Mesele güvensizlik değil: kimsenin bakmadığı eski bir hesap, parolayı bulan herkese açık kapıdır.
 
-{{< alert level="warning" >}}Personel ayrılma protokolü uygulaması geciktirildiğinde, ayrılan kişi tüm kurumsal hesaplara, belgelere ve iletişim kanallarına erişimini sürdürür. En zararlı sızıntılar çoğu zaman ayrılan eski çalışanlardan gelir.{{< /alert >}}
+{{< alert level="warning" >}}Personel ayrılma protokolü uygulaması geciktirildiğinde, ayrılan kişi tüm kurumsal hesaplara, belgelere ve iletişim kanallarına erişimini sürdürür. Sızıntı bazen bilerek olur, bazen de unutulan hesabı başkası ele geçirdiği için.{{< /alert >}}
 
 ## 31.5 Ekip İletişim Protokolü
 
@@ -75,9 +80,10 @@ Bir siyasetçinin en büyük gücü, ekibidir. Ama en büyük zafiyeti de ekibid
   - **Genel bilgi:** İş e-postası.
   - **Sosyal medya:** Yalnızca Business Manager ve X yetki devri üzerinden.
 - **Kural:** Siyasetçi her konuda "acil" diye rahatsız edilmez. Aciliyet derecesini belirleyen bir filtre mekanizması (yakın çalışma ekibi) zorunludur.
+- **Kural:** Alışılmadık istek ikinci bir yoldan doğrulanır. Para, parola, kod, IBAN değişikliği, ani program değişikliği: bildiğin numaradan geri ara. Mesaj patrondan geliyor görünse bile, ses ve görüntü taklit edilebilir. Doğruladığı için kimseye kızılmaz.
 
 {{< scenario label="Senaryo: Ayrılan Personel" >}}
-Ekipte iki yıldır çalışan danışman ayrılıyor. Ayrılış anında: Business Manager'dan Facebook/Instagram yetkileri kaldırılıyor, X'teki devredilmiş yetkisi siliniyor. Tüm WhatsApp gruplarından çıkarılıyor. Google Drive ortak klasör erişimi kesiliyor. Danışmanın bildiği tüm parolalar değiştiriliyor. Ofis anahtarı ve araç teslim alınıyor. Danışmanın telefonu kurum verilerini içeriyorsa fabrika ayarlarına döndürülüyor.
+Ekipte iki yıldır çalışan danışman ayrılıyor. Ayrılış anında: Business Manager'dan Facebook/Instagram yetkileri kaldırılıyor, X'teki devredilmiş yetkisi siliniyor. Tüm WhatsApp gruplarından çıkarılıyor. Google Drive ortak klasör erişimi kesiliyor. Danışmanın bildiği tüm parolalar değiştiriliyor. Ofis anahtarı ve araç teslim alınıyor. İş telefonu yedeklenip sıfırlanıyor. Kendi telefonundan iş hesabını birlikte kaldırıyorsunuz.
 {{< /scenario >}}
 
 **Örnek senaryo:** Bir kampanyadan ayrılan çalışan, eski parolasıyla e-posta sistemine girmeye devam ediyor. Aylarca strateji belgelerini rakip ekibe sızdırıyor. Durum ancak bir güvenlik denetiminde, eski hesabın kapatılmadığı fark edilince ortaya çıkıyor. Ayrılma protokolü bu yüzden "güvenilir" kişiler için bile atlanmaz.

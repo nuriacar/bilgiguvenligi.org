@@ -40,7 +40,7 @@ Kurmadan önce bir dakika:
 
 ## 70.3 Asistana Ne Yapıştırıyorsun?
 
-- **Gizli anahtar:** `.env` dosyasını, veritabanı parolasını, müşteri verisini sohbete yapıştırma. Yapıştırdıysan anahtarı hemen yenile.
+- **Gizli anahtar:** `.env` dosyasını, veritabanı parolasını, müşteri verisini sohbete yapıştırma. Yapıştırdıysan anahtarı hemen yenile, eskisini iptal et.
 - **Ajanın okuduğu dosyalar:** Kod editöründeki asistan projedeki dosyaları kendisi okuyabilir. Gizli dosyaları okumasını ayarlardan kapat, daha iyisi onları proje klasöründe hiç tutma.
 - **Şirket kodu:** İş yerinin izin verdiği aracı ve hesabı kullan. Kişisel hesapla şirket kodu paylaşmak [Shadow IT](/tr/shadow-it/) olur.
 - **Hata çıktısı:** Yapıştırdığın log'un içinde token olabilir. Önce bir göz at.
@@ -95,11 +95,11 @@ Yapay zekâ kodu on kat hızlandırdıysa kontrolü de otomatiğe bağlaman gere
 
 Hayalindeki uygulamayı yapay zekâyla yaptın. Tebrikler, gerçekten. Başkalarına açmadan önce şu beş soruya bak:
 
-1. **Kimin verisi var?** İçinde yalnızca senin verin varsa sorun küçük. Başkalarının adı, telefonu, kartı varsa sorumluluk sende.
+1. **Kimin verisi var?** İçinde yalnızca senin verin varsa sorun küçük. Başkalarının adı, telefonu, kartı varsa sorumluluk sende. KVKK gibi veri koruma kanunları seni de bağlayabilir.
 2. **Gizli sekmede açınca ne görünüyor?** Giriş yapmadan veri görünüyorsa herkes görüyordur.
 3. **İkinci bir hesap açınca birincinin verisi görünüyor mu?**
 4. **Parola ve ödemeyi kendin mi tutuyorsun?** Tutma. "Google ile giriş yap" ve hazır ödeme sayfası kullan.
-5. **Veritabanı servisinde erişim kuralları açık mı?** Supabase ve Firebase gibi servislerde kural yazmazsan herkes okuyabilir.
+5. **Veritabanı servisinde erişim kurallarını yazdın mı?** Supabase ve Firebase gibi servislerde kural yazmazsan herkes okuyabilir.
 
 Para veya sağlık bilgisi işin içindeyse yayından önce bir yazılımcıya birkaç saatliğine para öde. Sonradan ödeyeceğinden ucuzdur.
 

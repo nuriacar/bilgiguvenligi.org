@@ -34,36 +34,38 @@ Bir gazetecinin en değerli varlığı haber kaynaklarıdır. Kaynak kimliğinin
 ### Kaynakla İlk Temas
 
 - Kaynağa ilk mesajında kendini tanıt ama doğrudan haber konusuna girme. "Merhaba, ben gazeteci [adın]. Seninle güvenli bir kanaldan konuşmak isterim. Signal kullanıyor musun?" gibi bir giriş yap.
+- Kaynağına iş e-postasından, iş telefonundan veya iş bilgisayarından ulaşma. Ondan da sana bunlarla yazmamasını iste.
 - Kaynağa Signal kurulumu ve kullanımı konusunda yardımcı ol. Kaynak teknik bilgiye sahip değilse adım adım rehberlik et. Signal kullanımı için: [Mesajlaşma Güvenliği →](/tr/mesajlasma/)
 - Kaynağın kullandığı cihazın güvenliğini sorgula. "Telefonunu başkası kullanıyor mu?" veya "Başkalarının erişebileceği bir uygulama var mı?"
 - İlk temas mümkünse yüz yüze yapılmalıdır. Mümkün değilse şifreli bir kanal seç.
 
 ### Kaynak Bilgilerini Saklama
 
-- Kaynakların gerçek adlarını asla dijital ortamda saklama. Fiziksel bir defter kullan ve güvenli bir yerde tut.
+- Kaynakların gerçek adlarını asla dijital ortamda saklama. Yazman şartsa kâğıda yaz ve notlarından ayrı, güvenli bir yerde tut. Kâğıda da el konulabilir, bu yüzden olabildiğince az yaz.
 - Kaynaklara kod adları ver. Tüm dijital iletişiminde ve notlarında bu kod adlarını kullan.
 - Kaynak iletişimini tek bir cihazda toplama. Farklı kaynaklar için farklı kanallar kullan.
-- Kaynak notlarını şifreli not uygulamasında (Standard Notes, Joplin, Cryptee) sakla.
+- Kaynak notlarını uçtan uca şifreli bir not uygulamasında sakla (Standard Notes, Cryptee ya da şifrelemesini açtığın Joplin).
 - Kaynaklardan aldığın belgeleri şifreli harici diskte sakla. Bulut depolama kullanma. Disk şifreleme için: [Cihaz Güvenliği →](/tr/cihaz-guvenligi/)
 
 ### Kaynak Doğrulama
 
 - Sana ulaşan kaynağın gerçekten iddia ettiği kişi olduğunu doğrula. İkinci bir kanaldan teyit al.
-- Belgelerin orijinalliğini kontrol et: meta verileri (oluşturulma tarihi, yazar, konum) incele.
+- Belgelerin orijinalliğini kontrol et: meta verileri (oluşturulma tarihi, yazar, konum) incele. Bunların da sahtesi yapılabilir.
 - Kaynağın motivasyonunu sorgula. "Bu belgeleri neden bana veriyorsun?"
 - Belgeler bir manipülasyon aracı olabilir. Sahte belgelerle itibarın hedef alınabilir.
+- Yayımlamadan önce meta verileri temizle. Yazıcı izi, kendine özgü bir ifade veya yalnızca birkaç kişiye giden bir sürüm gibi kaynağı ele verebilecek her şeyi ara.
 
 ### Snowden'dan Çıkarılacak Dersler
 
 Edward Snowden'ın NSA belgelerini sızdırma süreci, kaynak koruması için gerçek bir vaka çalışmasıdır:
 
 - **İlk temas şifreli, kritik bilgi fiziksel:** Snowden, gazeteci Glenn Greenwald'a yazıp şifreli e-posta kullanmasını istedi. Greenwald bunu kurmayınca iletişim gecikti. Snowden, şifreleme kullanan belgeselci Laura Poitras'a ulaştı, sonra Hong Kong'da yüz yüze görüştüler. Ders: şifreli kanalın hazır değilse kaynağı kaçırabilirsin.
-- **Cihaz izolasyonu:** Görüşmeler sırasında elektronik cihazları kapattı, odadan uzaklaştırdı.
-- **Çok katmanlı koruma:** Belgeler fiziksel teslim edildi, şifreli iletişim kullanıldı, kimlik doğrulaması yapıldı.
+- **Cihaz izolasyonu:** Görüşmeler sırasında telefonları konuşmadan uzak tuttular.
+- **Çok katmanlı koruma:** Şifreli yazıştılar, birbirlerinin kimliğini doğruladılar, belgeleri yüz yüze konuştular.
 
 {{< dodont >}}
 + Kaynakla iletişimde Signal kullan, kaybolan mesajları aktif et
-+ Kaynakların gerçek adlarını fiziksel defterde sakla
++ Kaynaklarına kod adı ver, gerçek adları dijital dosyaların dışında tut
 + Gelen belgelerin kaynağını ve orijinalliğini doğrula
 - Kaynak bilgilerini bulut depolamada (Drive, Dropbox) saklama
 - Tüm kaynakları tek bir cihaz veya uygulamada toplama
@@ -74,14 +76,14 @@ Edward Snowden'ın NSA belgelerini sızdırma süreci, kaynak koruması için ge
 
 Kaynakların sana güvenli bir şekilde belge gönderebilmesi için anonim sızıntı platformları kullan:
 
-- **SecureDrop:** En yaygın kullanılan açık kaynaklı sızıntı platformudur. Tor ağı üzerinden çalışır. Hem kaynak hem gazeteci kimliği gizli kalır. Birçok büyük haber kuruluşu (The Guardian, Washington Post gibi) SecureDrop kullanır.
-- **Kendi SecureDrop instance'ını** kurmak teknik bilgi gerektirir. Alternatif olarak, kaynağını doğrudan sana e-posta göndermek yerine ProtonMail gibi şifreli bir servise yönlendir.
-- Tor Browser üzerinden .onion adreslerine erişmek, anonimlik için kritiktir. Tor kullanımı: [Mesajlaşma Güvenliği →](/tr/mesajlasma/)
+- **SecureDrop:** En yaygın kullanılan açık kaynaklı sızıntı platformudur. Tor ağı üzerinden çalışır. Haber merkezi, kaynağın kim olduğunu öğrenmek zorunda kalmaz. Birçok büyük haber kuruluşu (The Guardian, Washington Post gibi) SecureDrop kullanır.
+- **Kendi SecureDrop sistemini** kurmak teknik bilgi ve ayrı donanım gerektirir. Bu sana göre değilse kaynağın Signal'dan yazsın, dosya için OnionShare kullansın. En azından sıradan e-posta yerine Proton Mail gibi şifreli bir servis kullansın.
+- Kaynağın gönderim sayfasını Tor Browser ile açmalı, iş yerinden veya iş cihazından asla girmemeli. Tor kullanımı: [Mesajlaşma Güvenliği →](/tr/mesajlasma/)
 
 ## Gazeteci Araç Seti
 
 <table>
-<caption>Gazeteciler İçin Dijital Güvenlik — Özet Tablo</caption>
+<caption>Gazeteciler İçin Dijital Güvenlik: Özet Tablo</caption>
 <thead>
 <tr><th scope="col">Araç</th><th scope="col">Ne İçin?</th><th scope="col">Alternatif</th></tr>
 </thead>
@@ -93,7 +95,7 @@ Kaynakların sana güvenli bir şekilde belge gönderebilmesi için anonim sız�
 <tr><td>VeraCrypt</td><td>Disk şifreleme</td><td>BitLocker (Windows)</td></tr>
 <tr><td>Standard Notes / Joplin</td><td>Şifreli not</td><td>Cryptee</td></tr>
 <tr><td>SecureDrop</td><td>Anonim sızıntı</td><td>OnionShare</td></tr>
-<tr><td>Bitwarden / KeePassXC</td><td>Parola yönetimi</td><td>Yok</td></tr>
+<tr><td>Bitwarden / KeePassXC</td><td>Parola yönetimi</td><td>Güvenilir başka bir parola yöneticisi</td></tr>
 </tbody>
 </table>
 
@@ -103,14 +105,14 @@ Hedef alındığını fark ettiğin anda standart acil durum adımlarına ([Kriz
 
 **İlk 10 dakika:**
 1. O telefonda hassas konuşma ve işlem yapmayı bırak, telefonu hassas ortamlardan uzak tut. Uygulama silme, güncelleme yapma, sıfırlama: kanıt kaybolur.
-2. Başka, temiz bir cihazdan uzmana ulaş (Access Now Dijital Güvenlik Yardım Hattı). Kapatma, yeniden başlatma ve yedek alma kararını onunla birlikte ver. Cihaza el konulma riski varsa bunu da hemen sor.
+2. Başka, temiz bir cihazdan uzmana ulaş. Access Now Dijital Güvenlik Yardım Hattı (help@accessnow.org) gazetecilere ücretsizdir ve günün her saati açıktır. Kapatma, yeniden başlatma ve yedek alma kararını onunla birlikte ver. Cihaza el konulma riski varsa bunu da hemen sor.
 3. Kaynaklarını temiz cihazdan uyar: "İletişimimiz izleniyor olabilir. Eski kanaldan yazma."
 4. Kritik hesaplarının parolalarını temiz cihazdan değiştir, açık oturumları kapat.
 
 **İlk 24 saat:**
 1. Hukuki destek al, gazetecilik örgütlerine durumu bildir (TGS, IPS İletişim Vakfı, Sınır Tanımayan Gazeteciler, CPJ).
 2. Yeni bir cihaza geç ve sıfırdan yapılandır. Eski cihazı inceleme bitene kadar sakla, eski yedekten uygulama ve ayar geri yükleme.
-3. Hesaplarında gizli yönlendirme kurallarını kontrol et.
+3. E-posta hesaplarında gizli yönlendirme kuralı var mı, kontrol et.
 
 **İlk hafta:**
 1. Dijital güvenlik danışmanlığı al.

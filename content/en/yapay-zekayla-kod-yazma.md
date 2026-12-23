@@ -41,7 +41,7 @@ Take a minute before you install:
 
 ## 70.3 What Are You Pasting into the Assistant?
 
-- **Secrets:** Don't paste your `.env` file, database password or customer data into a chat. If you already have, replace the key now.
+- **Secrets:** Don't paste your `.env` file, database password or customer data into a chat. If you already have, create a new key now and revoke the old one.
 - **Files the agent reads:** An assistant in your editor can read project files by itself. Block secret files in its settings or, better still, don't keep them in the project folder at all.
 - **Company code:** Use the tool and the account your employer allows. Sharing company code through a personal account is [Shadow IT](/en/shadow-it/).
 - **Error output:** The log you paste may contain a token. Look it over first.
@@ -96,11 +96,11 @@ If AI makes you write code ten times faster, your checks have to be automatic. Y
 
 You've built the app you dreamed of with AI. Congratulations, really. Before you open it to others, go through these five questions:
 
-1. **Whose data is in it?** If it's only yours, the risk is small. If it holds other people's names, phone numbers or cards, you're responsible for them.
+1. **Whose data is in it?** If it's only yours, the risk is small. If it holds other people's names, phone numbers or cards, you're responsible for them. Data protection laws such as the GDPR may apply to you too.
 2. **What do you see in a private window?** If data shows up without signing in, everyone can see it.
 3. **If you open a second account, can it see the first one's data?**
 4. **Are you storing passwords and payments yourself?** Don't. Use "Sign in with Google" and a ready-made payment page.
-5. **Are the access rules on in your database service?** With services such as Supabase and Firebase, anyone may be able to read your data if you don't write the rules.
+5. **Have you written access rules in your database service?** With services such as Supabase and Firebase, anyone may be able to read your data without them.
 
 If money or health data is involved, pay a developer for a few hours before you launch. It's cheaper than what comes later.
 

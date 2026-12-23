@@ -110,6 +110,7 @@ Party representatives and non-partisan observers have different jobs. If you are
 ### Photo and Video Rules
 
 - Don't take a phone or camera into the voting booth if the law forbids it. Where phones must be switched off or handed over, do so.
+- Ask whether phone calls are allowed in the room. In Turkey, for example, talking on a mobile phone where the polling officials are working is banned. Step outside to call.
 - Don't assume that accreditation gives you the right to film. Rules for voters, observers and media are often different.
 - The official in charge keeps order at the polling station. Follow their instructions. If you think an instruction is wrong, don't argue: have your objection recorded and call your coordinator.
 - Before each election, read the latest guidance from your election authority. Rules can change from one election to the next.

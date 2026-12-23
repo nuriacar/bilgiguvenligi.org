@@ -6,7 +6,7 @@ slug: 'network-and-wifi-security'
 hero: '/img/hero/ag-ve-wifi-guvenligi.webp'
 ---
 
-You come home, and your phone connects to the Wi-Fi by itself. You sit down in a cafe and join a network with no password. You check into a hotel and use the hotel Wi-Fi. It's that easy. But Wi-Fi is radio. The signal passes through walls, reaches your neighbor's home and carries out to the street. Everything you do online passes through the network you're connected to. Most of it's encrypted these days, but whoever controls the network can still see where you go, read what isn't encrypted and try to send you somewhere else.
+You come home, and your phone connects to the Wi-Fi by itself. You sit down in a cafe and join a network with no password. You check into a hotel and use the hotel Wi-Fi. It's that easy. But Wi-Fi is radio. The signal passes through walls, reaches your neighbor's home and carries out to the street. Everything you do online passes through the network you're connected to. Most of it is encrypted these days, but whoever controls the network can still see where you go, read what isn't encrypted and try to send you somewhere else.
 
 At home, you have a router of your own. If you never changed its settings, its admin username and password may be printed on a sticker underneath or listed on the internet for anyone to find. It's like leaving a key in the front door. Lots of people never take that key out, and to an attacker it's a welcome sign.
 
@@ -77,7 +77,7 @@ Don't use public Wi-Fi without a VPN, especially for banking, email and work. If
 - **Do:** Turn on the VPN on every network you don't control: the cafe, the hotel, the airport, the shared network in your building.
 - **Don't:** Use a free VPN you know nothing about. Many of them sell your data or do worse. The free version of Proton VPN is one of the few exceptions. If you're willing to pay, Proton VPN and Mullvad are good choices.
 - **Do:** Turn on the "kill switch". If the VPN connection drops, it cuts off the internet until the tunnel is back.
-- **Check local law:** Some countries restrict or ban VPNs. Look this up before you travel.
+- **Check local law:** Some countries restrict or ban VPNs, or block certain providers. Look this up before you travel, and install the app before you go.
 
 {{< scenario label="Scenario: In a cafe without a VPN" >}}
 You're sitting in a cafe with your coffee, connected to the free Wi-Fi. There are 15 other people in the room, and one of them is an attacker. Your banking app and the big websites encrypt their traffic (HTTPS), so they can't read your password out of the air. But they may be able to see which sites you connect to, read what you send to an unencrypted site and steer you to a fake sign-in page. To protect yourself, turn on a VPN or switch to mobile data, and never click past a certificate warning.

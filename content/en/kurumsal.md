@@ -10,7 +10,7 @@ Think about how many people's details you keep: customers, employees, contracts,
 **Rule of thumb:** You can't buy security and be done with it. The person in charge has to care about it. Software and hardware mean nothing without people and good habits.
 
 {{< alert level="info" >}}
-This page is for everyone who is responsible for security at work, in a company of five hundred or a shop with three employees. If you have no IT department, "IT" on this page means you, or whoever sets up your computers. You won't need every tool named here: start with passwords, updates, backups and knowing who can open what. Data protection, risk management and threat modeling are explained in detail in the main chapters (data protection under GDPR and KVKK: 41-42, risk and threat modeling: 44-54). The legal notes are a starting point, not legal advice. Law differs by country.
+This page is for everyone who is responsible for security at work, in a company of five hundred or a shop with three employees. If you have no IT department, "IT" on this page means you, or whoever sets up your computers. You won't need every tool named here: start with passwords, updates, backups and knowing who can open what. Data protection, risk management and threat modeling are explained in detail in the main chapters (data protection under GDPR and KVKK: 43-44, risk, incident response and threat modeling: 46-55). The legal notes are a starting point, not legal advice. Law differs by country.
 {{< /alert >}}
 
 ## Your Threat Profile
@@ -72,7 +72,7 @@ Have a plan before you need one:
 1. **Detect:** Notice that something is wrong, from your monitoring tools (SIEM, EDR) or because an employee tells you
 2. **Contain:** Stop the leak and take the affected computers off the network. Keep the logs and the evidence
 3. **Recover:** Get rid of the cause, make the systems safe again and restore from clean backups
-4. **Notify:** Don't wait for recovery. Run this in parallel and check every deadline that applies to you: data protection law (72 hours under GDPR and KVKK), sector rules and contracts. Under NIS2, a significant incident calls for an early warning within 24 hours, a notification within 72 hours and a final report within one month of that notification
+4. **Notify:** Don't wait for recovery. Run this in parallel and check every deadline that applies to you: data protection law (72 hours under GDPR and KVKK), sector rules and contracts. Under NIS2, a significant incident calls for an early warning within 24 hours, a notification within 72 hours and a final report within one month of that notification. In Turkey, organizations covered by the Cybersecurity Law No. 7545 must report cyber incidents to the Cybersecurity Presidency without delay
 5. **Learn:** Work out what happened and why, and fix it so it doesn't happen again
 
 More: [Incident Response](/en/incident-response/), [Data Protection (GDPR and KVKK): Organizational Measures](/en/data-protection-organizational-measures/) and [Data Protection (GDPR and KVKK): Technical Measures](/en/data-protection-technical-measures/)
@@ -194,7 +194,7 @@ Every chapter in this guide is useful for everyone. For IT and organizational se
 15. **[Cryptography and Secrets Management →](/en/cryptography-and-secrets/)**: AES, Fernet, Vault, key rotation
 16. **[Security Testing and DevSecOps →](/en/security-testing-and-devsecops/)**: SAST, DAST, SCA, CI/CD pipeline
 
-The personal security chapters (1-40 and 43) are for everyone who works with you too. If you want to protect your business, start with yourself and your team.
+The personal security chapters (1-42) are for everyone who works with you too. If you want to protect your business, start with yourself and your team.
 
 ## Related Resources
 

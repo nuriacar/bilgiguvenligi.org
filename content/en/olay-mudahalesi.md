@@ -32,7 +32,7 @@ Everything you need to do before an incident. Without it, the other phases colla
 - **Training and drills:** At least two tabletop exercises a year
 
 {{< alert level="info" >}}
-Breach notification has to be part of the IR plan. Under both the GDPR and KVKK, the clock for telling the authority is 72 hours, and it starts when you become aware of the breach, not when you finish investigating it. The details differ, and section 47.3 puts them side by side.
+Breach notification has to be part of the IR plan. Under both the GDPR and KVKK, the clock for telling the authority is 72 hours, and it starts when you become aware of the breach, not when you finish investigating it. The details differ, and section 49.3 puts them side by side.
 {{< /alert >}}
 
 ### 2. Detection and Analysis
@@ -59,7 +59,7 @@ In practice these three phases overlap.
 There's one exception to "don't power off." If you can't disconnect a device from the network in any other way and the ransomware is still spreading, shut it down. CISA, the US cybersecurity agency, gives the same advice: powering down is the fallback, because it destroys evidence held in memory.
 {{< /alert >}}
 
-**Eradication:** Remove every way back in. Preserve the evidence first (see 47.6).
+**Eradication:** Remove every way back in. Preserve the evidence first (see 49.6).
 
 - Remove the malware
 - Patch the vulnerabilities
@@ -96,7 +96,7 @@ Ransomware is among the most destructive threats an organization faces. It deser
 + **Take forensic images:** Capture memory and disk before cleanup and restoration, as evidence and to find the root cause
 + **Record all contact with the attacker:** Negotiation is sometimes necessary; do it with a specialist
 + **Verify segmentation:** Cut off the attacker's route for spreading (Active Directory, SMB)
-+ **Make the legal notifications:** Data protection authority, sector regulator, national CSIRT and affected people, as the law requires (section 47.3)
++ **Make the legal notifications:** Data protection authority, sector regulator, national CSIRT and affected people, as the law requires (section 49.3)
 + **Report it to the police:** Law enforcement may have decryption keys or intelligence about the group
 - **Don't rush to pay the ransom:** Payment funds crime, the data may not come back and a second round of blackmail may follow
 - **Don't bring every system back at once:** If the attacker left a way back in, they'll encrypt again
@@ -130,6 +130,7 @@ Rules change. In November 2025 the European Commission proposed extending the GD
 **Other duties may run in parallel:**
 
 - **NIS2 (EU):** Essential and important entities covered by the NIS2 Directive must report *significant* incidents to their national CSIRT or competent authority: an early warning within 24 hours of becoming aware, an incident notification within 72 hours and a final report no later than one month after that notification. This applies even if no personal data is involved. NIS2 is a directive, so look at the national law that implements it.
+- **Turkey:** The Cybersecurity Law No. 7545 (March 2025) requires those who provide services or process data through information systems to report vulnerabilities and cyber incidents to the Cybersecurity Presidency without delay (Article 7). This is separate from the KVKK notification.
 - **United Kingdom:** The UK GDPR has its own 72-hour rule, and the authority is the ICO (since September 2026 formally the Information Commission).
 - **United States:** There's no single federal breach law for all sectors. State laws and sector rules apply, each with its own deadline.
 - **Finance, health, energy, telecoms:** Sector regulators often have shorter deadlines of their own.

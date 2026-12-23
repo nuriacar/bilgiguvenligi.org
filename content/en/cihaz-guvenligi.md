@@ -152,6 +152,7 @@ A password manager may look like putting all your eggs in one basket. In fact, u
 - **Do:** Ask your carrier for extra protection: an account PIN or password, or a lock that blocks SIM changes and number transfers. In the US, federal rules that took effect in December 2026 require wireless carriers to offer such locks free of charge, on prepaid plans too. You usually have to switch the lock on yourself, and switch it off again before you change phones, SIMs or carriers.
 - **SIM swap attacks:** Someone pretends to be you, talks your carrier into moving your number to their SIM and then takes over your accounts one by one. Often the first sign is that your phone suddenly loses service for no reason. If that happens, grab another phone and call your carrier right away, then your bank.
 - **Do:** For your most important accounts, use a passkey or an authenticator app instead of text codes. Then your number alone isn't enough to get in.
+- **Phone lost or stolen?** Follow the steps in [Lost or Stolen Phone](/en/lost-or-stolen-phone/), in order.
 
 {{< scenario label="Scenario: You bought a new phone" >}}
 You've just taken your new phone out of the box. Do these things first: set a passcode of six digits or more, turn on biometric unlock, install the latest system update, set a SIM PIN, turn off Bluetooth if you don't need it, set AirDrop or Quick Share to contacts only, turn on Find My (iPhone) or Find Hub (Android), and check the permissions of each app as you install it. It takes about half an hour, and you do it once.

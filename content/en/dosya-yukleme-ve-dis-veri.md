@@ -51,7 +51,8 @@ def upload_photo():
     try:
         image = Image.open(file.stream, formats=list(ALLOWED))  # Looks at the content, not the name
         extension = ALLOWED[image.format]
-        image = image.convert('RGB')  # Only the pixels remain
+        image = image.convert('RGB')
+        image.info = {}  # Pillow keeps the JPEG comment when saving; clear it so only pixels remain
     except (OSError, ValueError, SyntaxError, Image.DecompressionBombError):
         abort(400)
     name = secrets.token_hex(16) + extension  # We choose the name
@@ -59,7 +60,7 @@ def upload_photo():
     return {'file': name}, 201
 ```
 
-Why does this work? Opening the image and saving it again leaves hidden scripts and extras such as location data behind. You choose the name, so path tricks are over. The folder is outside the web root, so nobody can run the file directly.
+Why does this work? Opening the image, clearing its metadata and saving it again leaves hidden scripts and extras such as location data behind. You choose the name, so path tricks are over. The folder is outside the web root, so nobody can run the file directly.
 
 With files that aren't images (PDF, Word), saving them again is hard. In that case:
 
@@ -115,7 +116,7 @@ If your parser obeys, the note on the order now contains your server's user list
 # pip install defusedxml
 from defusedxml.ElementTree import fromstring
 
-root = fromstring(xml_text)  # Raises an error on DTDs and external entities
+root = fromstring(xml_text, forbid_dtd=True)  # Raises an error on DTDs and entities
 ```
 
 - **Python:** The built-in `xml.etree` doesn't load external entities, but use `defusedxml` against nested entities that blow up memory.

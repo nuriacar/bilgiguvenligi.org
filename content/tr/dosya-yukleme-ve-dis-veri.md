@@ -50,7 +50,8 @@ def upload_photo():
     try:
         image = Image.open(file.stream, formats=list(ALLOWED))  # İçeriğe bakar, ada değil
         extension = ALLOWED[image.format]
-        image = image.convert('RGB')  # Yalnızca piksel kalır
+        image = image.convert('RGB')
+        image.info = {}  # JPEG yorum alanı kayıtta korunur; sil ki yalnızca piksel kalsın
     except (OSError, ValueError, SyntaxError, Image.DecompressionBombError):
         abort(400)
     name = secrets.token_hex(16) + extension  # Adı biz veririz
@@ -58,7 +59,7 @@ def upload_photo():
     return {'file': name}, 201
 ```
 
-Neden işe yarıyor? Resmi açıp yeniden kaydettiğin için içine gizlenmiş betik ve konum bilgisi gibi fazlalıklar geride kalır. Adı sen verdiğin için yol oyunu biter. Klasör web kökünün dışında olduğu için dosya doğrudan çalıştırılamaz.
+Neden işe yarıyor? Resmi açıp ek bilgilerini silerek yeniden kaydettiğin için içine gizlenmiş betik ve konum bilgisi gibi fazlalıklar geride kalır. Adı sen verdiğin için yol oyunu biter. Klasör web kökünün dışında olduğu için dosya doğrudan çalıştırılamaz.
 
 Resim olmayan dosyalarda (PDF, Word) yeniden kaydetmek zordur. O zaman:
 
@@ -73,7 +74,7 @@ Resim olmayan dosyalarda (PDF, Word) yeniden kaydetmek zordur. O zaman:
 
 ## 63.2 Zip Dosyaları
 
-Zip açmak iki tuzak taşır. **Zip slip:** arşivin içindeki dosyanın adı `../../etc/cron.d/x` olabilir ve klasörünün dışına yazılır. **Zip bombası:** birkaç kilobaytlık dosya açılınca gigabaytlara çıkar.
+Zip açmanın iki tuzağı var. **Zip slip:** arşivin içindeki dosyanın adı `../../etc/cron.d/x` olabilir ve klasörünün dışına yazılır. **Zip bombası:** birkaç kilobaytlık dosya açılınca gigabaytlara çıkar.
 
 ```python
 import zipfile
@@ -114,7 +115,7 @@ Ayrıştırıcın bunu dinlerse siparişin not alanında sunucunun kullanıcı l
 # pip install defusedxml
 from defusedxml.ElementTree import fromstring
 
-root = fromstring(xml_text)  # DTD ve dış varlık görürse hata verir
+root = fromstring(xml_text, forbid_dtd=True)  # DTD veya varlık görürse hata verir
 ```
 
 - **Python:** Yerleşik `xml.etree` dış varlıkları yüklemez, ama iç içe varlıklarla belleği şişiren saldırılara karşı `defusedxml` kullan.

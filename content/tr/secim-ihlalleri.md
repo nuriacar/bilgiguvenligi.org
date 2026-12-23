@@ -5,7 +5,7 @@ lastmod: 2026-12-23
 hero: '/img/hero/secim-ihlalleri.webp'
 ---
 
-Seçim günü. Elin telefonunda. Sandıktan çıkan ilk sonuçları gördün. Paylaşmak için sabırsızlanıyorsun. Ama yasak saatleri başladı. O an fark etmiyorsun: saniyeler içinde atacağın bir tweet, seni hukuki bir sürecin içine sokabilir. Çünkü seçim yasakları sadece gazeteciler için değil, herkes için geçerlidir. Kişisel hesabın, seni sorumluluktan kurtarmaz.
+Seçim günü. Elin telefonunda. Sandıktan çıkan ilk sonuçları gördün. Paylaşmak için sabırsızlanıyorsun. Ama yayın yasağı sürüyor. O an fark etmiyorsun: saniyeler içinde atacağın bir paylaşım, seni hukuki bir sürecin içine sokabilir. Çünkü seçim yasakları sadece gazeteciler için değil, herkes için geçerlidir. Kişisel hesabın, seni sorumluluktan kurtarmaz.
 
 **Özlü kural:** Seçim yasakları sadece gazeteciler için değil, senin için de geçerlidir. Kişisel hesap diye bir şey yok, her paylaşım kamusal.
 
@@ -23,6 +23,7 @@ Seçim günü. Elin telefonunda. Sandıktan çıkan ilk sonuçları gördün. Pa
 - **Oy günü saat 18.00'e kadar:** Seçimle ilgili haber, tahmin ve yorum yayımlamak yasaktır.
 - **Saat 18.00 ile 21.00 arası:** Yalnızca YSK'nın haber ve tebliğleri yayımlanabilir.
 - **Saat 21.00'den sonra:** Yayınlar serbesttir. YSK bu yasağı daha erken kaldırabilir, duyurusunu takip et.
+- **Her zaman:** Vatandaşların telefonuna veya e-postasına mesaj göndererek propaganda yapmak yasaktır. Partilerin kendi üyelerine gönderdiği mesajlar bunun dışındadır.
 
 - **Kural:** Sandık çevresinde dijital araçlarla (canlı yayın, fotoğraf, video) propaganda yapma. Seçim kanunlarına göre suçtur.
 
@@ -35,7 +36,7 @@ Seçim günü. Elin telefonunda. Sandıktan çıkan ilk sonuçları gördün. Pa
 
 - **Yapma:** Adayın özel hayatına ilişkin (aile, sağlık, inanç) içerik paylaşma. Bu hem etik değildir hem hukuki sorumluluk doğurur.
 - **Yapma:** Rakip aday veya parti hakkında doğrulanmamış iddiaları "Son dakika!" heyecanıyla paylaşma.
-- **Yap:** Paylaşımlarında seçim kanunlarına aykırı ifade (hakaret, iftira, nefret söylemi) kullanmaktan kaç. Bu içerikler silinse bile ekran görüntüsü kanıt olarak kullanılabilir.
+- **Yap:** Paylaşımlarını hakaret, iftira ve nefret söyleminden uzak tut. Bu içerikler silinse bile ekran görüntüsü kanıt olarak kullanılabilir.
 - **Yap:** Seçim kampanyalarında kişisel verileri (seçmen listeleri, anket verileri) KVKK'ya (Kişisel Verilerin Korunması Kanunu) uygun kullan.
 
 ## 41.4 Dijital İhlallerde Hukuki Yaptırımlar
@@ -80,7 +81,7 @@ Seçim döneminde dijital mecralarda işlenen suçların yasal karşılıkları:
 <tr>
   <td><strong>Oyu etkilemek için çıkar sağlama veya tehdit</strong></td>
   <td>298 sayılı Kanun md. 152 ve 153</td>
-  <td>Oy için çıkar sağlama: 1-3 yıl hapis, tehditle işlenirse ceza bir kat artar. Tehdit veya zorla oy kullanmayı engelleme: 3-5 yıl hapis</td>
+  <td>Oy için çıkar sağlama: 1-3 yıl hapis, tehditle işlenirse ceza bir kat artar. Çıkarı kabul eden seçmene de aynı ceza verilir. Tehdit veya zorla oy kullanmayı engelleme: 3-5 yıl hapis</td>
 </tr>
 <tr>
   <td><strong>Derin sahte (deepfake) ile siyasi manipülasyon</strong></td>
@@ -94,8 +95,8 @@ Seçim döneminde dijital mecralarda işlenen suçların yasal karşılıkları:
 
 1. **Kanıtı koru:** Ekran görüntüsü al (tarih, saat, URL, hesap adı görünsün). Video kaydı al.
 2. **Platforma bildir:** İlgili sosyal medya platformunda ihlal bildirimi yap.
-3. **YSK'ya bildir:** Yüksek Seçim Kurulu'na resmi şikayette bulun.
-4. **Savcılığa başvur:** Siber suçlar birimine suç duyurusunda bulun.
+3. **Seçim kuruluna başvur:** İhlal sandık başındaysa önce sandık kuruluna söyle ve itirazını tutanağa yazdır. Sandık işlemlerine karşı ilçe seçim kuruluna da itiraz edebilirsin. Son süre, oy gününden sonraki salı günü saat 15.00'tir (298 sayılı Kanun, madde 128). Gerekçeni ve delilini ekle, alındı belgesini iste.
+4. **Savcılığa başvur:** Suç olduğunu düşünüyorsan Cumhuriyet Başsavcılığına suç duyurusunda bulun. Bekleme: seçim suçlarında dava, seçim bittikten sonra 6 ay içinde açılmak zorundadır (madde 180).
 5. **KVKK hakkını kullan:** Bir şirket, kurum veya parti kişisel verini hukuka aykırı kullandıysa önce ona yazılı başvur. Sonuç alamazsan kvkk.gov.tr üzerinden şikayet et.
 6. **Kriz iletişimi:** Hedef sensen, sessiz kalma. Doğruyu hızla ve net şekilde kamuoyuyla paylaş.
 
@@ -114,14 +115,14 @@ Seçim döneminde dijital mecralarda işlenen suçların yasal karşılıkları:
 - Ekran görüntüsü aldım (tarih, saat, URL, hesap adı görünür)
 - Video kaydı aldım
 - İlgili sosyal medya platformuna ihlal bildirimi yaptım
-- YSK\'ya resmi şikayette bulundum
-- Siber suçlar birimine suç duyurusunda bulundum
+- Sandık kuruluna veya ilçe seçim kuruluna itiraz ettim, alındı belgesini sakladım
+- Suç varsa savcılığa suç duyurusunda bulundum
 - KVKK ihlali varsa önce veri sorumlusuna, sonuç alamayınca Kurul'a başvurdum
 - Kriz iletişimi planını devreye aldım
 {{< /checklist >}}
 
 {{< scenario label="Senaryo: Sandık Fotoğrafı İhlali" >}}
-Seçim günü sandık çevresinde bir seçmen, oy pusulasını gösterirken fotoğraf çekip sosyal medyada "Aday X\'e oy verdim!" diye paylaşıyor. Fotoğrafta arka planda diğer seçmenlerin yüzleri ve oy pusulaları da görünüyor. Kabine telefonla girmek zaten yasak (298 sayılı Kanun, madde 92). Başkalarının yüzünü ve bilgilerini izinsiz yaymak da ayrıca soruşturma konusu olabilir (TCK 136). Böyle bir ihlali tespit ettiğinde ne yaparsın?
+Seçim günü sandık çevresinde bir seçmen, oy pusulasını gösterirken fotoğraf çekip sosyal medyada "Aday X'e oy verdim!" diye paylaşıyor. Fotoğrafta arka planda diğer seçmenlerin yüzleri ve oy pusulaları da görünüyor. Kabine telefonla girmek zaten yasak (298 sayılı Kanun, madde 92). Başkalarının yüzünü ve bilgilerini izinsiz yaymak da ayrıca soruşturma konusu olabilir (TCK 136). Böyle bir ihlali tespit ettiğinde ne yaparsın?
 {{< /scenario >}}
 
 {{< accordion question="Seçim döneminde sık karşılaşılan dijital tuzaklar neler?" id="election-digital-traps" >}}
@@ -133,7 +134,7 @@ Seçim dönemlerinde kötü niyetli kişiler, hukuki bilgisizliğinden faydalanm
 
 **3. "Anonim kaynak" tuzağı:** "YSK içinden sızdırılmış belge" veya "güvenilir kaynak" diye paylaşılan bilgiler. Kaynak isimsiz olduğu için sorumluluk alınmaz. Sen paylaştığında hukuki sorumluluk sana kalır.
 
-**4. "Seçim hile yapılıyor" tuzağı:** Seçim günü "Şu sandıkta hile var" diye yayılan asılsız görüntüler. Amaç: seçim güvenliğine şüphe düşürmek. Gerçek bir ihlal gördüğünü düşünüyorsan hemen YSK'ya bildir, sosyal medyadan değil.
+**4. "Seçimde hile yapılıyor" tuzağı:** Seçim günü "Şu sandıkta hile var" diye yayılan asılsız görüntüler. Amaç: seçim güvenliğine şüphe düşürmek. Gerçek bir ihlal gördüğünü düşünüyorsan sosyal medyaya değil, hemen sandık kuruluna ve ilçe seçim kuruluna bildir.
 
 **Bu tuzaklara düşmemek için:** Doğrulamadığın hiçbir şeyi paylaşma. "Son dakika" heyecanına kapılma. Resmi kaynak dışındaki bilgileri spekülasyon kabul et.
 {{< /accordion >}}

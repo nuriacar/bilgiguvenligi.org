@@ -5,9 +5,9 @@ lastmod: 2026-12-23
 hero: '/img/hero/cihaz-guvenligi.webp'
 ---
 
-Banka uygulamanız App Store'da. Bir saldırgan, müşterinizin telefonunu çaldı veya cihaza kötü amaçlı bir kök sertifika yükletti. Müşteri banka uygulamasını açar, parolasını girer. Eğer uygulama SSL pinning yapmıyorsa, saldırgan proxy ile trafiği dinleyip parolayı çalabilir. Eğer uygulama ekran kaydına karşı korumasızsa, müşterinin ekran görüntüsü alınır. Eğer jailbreak detection yoksa, saldırgan root ile tüm veriyi çeker. Mobil, web'den farklı bir tehdit yüzeyi; desktop mantığı burada çalışmaz.
+Banka uygulaman App Store'da. Bir saldırgan, müşterini kandırıp telefonuna kötü amaçlı bir kök sertifika yükletti. Müşteri uygulamayı açıyor, parolasını giriyor. Uygulama certificate pinning yapmıyorsa saldırgan trafiği kendi proxy'sinden geçirip parolayı çalabilir. Ekran kaydına karşı koruma yoksa ekran kaydedilebilir. Telefonun jailbreak'li veya root'lu olduğunu hiç fark etmiyorsa, korumaları kalkmış bir cihazda hassas veriyle çalışmaya devam eder. Mobilin saldırı yüzeyi web'den farklıdır, masaüstü mantığı burada çalışmaz.
 
-Mobil uygulama güvenliği iki boyutlu: (1) Network — SSL pinning ile MITM (ortadaki adam)’i engelle. (2) Device — secure storage ile veriyi koru, jailbreak/root tespiti ile riskli cihazları engelle. OWASP MASVS (Mobile Application Security Verification Standard) endüstri standardıdır.
+Mobil uygulama güvenliği iki boyutlu: (1) Ağ: certificate pinning ile ortadaki adam (MITM) saldırısını engelle. (2) Cihaz: veriyi güvenli depolamayla (secure storage) koru, jailbreak/root tespitiyle riskli cihazları ayırt et. OWASP MASVS (Mobile Application Security Verification Standard) bu alanın ortak standardıdır.
 
 ## 65.1 OWASP MASVS
 
@@ -29,9 +29,11 @@ Eski sürümdeki L1 ve L2 seviyeleri artık ayrı test profilleri olarak tanıml
 Mobil uygulama, sunucuyla TLS (Aktarım Katmanı Güvenliği, İng. Transport Layer Security) konuşur. Ama saldırgan cihaza kendi root certificate'ini yükletebilirse trafiğin arasına girebilir (MITM, man-in-the-middle). Certificate pinning, uygulamanın sadece belirli public key'lere sahip sunucuları kabul etmesini sağlar.
 
 **Neden pinning?**
-- Kullanıcıya kötü niyetli root sertifikası yüklenmiş olabilir
+- Kullanıcının cihazına kötü niyetli bir kök sertifika yüklenmiş olabilir
 - Kurumsal MDM (Mobil Cihaz Yönetimi, İng. Mobile Device Management) ile proxy kurulabilir
 - Ağdaki firewall (güvenlik duvarı) SSL inspection yapıyor olabilir
+
+Android burada zaten yardım eder: Android 7.0 (API 24) ve sonrasını hedefleyen uygulamalar, kullanıcının yüklediği sertifika otoritelerine varsayılan olarak güvenmez. Pinning, bunun kapsamadığı durumları da korur: root'lu cihaz veya ele geçirilmiş bir sertifika otoritesi gibi.
 
 Pinning, cihazı tamamen ele geçirmiş bir casus yazılıma (spyware) karşı korumaz: o durumda uygulamanın kendisi izlenebilir.
 
@@ -107,7 +109,7 @@ let status = SecItemAdd(query as CFDictionary, nil)
 guard status == errSecSuccess else { /* hatayı ele al */ return }
 ```
 
-`kSecAttrAccessibleWhenUnlockedThisDeviceOnly` — cihaz kilitli değilse okunabilir, iCloud'a yedeklenmez.
+`kSecAttrAccessibleWhenUnlockedThisDeviceOnly` ile kayıt yalnızca cihazın kilidi açıkken okunur; yedekle veya iCloud ile başka cihaza taşınmaz.
 
 ### Android — Android Keystore
 
@@ -206,6 +208,8 @@ window.setFlags(WindowManager.LayoutParams.FLAG_SECURE,
                WindowManager.LayoutParams.FLAG_SECURE)
 ```
 
+iOS'ta `FLAG_SECURE` gibi bütün ekranı koruyan bir ayar yok. Kayıt başladığında hassas alanları kendin gizle. Uygulama arka plana geçerken de ekranın üstünü ört, çünkü sistem uygulama değiştirici için ekranın görüntüsünü saklar.
+
 ## 65.6 Deep Link ve URL Scheme Güvenliği
 
 Uygulamalar, `myapp://` şemaları veya Universal Links / App Links ile açılır. Saldırgan, sahte deep link ile uygulamanı tetikleyip, parametreleri sömürebilir.
@@ -224,7 +228,7 @@ Uygulamalar, `myapp://` şemaları veya Universal Links / App Links ile açılı
 **Savunma:**
 - Deep link'leri verify et: `https` + `android:autoVerify="true"` + `assetlinks.json` (Android App Links)
 - Universal Links (iOS) için `apple-app-site-association`
-- Gelen URL'yi validate et, sadece beklenen parametreler
+- Gelen URL'yi doğrula, yalnızca beklediğin parametreleri kabul et
 - Hassas aksiyon (para transferi) için tekrar kimlik doğrulama iste
 
 ## 65.7 IPC (Inter-Process Communication) Güvenliği
@@ -247,7 +251,7 @@ iOS'ta URL scheme ve pasteboard benzer şekilde sömürülebilir.
 
 ## 65.8 Code Obfuscation ve Anti-Tampering
 
-Mobil APK/IPA, kolayca decompile edilebilir. Banka uygulamasında hardcoded secret varsa, reverse engineering ile çıkarılır.
+Mobil uygulama paketleri (APK ve IPA) açılıp incelenebilir. Banka uygulamasının koduna gömülü bir secret varsa tersine mühendislikle (reverse engineering) çıkarılır.
 
 ```bash
 # APK decompile
@@ -267,7 +271,7 @@ apktool d bankapp.apk
 - **Play Integrity API** (Android) — cihaz ve uygulama güvenilir mi (eski SafetyNet Attestation'ın yerini aldı)
 
 {{< scenario label="Örnek Senaryo: Bankacılık App'inde Reverse Engineering" >}}
-Sızma testçisi banka app'ini Google Play'den indirir. `apktool d` ile decompile. Smali kod'u okur. Bir hardcoded API key bulur: `a1b2c3d4...`. Bu key, bankanın backend'ine erişim sağlıyor. Sızmacı, kendi uygulamasını yazıp, bu key ile backend'e "kullanıcı adı/parola sıfırlama" isteği yapar — normal app'in hız limitine takılmadan milyonlarca kombinasyon dener (credential stuffing). Banka bu denemelerden habersiz. Çözüm: hardcoded secret yok, sunucu tarafında kullanıcı bazlı yetki ve hız limiti, App Attest / Play Integrity ile uygulama doğrulaması. Code obfuscation ve RASP (Runtime App Self-Protection) ek katmandır.
+Sızma testçisi banka app'ini Google Play'den indirir. `apktool d` ile decompile. Smali kod'u okur. Bir hardcoded API key bulur: `a1b2c3d4...`. Bu key, bankanın backend'ine erişim sağlıyor. Testçi kendi istemcisini yazar ve bu key ile backend'e giriş ve parola sıfırlama istekleri gönderir. Normal uygulamanın hız limitine takılmadan, sızmış milyonlarca kullanıcı adı ve parola çiftini dener (credential stuffing). Banka hiçbir şey fark etmez. Çözüm: hardcoded secret yok, sunucu tarafında kullanıcı bazlı yetki ve hız limiti, App Attest / Play Integrity ile uygulama doğrulaması. Code obfuscation ve RASP (Runtime Application Self-Protection) ek katmandır.
 {{< /scenario >}}
 
 {{< dodont >}}
@@ -277,7 +281,7 @@ Sızma testçisi banka app'ini Google Play'den indirir. `apktool d` ile decompil
 + **FLAG_SECURE / isSecureTextEntry:** Hassas ekranlarda screenshot koruması
 + **App Attest / Play Integrity:** Cihaz ve uygulama bütünlüğü doğrulama
 + **RASP:** Runtime'da uygulama kendini korur (Promon, Guardsquare)
-+ **OWASP MASVS L2:** Banka, sağlık, kritik altyapı için
++ **MAS-L2 profili:** Banka, sağlık, kritik altyapı için
 + **Hardened WebView:** JavaScript Native Bridge'i kısıtla
 - **Secret'ı koda gömme:** Anahtar, parola ve token decompile ile çıkarılır
 - **Token ve PII'yi düz SharedPreferences / UserDefaults'ta saklama:** İçerik şifresizdir
@@ -303,9 +307,9 @@ Sızma testçisi banka app'ini Google Play'den indirir. `apktool d` ile decompil
 - Production log'larında token ve parola yok
 {{< /checklist >}}
 
-**Örnek senaryo:** Bir sızma testçisi, bir bankacılık uygulamasında hardcoded AWS credentials buluyor. App'in Android APK'sını (Android kurulum dosyası, İng. Android Package) decompile ediyor, kaynak kod içinde access_key gömülü. Bu credentials ile bankanın S3 bucket'ına erişiyor, müşteri KYC (Müşterini Tanı, İng. Know Your Customer) belgelerini (kimlik, fatura) görebiliyor. Sadece decompile yetiyor; jailbreak/root gerekmiyor. Banka credentials'ı hemen değiştiriyor ama daha önce kimin indirdiğini bilemiyor. Mobil app = sunucudaki kod değil; reverse engineering'e açık.
+**Örnek senaryo:** Bir sızma testçisi, bir bankacılık uygulamasında hardcoded AWS credentials buluyor. App'in Android APK'sını (Android kurulum dosyası, İng. Android Package) decompile ediyor, kaynak kod içinde access_key gömülü. Bu credentials ile bankanın S3 bucket'ına erişiyor, müşteri KYC (Müşterini Tanı, İng. Know Your Customer) belgelerini (kimlik, fatura) görebiliyor. Sadece decompile yetiyor; jailbreak/root gerekmiyor. Banka credentials'ı hemen değiştiriyor ama testçiden önce kimin bulduğunu bilemeyebilir. Belgeler kimlik bilgisi içerdiği için KVKK'ya göre ihlal bildirimi de gündeme gelebilir. Mobil uygulamanın kodu sunucudaki kod gibi değildir: herkes açıp bakabilir.
 
-**Benzetme:** Mobil uygulama, bir banka şubesinin "müşteriye açılan kapısı" gibidir. Web sitesi şube binası; mobil app ise ATM'ye benzer — son kullanıcının elinde, kontrolünüz dışında bir cihazda çalışır. ATM'nin:
+**Benzetme:** Web sitesi banka şubesiyse mobil uygulama ATM'ye benzer: dışarıda, senin kontrolünde olmayan bir cihazda çalışır. Bu ATM'de:
 
 - **Certificate pinning:** ATM ile banka arasındaki kablodan başka kimse veriyi okuyamaz.
 - **Secure storage:** ATM'nin iç kasası — paralar orada, hırsız açamaz.
@@ -320,17 +324,17 @@ Her güvenlik katmanı tek başına yeterli değil. Bir banka ATM'sinin fiziksel
 - [Kimlik Doğrulama ve Oturum Yönetimi →](/tr/kimlik-dogrulama-ve-yetkilendirme/) — Token, OAuth, PKCE
 - [Diğer Kritik Web Zafiyetleri →](/tr/diger-web-zafiyetleri/) — Mass assignment, misconfig
 - [Kriptografi ve Secret Yönetimi →](/tr/kriptografi-ve-secret-yonetimi/) — Şifreleme, key management
-- [Bulut Güvenliği →](/tr/bulut-guvenligi/) — Mobile backend API güvenliği
-- [Güvenlik Testi ve DevSecOps →](/tr/guvenlik-testi-ve-devsecops/) — MobSF, static analysis
+- [Bulut Güvenliği →](/tr/bulut-guvenligi/) — Uygulamanın arkasındaki sunucuların güvenliği
+- [Güvenlik Testi ve DevSecOps →](/tr/guvenlik-testi-ve-devsecops/) — Statik analiz ve pipeline
 
 {{< accordion question="Mobil app güvenlik testi nasıl yapılır?" id="mobile-test" >}}
 3 aşama: (1) **Statik analiz** — MobSF (Mobile Security Framework), NowSecure, Fortify ile APK/IPA'yı decompile edip kod analizi. Hardcoded secret, zafiyet (vulnerability), misconfig aranır. (2) **Dinamik analiz** — Çalışan app'i Frida, Objection ile hook'layıp runtime'da test. SSL pinning bypass, jailbreak detection bypass denenir. (3) **Penetration test** — Backend API ile birlikte, mobil app + server'ı uçtan uca test. OWASP MASVS checklist'i kullan. Yıllık olarak dış denetim.
 {{< /accordion >}}
 
 {{< accordion question="SSL pinning yapıyorum ama sertifika yenilendi, app bağlanamıyor." id="mobile-pin-rotate" >}}
-Dört önlem: (1) **Backup pin:** Her zaman en az 2 pin tanımla: aktif ve yedek. Yeni sertifikayı yedek anahtarla çıkar. (2) **Public key pin, certificate pin değil:** Public key'in hash (özet)’ini pin'le. Sertifikayı aynı anahtarla yenilersen pin geçerli kalır. Dikkat: bazı otomatik yenileme araçları her seferinde yeni anahtar üretir; aracında anahtarı koruma ayarını aç (certbot'ta `--reuse-key`). (3) **CA pin:** Sunucu anahtarı yerine kullandığın ara CA'nın anahtarını pin'lemek daha az kırılgandır. (4) **İzleme:** Pin hatası oranını takip et, yükselirse acil güncelleme çıkar.
+Dört önlem: (1) **Backup pin:** Her zaman en az 2 pin tanımla: aktif ve yedek. Yeni sertifikayı yedek anahtarla çıkar. (2) **Public key pin, certificate pin değil:** Public key'in özetini (hash) pin'le. Sertifikayı aynı anahtarla yenilersen pin geçerli kalır. Dikkat: bazı otomatik yenileme araçları her seferinde yeni anahtar üretir; aracında anahtarı koruma ayarını aç (certbot'ta `--reuse-key`). (3) **CA pin:** Sunucu anahtarı yerine kullandığın ara CA'nın anahtarını pin'lemek daha az kırılgandır. (4) **İzleme:** Pin hatası oranını takip et, yükselirse acil güncelleme çıkar.
 {{< /accordion >}}
 
 {{< accordion question="Bankacılık app'imizde biometric authentication kullanıyoruz, yeterli mi?" id="mobile-biometric" >}}
-Biometric tek başına yeterli değil. (1) **Biometric anahtar gibi değil,** "evet/hayır" verir. cryptographic key ile birleştir (Keystore'da setUserAuthenticationRequired). (2) **Biometric binding:** Cihazda kayıtlı parmak izi değiştiğinde (yeni parmak eklendi) tekrar parola sor. (3) **Liveness detection:** deepfake/yüz değiştirme sömürüsüne karşı. (4) **Fallback:** Biometric başarısız olursa parola/PIN. (5) **Server-side validation:** Sadece cihazda değil, backend de biometric doğrulamasını onaylasın.
+Biometric tek başına yeterli değil. (1) **Biyometrik kontrol anahtar değildir,** yalnızca "evet" ya da "hayır" der. Onu bir şifreleme anahtarına bağla (Keystore'da setUserAuthenticationRequired). (2) **Biometric binding:** Cihazda kayıtlı parmak izi değiştiğinde (yeni parmak eklendi) tekrar parola sor. (3) **Canlılık kontrolü (liveness detection):** Yüz tanımayı kendin yapıyorsan, örneğin uzaktan hesap açarken, fotoğrafa, maskeye ve deepfake'e karşı işe yarar. (4) **Fallback:** Biometric başarısız olursa parola/PIN. (5) **Sunucuda doğrulama:** Yalnızca cihaza güvenme. Backend, biyometrik kontrolün açtığı anahtarla atılmış imzayı doğrulasın.
 {{< /accordion >}}

@@ -5,15 +5,15 @@ lastmod: 2026-12-23
 hero: '/img/hero/hesap-parola.webp'
 ---
 
-2009'da RockYou adlı sosyal uygulama şirketi 32 milyon kullanıcının parolasını sızdırdı. Parolalar düz metin olarak veritabanında duruyordu. Hiç şifreleme yoktu. Bu sızıntı, dünyanın en büyük parola sözlüğüne kaynak oldu: sızan parolalar, bugün hâlâ brute force (deneme yanılma) saldırılarında kullanılıyor.
+2009'da RockYou adlı sosyal uygulama şirketi 32 milyon kullanıcının parolasını sızdırdı. Parolalar düz metin olarak veritabanında duruyordu. Hiçbir koruma yoktu. Bu sızıntı, dünyanın en yaygın parola listelerinden birine kaynak oldu: o parolalar bugün hâlâ deneme yanılma (brute force) saldırılarında kullanılıyor.
 
-**Özlü kural:** Parola asla düz metin olarak saklanmaz. Hash'lenir, tuzlanır ve yavaş bir algoritmayla işlenir. "Veritabanım güvende" diye düşünme; veritabanı bir gün sızar, o gün elinde ne kalırsa ona bakacaksın.
+**Özlü kural:** Parola asla düz metin olarak saklanmaz. Hash'lenir, tuzlanır ve yavaş bir algoritmayla işlenir. "Veritabanım güvende" diye düşünme; bir gün sızacağını varsay ve hırsızın içinde ne bulacağına bugünden karar ver.
 
 **Hızlı ipucu:** Veritabanındaki parola kolonuna bak. Düz metin veya MD5 görüyorsan, bu gece düzelt.
 
 ## 59.1 Parola Saklama
 
-Parola saklamanın tek doğru yolu vardır: yavaş, tuzlu, parametreli bir hash (özet) fonksiyonu kullanmak. Hızlı algoritmalar (MD5, SHA-1, SHA-256) parola saklamak için YANLIŞ'tır. Neden? Çünkü bu algoritmalar saldırgana saniyede milyarlarca deneme yaptırır. Saldırgan bir GPU (Ekran Kartı İşlemcisi, İng. Graphics Processing Unit) ile saniyede 100 milyar MD5 hash üretebilir. Harf ve rakamdan oluşan 8 karakterlik her parola bir saatten kısa sürede denenir.
+Parola saklamanın tek doğru yolu vardır: yavaş, tuzlu ve maliyeti ayarlanabilen bir hash (özet) fonksiyonu kullanmak. Hızlı algoritmalar (MD5, SHA-1, SHA-256) parola saklamak için YANLIŞ'tır. Neden? Çünkü bu algoritmalar saldırgana saniyede milyarlarca deneme yaptırır. Saldırgan bir GPU (ekran kartı işlemcisi, İng. Graphics Processing Unit) ile saniyede 100 milyar MD5 hash üretebilir. Harf ve rakamdan oluşan 8 karakterlik her parola bir saatten kısa sürede denenir. Sembol eklesen de bir günü bulmaz.
 
 ### Kötü Yaklaşımlar
 
@@ -29,18 +29,18 @@ def save_password_bad_v1(password):
 def save_password_bad_v2(password):
     hashed = hashlib.md5(password.encode()).hexdigest()
     db.execute("INSERT INTO users (password) VALUES (?)", (hashed,))
-    # MD5 saniyede 100 milyar deneme yapilabilir
-    # Rainbow table ile aninda kirilir
+    # MD5 saniyede 100 milyar deneme yapılabilir
+    # Rainbow table ile anında kırılır
 
 # YANLIŞ 3: SHA-256 tuzsuz (hızlı, rainbow table açığı)
 def save_password_bad_v3(password):
     hashed = hashlib.sha256(password.encode()).hexdigest()
     db.execute("INSERT INTO users (password) VALUES (?)", (hashed,))
     # SHA-256 saniyede milyarlarca deneme
-    # Tuz yok, ayni parola ayni hash uretir
+    # Tuz yok, aynı parola aynı hash üretir
 ```
 
-Bu üç yöntem de yanlış çünkü hepsi HIZLI. Parola hash'lemek için hız istemezsin. Tam tersine, yavaş olmasını istersin. Saldırganın her denemesi 0.5 saniye sürerse, 8 karakterlik bir parolayı kırmak binlerce yıl alır.
+Üçü de yanlış. Hash kullanan ikisi bile işe yaramaz, çünkü HIZLI. Parola hash'lerken hız istemezsin, tam tersini istersin. Her deneme saniyenin milyarda biri yerine üçte biri kadar sürerse, 8 karakterlik rastgele parolaların hepsini denemek gerçekçi olmaktan çıkar. "123456" gibi bir parola yine hemen düşer, çünkü ilk denenenlerden biridir. Bu yüzden sızmış parola listelerinde geçen parolaları da kabul etme.
 
 ### Doğru Yaklaşım: bcrypt
 
@@ -48,19 +48,19 @@ Bu üç yöntem de yanlış çünkü hepsi HIZLI. Parola hash'lemek için hız i
 import bcrypt
 
 def hash_password(password: str) -> bytes:
-    """Parolayi bcrypt ile guvenli sekilde hash'le"""
-    # 1. Parolayi bytes'a cevir
+    """Parolayı bcrypt ile güvenli şekilde hash'le"""
+    # 1. Parolayı bytes'a çevir
     password_bytes = password.encode('utf-8')
 
-    # bcrypt en fazla 72 byte isler. Eski surumler fazlasini sessizce keser,
-    # bcrypt 5.0+ ValueError firlatir. Siniri kendin koy, kullaniciya soyle.
+    # bcrypt en fazla 72 byte işler. Eski sürümler fazlasını sessizce keser,
+    # bcrypt 5.0+ ValueError fırlatır. Sınırı kendin koy, kullanıcıya söyle.
     if len(password_bytes) > 72:
         raise ValueError("Parola 72 byte'tan uzun olamaz")
 
-    # 2. bcrypt otomatik olarak tuz (salt) uretir
-    # gensalt(12) icindeki 12, maliyet faktorudur (cost factor)
-    # Her artis, hashleme suresini 2 katina cikarir
-    # 12 = yaklasik 0.3 saniye (varsayılan)
+    # 2. bcrypt otomatik olarak tuz (salt) üretir
+    # gensalt(12) içindeki 12, maliyet faktörüdür (cost factor)
+    # Her artış, hashleme süresini 2 katına çıkarır
+    # 12 = yaklaşık 0.3 saniye (varsayılan)
     salt = bcrypt.gensalt(rounds=12)
     
     # 3. Hash'le
@@ -68,23 +68,23 @@ def hash_password(password: str) -> bytes:
     return hashed
 
 def verify_password(password: str, hashed: bytes) -> bool:
-    """Kullanici girisini dogrula"""
+    """Kullanıcı girişini doğrula"""
     password_bytes = password.encode('utf-8')
     if len(password_bytes) > 72:
         return False
-    # checkpw, hash ve girisi karsilastirir
-    # timing attack'e karsi sabit sureli karsilastirma yapar
+    # checkpw, hash ve girişi karşılaştırır
+    # timing attack'e karşı sabit süreli karşılaştırma yapar
     return bcrypt.checkpw(password_bytes, hashed)
 
-# Kullanim
+# Kullanım
 hashed_pw = hash_password("KullanicininParola123")
 # Veritabanına hashed_pw kaydet
 
-# Giris doğrulama
+# Giriş doğrulama
 if verify_password(input_password, stored_hashed_pw):
-    print("Parola dogru")
+    print("Parola doğru")
 else:
-    print("Parola yanlis")
+    print("Parola yanlış")
 ```
 
 bcrypt'in özelliği: hash'in içinde tuz (salt) gömülüdür. Aynı parola her seferinde farklı hash üretir. Maliyet faktörü (rounds=12) zamanla artırılabilir, böylece donanım geliştikçe güvenlik seviyesi korunur.
@@ -92,15 +92,15 @@ bcrypt'in özelliği: hash'in içinde tuz (salt) gömülüdür. Aynı parola her
 ### Alternatif: Argon2
 
 ```python
-# Argon2, bcrypt'in halefidir, daha modern bir parola hash algoritmasidir
-# 2015 Parola Hashleme Yarismasi kazananidir
+# Argon2, bcrypt'in halefidir, daha modern bir parola hash algoritmasıdır
+# 2015 Parola Hashleme Yarışması kazananıdır
 import argon2
 from argon2 import PasswordHasher
 
 ph = PasswordHasher(
-    time_cost=3,       # Iterasyon sayisi (yuksek = yavas = guvenli)
-    memory_cost=65536, # 64 MB bellek kullanimi (GPU saldirilarini engeller)
-    parallelism=4,     # Es zamanli is parcaçığı sayisi
+    time_cost=3,       # İterasyon sayısı (yüksek = yavaş = güvenli)
+    memory_cost=65536, # 64 MB bellek kullanımı (GPU saldırılarını engeller)
+    parallelism=4,     # Eş zamanlı iş parçacığı sayısı
 )
 
 def hash_password_argon2(password: str) -> str:
@@ -110,9 +110,9 @@ def verify_password_argon2(password: str, hash_str: str) -> bool:
     try:
         return ph.verify(hash_str, password)
     except argon2.exceptions.VerifyMismatchError:
-        return False  # Parola yanlis
+        return False  # Parola yanlış
     except argon2.exceptions.InvalidHashError:
-        return False  # Hash formati bozuk
+        return False  # Hash formatı bozuk
 ```
 
 Argon2, GPU ve ASIC saldırılarına karşı daha dirençli çünkü bellek gereksinimi yüksektir. Saniyede 100 milyar MD5 hesaplayan bir ekran kartı, aynı anda ancak belleğine sığdığı kadar Argon2 hesabı yapabilir; burada her hesap 64 MB ister.
@@ -133,11 +133,15 @@ $hash = password_hash($password, PASSWORD_DEFAULT);
 $ok = password_verify($password, $hash);
 ```
 
+Hangisini seçmeli? Yeni projede Argon2id kullan: bu kütüphanenin varsayılanıdır ve OWASP rehberinin de ilk tercihidir. Sistemin makul bir maliyet faktörüyle bcrypt kullanıyorsa acelen yok.
+
+**Eski hash'lerden nasıl geçersin?** Kullanıcıların giriş yapmasını bekleme. Düz metin parolaları hemen hash'le. Eldeki MD5 veya SHA-1 değerlerini de bugün bcrypt veya Argon2'den geçir ve eski değeri sil. Kullanıcı bir sonraki girişinde parolayı doğruladıktan sonra onu doğrudan yeni algoritmayla hash'leyip kaydet. Eski yedeklerde kalan parolaları unutma. Parolalar bir kez sızdıysa hash'i değiştirmek yetmez, kullanıcılara parolalarını değiştirt.
+
 {{< alert level="critical" >}}
-Hangi algoritmayı kullanırsan kullan, kullanıcının parolasını ASLA loglama, ASLA ekrana yazma, ASLA hata mesajına ekleme. Parola hash'i bile loglanmamalı. Eğer bir hata ayıklama (debug) yapman gerekiyorsa, "parola doğru/yanlış" şeklinde çalış, parolanın kendisini asla yazdırma.
+Hangi algoritmayı kullanırsan kullan, kullanıcının parolasını ASLA loglama, ASLA ekrana yazma, ASLA hata mesajına ekleme. Parola hash'i bile loglanmamalı. Hata ayıklaman (debug) gerekiyorsa "parola doğru/yanlış" yaz, parolanın kendisini asla yazdırma.
 {{< /alert >}}
 
-**Pepper (Biber) kavramı:** Salt her kullanıcı için farklıdır ve hash'in içinde saklanır. Pepper ise tüm kullanıcılar için aynıdır ve veritabanının DIŞINDA, environment variable'da veya bir secret yöneticisinde (Vault, KMS) saklanır. Koda yazılmaz. Saldırgan veritabanını çalsa bile pepper'ı bilemez, bu yüzden hash'leri kıramaz.
+**Pepper (Biber) kavramı:** Salt her kullanıcı için farklıdır ve hash'in içinde saklanır. Pepper ise tüm kullanıcılar için aynıdır ve veritabanının DIŞINDA, environment variable'da veya bir secret yöneticisinde (Vault, KMS) saklanır. Koda yazılmaz. Yalnızca veritabanını çalan saldırganda pepper olmaz, bu yüzden hash'ler üzerinde parola denemeye başlayamaz. Pepper'ı iyi sakla: kaybeder veya değiştirirsen eldeki hash'ler doğrulanamaz.
 
 ```python
 import os
@@ -145,12 +149,12 @@ import hmac
 import hashlib
 import bcrypt
 
-# Pepper uygulamanin environment variable'inda saklanir
-# Veritabanında DEGIL
+# Pepper uygulamanın environment variable'ında saklanır
+# Veritabanında DEĞİL
 PEPPER = os.environ['PASSWORD_PEPPER']  # örneğin: 32 byte rastgele string
 
 def hash_with_pepper(password: str) -> bytes:
-    """Once pepper ile HMAC uygula, sonra bcrypt ile hash'le"""
+    """Önce pepper ile HMAC uygula, sonra bcrypt ile hash'le"""
     # 1. Parola + pepper -> HMAC-SHA256
     peppered = hmac.new(
         PEPPER.encode('utf-8'),
@@ -158,7 +162,7 @@ def hash_with_pepper(password: str) -> bytes:
         hashlib.sha256
     ).hexdigest()
     
-    # 2. Pepper'lanmis degeri bcrypt ile hash'le
+    # 2. Pepper'lanmış değeri bcrypt ile hash'le
     return bcrypt.hashpw(peppered.encode('utf-8'), bcrypt.gensalt(12))
 
 def verify_with_pepper(password: str, hashed: bytes) -> bool:
@@ -171,7 +175,7 @@ def verify_with_pepper(password: str, hashed: bytes) -> bool:
 ```
 
 {{< dodont >}}
-+ bcrypt (rounds=12+) veya Argon2 kullan
++ Argon2id veya bcrypt (rounds=12+) kullan
 + Her kullanıcı için ayrı tuz (salt) kullan
 + Pepper değerini environment variable veya secret yöneticisinde sakla
 + Maliyet faktörünü yıllık gözden geçir, gerekirse artır
@@ -183,7 +187,7 @@ def verify_with_pepper(password: str, hashed: bytes) -> bool:
 
 ## 59.2 Oturum Yönetimi
 
-Kullanıcı giriş yaptı. Şimdi "bu kullanıcı hâlâ giriş yapmış mı?" sorusunu her istekte yanıtlaman gerek. Bunu oturum (session) yönetimi ile yaparsın.
+Kullanıcı giriş yaptı. Şimdi "bu kullanıcının oturumu hâlâ açık mı?" sorusunu her istekte yanıtlaman gerek. Bunu oturum (session) yönetimi ile yaparsın.
 
 ### Güvenli Oturum ID'si Üretimi
 
@@ -191,9 +195,9 @@ Kullanıcı giriş yaptı. Şimdi "bu kullanıcı hâlâ giriş yapmış mı?" s
 import secrets
 
 def generate_session_id() -> str:
-    """ Kriptografik olarak guvenli oturum ID'si uret"""
-    # secrets module, random'dan farkli olarak
-    # isletim sisteminin entropy kaynagini kullanir
+    """ Kriptografik olarak güvenli oturum ID'si üret"""
+    # secrets module, random'dan farklı olarak
+    # işletim sisteminin entropy kaynağını kullanır
     # 32 byte = 256 bit = 43 karakterlik URL-safe string
     return secrets.token_urlsafe(32)
 
@@ -201,8 +205,8 @@ def generate_session_id() -> str:
 import random
 bad_id = str(random.randint(100000, 999999))  # Tahmin edilebilir!
 
-# uuid4 rastgeledir ama 122 bit tasir ve sir olmak icin tasarlanmamistir.
-# Oturum ID'si icin secrets kullan.
+# uuid4 rastgeledir ama 122 bit taşır ve sır olmak için tasarlanmamıştır.
+# Oturum ID'si için secrets kullan.
 ```
 
 ### Güvenli Cookie Ayarları
@@ -219,15 +223,15 @@ def login():
     session_id = generate_session_id()
     save_session(session_id, user_id)
     
-    response = make_response("Giris basarili")
+    response = make_response("Giriş başarılı")
     response.set_cookie(
         'session_id',
         session_id,
-        httponly=True,       # JavaScript erisemez (XSS korumasi)
-        secure=True,         # Sadece HTTPS uzerinden gonderilir
-        samesite='Lax',      # CSRF korumasi
+        httponly=True,       # JavaScript erişemez (XSS koruması)
+        secure=True,         # Sadece HTTPS üzerinden gönderilir
+        samesite='Lax',      # CSRF koruması
         max_age=3600,        # 1 saat sonra cookie biter
-        path='/',            # Tum site gecerli
+        path='/',            # Tüm site geçerli
     )
     return response
 ```
@@ -239,21 +243,23 @@ def login():
 | `SameSite=Lax` | Başka siteden gelen POST ve gömülü isteklerde cookie gitmez (linke tıklamada gider) | CSRF'ye karşı ek koruma sağlar |
 | `max_age` | Cookie'nin ömrü | Sonsuz oturum riskini azaltır |
 
+`max_age` kuralını tarayıcı uygular, ama cookie'yi çalan saldırgan senin tarayıcını kullanmaz. Süreyi sunucuda da kontrol et. Kullanıcı çıkış yapınca oturumu sunucudan sil.
+
 {{< alert level="warning" >}}
-Oturum timeout'ı iki türdür: mutlak (absolute) ve atıl (idle). Mutlak timeout, kullanıcı ne kadar aktif olursa olsun X saat sonra otomatik çıkar (örneğin 8 saat). Atıl timeout, kullanıcı X dakika işlem yapmazsa çıkar. Kritik uygulamalarda ikisini birlikte kullan: örneğin 15 dk atıl + 8 saat mutlak.
+Oturumun iki tür zaman aşımı (timeout) vardır: mutlak (absolute) ve atıl (idle). Mutlak olan, kullanıcı ne kadar aktif olursa olsun belli bir süre sonra oturumu kapatır (örneğin 8 saat). Atıl olan, kullanıcı bir süre işlem yapmazsa kapatır. Kritik uygulamalarda ikisini birlikte kullan: örneğin 15 dk atıl + 8 saat mutlak.
 {{< /alert >}}
 
 **Oturum sabitleme (session fixation) saldırısı:** Saldırgan, kullanıcıya kendi belirlediği bir oturum ID'si verir (örneğin URL ile). Kullanıcı bu ID ile giriş yapar. Saldırgan aynı ID'yi kullanarak kullanıcı hesabına girer.
 
 ```python
 def login_secure(user_id):
-    # ESKI oturum ID'sini hemen Invalidate et
+    # ESKİ oturum ID'sini hemen geçersiz kıl
     old_session = request.cookies.get('session_id')
     if old_session:
         delete_session(old_session)
     
-    # HER ZAMAN yeni oturum ID'si uret
-    # Giris sirasinda oturum ID değişmezse, fixation açığı var demektir
+    # HER ZAMAN yeni oturum ID'si üret
+    # Giriş sırasında oturum ID değişmezse, fixation açığı var demektir
     new_session_id = generate_session_id()
     save_session(new_session_id, user_id)
     return new_session_id
@@ -261,7 +267,7 @@ def login_secure(user_id):
 
 ## 59.3 JWT (JSON Web Token) Güvenliği
 
-JWT (JSON Web Token), oturum bilgilerini JSON olarak taşıyan, dijital imzalı (digital signature) bir tokendır. Tarayıcıdan sunucuya her istekte gönderilir. Oturum bilgisi sunucuda değil, token'ın içinde taşınır (stateless).
+JWT (JSON Web Token), oturum bilgilerini JSON olarak taşıyan, dijital imzalı (digital signature) bir token'dır. Tarayıcıdan sunucuya her istekte gönderilir. Oturum bilgisi sunucuda değil, token'ın içinde taşınır (stateless).
 
 JWT üç bölümden oluşur: `header.payload.signature`
 
@@ -277,22 +283,22 @@ import jwt
 import datetime
 import os
 
-SECRET_KEY = os.environ['JWT_SECRET']  # Cok uzun, rastgele bir anahtar
+SECRET_KEY = os.environ['JWT_SECRET']  # Çok uzun, rastgele bir anahtar
 
 def create_jwt(user_id: int) -> str:
-    """Giris yapmis kullanici icin JWT uret"""
+    """Giriş yapmış kullanıcı için JWT üret"""
     payload = {
         'user_id': user_id,
-        'iat': datetime.datetime.now(datetime.timezone.utc),  # Olusturma zamani
+        'iat': datetime.datetime.now(datetime.timezone.utc),  # Oluşturma zamanı
         'exp': datetime.datetime.now(datetime.timezone.utc) + datetime.timedelta(minutes=15),
-        'iss': 'myapp',  # Token'i kim yayinladi
-        'aud': 'myapp-users',  # Token kimin icin
+        'iss': 'myapp',  # Token'ı kim yayınladı
+        'aud': 'myapp-users',  # Token kimin için
     }
     # HS256 ile imzala
     return jwt.encode(payload, SECRET_KEY, algorithm='HS256')
 
 def verify_jwt(token: str) -> dict:
-    """Token'i dogrula ve payload'u dondur"""
+    """Token'ı doğrula ve payload'u döndür"""
     try:
         payload = jwt.decode(
             token,
@@ -303,20 +309,20 @@ def verify_jwt(token: str) -> dict:
         )
         return payload
     except jwt.ExpiredSignatureError:
-        raise Exception("Token suresi dolmus")
+        raise Exception("Token süresi dolmuş")
     except jwt.InvalidTokenError:
-        raise Exception("Gecersiz token")
+        raise Exception("Geçersiz token")
 ```
 
 ### Kritik Güvenlik Açıkları
 
-**1. `alg: none` açığı:** En tehlikeli JWT açığı. Saldırgan token'ın header'ını `{"alg": "none"}` olarak değiştirir. Zayıf implementasyonlar imzayı kontrol etmeden token'ı kabul eder.
+**1. `alg: none` açığı:** En tehlikeli JWT açığı. Saldırgan token'ın header'ını `{"alg": "none"}` olarak değiştirir. Zayıf uygulamalar imzayı kontrol etmeden token'ı kabul eder.
 
 ```python
-# KÖTÜ: imza kontrolunu tamamen kapatir (sahte token kabul edilir)
-payload = jwt.decode(token, options={"verify_signature": False})  # ASLA boyle yapma!
+# KÖTÜ: imza kontrolünü tamamen kapatır (sahte token kabul edilir)
+payload = jwt.decode(token, options={"verify_signature": False})  # ASLA böyle yapma!
 
-# İYİ: sadece HS256 kabul eder, issuer ve audience'i da dogrular
+# İYİ: sadece HS256 kabul eder, issuer ve audience'ı da doğrular
 payload = jwt.decode(token, SECRET_KEY, algorithms=['HS256'],
                      issuer='myapp', audience='myapp-users')
 # algorithms parametresi ZORUNLU, eksik olamaz
@@ -324,15 +330,15 @@ payload = jwt.decode(token, SECRET_KEY, algorithms=['HS256'],
 
 **2. Symmetric vs Asymmetric karışıklığı:** Sunucu RS256 (asymmetric) bekliyor ama algoritmayı token'ın header'ından okuyorsa, saldırgan header'ı HS256 (symmetric) yapar ve token'ı herkese açık public key ile imzalar. Sunucu aynı public key'i HMAC (Anahtarlı Özet Doğrulama Kodu, İng. Hash-based Message Authentication Code) anahtarı sanıp imzayı geçerli bulur. Çözüm: `algorithms` listesine sadece beklediğin tek algoritmayı yaz.
 
-**3. Hassas veri payload'da:** JWT payload Base64 ile encode edilir, şifrelenmez. "password", "credit_card" gibi verileri payload'a KOYMA. Token herkes tarafından okunabilir.
+**3. Hassas veri payload'da:** JWT payload Base64 ile encode edilir, şifrelenmez. "password", "credit_card" gibi verileri payload'a KOYMA. Token'ı eline geçiren herkes içini okur.
 
 {{< alert level="warning" >}}
-JWT iptal edilemez. Bir token yayınladığında, süresi dolana kadar geçerlidir. Kullanıcı "çıkış yap" dediğinde, tarayıcı token'ı siler ama token hâlâ geçerlidir. Çalındıysa saldırgan süresi dolana kadar kullanabilir. Çözüm: kısa süreli access token (15 dk) + uzun süreli refresh token (7 gün). Refresh token'ı veritabanında tut, iptal edebilirsin.
+JWT tek başına iptal edilemez. Bir token yayınladığında, süresi dolana kadar geçerlidir. Kullanıcı "çıkış yap" dediğinde, tarayıcı token'ı siler ama token hâlâ geçerlidir. Çalındıysa saldırgan süresi dolana kadar kullanabilir. Çözüm: kısa süreli access token (15 dk) + uzun süreli refresh token (7 gün). Refresh token'ı veritabanında hash'leyerek tut ki iptal edebilesin.
 {{< /alert >}}
 
 ## 59.4 OAuth 2.0 ve OIDC
 
-OAuth 2.0, bir uygulamanın başka bir uygulamada senin adına işlem yapmasına izin veren bir yetki protokolüdür. "Bu uygulamaya kendi adına tweet atma izni veriyor musun?" mantığı. OIDC (OpenID Connect), OAuth 2.0'ın üzerine inşa edilmiş bir kimlik doğrulama katmanıdır.
+OAuth 2.0, bir uygulamanın başka bir uygulamada senin adına işlem yapmasına izin veren bir yetki protokolüdür. "Bu uygulamanın senin adına paylaşım yapmasına izin veriyor musun?" ekranını düşün. OIDC (OpenID Connect), OAuth 2.0'ın üzerine kurulu bir kimlik doğrulama katmanıdır. "... ile giriş yap" düğmelerinin çoğunun arkasında o vardır.
 
 En yaygın akış: Authorization Code Flow + PKCE
 
@@ -346,7 +352,7 @@ from urllib.parse import urlencode
 
 import requests
 
-# 1. state ve PKCE degerlerini uret, kullanicinin oturumunda sakla
+# 1. state ve PKCE değerlerini üret, kullanıcının oturumunda sakla
 state = secrets.token_urlsafe(32)
 pkce_verifier = secrets.token_urlsafe(64)
 digest = hashlib.sha256(pkce_verifier.encode()).digest()
@@ -354,24 +360,24 @@ pkce_challenge = base64.urlsafe_b64encode(digest).rstrip(b'=').decode()
 session['oauth_state'] = state
 session['pkce_verifier'] = pkce_verifier
 
-# 2. Kullaniciyi yetki sunucusuna yonlendir
+# 2. Kullanıcıyı yetki sunucusuna yönlendir
 auth_url = "https://auth.example.com/authorize?" + urlencode({
     "response_type": "code",
     "client_id": CLIENT_ID,
     "redirect_uri": REDIRECT_URI,
     "scope": "openid profile email",
-    "state": state,                    # CSRF korumasi
+    "state": state,                    # CSRF koruması
     "code_challenge": pkce_challenge,  # PKCE
-    "code_challenge_method": "S256",   # Yazmazsan "plain" sayilir!
+    "code_challenge_method": "S256",   # Yazmazsan "plain" sayılır!
 })
-# Tarayici auth_url'e yonlenir
+# Tarayıcı auth_url'e yönlenir
 
-# 3. Yetki sunucusu kod ile geri doner
+# 3. Yetki sunucusu kod ile geri döner
 # https://app.example.com/callback?code=xyz123&state=xxx
 expected = session.pop('oauth_state', None)
 received = request.args.get('state', '')
 if not expected or not hmac.compare_digest(expected.encode(), received.encode()):
-    abort(400, "state uyusmuyor")
+    abort(400, "state uyuşmuyor")
 
 # 4. Kodu access token ile takas et
 response = requests.post("https://auth.example.com/token", data={
@@ -388,7 +394,7 @@ access_token = response.json()["access_token"]
 **PKCE (Proof Key for Code Exchange):** Mobil ve tek sayfa uygulamalarında client_secret güvenli saklanamaz. PKCE, her yetki isteği için dinamik bir secret üretir. OAuth güvenlik rehberi RFC 9700 (Ocak 2025), mobil ve tek sayfa uygulamaları gibi public client'larda PKCE'yi zorunlu tutar, sunucu tarafındaki confidential client'larda önerir. Sen hepsinde kullan.
 
 {{< accordion question="Implicit flow neden önerilmiyor?" id="implicit-flow" >}}
-Eski OAuth 2.0 uygulamalarında "implicit flow" kullanılırdı. Bu akışta access token doğrudan URL fragment'ında (`#access_token=...`) gönderilir. Sorun: token tarayıcı geçmişinde kalır, JavaScript'e sızar, loglanabilir. Modern uygulamalarda implicit flow yerine authorization code flow + PKCE kullanılır. Token URL'de taşınmaz, ayrı bir POST isteğiyle alınır.
+Eski OAuth 2.0 uygulamalarında "implicit flow" kullanılırdı. Bu akışta access token doğrudan URL fragment'ında (`#access_token=...`) gönderilir. Sorun: token tarayıcı geçmişinde kalabilir, sayfadaki başka betiklere sızabilir, loglara düşebilir. Modern uygulamalarda implicit flow yerine authorization code flow + PKCE kullanılır. Token URL'de taşınmaz, ayrı bir POST isteğiyle alınır.
 {{< /accordion >}}
 
 ## 59.5 MFA (Çok Faktörlü Doğrulama, İng. Multi-Factor Authentication) Mimarisi
@@ -396,7 +402,7 @@ Eski OAuth 2.0 uygulamalarında "implicit flow" kullanılırdı. Bu akışta acc
 Multi-Factor Authentication (MFA), kullanıcının kim olduğunu kanıtlamak için iki veya daha fazla faktör ister. Faktörler:
 
 - **Bildiği bir şey** (parola, PIN)
-- **Sahip olduğu bir şey** (telefon, hardware token)
+- **Sahip olduğu bir şey** (telefon, donanım anahtarı)
 - **Olduğu bir şey** (parmak izi, yüz tanıma)
 
 ### TOTP (Time-based One-Time Password)
@@ -405,58 +411,58 @@ Multi-Factor Authentication (MFA), kullanıcının kim olduğunu kanıtlamak iç
 import time
 import pyotp
 
-# 1. Kullanici icin benzersiz secret uret
+# 1. Kullanıcı için benzersiz secret üret
 secret = pyotp.random_base32()  # 32 karakter base32
-# Bu secret'i SIFRELEYEREK kullanici ile birlikte sakla (hash'leme: geri okuman gerekir)
-# Kullaniciya QR kod olarak goster (Google Authenticator ile tara)
+# Bu secret'i ŞİFRELEYEREK kullanıcı ile birlikte sakla (hash'leme: geri okuman gerekir)
+# Kullanıcıya QR kod olarak göster (Google Authenticator ile tara)
 
-# 2. 6 haneli kod uret (30 saniyede bir degisir)
+# 2. 6 haneli kod üret (30 saniyede bir değişir)
 totp = pyotp.TOTP(secret)
 current_code = totp.now()  # örneğin: "123456"
 
-# 3. Giris sirasinda kullanicinin girdigi kodu dogrula
+# 3. Giriş sırasında kullanıcının girdiği kodu doğrula
 user_code = request.form['mfa_code']
 step = int(time.time()) // 30
-# Ayni zaman diliminde ikinci girisi reddet: calinan kod tekrar kullanilamasin
+# Aynı zaman diliminde ikinci girişi reddet: çalınan kod tekrar kullanılamasın
 if totp.verify(user_code) and user.last_totp_step != step:
-    user.last_totp_step = step  # veritabanina kaydet
-    print("MFA dogrulandi")
+    user.last_totp_step = step  # veritabanına kaydet
+    print("MFA doğrulandı")
 else:
-    print("Yanlis kod")
-    # Burada rate limiting yap: 3 yanlistan sonra kilitle
+    print("Yanlış kod")
+    # Burada rate limiting yap: 3 yanlıştan sonra kilitle
 ```
 
-**Backup codes:** Telefonunu kaybeden kullanıcı hesaba giremez. Bunun için kayıt sırasında tek kullanımlık yedek kodlar üret ve kullanıcıya yazdır:
+**Backup codes:** Telefonunu kaybeden kullanıcı hesaba giremez. Bunun için kayıt sırasında tek kullanımlık yedek kodlar üret ve kullanıcıdan bunları yazdırmasını veya güvenli bir yere kaydetmesini iste:
 
 ```python
 import secrets
 
 def generate_backup_codes(count=10) -> list:
-    """Tek kullanimlik yedek kodlar uret"""
+    """Tek kullanımlık yedek kodlar üret"""
     codes = []
     for _ in range(count):
-        # Her kod 16 haneli, tire ile ayrik (örneğin: A1B2-C3D4-E5F6-0789)
+        # Her kod 16 haneli, tire ile ayrık (örneğin: A1B2-C3D4-E5F6-0789)
         raw = secrets.token_hex(8).upper()
         formatted = '-'.join([raw[i:i+4] for i in range(0, 16, 4)])
         codes.append(formatted)
-    # Kullaniciya bir kez goster. Veritabanina hash'leyerek yaz, kullanilani sil.
+    # Kullanıcıya bir kez göster. Veritabanına hash'leyerek yaz, kullanılanı sil.
     return codes
 ```
 
 {{< alert level="tip" >}}
-MFA uygularken rate limiting şarttır. 6 haneli bir TOTP kodunun yalnızca 1.000.000 kombinasyonu vardır. Sınırsız denemeye izin verirsen, otomatik bir araç er ya da geç geçerli kodu tutturur. Çözüm: 3 yanlış denemeden sonra hesabı 15 dakika kilitle veya denemeler arası 1 saniye bekleme süresi koy.
+MFA uygularken rate limiting şarttır. 6 haneli bir TOTP kodunun yalnızca 1.000.000 kombinasyonu vardır. Sınırsız denemeye izin verirsen, otomatik bir araç er ya da geç geçerli kodu tutturur. Çözüm: 3 yanlış denemeden sonra kod girişini 15 dakika kilitle veya her denemede bekleme süresini uzat. Kullanıcıya da haber ver: kod ekranına kadar gelen kişi parolayı zaten biliyor demektir.
 {{< /alert >}}
 
 {{< scenario label="Senaryo: JWT Token Çalındı" >}}
-Bir kullanıcının JWT token'ı XSS (Siteler Arası Betik Çalıştırma, İng. Cross-Site Scripting) açığı ile çalındı. Saldırgan bu token'ı kullanarak API'ye (Uygulama Programlama Arayüzü, İng. Application Programming Interface) istek gönderiyor. JWT stateless olduğu için sunucu token'ın çalındığını bilemez. Token'ın süresi 1 saat. Bu 1 saat boyunca saldırgan istediği işlemi yapabilir. Çözüm: access token süresini kısa tut (15 dakika). Daha uzun süreli oturum için refresh token kullan ve refresh token'ı veritabanında tut. Çalınma şüphesi olduğunda refresh token'ı veritabanından sil, kullanıcı yeniden giriş yapmak zorunda kalsın.
+Bir kullanıcının JWT token'ı XSS (Siteler Arası Betik Çalıştırma, İng. Cross-Site Scripting) açığı ile çalındı. Saldırgan bu token'ı kullanarak API'ye (Uygulama Programlama Arayüzü, İng. Application Programming Interface) istek gönderiyor. JWT stateless olduğu için sunucu token'ın çalındığını bilemez. Token'ın süresi 1 saat. Bu 1 saat boyunca saldırgan istediği işlemi yapabilir. Çözüm: access token süresini kısa tut (15 dakika). Daha uzun süreli oturum için refresh token kullan ve refresh token'ı veritabanında tut. Çalınma şüphesi olduğunda refresh token'ı veritabanından sil. Kullanıcı yeniden giriş yapar, saldırgan da access token'ın süresi dolunca dışarıda kalır.
 {{< /scenario >}}
 
 {{< accordion question="SMS tabanlı MFA neden önerilmiyor?" id="sms-mfa" >}}
-SMS ile gönderilen doğrulama kodu, SIM swap saldırısına açıktır. Saldırgan telefon sağlayıcısını kandırıp kullanıcının numarasını kendi SIM kartına aktarır. Artık doğrulama SMS'leri saldırgana gider. Ayrıca SMS uçtan uca şifreli değildir ve operatörler arası sinyalleşme ağındaki (SS7) açıklarla ele geçirilebilir. NIST (ABD Ulusal Standartlar ve Teknoloji Enstitüsü, İng. National Institute of Standards and Technology), SMS tabanlı MFA'yı "kısıtlı kullanım" kategorisine aldı. TOTP (Google Authenticator) veya hardware token (YubiKey) daha güvenlidir. Kullanıcının başka seçeneği yoksa SMS, hiç MFA olmamasından iyidir.
+SMS ile gönderilen doğrulama kodu, SIM swap saldırısına açıktır. Saldırgan telefon sağlayıcısını kandırıp kullanıcının numarasını kendi SIM kartına aktarır. Artık doğrulama SMS'leri saldırgana gider. Ayrıca SMS uçtan uca şifreli değildir ve operatörler arası sinyalleşme ağındaki (SS7) açıklarla ele geçirilebilir. NIST (ABD Ulusal Standartlar ve Teknoloji Enstitüsü, İng. National Institute of Standards and Technology), SMS tabanlı MFA'yı "kısıtlı kullanım" kategorisine aldı. Kimlik doğrulayıcı uygulama (TOTP) daha güvenlidir. Passkey veya YubiKey gibi bir donanım anahtarı ondan da güvenlidir, çünkü oltalamaya dayanır: TOTP kodu sahte siteye yazılabilir, passkey yazılamaz. Kullanıcının başka seçeneği yoksa SMS, hiç MFA olmamasından iyidir.
 {{< /accordion >}}
 
 {{< checklist title="Kimlik Doğrulama Güvenlik Kontrol Listesi" >}}
-- Parolalar bcrypt (rounds=12+) veya Argon2 ile hash'leniyor
+- Parolalar Argon2id veya bcrypt (rounds=12+) ile hash'leniyor
 - Her kullanıcı için ayrı salt + pepper kullanılıyor
 - Oturum ID'leri secrets.token_urlsafe ile üretiliyor
 - Cookie'lerde HttpOnly + Secure + SameSite bayrakları açık
@@ -464,48 +470,49 @@ SMS ile gönderilen doğrulama kodu, SIM swap saldırısına açıktır. Saldır
 - JWT'de algorithms parametresi zorunlu, alg:none kabul edilmiyor
 - JWT payload'da hassas veri yok
 - Access token kısa (15 dk), refresh token veritabanında
-- MFA için TOTP kullanılıyor, rate limiting açık
+- MFA var (passkey veya TOTP), rate limiting açık
 - Backup codes üretiliyor ve tek kullanımlık
 {{< /checklist >}}
 
-**Gerçek olay:** 2012'de LinkedIn sızdırıldı; 2016'da 160 milyondan fazla hesabın etkilendiği ortaya çıktı. Parolalar SHA-1 ile hash'lenmişti ama tuzsuz (unsalted). Saldırganlar, hazır tablolarla milyonlarca parolayı kırdı. Sonuç: parolalar darknet'te satıldı, kullanıcıların diğer hesapları da ele geçirildi. Ders: hash yetmez, tuz (salt) ve yavaş algoritma şarttır.
+**Gerçek olay:** 2012'de LinkedIn'den parolalar sızdı. İlk başta yaklaşık 6,5 milyon hash ortaya çıktı, 2016'da ise 160 milyondan fazla hesabın etkilendiği anlaşıldı. Parolalar SHA-1 ile hash'lenmişti ama tuzsuz (unsalted). Saldırganlar milyonlarca parolayı kolayca kırdı. Veriler yeraltı pazarlarında satıldı, aynı parolayı başka yerde kullananlar orada da riske girdi. Ders: hash yetmez, tuz (salt) ve yavaş algoritma şarttır.
 
 **Benzetme:** Kimlik doğrulama, bir binanın kapısındaki güvenlik görevlisidir. Parolanı söylersin, içeri alır. Oturum yönetimi, içeride dolaşırken "hâlâ sen misin?" diye biletini kontrol eden görevlidir. JWT ise mühürlü bir bilettir: görevli her seferinde mühre ve son kullanma saatine bakar, ama "bu bilet iptal edildi mi?" diye listeye bakmaz. Bilet çalınırsa, süresi dolana kadar başkası senin yerine gezer.
 
 ## 59.6 Passkeys ve WebAuthn — Parola Sonrası
 
-Parolaların temel sorunu: insanlar kötü seçer, yeniden kullanır, sosyal mühendislik (social engineering) ile verir. Çözüm: **parolayı tamamen kaldır**. Passkeys (Apple, Google, Microsoft tarafından 2022'den beri destekleniyor) bu yaklaşımı temsil eder.
+Parolaların temel sorunu: insanlar kötü seçer, yeniden kullanır, dolandırıcıya kendi eliyle verir. Çözüm: **parolayı tamamen kaldır**. Apple, Google ve Microsoft'un 2022'de birlikte destek sözü verdiği passkey (geçiş anahtarı) tam olarak bunu yapar.
 
 **Passkey nasıl çalışır?**
 
-Passkey, cihazınızda saklanan kriptografik bir anahtardır. İki parça:
-- **Public key:** Sunucuda saklanır
-- **Private key:** Cihazınızda (Secure Enclave / TPM / Trusted Platform Module) güvende
+Passkey bir kriptografik anahtar çiftidir:
+- **Açık anahtar (public key):** Sunucuda saklanır
+- **Özel anahtar (private key):** Cihazında veya parola yöneticinde durur. Onu Secure Enclave ya da TPM (Trusted Platform Module) gibi bir donanım veya uçtan uca şifreleme korur
 
 Giriş yaparken:
-1. Sunucu size bir challenge gönderir
-2. Cihazınız, private key ile challenge'ı imzalar (Face ID, Touch ID, ekran kilidi ile)
-3. Sunucu, public key ile imzayı doğrular
-4. Private key siteye hiçbir zaman gönderilmez. Senkronize passkey'ler cihazların arasında uçtan uca şifreli taşınır, donanım anahtarındaki (hardware security key) ise anahtardan çıkmaz
+1. Sunucu sana rastgele bir değer (challenge) gönderir
+2. Yüzünle, parmak izinle veya ekran kilidiyle onay verirsin, cihazın bu değeri özel anahtarla imzalar
+3. Sunucu imzayı açık anahtarla doğrular
+4. Özel anahtar sunucuya hiçbir zaman gönderilmez
 
 **Avantajları:**
 
-- **Phishing (oltalama)-proof:** Passkey, domaine bağlıdır. Sahte `g00gle.com` sitesinde Google passkey çalışmaz.
-- **Veri ihlali (data breach) etkisi yok:** Sunucuda sadece public key var; çalınsa bile işe yaramaz.
-- **Kullanıcı dostu:** Parola hatırlama yok, Face ID/Touch ID ile saniyeler sürer.
-- **Senkronize:** Apple iCloud Keychain / Google Password Manager ile cihazlar arası senkron.
-- **Çapraz platform:** 2023'ten beri Apple-Android-Google arasında QR ile geçiş.
+- **Oltalamaya (phishing) dayanıklı:** Passkey alan adına bağlıdır. Google passkey'in sahte `g00gle.com` sitesinde çalışmaz.
+- **Sızıntıda çalınacak şey az:** Sunucuda yalnızca açık anahtar var, hırsızın işine yaramaz.
+- **Kullanımı kolay:** Hatırlanacak parola yok, giriş saniyeler sürer.
+- **Senkronize:** Apple iCloud Anahtar Zinciri, Google Şifre Yöneticisi ve birçok parola yöneticisi passkey'leri cihazların arasında taşır. Donanım anahtarındaki (hardware security key) passkey ise o anahtardan çıkmaz.
+- **Farklı markalar arasında çalışır:** Telefonundaki passkey ile, QR kod okutarak başka marka bir bilgisayarda giriş yapabilirsin.
 
 **Dezavantajları:**
 
-- Cihaz kaybı riski (ama yedekleme ve hesap kurtarma mekanizmaları var)
-- Eski sistemler desteklemeyebilir (legacy)
-- Bazı kullanıcılar hâlâ parola alışkanlığından kurtulamadı
+- Cihazını kaybetme riski var (senkronizasyon, ikinci bir passkey ve hesap kurtarma bunu azaltır)
+- Eski sistemler desteklemeyebilir
+- Bazı kullanıcılar parola alışkanlığını kolay bırakamaz
+- Zayıf halka hesap kurtarma olur: "passkey'imi kaybettim" yolu bir SMS koduna çıkıyorsa saldırgan oraya gider
 
 **WebAuthn (W3C standardı):**
 
 ```javascript
-// Tarayıcı API — passkey oluşturma
+// Tarayıcı API: passkey oluşturma
 const credential = await navigator.credentials.create({
   publicKey: {
     challenge: new Uint8Array([/* sunucudan gelen random */]),
@@ -526,7 +533,7 @@ const credential = await navigator.credentials.create({
   }
 });
 
-// Giriş — passkey kullanma
+// Giriş: passkey kullanma
 const assertion = await navigator.credentials.get({
   publicKey: {
     challenge: new Uint8Array([/* yeni random */]),
@@ -539,13 +546,13 @@ const assertion = await navigator.credentials.get({
 // doğrulamalı. Bunu elle yazma: simplewebauthn veya py_webauthn gibi bir kütüphane kullan.
 ```
 
-**Migration stratejisi:**
+**Geçiş stratejisi:**
 
-Mevcut parola sisteminize Passkey'i ek seçenek olarak sunun. Kullanıcı kendisi geçiş yapsın. Zorunlu geçiş = kullanıcı kaybı. Google, Apple, Microsoft bunu yapıyor — yan yana yaşama dönemi.
+Passkey'i mevcut parolanın yanında ek seçenek olarak sun, kullanıcı hazır olunca geçsin. Herkesi bir günde zorlarsan kullanıcı kaybedersin. Google, Apple ve Microsoft da ikisini yan yana yürüttü. Passkey'i doğru anda öner, örneğin başarılı bir girişin hemen ardından.
 
 **Kurumsal geçiş:**
 
-Zero Trust mimarisinde Passkeys çok değerli: MFA + phishing-proof + user-friendly. [Zero Trust Mimarisi →](/tr/zero-trust-mimarisi/) bölümünde Passkeys'i "identity" sütunu olarak konumlandırdık.
+Passkey, Zero Trust mimarisine iyi oturur: çok faktörlüdür, oltalamaya dayanır ve kullanımı kolaydır. [Zero Trust Mimarisi](/tr/zero-trust-mimarisi/) bölümünde onu "kimlik" (identity) sütununda ele alıyoruz.
 
 ## İlgili Bölümler
 

@@ -37,7 +37,7 @@ Is it really that easy? Yes. Every day, people skip that one second of doubt and
 ## 9.3 The "Can You Send Me the Code?" Scam
 
 - **Scenario:** "I sent my code to your number by mistake, can you read it to me?" or "I'm verifying my account, forward me the code you just got."
-- **Rule:** Never tell anyone a verification code that arrives on your phone. Even if the message comes from someone you know, their account may already be stolen. If you give away the code, you give away your own account.
+- **Rule:** Never tell anyone a verification code that arrives on your phone. Even if the message comes from someone you know, their account may already be stolen. If you give away the code, you give away your own account. Already did? Go straight to [Hacked Account: Emergency Protocol](/en/hacked-account-recovery/).
 
 {{< alert level="warning" >}}
 If someone asks you for a code that just arrived on your phone, stop. That code was probably sent because someone is trying to take over your account. Never share verification codes with anyone.

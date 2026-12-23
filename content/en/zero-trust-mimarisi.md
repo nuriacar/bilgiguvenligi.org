@@ -163,7 +163,7 @@ Zero trust is like a hotel. The lobby is open to all, but every room key is diff
 - [Cloud Security](/en/cloud-security/): zero trust in the cloud
 
 {{< accordion question="How long does the move to zero trust take?" id="zt-duration" >}}
-Plan in years, not months. Reaching full maturity often takes three to five years, depending on size and on how much legacy technology you have. A typical roadmap: Year 1: SSO, MFA and a device inventory. Year 2: critical applications move to ZTNA and microsegmentation begins. Year 3: mTLS between services, policy automation. Years 4 and 5: the entire network, the old VPN goes, continuous monitoring. The first tangible gains, such as MFA against phishing, can arrive within the first three to six months.
+Plan in years, not months. Reaching full maturity often takes three to five years, depending on size and on how much legacy technology you have. A typical roadmap: Year 1: SSO, MFA and a device inventory. Year 2: critical applications move to ZTNA and microsegmentation begins. Year 3: mTLS between services, policy automation. Years 4 and 5: the entire network, the old VPN goes or shrinks to a small area, continuous monitoring. The first tangible gains, such as MFA against phishing, can arrive within the first three to six months.
 {{< /accordion >}}
 
 {{< accordion question="Our budget is small. Where should we start?" id="zt-budget" >}}

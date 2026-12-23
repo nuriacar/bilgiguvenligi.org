@@ -35,7 +35,7 @@ Bu saldırıyı yapmak özel bir bilgi gerektirmez. İnternetten indirilebilen �
 - **Yapma:** "Parola var diye güvenli" deme. Kafedeki parolalı ağ da aynı riski taşır. Parola herkese dağıtılıyorsa ağ açık sayılır.
 
 {{< accordion question="Mobil verim bitti, ne yapmalıyım?" id="faq-mobil-veri" >}}
-Telefonunda veri tasarrufu aç. Gereksiz uygulamaları arka planda kapat. Video izlemekten kaç. Yalnızca mesajlaşma için kullan. Şarjın da bitebilir: yanında taşınabilir şarj cihazı (powerbank) bulundur. Yine de açık Wi-Fi kullanma. Gerekirse mesajlaşmayı ertele, güvenli bir ağa ulaşana kadar bekle.
+Telefonunda veri tasarrufu aç. Gereksiz uygulamaları arka planda kapat. Video izleme, kalan veriyi mesajlaşmaya ayır. Şarjın da bitebilir: yanında taşınabilir şarj cihazı (powerbank) bulundur. Yine de açık Wi-Fi kullanma. Güvendiğin birinden telefonunun internetini paylaşmasını (hotspot) iste. Acelesi olmayan işi güvenli bir ağa ulaşana kadar ertele.
 {{< /accordion >}}
 
 ## 17.2 Telefonu Sahipsiz Bırakma
@@ -64,9 +64,10 @@ Fotoğraf çekmen gerekiyorsa, yalnızca genel ortamı çek. Yüzler, pusulalar,
 
 - **Kural:** Kaynağından emin olmadığın hiçbir karekod (QR kod) tarama. Sahte karekodlar seni oltalama (phishing) sayfasına veya casus yazılım (spyware) indirme linkine yönlendirebilir.
 - **Yap:** Karekod taradığında açılan İnternet adresini oku. Tanıdık bir adres değilse girme.
-- **Yapma:** Telefonun kamerası otomatik link açıyorsa, ayarlardan "Otomatik aç" özelliğini kapat. Önce adresi gör, sonra karar ver.
+- **Yap:** Orijinal kodun üstüne sonradan yapıştırılmış bir etiket olup olmadığına bak.
+- **Yapma:** Karekodla açılan sayfaya parola, kart veya T.C. kimlik numarası yazma. Oradan uygulama da kurma.
 
-Sahte QR kod taramak tek tıkla telefonuna casus yazılım bulaştırabilir. Bu yazılım mesajlarını okur, konumunu takip eder, mikrofonunu dinler. Seçim döneminde bu tür saldırılar özellikle artar.
+Sandığını öğrenmek için karekod gerekmez: ysk.gov.tr adresini kendin yaz veya e-Devlet'e bak.
 
 ## 17.5 Halka Açık Bilgisayar ve Kiosk Güvenliği
 
@@ -79,16 +80,17 @@ Klavye kaydedici, bastığın her tuşu gizlice kaydeden bir yazılımdır. Paro
 
 Ortak bilgisayarlarda risk sadece klavye kaydedici ile sınırlı değildir. Tarayıcı eklentileri, zararlı betikler, ekran yakalama araçları da yüklü olabilir.
 
-- **İstisna:** Girmek zorundaysan, bitince "Tüm oturumlardan çıkış yap" de. Tarayıcı geçmişini ve önbelleği temizle. "Parolayı hatırla" kutusunu asla işaretleme.
+- **İstisna:** Girmek zorundaysan gizli pencere kullan, "Parolayı hatırla" kutusunu asla işaretleme, bitince çıkış yap ve tarayıcı verilerini temizle. Sonra ilk fırsatta kendi cihazından parolanı değiştir ve tüm oturumları kapat.
 - **Yapma:** Ortak bilgisayardan e-posta, banka, sosyal medya hesaplarına girme. Sadece genel bilgi araması yap.
+- **Yapma:** Tanımadığın bir USB belleği hiçbir bilgisayara takma. Veren kişi içinde sandık listesi olduğunu söylese bile.
 
 ## 17.6 Seçim Propagandası ve Dijital Kanıt
 
-- **Kural:** WhatsApp gruplarında veya sosyal medyada paylaştığın her mesaj, fotoğraf ve video dijital kanıt niteliğindedir. Seçim kanunlarına aykırı içerik (ifade, hakaret, yalan haber, teşvik) paylaşırsan, silsen bile ekran görüntüsü alınmış olabilir.
+- **Kural:** WhatsApp gruplarında veya sosyal medyada paylaştığın her mesaj, fotoğraf ve video dijital kanıt niteliğindedir. Seçim kanunlarına aykırı içerik (hakaret, iftira, yalan haber gibi) paylaşırsan, silsen bile ekran görüntüsü alınmış olabilir.
 - **Yap:** Paylaşmadan önce düşün: "Bu mesaj bir savcı tarafından okunursa sorun olur mu?"
 - **Yapma:** "Yönlendir / İlet" düğmesiyle doğrulamadan içerik yayma. Sen de yayıcı (vasıta) olursun.
 
-**Gerçek olay:** 2016 ABD başkanlık seçimlerinde Rusya destekli gruplar, sosyal medyada kapsamlı bir dezenformasyon (disinformation) kampanyası yürüttü. Seçim günü ve öncesinde sahte haberler, kafa karıştıran mesajlar ve kutuplaştırıcı içerikler milyonlarca seçmene ulaştı. Amaç seçmenleri korkutup sandığa gitmemelerini sağlamak veya yanlış bilgilendirerek yanlış karar vermelerine yol açmaktı. Seçim günü WhatsApp gruplarında veya sosyal medyada gördüğün doğrulanmamış bilgiler, benzer bir manipülasyonun parçası olabilir.
+**Gerçek olay:** 2016 ABD başkanlık seçimlerinde Rusya destekli gruplar, sosyal medyada kapsamlı bir dezenformasyon (disinformation) kampanyası yürüttü. Kutuplaştırıcı içerikler milyonlarca kişiye ulaştı. Bazı paylaşımlar belirli grupları sandıktan soğutmaya çalıştı ya da nasıl oy verileceği hakkında yanlış bilgi verdi. Seçim günü WhatsApp gruplarında veya sosyal medyada gördüğün doğrulanmamış bilgiler, benzer bir manipülasyonun parçası olabilir.
 
 ## 17.7 Sandık Başında Dijital Güvenlik
 
@@ -105,12 +107,13 @@ Sandık başında müşahit olarak bulunduğunda dijital güvenlik açısından 
 
 - Telefonla, fotoğraf veya film makinesiyle oy verme kabinine girmek yasaktır (298 sayılı Kanun, madde 92).
 - Sandık çevresinde çekim yaparak oyun gizliliğini veya sandık düzenini bozma. Kanun, haber amacıyla görüntü almayı medya mensuplarına açıkça tanır (madde 82).
+- Sandık kurulunun görev yaptığı yerde cep telefonuyla görüşmek yasaktır (madde 82). Uyarıya rağmen konuşmayı sürdüren dışarı çıkarılır. Birini araman gerekiyorsa odadan çık.
 - Sandık çevresinde düzeni sandık kurulu başkanı sağlar. Uyarısına uy. Haksız buluyorsan tartışma, itirazını tutanağa yazdır.
 - Her seçimden önce YSK'nın (Yüksek Seçim Kurulu) o seçim için yayımladığı genelgeyi oku. Çekim kuralları orada ayrıntılı olabilir.
 
 ### Canlı Yayın Riskleri
 
-- Sandık başından canlı yayın yapmak, yüzleri ifşa eder. Kişisel verilerin korunması kanununa aykırı olabilir.
+- Sandık başından canlı yayın yapmak, yüzleri ifşa eder. Seçim kurallarına ve KVKK'ya aykırı olabilir.
 - Canlı yayında senin konumun açıkça belli olur. Bu bilgi kötü niyetli kişiler tarafından kullanılabilir.
 - Yayın sırasında arka planda hassas belge, pusula veya liste görünebilir.
 
@@ -130,7 +133,7 @@ Seçim günü iletişim ağı hayati önem taşır. Önceden bir plan hazırla. 
 ### Acil İletişim Kanalı
 
 - Kriz anında ulaşabileceğin bir acil kontak belirle. Avukat, parti sorumlusu veya güvenilir bir arkadaş.
-- Bu kişinin telefon numarasını telefon rehberine kaydet. İnternet bağlantısı olmasa bile arayabilmelisin.
+- Bu kişinin telefon numarasını rehberine kaydet, bir de kâğıda yaz. İnternet bağlantısı olmasa bile arayabilmelisin.
 - SMS bazen İnternet kesintisinde bile çalışır. Acil durum planına SMS seçeneğini de ekle.
 - Acil durumda arayacağın kişiyi önceden belirle ve haber ver. O da seni beklesin.
 
@@ -138,7 +141,7 @@ Seçim günü iletişim ağı hayati önem taşır. Önceden bir plan hazırla. 
 
 - Hassas konuşmalar için Signal kullan. Mesajlar uçtan uca şifreli ve kaybolan mesajlar özelliği var.
 - Telegram'ın normal sohbeti uçtan uca şifreli değil. Hassas bilgi gönderme. Detaylı karşılaştırma için [Mesajlaşma Güvenliği](/tr/mesajlasma/) bölümüne bak.
-- Telefon görüşmesi yaparken yakınında kimse olduğunu kontrol et. Omuz sörfü riskini unutma.
+- Telefon görüşmesi yaparken yakınında kimse olmadığını kontrol et. Omuz sörfü riskini unutma.
 
 {{< dodont >}}
 + Kendi mobil verini kullan
@@ -162,18 +165,19 @@ Seçim günü iletişim ağı hayati önem taşır. Önceden bir plan hazırla. 
 - Şarj kablosu yanında
 - Taşınabilir şarj adaptörü yanında
 - Kimlik belgesi yanında
-- Acil kontak numaraları telefon rehberine kaydedildi
+- Acil kontak numaraları rehbere kaydedildi ve kâğıda yazıldı
 - Signal kurulu ve hazır
-- Mobil veri (hücresel veri) dolu
-- Taşınabilir Wi-Fi kapatıldı, yalnızca mobil veri kullanılacak
+- Mobil veri (hücresel veri) paketi güne yetiyor
+- Telefon güncel, ekran kilidi güçlü
+- Telefonun Wi-Fi'ı kapalı, yalnızca mobil veri kullanılacak
 {{< /checklist >}}
 
 {{< scenario label="Senaryo: Sahte Sandık Bilgilendirme" >}}
-Seçim günü sabahı telefonuna bir WhatsApp mesajı düşer: "Sandık numaran değişti, yeni yeriniz XYZ Okulu. Acilen gidin." Mesaj arkadaş grubunda hızla yayılıyor. Hiç kimse kaynağını kontrol etmiyor. Sen de panikle yola çıkıyorsun. Yolda açık Wi-Fi'lı bir kafeye uğruyorsun, mobil verin bitmiş. "Sandık yerini bir doğrulayayım" diyerek oltalama sayfasına tıklıyorsun. Sayfa YSK'nın birebir kopyası. Kart bilgilerini de girmeni istiyor. Oysa YSK asla kart bilgisi istemez ve sandık yeri seçmen kartına işlenmiştir. Bir saniye dur, resmi kaynaktan doğrula, asla panikle hareket etme.
+Seçim günü sabahı telefonuna bir WhatsApp mesajı düşer: "Sandık numaran değişti, yeni yeriniz XYZ Okulu. Acilen gidin." Mesaj arkadaş grubunda hızla yayılıyor. Hiç kimse kaynağını kontrol etmiyor. Sen de panikle yola çıkıyorsun. Yolda açık Wi-Fi'lı bir kafeye uğruyorsun, mobil verin bitmiş. "Sandık yerini bir doğrulayayım" diyerek oltalama sayfasına tıklıyorsun. Sayfa YSK'nın birebir kopyası. Kart bilgilerini de girmeni istiyor. Oysa sandığını söylemek için kimsenin kart bilgine ihtiyacı yok. Bir saniye dur. Sandık yerin seçmen bilgi kâğıdında yazar. ysk.gov.tr adresini kendin yazarak veya e-Devlet'ten de bakabilirsin. Panikle hareket etme.
 {{< /scenario >}}
 
 {{< scenario label="Senaryo: Sandık Sonucu İletimi" >}}
-Sandık kapanıyor, oyları saydın. Sonucu parti merkez ofisine iletmen gerekiyor. WhatsApp grubuna yazmaya çalıştın ama uygulama çalışmıyor. Şebeke yüklü. Çözüm: önceden ikinci bir iletişim kanalı belirle (Signal, SMS, telefon). Sonucu önce şifreli kanaldan (Signal) ilet. SMS'i ancak diğer kanallar çalışmıyorsa kullan. Sandık çevresindeki fotoğraflarda diğer kişilerin yüzleri görünmesin. Sonuçları ilettikten sonra telefonunun ekranını kilitle.
+Sandık kapanıyor, oyları saydın. Sonucu parti merkez ofisine iletmen gerekiyor. WhatsApp grubuna yazmaya çalıştın ama uygulama çalışmıyor. Şebeke yüklü. Çözüm: önceden ikinci bir iletişim kanalı belirle (Signal, SMS, telefon). Sonucu önce şifreli kanaldan (Signal) ilet. SMS'i ancak diğer kanallar çalışmıyorsa kullan. Karşı taraftan teyit iste, tek bir yanlış rakam bile önemlidir. Fotoğraflarda kimsenin yüzü görünmesin. Sonra ekranını kilitle. Rakamları kendin yayımlama.
 {{< /scenario >}}
 
 ## İlgili Bölümler

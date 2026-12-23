@@ -5,7 +5,7 @@ lastmod: 2026-12-23
 hero: '/img/hero/bilgi-savasi.webp'
 ---
 
-Telefonuna bir bildirim düşüyor: "Sandığın taşındı, yeni yerini öğrenmek için tıkla." Arkadaşından geliyor gibi görünüyor. Ama arkadaşının hesabı çalınmış. O linki tıklayan binlerce kişi, oy kullanma yerini yanlış biliyor. Sandığa gitmiyor. Seçim, birkaç bin oyla kaybediliyor. Savaşsız, tanksız, kurşunsuz bir yenilgi. Buna hibrit harp deniyor. Seni savaş alanında değil, zihninde vuruyorlar.
+Telefonuna bir bildirim düşüyor: "Sandığın taşındı, yeni yerini öğrenmek için tıkla." Arkadaşından geliyor gibi görünüyor. Ama arkadaşının hesabı çalınmış. Aynı mesaj binlerce kişiye gidiyor. Bir kısmı yanlış yere gidiyor, bir kısmı evde kalıyor. Seçim, birkaç bin oyla belirleniyor. Savaşsız, tanksız, kurşunsuz bir yenilgi. Buna hibrit harp deniyor. Seni savaş alanında değil, zihninde vuruyorlar.
 
 **Özlü kural:** Bilgi savaşında kaybeden, gerçeği en son öğrenen değil, gerçeği hiç sorgulamayandır.
 
@@ -17,17 +17,17 @@ Eskiden savaş, tanklar ve uçaklarla yapılırdı. Bugün bir ülkeyi ele geçi
 
 Buna **hibrit harp** (melez savaş) deniyor: askeri güç yerine ekonomik baskı, siber saldırı, medya manipülasyonu ve dezenformasyon (disinformation) kullanarak sonuç almak.
 
-**Dışarıdan da içeriden de gelir.** Hibrit harp yalnızca yabancı bir devletin saldırısı anlamına gelmez. Bir ülkede iktidar, muhalefet, derin devlet yapıları, iş dünyası veya başka organize güçler de aynı yöntemleri kullanabilir. Amaç her zaman aynıdır: Halkın algısını yönetmek ve kararlarını kendi lehine şekillendirmek. Saldırı kaynağı veya etki kaynağı kim olursa olsun, savunma aracı aynıdır: Akıl, şüphe, doğrulama ve eleştirel düşünce.
+**Dışarıdan da içeriden de gelir.** Hibrit harp yalnızca yabancı bir devletin saldırısı anlamına gelmez. Bir ülkede iktidar, muhalefet, iş dünyası veya başka organize güçler de aynı yöntemleri kullanabilir. Amaç her zaman aynıdır: Halkın algısını yönetmek ve kararlarını kendi lehine şekillendirmek. Saldırı kaynağı veya etki kaynağı kim olursa olsun, savunma aracı aynıdır: Akıl, şüphe, doğrulama ve eleştirel düşünce.
 
 ## 38.2 Gerçek Bir Hikâye: Kırım'ın İşgali (2014)
 
 2014 yılında Ukrayna'nın Kırım bölgesinde bir gece kimliksiz "yeşil adamlar" belirdi. Rusya devlet televizyonunda aynı saatlerde "Yerel halk kendi isteğiyle Rusya'ya katılıyor" haberi dönüyordu. Oysa bu adamlar Rus askerleriydi ve önceden planlanmış bir operasyonun parçasıydı.
 
-Halkın bir kısmı televizyondaki habere inandı. Uluslararası toplum ne olduğunu kavrayamadan Kırım el değiştirdi. Büyük bir çatışma yaşanmadan, asker ve algı yönetimi birlikte kullanılarak. Ama kansız da değildi: işgali protesto eden Kırım Tatarı Reşat Amet kaçırıldı ve öldürüldü.
+Halkın bir kısmı televizyondaki habere inandı. Uluslararası toplum ne olduğunu kavrayamadan Kırım el değiştirdi. Büyük bir çatışma yaşanmadı, asker ve algı yönetimi birlikte kullanıldı. Ama kansız da değildi: işgali protesto eden Kırım Tatarı Reşat Amet kaçırıldı ve öldürüldü.
 
 Bu tartışmada sık anılan bir metin, Rus Genelkurmay Başkanı Valery Gerasimov'un 2013 tarihli makalesidir. Gerasimov, savaşın kurallarının değiştiğini ve askeri olmayan yöntemlerin öneminin arttığını yazıyordu. Bazı yorumcular buna "Gerasimov doktrini" dedi. Terimi ortaya atan uzman ise sonradan böyle bir doktrin olmadığını söyledi.
 
-## 38.3 Refleksif Kontrol: Seni Kendi Aleyhine Karar Verdirmek
+## 38.3 Refleksif Kontrol: Sana Kendi Aleyhine Karar Verdirmek
 
 **Refleksif kontrol**, Rus askeri teorisinde "rakibin karar alma sürecini manipüle ederek kendi aleyhine kararlar almasını sağlamak" anlamına gelir. Kısaca: Sana yanlış bilgi verip, o bilgiye göre yanlış bir karar almanı sağlamak.
 
@@ -51,9 +51,9 @@ Hibrit harbin en etkili araçlarından biri, toplumu iç çatışmaya sürüklem
 
 **Türkiye bağlamında:** Seçim gecesi "Sandıklar yakılıyor" veya "Seçim iptal ediliyor" şeklinde yayılan asılsız mesajlar, sokağa dökülmeye ve çatışmaya yol açabilir. Bu tür mesajların amacı seçim sonucunu değiştirmek değil, toplumsal barışı zedelemektir.
 
-**Gerçek olay:** 2016 ABD başkanlık seçimlerinde Rusya destekli İnternet Araştırma Ajansı (IRA), 3.000'den fazla sahte sosyal medya hesabı ile dezenformasyon kampanyası yürüttü. Bu hesaplar milyonlarca paylaşım yaparak Amerikan seçmenlerini kutuplaştırdı. Aynı dönemde Cambridge Analytica şirketi, 87 milyon Facebook kullanıcısının verisini izinsiz topladı ve seçim manipülasyonu için kullandığı iddia edildi. Bu iki olay, hibrit harbin gerçek sonuçlar doğurduğunu ve sıradan insanların da bu savaşın hedefi olabileceğini kanıtladı.
+**Gerçek olay:** 2016 ABD başkanlık seçimlerinde Rusya destekli İnternet Araştırma Ajansı (IRA), 3.000'den fazla sahte sosyal medya hesabı ile dezenformasyon kampanyası yürüttü. Bu hesaplar milyonlarca paylaşım yaparak Amerikan seçmenlerini kutuplaştırdı. Aynı dönemde Cambridge Analytica şirketi, 87 milyona yakın Facebook kullanıcısının verisini çoğunun izni olmadan elde etti ve siyasi profilleme için kullandı. Bunların oyları ne kadar değiştirdiği hâlâ tartışılıyor. Ama iki olay da sıradan insanların ve verilerinin hedef olduğunu gösterdi.
 
-**Gerçek olay: Sahte domain saldırısı:** Rus istihbaratıyla bağlantılı bir grup, NATO ve Doğu Avrupa ülkelerini hedef alan sistematik bir siber istihbarat operasyonu yürüttü. Saldırganlar, gerçek NATO ve hükümet domainlerine çok benzeyen sahte domainler kiraladı: nato.nshq.in (gerçeği nshq.nato.int), login-osce.org (gerçeği osce.org), qov.hu.com (gerçeği gov.hu). NATO Özel Harekat Komutanlığı'na, Gürcistan İçişleri ve Savunma Bakanlıkları'na, Bulgaristan, Polonya, Macaristan hükümetlerine ve Türkiye'deki NATO birimlerine yönelik sahte e-postalar gönderildi. E-postalardaki belgeler, hedef kurumların kendi logolarını, personel isimlerini ve iç yazışma formatlarını kullanıyordu. Bu operasyon, hibrit harbin en kritik bileşenini gösterir: kurban, sahte haberin gerçek olduğuna sadece gösterişli bir iddiadan değil, kurumsal kimliğin birebir kopyalanmasından dolayı inanır.
+**Gerçek olay: Sahte domain saldırısı:** Batılı hükümetlerin Rus askeri istihbaratına bağladığı APT28 adlı grup, NATO'yu, AGİT'i (OSCE) ve Kafkasya ile Doğu Avrupa'daki hükümetleri hedef aldı. Araştırmacılar, gerçeğine çok benzeyen sahte alan adları (domain) buldu: nato.nshq.in (gerçeği nshq.nato.int), login-osce.org (gerçeği osce.org), qov.hu.com (gerçeği gov.hu). Bu tür operasyonların çoğu böyle işler: insan sahteye inanır, çünkü sahte olan zaten güvendiği birini kopyalar.
 
 ## 38.5 Bunlar Sıradan İnsanı Nasıl Etkiler?
 
@@ -87,12 +87,12 @@ Hibrit harbin en etkili araçlarından biri, toplumu iç çatışmaya sürüklem
 - Ters görsel arama ile görseli kontrol ettim
 - Haberin tarihinin olayla uyumlu olduğunu kontrol ettim
 - Paylaşmadan önce bekleme kuralını uyguladım
-- Çapraz doğrulama yaptım
+- Konuyla ilgili resmî açıklama aradım
 - Provokatör hesapları engelledim ve bildirdim
 {{< /checklist >}}
 
 {{< scenario label="Senaryo: Kırım 2014: Algı Operasyonu" >}}
-2014 yılında Ukrayna'nın Kırım bölgesinde bir gece kimliksiz "yeşil adamlar" belirdi. Rusya devlet televizyonunda aynı saatlerde "Yerel halk kendi isteğiyle Rusya'ya katılıyor" haberi dönüyordu. Halkın bir kısmı televizyondaki habere inandı. Uluslararası toplum ne olduğunu kavrayamadan Kırım el değiştirdi. Asker ve algı yönetimi birlikte kullanılmıştı. Eğer o dönemde bir seçmen olsaydın, bu haberi nasıl doğrulardın? Hangi soruları sorardın?
+Yaşadığın yerde bir gecede kimliksiz silahlı adamlar beliriyor. Devlet televizyonu, yerel halkın başka bir ülkeye katılmaya karar verdiğini söylüyor. Komşuların bunu tekrarlıyor. İnternette birkaç kişi ise adamların yabancı asker olduğunu yazıyor. Henüz kimse bir şeyi doğrulamış değil. 2014'te orada yaşasaydın bu haberi nasıl kontrol ederdin? İlk hangi soruları sorardın?
 {{< /scenario >}}
 
 {{< accordion question="Her gün karşılaştığın hibrit harp taktikleri neler?" id="daily-hibrit-tactics" >}}
@@ -104,7 +104,7 @@ Hibrit harp sadece büyük devlet operasyonları değildir. Günlük hayatta kar
 
 **3. Bilgi yığma (information flooding):** Gerçek haberi bulamazsın diye o kadar çok sahte haber yayılır ki hangisinin gerçek olduğunu anlayamazsın. Sonuç: hiçbir şeye inanmazsın.
 
-**4. Kimlik bürünme (masking):** Sahte hesaplar rakip parti üyesi gibi davranır, aşırı uç mesajlar yayar. Gerçek üyeler o mesajları yaymamıştır ama toplum "Bakın ne diyorlar" diye tepki gösterir.
+**4. Kimliğe bürünme (masking):** Sahte hesaplar rakip parti üyesi gibi davranır, aşırı uç mesajlar yayar. Gerçek üyeler o mesajları yaymamıştır ama toplum "Bakın ne diyorlar" diye tepki gösterir.
 
 **Bunlara karşı en etkili savunma:** Gördüğün her şeye inanma. Dur, araştır, doğrula. Paylaşmadan önce 5 dakika bekle.
 {{< /accordion >}}

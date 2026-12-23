@@ -59,7 +59,7 @@ Get to know the main types:
 
 - **Contactless limits:** Paying small amounts without a PIN is handy. If your bank lets you, lower the limit or turn contactless off on cards you rarely use.
 - **Mobile wallets:** Protect your phone with a strong passcode plus fingerprint or face unlock. Apple Pay and Google Pay are only as safe as the lock on the phone.
-- **If you lose the phone:** Lock it remotely straight away with Find My (iPhone) or Find Hub (Android). Marking an iPhone as lost also suspends Apple Pay. Then call your bank.
+- **If you lose the phone:** Lock it remotely straight away with Find My (iPhone) or Find Hub (Android). Marking an iPhone as lost also suspends Apple Pay. Then have your SIM blocked and call your bank. (See [Lost or Stolen Phone](/en/lost-or-stolen-phone/).)
 - **NFC:** This is the short-range signal your phone uses to pay. The risk is low, because you normally have to unlock the phone to pay with it. Still, it doesn't hurt to turn NFC off when you don't use it.
 
 ## 13.5 Getting Your Money Back
@@ -103,7 +103,7 @@ Start with the site name in the address bar. A store may ask for your card on it
 {{< /accordion >}}
 
 {{< accordion question="Are Apple Pay and Google Pay safe?" id="mobile-payments" >}}
-Yes, and generally safer than handing over the card itself. The store doesn't receive your real card number. It gets a substitute number tied to your device, together with a one-time security code for that payment. You also approve payments with your fingerprint, face or passcode. If you lose your phone, lock it from another device with Find My on Apple or Find Hub on Android, then call your bank.
+Yes, and generally safer than handing over the card itself. The store doesn't receive your real card number. It gets a substitute number tied to your device, together with a one-time security code for that payment. You also approve payments with your fingerprint, face or passcode. If you lose your phone, lock it from another device with Find My on Apple or Find Hub on Android, have the SIM blocked, then call your bank.
 {{< /accordion >}}
 
 ## Related Chapters

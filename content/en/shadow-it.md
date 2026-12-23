@@ -189,7 +189,7 @@ You can't eliminate shadow IT, but you can manage it:
 - **Policy and training:** Make clear rules. Explain to people why shadow IT is risky. Make it easy to say "I'm using this tool" without fear of punishment.
 - **Detect and block:** Block the apps you don't allow with technical tools.
 - **Security assessment:** Look again at the shadow IT you find, regularly.
-- **Offer alternatives:** Give people official tools that do what they need, including an approved AI tool with a proper contract. If people have what they need, there's no shadow IT.
+- **Offer alternatives:** Give people official tools that do what they need, including an approved AI tool with a proper contract. People who have what they need rarely go looking elsewhere.
 - **Cooperation:** Get IT and everyone else talking openly to each other.
 
 {{< dodont >}}
