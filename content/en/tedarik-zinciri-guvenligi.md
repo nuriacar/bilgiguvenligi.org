@@ -93,16 +93,7 @@ cosign verify \
 
 The advantage of keyless signing is that each signature uses a short-lived certificate, so there is no long-term key for you to guard. The Kubernetes project signs its own releases with Sigstore too. Be aware that with keyless signing, your identity (your email address or workflow address) is written to the public Rekor log.
 
-{{< own-tool >}}
-**[Mühür](https://timurg.org/en/products/muhur): verifies signatures and origin**
-
-- **It doesn't stop at the signature:** It also checks that the file really came from the code repository it claims. It rejected 12 out of 12 forged proofs from a different repository, and a popular free verifier let all 12 through. (The author's own measurement, 22 November 2026.)
-- **It decides on supplier deliveries:** It runs every file you receive through one policy, then accepts or rejects it and says why.
-
-You can use it on its own, and it also runs in the supply chain phase of the [Zülüflü](https://timurg.org/en/products/zuluflu) pipeline.
-
-<a href="https://timurg.org/en/products/muhur" class="i-btn-link">See Mühür</a>
-{{< /own-tool >}}
+A valid signature isn't enough on its own: a file can be properly signed and still come from a different repository. So check the origin along with the signature. That's what `--certificate-identity` above is for. If you receive files from suppliers in bulk, you need one policy that applies the same check to each of them, which is what [Mühür](https://timurg.org/en/products/muhur), a tool we develop, does.
 
 ## 68.4 SBOM (Software Bill of Materials)
 
@@ -151,17 +142,11 @@ npm and PyPI can also show which repository and which workflow a package came fr
 - Go through a proxy and block direct access to public registries
 - Scan dependencies on every build, and review them by hand once a year
 
-{{< own-tool >}}
-**Three tools for your dependencies**
+**A vulnerability scan doesn't show everything.** A package can have no known vulnerability and still cause you trouble. Check three more things (we develop all three of the tools linked here):
 
-- **[Dr. Repo](https://timurg.org/en/products/drrepo):** Checks whether a package's repository has been archived, abandoned or left to a single person. On 20 labeled packages it told abandoned from active 20 times out of 20.
-- **[Lefteris](https://timurg.org/en/products/lefteris):** Doesn't just name a dependency's license, it tells you whether it conflicts with yours. It was right on 98% of 52 open projects with known licenses, and a popular free tool on 92%.
-- **[Enfiye](https://timurg.org/en/products/enfiye):** Recognizes a file by its content, not its name. It catches programs disguised as text and malicious code embedded in AI models.
-
-These are the author's own measurements, 22 November 2026. You can use each tool on its own, and all three also come inside the [Zülüflü](https://timurg.org/en/products/zuluflu) pipeline.
-
-<a href="https://timurg.org/en/products/zuluflu" class="i-btn-link">See Zülüflü, which includes them all</a>
-{{< /own-tool >}}
+- **Is it still maintained?** If a package's repository is archived or left to a single person, nobody will fix its next vulnerability. You can look at the repository yourself, or check all of them at once with [Dr. Repo](https://timurg.org/en/products/drrepo).
+- **Does its license fit yours?** A single GPL package inside a closed-source product can cause legal trouble. [Lefteris](https://timurg.org/en/products/lefteris) shows the conflicts.
+- **Is the file what it looks like?** A file ending in `.txt` can really be a program. [Enfiye](https://timurg.org/en/products/enfiye) recognizes a file by its content, not its name.
 
 ## 68.6 Lock Files and Reproducible Installs
 

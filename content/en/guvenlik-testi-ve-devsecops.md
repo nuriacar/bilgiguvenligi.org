@@ -258,28 +258,7 @@ A HIGH finding from Bandit, any known vulnerable dependency, a leaked secret or 
 Roll the pipeline out in stages. For the first week, run it in "report" mode: it warns but doesn't stop the build. Once the team is used to the tools, switch to "enforced" mode and let it stop the build. This softens the "security broke my build" pushback.
 {{< /alert >}}
 
-{{< own-tool >}}
-**[Zülüflü](https://timurg.org/en/products/zuluflu): the pipeline from this chapter, already built**
-
-Instead of setting up the steps above one by one and wiring them together, you add a single line to your CI. 17 checks run in order across 8 phases, and the findings end up in one dashboard and one report. If a finding crosses your threshold, the pipeline stops.
-
-| Phase | What it finds |
-|-------|---------------|
-| 1. Input gate ([Enfiye](https://timurg.org/en/products/enfiye)) | Malicious or disguised files, and files and AI models that run code |
-| 2. Secrets ([Keyik](https://timurg.org/en/products/keyik)) | Passwords, keys and personal data left in code and Git history |
-| 3. Code analysis | Vulnerabilities and quality problems in source code |
-| 4. Component list | The ingredients list of your software (SBOM) |
-| 5. Dependencies ([Dr. Repo](https://timurg.org/en/products/drrepo), [Lefteris](https://timurg.org/en/products/lefteris)) | Packages with known vulnerabilities, abandoned packages, license conflicts |
-| 6. Build and image | Mistakes in Dockerfiles, container images and infrastructure definitions |
-| 7. Supply chain ([Mühür](https://timurg.org/en/products/muhur)) | Software whose signature or origin can't be verified |
-| 8. DAST | Open ports, forgotten files and panels in a running app |
-
-- **Your code stays with you:** Scans run on your own server or computer, and it also installs on networks with no internet access. Data leaves only if you turn on a cloud AI model or an outside notification channel.
-- **An incomplete scan never looks clean:** The report lists files that weren't scanned, tools that didn't run and findings that were silenced.
-- **It gives you audit evidence:** Findings and reports are mapped to CRA, NIS2, DORA and PCI DSS.
-
-<a href="https://timurg.org/en/products/zuluflu" class="i-btn-link">See Zülüflü</a> <a href="https://timurg.org/en/products" class="i-btn-link">All products</a>
-{{< /own-tool >}}
+**Build it yourself or use a ready-made one?** For a small project, the file above is enough. As the number of projects grows, installing and updating each tool and merging their reports becomes a job of its own. That's the point to consider a ready-made pipeline. [Zülüflü](https://timurg.org/en/products/zuluflu), which we develop, connects the checks in this chapter to your CI with one line, runs them on your own server and puts the results in one report. Whichever you choose, ask this: does it tell me when something wasn't scanned?
 
 ## 67.6 Container and IaC Security
 

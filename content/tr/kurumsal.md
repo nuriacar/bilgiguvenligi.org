@@ -151,12 +151,6 @@ Tüm bölümler bu kılavuzda herkes için geçerlidir. BT ve kurumsal güvenlik
 
 Ayrıca bireysel güvenlik bölümleri (1-40 ve 43) tüm çalışanlar için geçerlidir. Kurumunuzu korumak için önce kendinizi ve ekibinizi koruyun.
 
-{{< own-tool >}}
-**Kurumunda yazılım geliştiriliyorsa:** [Zülüflü](https://timurg.org/tr/products/zuluflu) kod, bağımlılık, konteyner ve tedarikçi teslimlerini kendi sunucunda tarar, NIS2, CRA ve DORA denetimi için rapor üretir. 5G ağı kullanıyorsan tehdit modeli için [5GraphiTe](https://timurg.org/tr/products/5graphite) var.
-
-<a href="https://timurg.org/tr/products/zuluflu" class="i-btn-link">Zülüflü’yü incele</a> <a href="https://timurg.org/tr/products" class="i-btn-link">Bütün ürünler</a>
-{{< /own-tool >}}
-
 ## İlgili Kaynaklar
 
 - [Kurumsal Kontrol Kartları →](/tr/kurumsal-kontrol-kartlari/): Yazdırılabilir kontrol kartları

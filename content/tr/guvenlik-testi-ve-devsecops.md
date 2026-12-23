@@ -257,28 +257,7 @@ Bir adım sorun bulursa pipeline durur: `bandit` HIGH bulguda, `pip-audit` bilin
 Pipeline'ı kademeli kur. İlk hafta sadece "report" modunda çalıştır (uyarı ver ama pipeline'ı durdurma). Ekip tooling alıştığında "enforced" moda geç (pipeline'ı durdur). Bu, "security team broke my build" kültürel direncini azaltır.
 {{< /alert >}}
 
-{{< own-tool >}}
-**[Zülüflü](https://timurg.org/tr/products/zuluflu): bu bölümdeki hattın hazır kurulmuş hali**
-
-Yukarıdaki adımları tek tek kurup birbirine bağlamak yerine CI'ına tek satır eklersin. 17 kontrol 8 fazda sırayla çalışır, bulgular tek panelde ve tek raporda toplanır. Eşiği aşan bulgu varsa hat durur.
-
-| Faz | Ne bulur |
-|-----|----------|
-| 1. Girdi kapısı ([Enfiye](https://timurg.org/tr/products/enfiye)) | Zararlı, kılık değiştirmiş veya kod çalıştıran dosyalar ve yapay zekâ modelleri |
-| 2. Sırlar ([Keyik](https://timurg.org/tr/products/keyik)) | Koda ve Git geçmişine düşmüş parola, anahtar ve kişisel veri |
-| 3. Kod analizi | Kaynak koddaki zafiyetler ve kalite sorunları |
-| 4. Bileşen listesi | Yazılımın içindekiler listesi (SBOM) |
-| 5. Bağımlılıklar ([Dr. Repo](https://timurg.org/tr/products/drrepo), [Lefteris](https://timurg.org/tr/products/lefteris)) | Açığı bilinen, terk edilmiş veya lisansı uyumsuz paketler |
-| 6. Yapı ve imaj | Dockerfile, konteyner imajı ve altyapı tanımı hataları |
-| 7. Tedarik zinciri ([Mühür](https://timurg.org/tr/products/muhur)) | İmzası veya kökeni doğrulanamayan yazılım |
-| 8. DAST | Çalışan uygulamada açık port, unutulmuş dosya ve panel |
-
-- **Kodun dışarı çıkmaz:** Taramalar kendi sunucunda veya bilgisayarında çalışır, internete kapalı ağa da kurulur. Dışarı veri, ancak sen bulut yapay zekâ veya dış bildirim açarsan gider.
-- **Eksik tarama temiz görünmez:** Taranmayan dosya, çalışmayan araç ve susturulan bulgu raporda yazar.
-- **Denetime kanıt üretir:** CRA, NIS2, DORA ve PCI DSS maddeleriyle eşlenen bulgu ve raporlar verir.
-
-<a href="https://timurg.org/tr/products/zuluflu" class="i-btn-link">Zülüflü’yü incele</a> <a href="https://timurg.org/tr/products" class="i-btn-link">Bütün ürünler</a>
-{{< /own-tool >}}
+**Kendin mi kuracaksın, hazır mı alacaksın?** Küçük bir projede yukarıdaki dosya yeter. Proje sayısı artınca her aracı ayrı kurmak, güncellemek ve raporlarını birleştirmek başlı başına bir işe dönüşür. O noktada hazır bir hat düşün. Bizim geliştirdiğimiz [Zülüflü](https://timurg.org/tr/products/zuluflu) bu bölümdeki kontrolleri CI'ına tek satırla bağlar, kendi sunucunda çalıştırır ve tek raporda toplar. Hangisini seçersen seç, şunu sor: taranmayan bir şey kaldıysa bana söylüyor mu?
 
 ## 67.6 Container ve IaC Güvenliği
 

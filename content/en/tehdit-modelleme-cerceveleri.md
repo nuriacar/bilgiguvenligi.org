@@ -64,6 +64,7 @@ Microsoft had stopped using DREAD by 2008. Its ratings are neither consistent no
 - **If you are building something new:** Start with the SDL. Embed security at the design stage.
 - **If you are reviewing an existing system and are new to threat modeling:** Use STRIDE. It's simple, structured and easy to learn.
 - **If you are reviewing an existing system and have an experienced team:** Use PASTA. It's risk-focused, takes the attacker's view and goes deeper.
+- **If you run on a 5G network:** Generic threat lists aren't enough, because the threats depend on the type of deployment (NSA or SA). [5GraphiTe](https://timurg.org/en/products/5graphite), which we develop, adapts PASTA to 5G and shows you which gap to close first.
 
 {{< dodont >}}
 + Start threat modeling at the design stage; don't put it off
@@ -87,18 +88,6 @@ You're developing an online store. You take payments and hold customer data. The
 - I involved team members from different roles
 - I set a schedule for keeping the model up to date
 {{< /checklist >}}
-
-{{< own-tool >}}
-**[5GraphiTe](https://timurg.org/en/products/5graphite): threat modeling for 5G networks**
-
-If your bank, factory, hospital or carrier runs on a 5G network, a generic threat model isn't enough. 5GraphiTe adapts the PASTA method to 5G:
-
-- **Threats for your setup:** It filters threats by whether your network is NSA or SA. Every threat refers to the relevant 3GPP security specification.
-- **What to fix first:** When you try out a safeguard, it recalculates the attack probabilities and shows you how far the risk drops.
-- **An audit checklist:** It maps threats to DORA, NIS2, GDPR, NIST CSF and ISO controls.
-
-<a href="https://timurg.org/en/products/5graphite" class="i-btn-link">See 5GraphiTe</a>
-{{< /own-tool >}}
 
 ## 50.5 Knowledge Check
 

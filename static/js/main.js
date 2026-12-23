@@ -306,7 +306,7 @@ document.querySelectorAll('[data-action="leave"]').forEach(function (el) {
 (function () {
   var body = document.querySelector('[data-glossary]');
   if (!body) return;
-  var SKIP = 'a, code, pre, h1, h2, h3, h4, button, summary, th, .fridge, .scenario-label, .checklist-title, .own-tool';
+  var SKIP = 'a, code, pre, h1, h2, h3, h4, button, summary, th, .fridge, .scenario-label, .checklist-title';
   var box = null;
   var opener = null;
 

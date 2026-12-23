@@ -88,7 +88,7 @@ Then a second round: *"Look at this code as an attacker. Name three weak spots a
 If AI makes you write code ten times faster, your checks have to be automatic. You won't keep up by hand.
 
 1. **Read the diff.** Don't ship a line you don't understand. Ask "what does this line do?" and take it out if the answer doesn't convince you.
-2. **Run the scanners:** code analysis, secret scanning, dependency scanning. They're all in [Security Testing and DevSecOps](/en/security-testing-and-devsecops/).
+2. **Run the scanners:** code analysis, secret scanning, dependency scanning. They're all in [Security Testing and DevSecOps](/en/security-testing-and-devsecops/). If you don't want to set them up one by one, [Zülüflü](https://timurg.org/en/products/zuluflu), which we develop, runs them all together on every push.
 3. **Try it with two accounts.** Open one user's link as the other. It takes two minutes and catches the most common hole.
 4. **Look at the tests as well.** Sometimes the AI loosens the test instead of fixing the code.
 
@@ -126,12 +126,6 @@ If money or health data is involved, pay a developer for a few hours before you 
 {{< /checklist >}}
 
 **Analogy:** AI is a very fast car. Speed isn't bad, but the faster you go, the better your brakes need to be. You're still the one at the wheel, and it's your name that goes on the accident report.
-
-{{< own-tool >}}
-**[Zülüflü](https://timurg.org/en/products/zuluflu):** Scans code written by AI from end to end, just like code you wrote yourself: hard-coded keys, vulnerabilities, problem packages and licenses. It connects to your CI with one line, and your code stays on your own server. It also stops malicious model files at the door.
-
-<a href="https://timurg.org/en/products/zuluflu" class="i-btn-link">See Zülüflü</a>
-{{< /own-tool >}}
 
 ## Related Chapters
 

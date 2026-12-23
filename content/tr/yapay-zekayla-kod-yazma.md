@@ -87,7 +87,7 @@ Sonra ikinci bir tur: *"Bu koda saldırgan gözüyle bak. Üç zayıf noktasın�
 Yapay zekâ kodu on kat hızlandırdıysa kontrolü de otomatiğe bağlaman gerekir. Elle yetişemezsin.
 
 1. **Farkı oku.** Anlamadığın satırı yayınlama. "Bu satır ne yapıyor?" diye sor, cevap tatmin etmiyorsa çıkar.
-2. **Tarayıcıları çalıştır:** kod analizi, gizli anahtar taraması, bağımlılık taraması. Hepsi [Güvenlik Testi ve DevSecOps](/tr/guvenlik-testi-ve-devsecops/) bölümünde.
+2. **Tarayıcıları çalıştır:** kod analizi, gizli anahtar taraması, bağımlılık taraması. Hepsi [Güvenlik Testi ve DevSecOps](/tr/guvenlik-testi-ve-devsecops/) bölümünde. Tek tek kurmak istemezsen bizim geliştirdiğimiz [Zülüflü](https://timurg.org/tr/products/zuluflu) hepsini her gönderimde birlikte çalıştırır.
 3. **İki hesapla dene.** Birinin linkini diğerinde aç. Bu, en sık çıkan açığı iki dakikada yakalar.
 4. **Testlere de bak.** Yapay zekâ bazen kodu düzeltmek yerine testi gevşetir.
 
@@ -125,12 +125,6 @@ Para veya sağlık bilgisi işin içindeyse yayından önce bir yazılımcıya b
 {{< /checklist >}}
 
 **Benzetme:** Yapay zekâ çok hızlı bir araba. Hız kötü değil, ama hızlandıkça freni de iyileştirirsin. Direksiyonda hâlâ sensin, kazada tutanağa da senin adın yazılır.
-
-{{< own-tool >}}
-**[Zülüflü](https://timurg.org/tr/products/zuluflu):** Yapay zekânın yazdığı kodu da senin yazdığın kod gibi baştan sona tarar: koda yazılmış anahtar, zafiyet, sorunlu paket ve lisans. CI'ına tek satırla bağlanır, kodun kendi sunucunda kalır. Zararlı model dosyalarını da daha girişte ayırır.
-
-<a href="https://timurg.org/tr/products/zuluflu" class="i-btn-link">Zülüflü’yü incele</a>
-{{< /own-tool >}}
 
 ## İlgili Bölümler
 

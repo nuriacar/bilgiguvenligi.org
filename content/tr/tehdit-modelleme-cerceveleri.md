@@ -61,6 +61,7 @@ DREAD, 2008'den beri Microsoft tarafından resmi olarak terk edilmiştir. Verdi�
 - **Yeni geliştirme yapıyorsan:** SDL ile başla. Tasarım aşamasında güvenliği göm.
 - **Var olan sistemi inceliyorsan ve tehdit modellemede yeniysen:** STRIDE kullan. Basit, yapılandırılmış, öğrenmesi kolay.
 - **Var olan sistemi inceliyorsan ve kompetansın yüksekse:** PASTA kullan. Risk odaklı, saldırgan bakış açısıyla, daha derin analiz.
+- **5G ağı kullanıyorsan:** Genel tehdit listeleri yetmez, çünkü tehditler ağın kurulum türüne (NSA veya SA) göre değişir. Bizim geliştirdiğimiz [5GraphiTe](https://timurg.org/tr/products/5graphite) PASTA'yı 5G'ye uyarlar ve önce hangi açığı kapatman gerektiğini gösterir.
 
 {{< dodont >}}
 + Tasarım aşamasında tehdit modellemeye başla, sonraya bırakma
@@ -84,18 +85,6 @@ Bir e-ticaret sitesi geliştiriyorsun. Ödeme alıyorsun, kullanıcı bilgileri 
 - Farklı rollerden ekip üyelerini dahil ettim
 - Modeli güncel tutmak için bir takvim belirledim
 {{< /checklist >}}
-
-{{< own-tool >}}
-**[5GraphiTe](https://timurg.org/tr/products/5graphite): 5G ağları için tehdit modelleme**
-
-Bankan, fabrikan, hastanen veya operatörün 5G ağı kullanıyorsa genel bir tehdit modeli yetmez. 5GraphiTe, PASTA yöntemini 5G'ye uyarlar:
-
-- **Kurulumuna göre tehdit:** Ağın NSA mı SA mı, ona göre tehditleri süzer. Her tehdit ilgili 3GPP güvenlik belgesine dayanır.
-- **Önce neyi kapatmalı:** Bir önlemi denediğinde saldırı olasılıklarını yeniden hesaplar, riskin ne kadar düştüğünü görürsün.
-- **Denetim listesi:** Tehditleri DORA, NIS2, GDPR, NIST CSF ve ISO denetimleriyle eşler.
-
-<a href="https://timurg.org/tr/products/5graphite" class="i-btn-link">5GraphiTe’yi incele</a>
-{{< /own-tool >}}
 
 ## 50.5 Bilgi Kontrolü
 

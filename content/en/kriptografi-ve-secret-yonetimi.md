@@ -318,6 +318,8 @@ git secrets --register-aws
 # If there is a match, the commit is rejected
 ```
 
+**Keyik:** [Keyik](https://timurg.org/en/products/keyik), which we develop, also decodes keys hidden in encodings such as Base64. It finds card numbers and IBANs that have slipped into code too, and its VS Code extension warns you while you type.
+
 **Automatic protection with pre-commit:**
 
 ```yaml
@@ -336,19 +338,6 @@ repos:
 ```
 
 With this configuration, a secret scan runs automatically before every `git commit`. For detect-secrets, first run `detect-secrets scan > .secrets.baseline` once. If a secret is found, the commit is blocked. But the hook runs on the developer's machine and can be skipped (`--no-verify`), so run the same scan in CI and turn on GitHub push protection too.
-
-{{< own-tool >}}
-**[Keyik](https://timurg.org/en/products/keyik): a scanner for secrets and personal data**
-
-- **More real secrets, fewer false alarms:** On a public test set of 11,000 files with real leaks, it found 21% more real secrets than a popular free tool and raised 29% fewer false alarms. (The author's own measurement, 23 November 2026, with AI switched off. The method is shared on request.)
-- **It decodes hidden secrets:** It finds keys tucked away in Base64, hex or URL encoding, and searches Git history for files that were deleted later.
-- **It finds personal data too:** It verifies card numbers, IBANs and Turkish ID numbers by their check digits and masks them in the report.
-- **It warns you while you type:** The VS Code extension underlines the line, and a Git hook stops a commit that contains a secret.
-
-You can use it on its own, and it also comes inside the [Zülüflü](https://timurg.org/en/products/zuluflu) pipeline.
-
-<a href="https://timurg.org/en/products/keyik" class="i-btn-link">See Keyik</a>
-{{< /own-tool >}}
 
 {{< accordion question="How do I remove a secret from Git history?" id="git-secret-remove" >}}
 If you committed a secret and deleted it later, it is still in the Git history. Neither `git rm` nor deleting it in a later commit removes it from there. To rewrite the history, use `git filter-repo` or `BFG Repo-Cleaner` (Git no longer recommends its old `filter-branch` command). This changes the commit hashes, so everyone has to clone the repo again. The first and most important step comes before any of that: rotate the secret right away (create a new key, revoke the old one). Then even if the old secret survives in the history, it is useless.
