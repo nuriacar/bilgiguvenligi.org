@@ -6,8 +6,8 @@
     <ul role="list" class="dodont-list">
       {{- range .items }}
       {{- $level := "" -}}{{- $text := . -}}
-      {{- if hasPrefix . "[asgari] " }}{{ $level = "Asgari" }}{{ $text = strings.TrimPrefix "[asgari] " . }}{{ end -}}
-      {{- if hasPrefix . "[en iyisi] " }}{{ $level = "En iyisi" }}{{ $text = strings.TrimPrefix "[en iyisi] " . }}{{ end -}}
+      {{- if or (hasPrefix . "[asgari] ") (hasPrefix . "[minimum] ") }}{{ $level = (T "level_min") }}{{ $text = replaceRE `^\[\w+\] ` "" . }}{{ end -}}
+      {{- if or (hasPrefix . "[en iyisi] ") (hasPrefix . "[best] ") }}{{ $level = (T "level_best") }}{{ $text = replaceRE `^\[[\w ]+\] ` "" . }}{{ end -}}
       {{- $html := $text | htmlEscape | replaceRE `\*\*(.+?)\*\*` `<strong>$1</strong>` | replaceRE "`([^`]+)`" `<code>$1</code>` | safeHTML }}
       <li aria-label="{{ $.label }}: {{ $text | replaceRE "\\*\\*|`" "" }}" class="dodont-item">
         <span aria-hidden="true" class="dodont-bullet">•</span>

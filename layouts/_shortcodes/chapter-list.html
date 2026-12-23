@@ -1,14 +1,14 @@
 {{- $n := 0 -}}
 {{- range hugo.Data.chapters }}
 <div>
-  <h2 id="group-{{ .id }}" class="i-group-header">{{ .title }}</h2>
+  <h2 id="group-{{ .id }}" class="i-group-header">{{ index .title site.Language.Lang }}</h2>
   <div class="i-stack-1">
-    {{- range .chapters }}{{ $n = add $n 1 }}
-    <a href="/{{ .slug }}/" class="i-chapter-link">
+    {{- range .chapters }}{{ with site.GetPage (printf "/%s" .) }}{{ $n = add $n 1 }}
+    <a href="{{ .RelPermalink }}" class="i-chapter-link">
       <span class="i-fw-semibold">{{ $n }}.</span>
-      <span>{{ .title }}</span>
+      <span>{{ .Title }}</span>
     </a>
-    {{- end }}
+    {{- end }}{{ end }}
   </div>
 </div>
 {{- end }}

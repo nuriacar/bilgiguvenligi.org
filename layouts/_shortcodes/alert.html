@@ -1,5 +1,5 @@
 {{- $level := .Get "level" | default "info" -}}
-{{- $label := index (dict "info" "Bilgi" "warning" "Uyarı" "critical" "Kritik uyarı" "tip" "İpucu") $level -}}
+{{- $label := T (printf "alert_%s" $level) -}}
 {{- $icon := index (dict "info" "i" "warning" "!" "critical" "!!" "tip" "*") $level -}}
 <div role="note" aria-label="{{ $label }}" class="alert alert-{{ $level }}">
   <div class="alert-inner">

@@ -1,4 +1,4 @@
-{{- $title := .Get "title" | default "Kontrol Listesi" -}}
+{{- $title := .Get "title" | default (T "checklist") -}}
 <div role="region" aria-label="{{ $title }}" class="checklist">
   <div class="checklist-title">{{ $title }}</div>
   {{ partial "inner.html" (dict "inner" .Inner "page" .Page) | replaceRE `^\s*<ul>` `<ul class="checklist-items">` | safeHTML }}

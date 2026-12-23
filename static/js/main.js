@@ -1,3 +1,7 @@
+var TEXT = document.documentElement.lang === 'en'
+  ? { light: 'Light theme', dark: 'Dark theme', searchError: 'Search could not be loaded.', noResult: 'No results found.', normal: 'Normal View', easy: 'Easy Read' }
+  : { light: 'Açık tema', dark: 'Koyu tema', searchError: 'Arama dizini yüklenemedi.', noResult: 'Sonuç bulunamadı.', normal: 'Normal Görünüm', easy: 'Kolay Okuma' };
+
 (function () {
   var html = document.documentElement;
   // İlk tema ataması /js/theme.js içinde (sayfa çizilmeden önce) yapılır
@@ -17,7 +21,7 @@
   function updateIcon(m) {
     if (!btn) return;
     btn.innerHTML = m === 'dark' ? '&#9788;' : '&#9790;';
-    btn.setAttribute('aria-label', m === 'dark' ? 'Açık tema' : 'Koyu tema');
+    btn.setAttribute('aria-label', m === 'dark' ? TEXT.light : TEXT.dark);
     btn.setAttribute('aria-pressed', m === 'dark' ? 'true' : 'false');
   }
 })();
@@ -31,7 +35,7 @@
   async function loadIndex() {
     if (index) return true;
     try {
-      var res = await fetch('/search-index.json');
+      var res = await fetch(input.dataset.index);
       var pages = await res.json();
       pages.forEach(function (p) {
         p.nt = normalize(p.title);
@@ -73,7 +77,7 @@
     }
     var ok = await loadIndex();
     if (!ok) {
-      results.innerHTML = '<div class="search-result-empty">Arama dizini yüklenemedi.</div>';
+      results.innerHTML = '<div class="search-result-empty">' + TEXT.searchError + '</div>';
       results.style.display = 'block';
       return;
     }
@@ -120,7 +124,7 @@
     }
     results.innerHTML = '';
     if (scored.length === 0) {
-      results.innerHTML = '<div class="search-result-empty">Sonuç bulunamadı.</div>';
+      results.innerHTML = '<div class="search-result-empty">' + TEXT.noResult + '</div>';
     } else {
       var shown = 0;
       for (var i = 0; i < scored.length && shown < 8; i++) {
@@ -201,19 +205,19 @@
     var stored = localStorage.getItem('easy-read');
     if (stored === 'true') {
       html.setAttribute('data-easy-read', '');
-      btn.textContent = 'Normal Görünüm';
+      btn.textContent = TEXT.normal;
       btn.setAttribute('aria-pressed', 'true');
     }
     btn.addEventListener('click', function () {
       var on = html.hasAttribute('data-easy-read');
       if (on) {
         html.removeAttribute('data-easy-read');
-        btn.textContent = 'Kolay Okuma';
+        btn.textContent = TEXT.easy;
         btn.setAttribute('aria-pressed', 'false');
         localStorage.setItem('easy-read', 'false');
       } else {
         html.setAttribute('data-easy-read', '');
-        btn.textContent = 'Normal Görünüm';
+        btn.textContent = TEXT.normal;
         btn.setAttribute('aria-pressed', 'true');
         localStorage.setItem('easy-read', 'true');
       }

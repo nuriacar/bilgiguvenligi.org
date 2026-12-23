@@ -1,0 +1,179 @@
+---
+title: 'Frequently Asked Questions'
+description: 'Common questions about digital security and this guide, with short answers.'
+slug: 'faq'
+hero: '/img/hero/sss.webp'
+plain: true
+---
+
+<img class="hero-img i-hero-img" src="/img/hero/sss.webp" alt="Frequently Asked Questions" width="1024" height="1024" />
+<h1 class="i-page-title">Frequently Asked Questions</h1>
+<p class="i-subtitle-dim">The questions people ask most about this guide, with short answers.</p>
+
+<div class="page-body">
+
+  <section class="i-mb-6">
+    <h2 class="i-h2-section-title">General Questions</h2>
+
+    {{< accordion question="Who is this guide for?" id="general-1" >}}
+      <p>Everyone. People who want to protect themselves and their families, companies and institutions that want to train their staff, and software teams. Election security is one of the topics too: there are separate chapters for election observers, politicians and their teams.</p>
+    {{< /accordion >}}
+
+    {{< accordion question="I'm not technical. Can I still follow it?" id="general-2" >}}
+      <p>Yes. The advice is written step by step, in a "do this / don't do this" format. Technical terms are explained, and you can look them up in the <a href="/en/glossary/" class="link">Glossary</a>.</p>
+    {{< /accordion >}}
+
+    {{< accordion question="Which chapter should I start with?" id="general-3" >}}
+      <p>Start with <a href="/en/core-concepts/" class="link">Core Concepts</a>. The other steps make much more sense once you know the basics and your own threat model.</p>
+    {{< /accordion >}}
+
+    {{< accordion question="Does the advice apply in my country?" id="general-4" >}}
+      <p>The security advice does. The law is another matter: rules on evidence, privacy, recording and elections differ by country. Nothing here is legal advice, so check your local rules or ask a lawyer. <a href="/en/legal-rights-and-reporting/" class="link">Legal Rights and Where to Report</a> shows you where to start.</p>
+    {{< /accordion >}}
+  </section>
+
+  <section class="i-mb-6">
+    <h2 class="i-h2-section-title">Device Security</h2>
+
+    {{< accordion question="Which is safer for my lock screen: face recognition or a passcode?" id="device-1" >}}
+      <p>Use both. Face recognition is fast, but someone could hold the phone up to your face to unlock it. A strong passcode (at least 6 digits) is your real protection. Turn face recognition off in risky situations such as a border crossing.</p>
+    {{< /accordion >}}
+
+    {{< accordion question="How do I charge safely at a public charging station?" id="device-2" >}}
+      <p>Use your own charger and cable, plugged into a wall socket. Or add a cheap adapter known as a "USB data blocker".</p>
+    {{< /accordion >}}
+
+    {{< accordion question="What is BadUSB and why is it dangerous?" id="device-3" >}}
+      <p>It is a device that looks like an ordinary USB stick but attacks your computer the moment you plug it in, for example by posing as a keyboard and typing commands. Never plug in a USB stick if you don't know where it came from.</p>
+    {{< /accordion >}}
+  </section>
+
+  <section class="i-mb-6">
+    <h2 class="i-h2-section-title">Accounts and Passwords</h2>
+
+    {{< accordion question="How can I remember a different password for every account?" id="password-1" >}}
+      <p>You don't have to. Use a free password manager: you remember one master password and it keeps the rest.</p>
+    {{< /accordion >}}
+
+    {{< accordion question="What is two-factor authentication (2FA)?" id="password-2" >}}
+      <p>A second step after your password, usually a code on your phone. Someone who has stolen only your password can't get in. An authenticator app is safer than text messages, but never type or read out a code to anyone who asks for it.</p>
+    {{< /accordion >}}
+
+    {{< accordion question="Can I give my assistant the password to my government services or tax account?" id="password-3" >}}
+      <p>No. Check whether the service lets you authorize someone else to act for you under their own login. If you truly have no other choice, change the password the moment the job is done.</p>
+    {{< /accordion >}}
+  </section>
+
+  <section class="i-mb-6">
+    <h2 class="i-h2-section-title">Messaging</h2>
+
+    {{< accordion question="Is WhatsApp secure?" id="messaging-1" >}}
+      <p>Partly. Messages are end-to-end encrypted, but its owner, Meta, can still collect data about who you talk to and when. For sensitive political conversations, use Signal.</p>
+    {{< /accordion >}}
+
+    {{< accordion question=`Someone messaged me: "I sent you a code by mistake, can you forward it?" What do I do?` id="messaging-2" >}}
+      <p>Never share the code. Your friend's account may have been hacked, and the code opens yours. Whoever hands over the code hands over their own account.</p>
+    {{< /accordion >}}
+
+    {{< accordion question="Why isn't Telegram secure?" id="messaging-3" >}}
+      <p>Regular chats are not end-to-end encrypted: your messages sit on Telegram's servers and the company could technically access them. You have to start a "Secret Chat" yourself.</p>
+    {{< /accordion >}}
+  </section>
+
+  <section class="i-mb-6">
+    <h2 class="i-h2-section-title">Election Day</h2>
+
+    {{< accordion question="Can I take photos at a polling station?" id="election-1" >}}
+      <p>Rules differ by country, and in some places even by state, so check with your election authority first. If you are not sure, keep your phone away inside the polling station and especially in the voting booth. Where photos are allowed, keep other people's faces, ballots and ID documents out of the picture. Don't post a photo of a ballot on social media.</p>
+    {{< /accordion >}}
+
+    {{< accordion question="Should I connect to the Wi-Fi at the campaign office?" id="election-2" >}}
+      <p>Not if it has no password. On an open network others nearby can watch your connections, and a fake network can carry the same name. Use your own mobile data.</p>
+    {{< /accordion >}}
+  </section>
+
+  <section class="i-mb-6">
+    <h2 class="i-h2-section-title">Spyware</h2>
+
+    {{< accordion question="What is Pegasus, and does it affect me?" id="spyware-1" >}}
+      <p>Government-grade spyware made by the company NSO Group. Ordinary antivirus software doesn't see it. Its targets are people such as politicians, journalists and activists. The risk to most people is low, but the basic precautions are still worth taking.</p>
+    {{< /accordion >}}
+
+    {{< accordion question="How do I spot strange behavior on my phone?" id="spyware-2" >}}
+      <p>Six signs:</p>
+      <ul>
+        <li>It gets unusually hot</li>
+        <li>The battery drains fast</li>
+        <li>The screen turns on by itself</li>
+        <li>The camera or microphone indicator lights up for no reason</li>
+        <li>Your mobile data runs out quickly</li>
+        <li>The phone slows down</li>
+      </ul>
+      <p>Each of these can also have a harmless cause, such as an old battery. And advanced spyware may show no signs at all.</p>
+    {{< /accordion >}}
+
+    {{< accordion question="I think my phone has spyware. What should I do?" id="spyware-3" >}}
+      <ol>
+        <li>Don't panic. Stop having sensitive conversations or doing anything sensitive on that phone.</li>
+        <li>Don't delete apps, don't update, don't factory reset: you would destroy evidence.</li>
+        <li>Contact an expert you trust from another, clean device. Decide together whether to switch the phone off and how to back it up.</li>
+        <li>Change your passwords from the clean device.</li>
+      </ol>
+      <p>Details: <a href="/en/spyware-diagnosis-and-cleanup/" class="link">Spyware Diagnosis and Cleanup</a></p>
+    {{< /accordion >}}
+  </section>
+
+  <section class="i-mb-6">
+    <h2 class="i-h2-section-title">Hacked Account</h2>
+
+    {{< accordion question="My account was hacked. What do I do first?" id="hacked-1" >}}
+      <ol>
+        <li>Don't panic.</li>
+        <li>If you can still get in, change the password.</li>
+        <li>If you can't, use the platform's official recovery process ("forgot password").</li>
+        <li>Sign out on all devices.</li>
+        <li>Check your recovery email and phone number, and turn on two-factor authentication.</li>
+      </ol>
+      <p>Details: <a href="/en/hacked-account-recovery/" class="link">Hacked Account: Emergency Protocol</a></p>
+    {{< /accordion >}}
+  </section>
+
+  <section class="i-mb-6">
+    <h2 class="i-h2-section-title">Information Warfare</h2>
+
+    {{< accordion question="What is a deepfake, and how do I spot one?" id="info-1" >}}
+      <p>Fake video or audio made with artificial intelligence. Unnatural lip movements, a metallic voice and blurry facial edges can be clues, but you can't spot a well-made fake by eye. The most reliable method is to verify the content through another channel.</p>
+    {{< /accordion >}}
+
+    {{< accordion question="How do I check whether a news story is true?" id="info-2" >}}
+      <ol>
+        <li>Do a reverse image search.</li>
+        <li>Check the source.</li>
+        <li>Confirm it with at least 2 independent sources.</li>
+        <li>Look it up on independent fact-checking sites.</li>
+      </ol>
+    {{< /accordion >}}
+
+    {{< accordion question="How do I recognize bot accounts?" id="info-3" >}}
+      <ul>
+        <li>The profile photo is too perfect (a stock photo)</li>
+        <li>The account is brand new</li>
+        <li>It only posts about one topic</li>
+        <li>The same text goes out from several accounts at the same time</li>
+      </ul>
+    {{< /accordion >}}
+  </section>
+
+  <section class="i-mb-6">
+    <h2 class="i-h2-section-title">Election Rules</h2>
+
+    {{< accordion question="Do election silence rules cover social media?" id="rules-1" >}}
+      <p>In many countries, they can. Some countries ban campaigning or publishing polls for a set period before or during voting; others have no such period. Look up the rules of your election authority. Where a silence period applies, don't post campaign content on social media, even from a personal account.</p>
+    {{< /accordion >}}
+
+    {{< accordion question="Can I share polling station results?" id="rules-2" >}}
+      <p>Share only what the official election authority has published, and only when your local rules allow it. Never present unofficial results as final.</p>
+    {{< /accordion >}}
+  </section>
+
+</div>

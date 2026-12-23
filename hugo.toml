@@ -1,17 +1,30 @@
 baseURL = "https://bilgiguvenligi.org/"
-title = "Dijital Güvenlik Kılavuzu"
-locale = "tr-TR"
 defaultContentLanguage = "tr"
+disableDefaultLanguageRedirect = true
 publishDir = "dist"
 enableRobotsTXT = true
 disableHugoGeneratorInject = true
 disableKinds = ["taxonomy", "term", "section", "RSS"]
 
+[languages.tr]
+weight = 1
+label = "Türkçe"
+locale = "tr-TR"
+title = "Dijital Güvenlik Kılavuzu"
+contentDir = "content/tr"
+
+[languages.en]
+weight = 2
+label = "English"
+locale = "en"
+title = "Digital Security Guide"
+contentDir = "content/en"
+
 [module.hugoVersion]
 min = "0.158.0"
 
 [params]
-version = "4.5.0"
+version = "4.6.0"
 
 [outputs]
 home = ["html", "search"]

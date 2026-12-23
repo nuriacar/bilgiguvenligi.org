@@ -40,6 +40,13 @@ for (const [url, { html }] of pages) {
     if (!text || /:$/.test(text)) fail(`boş veya yarım başlık "${text}"`);
   }
   const text = main.replace(/<[^>]+>/g, ' ');
+  if (url.startsWith('/en/')) {
+    for (const [, href] of main.matchAll(/<a\s[^>]*href="(\/[^"]*)"/g)) {
+      if (!href.startsWith('/en/')) fail(`İngilizce sayfadan Türkçe sayfaya bağlantı ${href}`);
+    }
+    const turkish = text.match(/.{0,20}(?<![\p{L}'’;])(ve|için|bir|değil|veya|bunu|şifre|parola|güvenlik|hesap)(?![\p{L}]).{0,20}/iu);
+    if (turkish) fail(`çevrilmemiş metin "${turkish[0].trim()}"`);
+  }
   if (/\*\*/.test(text)) fail('işlenmemiş ** işareti');
   if (/\|\s*:?-{3,}/.test(text)) fail('tabloya dönüşmemiş | satırı');
   const foreign = text.match(/.{0,20}[\u3040-\u9fff\uac00-\ud7af].{0,20}/);

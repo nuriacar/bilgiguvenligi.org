@@ -1,0 +1,127 @@
+- slug: risk-temelleri
+  do:
+    - 'Risk is likelihood times impact; assess every threat with that formula'
+    - 'Run a systematic process: identify, assess, respond, monitor'
+    - 'Aim to protect the CIA triad (confidentiality, integrity, availability)'
+    - 'Define your risk appetite clearly and base every decision on it'
+    - 'Treat risk management as an ongoing process, not a one-time project'
+  dont:
+    - 'Don''t see risk as a purely technological threat'
+    - 'Don''t skip risk assessment because "it won''t happen to us"'
+    - 'Don''t assess risk on your own'
+    - 'Don''t do a risk assessment once and forget about it'
+- slug: risk-kategorileri-ve-degerlendirme
+  do:
+    - 'Sort risks into categories: strategic, financial, operational, technical, human, compliance'
+    - 'Use a risk matrix: multiply the likelihood and impact scores'
+    - 'Do quantitative analysis; decide with data, not gut feeling'
+    - 'Map the relationship between asset, threat and vulnerability clearly'
+    - 'Review and update your risk categories regularly'
+  dont:
+    - 'Don''t give every risk the same priority'
+    - 'Don''t settle for qualitative assessment alone'
+    - 'Don''t dismiss human risk as "something you can''t fix"'
+    - 'Don''t treat compliance risk as a legal formality'
+- slug: risk-yanitlari-ve-izleme
+  do:
+    - 'Choose a clear response for every risk: accept, mitigate, transfer, avoid'
+    - 'Assign a risk owner and a follow-up date; a risk without an owner is not managed'
+    - 'Monitor risks continuously with KPIs and KRIs'
+    - 'Prepare an incident response plan for likely risk scenarios'
+    - 'Review your risk response decisions regularly'
+  dont:
+    - 'Don''t say "we accepted it" and then ignore the risk'
+    - 'Don''t decide on a response without naming someone responsible'
+    - 'Don''t stop monitoring a risk once you have responded to it'
+    - 'Don''t set up KPIs and KRIs and then leave them unwatched'
+- slug: tehdit-modelleme-cerceveleri
+  do:
+    - 'Start threat modeling at the design stage and finish it before production'
+    - 'Draw a data flow diagram (DFD) and mark the trust boundaries'
+    - 'Do a systematic analysis with STRIDE or PASTA'
+    - 'Adopt a framework such as Microsoft SDL and build it into your process'
+    - 'Keep the threat model up to date as a living document'
+  dont:
+    - 'Don''t put threat modeling off with "we''ll sort it out later"'
+    - 'Don''t start threat modeling without a DFD'
+    - 'Don''t build a threat model from one person''s view'
+    - 'Don''t do the threat model once and file it away'
+- slug: stride-ve-pasta
+  do:
+    - 'Categorize threats with STRIDE, then go deeper with PASTA'
+    - 'Use threat trees (strategic) and attack trees (tactical) together'
+    - 'Adapt each STRIDE category to your own system'
+    - 'Work through PASTA''s seven steps in order'
+    - 'Turn theory into practice with scenario exercises'
+  dont:
+    - 'Don''t see STRIDE and PASTA as rivals'
+    - 'Don''t confuse a threat tree with an attack tree'
+    - 'Don''t rush through the STRIDE categories'
+    - 'Don''t skip PASTA steps to save time'
+- slug: tehdit-modelleme-pratigi
+  do:
+    - 'Start with 2-hour sessions and a team of 5'
+    - 'Assign clear roles: moderator, architect, developer, business analyst, tester'
+    - 'End the session with an owner and a date for every solution'
+    - 'Apply the no-criticism rule; write down every idea'
+    - 'Stick to the schedule: 15+30+30+30+15 minutes'
+  dont:
+    - 'Don''t do threat modeling alone'
+    - 'Don''t let criticism take over the session and block ideas'
+    - 'Don''t close the session with unassigned solutions'
+    - 'Don''t shut out business analysts and decision makers with technical jargon'
+- slug: shadow-it
+  do:
+    - 'Keep your asset inventory up to date and know what is in use'
+    - 'Offer official IT solutions for what employees need'
+    - 'Explain the risks of shadow IT in training'
+    - 'Detect unauthorized tools with monitoring systems'
+    - 'Put a BYOD policy and an MDM solution in place'
+  dont:
+    - 'Don''t say "as long as the work gets done, who cares how"'
+    - 'Don''t ban shadow IT without offering an alternative'
+    - 'Don''t let personal devices onto the corporate network unchecked'
+    - 'Don''t ignore shadow IT or assume "we don''t have any"'
+- slug: olay-mudahalesi
+  do:
+    - 'Write an IR plan: preparation, detection, containment, eradication, recovery, lessons learned'
+    - 'Define the IR team: technical, communications, legal, management'
+    - 'Write an internal and external communication plan, including the 72-hour breach notice to the data protection authority (GDPR and KVKK)'
+    - 'Run at least 2 tabletop exercises a year'
+    - 'Keep offline or immutable backups (against ransomware)'
+    - 'Define how you handle forensics, evidence and chain of custody'
+    - 'Track IR metrics: MTTD, MTTR, MTTC'
+  dont:
+    - 'Don''t let the IR plan exist only on paper'
+    - 'Don''t keep backups on the same network; ransomware encrypts them too'
+    - 'Don''t let a breach notification slip past 72 hours'
+    - 'Don''t rush to pay a ransom'
+    - 'Don''t power off an affected system: disconnect it from the network instead, or evidence in RAM is lost'
+- slug: zero-trust-mimarisi
+  do:
+    - 'Require SSO + MFA for all applications'
+    - 'Check device health before granting access (MDM/EDR)'
+    - 'Divide the network with microsegmentation'
+    - 'Move from VPN to ZTNA in stages and grant access per application'
+    - 'Collect access logs in a SIEM and turn on anomaly alerts'
+    - 'Base policies on role + device + location + time'
+  dont:
+    - 'Don''t apply one policy on the assumption that "the internal network is safe"'
+    - 'Don''t give every employee full network access over VPN'
+    - 'Don''t rely on passwords alone'
+    - 'Don''t let policies pile up into something nobody can manage'
+- slug: eposta-altyapi-guvenligi
+  do:
+    - 'Publish an SPF record in DNS'
+    - 'Turn on DKIM signing (1024-bit minimum, 2048 recommended)'
+    - 'Publish a DMARC record and move it to p=quarantine or reject'
+    - 'Monitor DMARC reports (rua mailbox)'
+    - 'Turn on MTA-STS and enforce TLS'
+    - 'Run a BEC simulation every quarter'
+    - 'Require two approvals for transfers: new bank details = confirm by phone'
+    - 'Send marketing email from a subdomain'
+  dont:
+    - 'Don''t leave senders missing from your SPF record'
+    - 'Don''t leave DMARC at p=none'
+    - 'Don''t act on "urgent" CEO emails without verifying them'
+    - 'Don''t leave third-party email providers outside SPF/DKIM'

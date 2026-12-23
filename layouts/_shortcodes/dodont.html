@@ -7,7 +7,7 @@
   {{- else if $line -}}{{- errorf "dodont: satır + veya - ile başlamalı: %q (%s)" $line $.Position -}}
   {{- end -}}
 {{- end -}}
-<div role="group" aria-label="Yapılması ve yapılmaması gerekenler" class="dodont">
-  {{ partial "dodont-column.html" (dict "items" $do "class" "dodont-do" "title" "Bunu Yap" "label" "Yapılacak" "icon" "✓" "level" "dodont-level") }}
-  {{ partial "dodont-column.html" (dict "items" $dont "class" "dodont-dont" "title" "Bunu Yapma" "label" "Yapılmayacak" "icon" "✗" "level" "dodont-level dont-level") }}
+<div role="group" aria-label="{{ T "dodont" }}" class="dodont">
+  {{ partial "dodont-column.html" (dict "items" $do "class" "dodont-do" "title" (T "do") "label" (T "do_item") "icon" "✓" "level" "dodont-level") }}
+  {{ partial "dodont-column.html" (dict "items" $dont "class" "dodont-dont" "title" (T "dont") "label" (T "dont_item") "icon" "✗" "level" "dodont-level dont-level") }}
 </div>

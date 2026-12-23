@@ -1,76 +1,83 @@
-# Bölüm sırası ve grupları. Bölüm numarası sıradan gelir.
+# Bölüm sırası ve grupları. Bölüm numarası sıradan, başlık sayfanın kendisinden gelir.
+# Adlar, content/tr ve content/en altındaki dosya adlarıdır.
 - id: farkindalik
-  title: 'Herkes İçin Temel Bilgi Güvenliği Farkındalık Eğitimi'
+  title:
+    tr: 'Herkes İçin Temel Bilgi Güvenliği Farkındalık Eğitimi'
+    en: 'Everyday Security Awareness'
   chapters:
-    - { slug: temel-kavramlar, title: 'Temel Kavramlar' }
-    - { slug: tehdit-modelleme, title: 'Tehdit Modelleme' }
-    - { slug: sosyal-muhendislik, title: 'Sosyal Mühendislik' }
-    - { slug: cevrimici-dolandiricilik, title: 'Çevrimiçi Dolandırıcılık' }
-    - { slug: cihaz-guvenligi, title: 'Cihaz Güvenliği' }
-    - { slug: ag-ve-wifi-guvenligi, title: 'Ağ, Wi-Fi ve Akıllı Cihaz Güvenliği' }
-    - { slug: hesap-parola, title: 'Hesap ve Parola Güvenliği' }
-    - { slug: internet-tarayici-guvenligi, title: 'İnternet Tarayıcı Güvenliği' }
-    - { slug: mesajlasma, title: 'Mesajlaşma Güvenliği' }
-    - { slug: eklenti-ve-uygulama-izinleri, title: 'Eklenti ve Uygulama İzinleri' }
-    - { slug: veri-paylasimi, title: 'Güvenli Veri ve Dosya Paylaşımı' }
-    - { slug: sosyal-medya, title: 'Sosyal Medya Güvenliği' }
-    - { slug: guvenli-odeme, title: 'Güvenli Ödeme ve Alışveriş' }
-    - { slug: dijital-ayak-izi-ve-mahremiyet, title: 'Dijital Ayak İzi ve Mahremiyet' }
-    - { slug: yapay-zeka-tehditleri, title: 'Yapay Zeka Tehditleri' }
-    - { slug: haftalik-kontrol, title: 'Haftalık Kontrol Listesi' }
-    - { slug: secim-gunu, title: 'Seçim Günü Sahra Güvenliği' }
-    - { slug: emanet-guvenligi, title: 'Emanet Güvenliği' }
-    - { slug: yedekleme-ve-veri-kurtarma, title: 'Yedekleme ve Veri Kurtarma' }
-    - { slug: guvenli-silme, title: 'Güvenli Silme ve Cihaz Devri' }
-    - { slug: seyahat-sinir, title: 'Seyahat ve Sınır Güvenliği' }
-    - { slug: calinti-kayip, title: 'Çalıntı veya Kayıp Telefon' }
-    - { slug: tehdit-santaj, title: 'Tehdit ve Şantaj' }
-    - { slug: santaj-ve-kriz, title: 'Şantaj ve Kriz Yönetimi' }
-    - { slug: virus-ve-kotu-amacli-yazilimlar, title: 'Virüs ve Kötü Amaçlı Yazılımlar' }
-    - { slug: casus-yazilim, title: 'Casus Yazılım' }
-    - { slug: casus-yazilim-teshisi, title: 'Casus Yazılım Teşhis ve Temizlik' }
-    - { slug: hesap-calma, title: 'Hesap Çalındığında Acil Protokol' }
-    - { slug: cift-telefon, title: 'Çift Telefon Sistemi' }
-    - { slug: yakin-calisma-ekibi, title: 'Yakın Çalışma Ekibi Güvenliği' }
-    - { slug: yasal-haklar, title: 'Yasal Haklar ve Başvuru Yolları' }
-    - { slug: dijital-miras, title: 'Dijital Miras' }
-    - { slug: aile-guvenlik, title: 'Aile Üyelerinin Hedef Alınması' }
-    - { slug: cocuk-dijital-guvenlik, title: 'Çocukların Dijital Güvenliği' }
-    - { slug: siber-zorbalik-ve-dijital-siddet, title: 'Siber Zorbalık ve Dijital Şiddet' }
-    - { slug: bilgi-savasi, title: 'Bilgi Savaşı, Algı Operasyonları ve Toplumsal Savunma' }
-    - { slug: dezenformasyon, title: 'Dezenformasyon' }
-    - { slug: bot-hesaplar, title: 'Bot Hesaplar' }
-    - { slug: secim-ihlalleri, title: 'Seçim İhlalleri' }
-    - { slug: deepfake, title: 'Derin Sahte (Deepfake)' }
-    - { slug: kvkk-idari-tedbirler, title: 'KVKK: İdari Tedbirler' }
-    - { slug: kvkk-teknik-tedbirler, title: 'KVKK: Teknik Tedbirler' }
-    - { slug: kontrol-kartlari, title: 'Kontrol Kartları' }
+    - temel-kavramlar
+    - tehdit-modelleme
+    - sosyal-muhendislik
+    - cevrimici-dolandiricilik
+    - cihaz-guvenligi
+    - ag-ve-wifi-guvenligi
+    - hesap-parola
+    - internet-tarayici-guvenligi
+    - mesajlasma
+    - eklenti-ve-uygulama-izinleri
+    - veri-paylasimi
+    - sosyal-medya
+    - guvenli-odeme
+    - dijital-ayak-izi-ve-mahremiyet
+    - yapay-zeka-tehditleri
+    - haftalik-kontrol
+    - secim-gunu
+    - emanet-guvenligi
+    - yedekleme-ve-veri-kurtarma
+    - guvenli-silme
+    - seyahat-sinir
+    - calinti-kayip
+    - tehdit-santaj
+    - santaj-ve-kriz
+    - virus-ve-kotu-amacli-yazilimlar
+    - casus-yazilim
+    - casus-yazilim-teshisi
+    - hesap-calma
+    - cift-telefon
+    - yakin-calisma-ekibi
+    - yasal-haklar
+    - dijital-miras
+    - aile-guvenlik
+    - cocuk-dijital-guvenlik
+    - siber-zorbalik-ve-dijital-siddet
+    - bilgi-savasi
+    - dezenformasyon
+    - bot-hesaplar
+    - secim-ihlalleri
+    - deepfake
+    - kvkk-idari-tedbirler
+    - kvkk-teknik-tedbirler
+    - kontrol-kartlari
 - id: risk
-  title: 'İT/BT Risk Yönetimi, Tehdit Modelleme ve Shadow IT'
+  title:
+    tr: 'İT/BT Risk Yönetimi, Tehdit Modelleme ve Shadow IT'
+    en: 'IT Risk Management, Threat Modeling and Shadow IT'
   chapters:
-    - { slug: risk-temelleri, title: 'Risk Temelleri' }
-    - { slug: risk-kategorileri-ve-degerlendirme, title: 'Risk Kategorileri ve Değerlendirme' }
-    - { slug: risk-yanitlari-ve-izleme, title: 'Risk Yanıtları ve İzleme' }
-    - { slug: olay-mudahalesi, title: 'Olay Müdahalesi (Incident Response)' }
-    - { slug: tehdit-modelleme-cerceveleri, title: 'Tehdit Modelleme Çerçeveleri' }
-    - { slug: stride-ve-pasta, title: 'STRIDE ve PASTA' }
-    - { slug: tehdit-modelleme-pratigi, title: 'Tehdit Modelleme Pratiği' }
-    - { slug: shadow-it, title: 'Shadow IT' }
-    - { slug: zero-trust-mimarisi, title: 'Zero Trust Mimarisi' }
-    - { slug: eposta-altyapi-guvenligi, title: 'E-posta Altyapı Güvenliği' }
-    - { slug: kurumsal-kontrol-kartlari, title: 'Kurumsal Kontrol Kartları' }
+    - risk-temelleri
+    - risk-kategorileri-ve-degerlendirme
+    - risk-yanitlari-ve-izleme
+    - olay-mudahalesi
+    - tehdit-modelleme-cerceveleri
+    - stride-ve-pasta
+    - tehdit-modelleme-pratigi
+    - shadow-it
+    - zero-trust-mimarisi
+    - eposta-altyapi-guvenligi
+    - kurumsal-kontrol-kartlari
 - id: kodlama
-  title: 'Güvenli Kodlama Eğitimi'
+  title:
+    tr: 'Güvenli Kodlama Eğitimi'
+    en: 'Secure Coding'
   chapters:
-    - { slug: guvenli-kodlama-temelleri, title: 'Güvenli Kodlama Temelleri' }
-    - { slug: enjeksiyon-saldirilari, title: 'Enjeksiyon Saldırıları ve Savunma' }
-    - { slug: kimlik-dogrulama-ve-yetkilendirme, title: 'Kimlik Doğrulama ve Oturum Yönetimi' }
-    - { slug: erisim-kontrolu-ve-api-guvenligi, title: 'Erişim Kontrolü ve API Güvenliği' }
-    - { slug: diger-web-zafiyetleri, title: 'Diğer Kritik Web Zafiyetleri' }
-    - { slug: bulut-guvenligi, title: 'Bulut Güvenliği' }
-    - { slug: mobil-uygulama-guvenligi, title: 'Mobil Uygulama Güvenliği' }
-    - { slug: kriptografi-ve-secret-yonetimi, title: 'Kriptografi ve Secret Yönetimi' }
-    - { slug: guvenlik-testi-ve-devsecops, title: 'Güvenlik Testi ve DevSecOps' }
-    - { slug: tedarik-zinciri-guvenligi, title: 'Tedarik Zinciri Güvenliği' }
-    - { slug: llm-ve-ai-guvenligi, title: 'LLM ve AI Güvenliği' }
-    - { slug: guvenli-kodlama-kontrol-kartlari, title: 'Güvenli Kodlama Kontrol Kartları' }
+    - guvenli-kodlama-temelleri
+    - enjeksiyon-saldirilari
+    - kimlik-dogrulama-ve-yetkilendirme
+    - erisim-kontrolu-ve-api-guvenligi
+    - diger-web-zafiyetleri
+    - bulut-guvenligi
+    - mobil-uygulama-guvenligi
+    - kriptografi-ve-secret-yonetimi
+    - guvenlik-testi-ve-devsecops
+    - tedarik-zinciri-guvenligi
+    - llm-ve-ai-guvenligi
+    - guvenli-kodlama-kontrol-kartlari

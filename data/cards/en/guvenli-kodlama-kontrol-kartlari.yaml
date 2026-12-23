@@ -1,0 +1,152 @@
+- slug: guvenli-kodlama-temelleri
+  do:
+    - 'Plan security at the design stage'
+    - 'Do a security-focused review of every pull request (PR)'
+    - 'Give developers regular secure coding training'
+    - 'Generate an SBOM and keep it up to date'
+    - 'Apply least privilege and defense in depth'
+  dont:
+    - 'Don''t leave security to the testing phase'
+    - 'Don''t tell developers to "write secure code" without training them'
+    - 'Don''t mistake a complex architecture for a more secure one'
+    - 'Don''t rely on security through obscurity'
+- slug: enjeksiyon-saldirilari
+  do:
+    - 'Use parameterized queries for SQL'
+    - 'Run commands with subprocess.run(shell=False) and validate the input'
+    - 'Keep your template engine''s auto-escaping on'
+    - 'Use CSRF tokens and SameSite cookies on every form'
+    - 'Validate input against an allowlist'
+  dont:
+    - 'Don''t build SQL queries with string concatenation or f-strings'
+    - 'Don''t use os.system() or shell=True'
+    - 'Don''t write user data with innerHTML'
+    - 'Don''t run user data through eval() or exec()'
+- slug: kimlik-dogrulama-ve-yetkilendirme
+  do:
+    - 'Hash passwords with Argon2id, or bcrypt (rounds=12+)'
+    - 'Generate session IDs with secrets.token_urlsafe'
+    - 'Set HttpOnly + Secure + SameSite on cookies'
+    - 'Pin a single algorithm in the algorithms parameter when verifying JWTs'
+    - 'Use passkeys or TOTP for MFA, and add rate limiting'
+  dont:
+    - 'Don''t hash passwords with MD5 or SHA-256'
+    - 'Don''t forget to issue a new session ID at sign-in (session fixation)'
+    - 'Don''t put sensitive data (passwords, card numbers) in a JWT payload'
+    - 'Don''t make SMS the only MFA option (SIM swap risk)'
+- slug: erisim-kontrolu-ve-api-guvenligi
+  do:
+    - 'Check authorization on every endpoint'
+    - 'Check ownership on every resource (IDOR protection)'
+    - 'Check file paths with Path.resolve() + is_relative_to()'
+    - 'Allow only a list of trusted origins in CORS'
+    - 'Apply strict rate limiting to sensitive endpoints'
+  dont:
+    - 'Don''t skip authorization because the user is authenticated'
+    - 'Don''t combine Access-Control-Allow-Origin: * with credentials: true'
+    - 'Don''t use user input directly in a file path'
+    - 'Don''t expose sequential numeric IDs'
+- slug: kriptografi-ve-secret-yonetimi
+  do:
+    - 'Encrypt data with AES-256-GCM or Fernet'
+    - 'Store secrets in a secrets manager (such as Vault), or at the very least in environment variables'
+    - 'Add the .env file to .gitignore'
+    - 'Define a key rotation policy (e.g. every 90 days)'
+    - 'Use the secrets module for cryptographic randomness'
+  dont:
+    - 'Don''t use MD5, SHA-1, DES, RC4 or ECB mode'
+    - 'Don''t hard-code secrets (API keys, passwords)'
+    - 'Don''t use Python''s random module for cryptography'
+    - 'Don''t store the encryption key in the same database as the encrypted data'
+- slug: guvenlik-testi-ve-devsecops
+  do:
+    - 'Run SAST (Bandit) automatically on every PR'
+    - 'Check dependencies for known vulnerabilities with SCA (pip-audit)'
+    - 'Scan Docker images with Trivy'
+    - 'Run containers as a non-root user'
+    - 'Pin GitHub Actions to a commit SHA'
+    - 'Generate and store an SBOM for every build'
+  dont:
+    - 'Don''t reference GitHub Actions by @main, @master or a version tag'
+    - 'Don''t copy the .env file into the image in your Dockerfile'
+    - 'Don''t use the latest tag (the version isn''t fixed)'
+    - 'Don''t leave the pipeline in report-only mode'
+- slug: diger-web-zafiyetleri
+  do:
+    - 'Against SSRF, check the scheme, domain and IP, and connect to the IP you checked'
+    - 'Enforce AWS IMDSv2 (so the metadata service requires a token)'
+    - 'Against mass assignment, select fields with an allowlist or DTO'
+    - 'Read untrusted data as JSON with schema validation'
+    - 'Turn DEBUG off in production'
+    - 'If you must render HTML, sanitize it with DOMPurify'
+    - 'Define specific origins in CORS'
+  dont:
+    - 'Don''t process user input with pickle, eval or exec'
+    - 'Don''t output unsanitized data with v-html or dangerouslySetInnerHTML'
+    - 'Don''t leave DEBUG=True in production'
+    - 'Don''t use the "*" wildcard in CORS'
+    - 'Don''t expose admin panels to the internet'
+- slug: bulut-guvenligi
+  do:
+    - 'Require MFA for AWS root and Azure Global Admin'
+    - 'Write least-privilege IAM policies and run Access Analyzer'
+    - 'Keep S3 / Blob / GCS buckets private and turn on Block Public Access'
+    - 'Enforce AWS IMDSv2'
+    - 'Turn on CloudTrail / Cloud Audit Logs'
+    - 'Run a CSPM tool regularly (Prowler, ScoutSuite or a commercial one)'
+    - 'Encrypt data at rest (S3 SSE-KMS, EBS, RDS)'
+    - 'Store secrets in Secrets Manager / Key Vault'
+  dont:
+    - 'Don''t grant Action: *, Resource: * in an IAM policy'
+    - 'Don''t hard-code cloud credentials'
+    - 'Don''t make S3 buckets public'
+    - 'Don''t turn off logging to save money'
+    - 'Don''t open all ports to 0.0.0.0/0 in a Security Group'
+- slug: mobil-uygulama-guvenligi
+  do:
+    - 'Set up certificate pinning (iOS + Android) with a backup pin'
+    - 'Store tokens in Keychain / Keystore'
+    - 'Add jailbreak / root detection to financial apps'
+    - 'Use FLAG_SECURE / isSecureTextEntry on sensitive screens'
+    - 'Turn on ProGuard / R8 obfuscation'
+    - 'Test against the OWASP MAS-L1 profile (L2 and R for financial apps)'
+    - 'Integrate App Attest (iOS) / Play Integrity (Android)'
+    - 'Use HTTPS only'
+  dont:
+    - 'Don''t hard-code API keys or passwords'
+    - 'Don''t write a TrustManager that accepts every certificate'
+    - 'Don''t store tokens in plain SharedPreferences / UserDefaults'
+    - 'Don''t write tokens or passwords to production logs'
+    - 'Don''t mark components as exported unless they need to be'
+- slug: tedarik-zinciri-guvenligi
+  do:
+    - 'Commit your lock file (package-lock.json, poetry.lock, go.sum)'
+    - 'Install with npm ci / pip install --require-hashes'
+    - 'Generate an SBOM (CycloneDX/SPDX)'
+    - 'Scan dependencies for vulnerabilities in CI (Trivy/Grype)'
+    - 'Pin GitHub Actions to a commit SHA'
+    - 'Sign containers and binaries with Cosign'
+    - 'Produce SLSA Build L2 or L3 provenance'
+    - 'Use a private registry or a proxy'
+  dont:
+    - 'Don''t use npm install in CI'
+    - 'Don''t reference actions by a tag such as @v3'
+    - 'Don''t ignore transitive dependencies'
+    - 'Don''t use the latest tag'
+    - 'Don''t blindly trust the maintainers of critical packages'
+- slug: llm-ve-ai-guvenligi
+  do:
+    - 'Keep system, user and tool prompt roles clearly separate'
+    - 'Validate LLM output before acting on it'
+    - 'Define tools as specific functions with least privilege'
+    - 'Add guardrails against prompt injection (NeMo/Lakera)'
+    - 'Enforce per-user ACLs in RAG'
+    - 'Require human approval for critical decisions'
+    - 'Keep API keys in a secrets manager and rotate them regularly'
+    - 'Send audit logs to your SIEM and look for anomalies'
+  dont:
+    - 'Don''t give an LLM direct write or delete access to the database'
+    - 'Don''t paste user input into the system prompt'
+    - 'Don''t treat the system prompt as a security boundary'
+    - 'Don''t use fine-tuning data without vetting it'
+    - 'Don''t blindly trust AI with critical decisions'

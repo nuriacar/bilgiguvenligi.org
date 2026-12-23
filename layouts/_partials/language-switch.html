@@ -1,0 +1,13 @@
+{{- /* Aynı sayfanın diğer dildeki karşılığına götürür; karşılığı yoksa o dilin ana sayfasına. */ -}}
+<div class="lang-switch" role="group" aria-label="Dil / Language">
+  {{- range hugo.Sites }}
+  {{- $lang := .Language.Lang }}
+  {{- if eq $lang site.Language.Lang }}
+  <span class="lang-link lang-current" aria-current="true">{{ upper $lang }}</span>
+  {{- else }}
+  {{- $url := .Home.RelPermalink }}
+  {{- with where $.Translations "Language.Lang" $lang }}{{ $url = (index . 0).RelPermalink }}{{ end }}
+  <a href="{{ $url }}" hreflang="{{ $lang }}" lang="{{ $lang }}" aria-label="{{ .Language.Label }}" class="lang-link">{{ upper $lang }}</a>
+  {{- end }}
+  {{- end }}
+</div>

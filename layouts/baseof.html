@@ -1,8 +1,8 @@
 {{- $title := .Title -}}
-{{- $description := .Description | default "Dijital güvenlik kılavuzu" -}}
+{{- $description := .Description | default (T "default_description") -}}
 {{- if eq .Kind "404" -}}
-  {{- $title = "404 - Sayfa Bulunamadı" -}}
-  {{- $description = "Aradığınız sayfa bulunamadı." -}}
+  {{- $title = (T "not_found_title") -}}
+  {{- $description = (T "not_found_description") -}}
 {{- end -}}
 {{- $image := .Params.hero | default "/img/hero/home.webp" | absURL -}}
 {{- $version := site.Params.version -}}
@@ -11,62 +11,69 @@
 {{- $schema := dict
   "@context" "https://schema.org"
   "@type" "WebSite"
-  "name" "Bilgi Güvenliği Rehberi"
-  "url" (strings.TrimSuffix "/" site.BaseURL)
-  "description" "Herkes için adım adım dijital güvenlik rehberi"
-  "inLanguage" "tr-TR"
+  "name" (T "schema_name")
+  "url" (strings.TrimSuffix "/" site.Home.Permalink)
+  "description" (T "schema_description")
+  "inLanguage" site.Language.Locale
   "author" $author
   "publisher" $author
 -}}
 <!DOCTYPE html>
-<html lang="tr">
+<html lang="{{ site.Language.Lang }}">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="description" content="{{ $description }}" />
     <link rel="canonical" href="{{ .Permalink }}" />
+    {{- range .AllTranslations }}
+    <link rel="alternate" hreflang="{{ .Language.Lang }}" href="{{ .Permalink }}" />
+    {{- if and .IsTranslated (eq .Language.Lang "en") }}
+    <link rel="alternate" hreflang="x-default" href="{{ .Permalink }}" />
+    {{- end }}
+    {{- end }}
     <meta property="og:type" content="website" />
     <meta property="og:url" content="{{ .Permalink }}" />
     <meta property="og:title" content="{{ $title }}" />
     <meta property="og:description" content="{{ $description }}" />
     <meta property="og:image" content="{{ $image }}" />
-    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:locale" content="{{ if eq site.Language.Lang "tr" }}tr_TR{{ else }}en_US{{ end }}" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="{{ $title }}" />
     <meta name="twitter:description" content="{{ $description }}" />
     <meta name="twitter:image" content="{{ $image }}" />
-    <title>{{ $title }} | Dijital Güvenlik Kılavuzu</title>
+    <title>{{ $title }} | {{ site.Title }}</title>
     <script src="/js/theme.js?v={{ $version }}"></script>
     <link rel="stylesheet" href="{{ $css.RelPermalink }}" />
     <link rel="icon" href="/favicon.ico" sizes="32x32" />
     <script type="application/ld+json">{{ $schema | jsonify | safeJS }}</script>
   </head>
   <body>
-    <a href="#main-content" class="skip-link">Ana içeriğe geç</a>
+    <a href="#main-content" class="skip-link">{{ T "skip" }}</a>
 
     <nav class="nav">
       <div class="nav-brands">
-        <a href="/" aria-label="Ana sayfa" class="nav-brand">bilgiguvenligi.org</a>
+        <a href="{{ site.Home.RelPermalink }}" aria-label="{{ T "home" }}" class="nav-brand">bilgiguvenligi.org</a>
       </div>
       <div class="nav-spacer"></div>
       <div class="nav-right">
         <div id="search-wrapper" class="search-wrapper nav-search">
           <form id="search-form" role="search">
-            <input id="search-input" type="search" placeholder="Ara..." aria-label="Site içi arama" autocomplete="off" class="search-input" />
+            <input id="search-input" type="search" placeholder="{{ T "search_placeholder" }}" data-index="{{ "search-index.json" | relLangURL }}" aria-label="{{ T "search_label" }}" autocomplete="off" class="search-input" />
           </form>
           <div id="search-results" class="search-results nav-dropdown" role="status" aria-live="polite" aria-atomic="true"></div>
         </div>
-        <button id="mode-toggle" aria-label="Tema değiştir" aria-pressed="false" class="mode-toggle">&#9790;</button>
-        <button id="nav-toggle" aria-label="Menüyü aç/kapa" aria-expanded="false" aria-controls="nav-menu" class="nav-toggle">
+        {{ partial "language-switch.html" . }}
+        <button id="mode-toggle" aria-label="{{ T "theme" }}" aria-pressed="false" class="mode-toggle">&#9790;</button>
+        <button id="nav-toggle" aria-label="{{ T "menu" }}" aria-expanded="false" aria-controls="nav-menu" class="nav-toggle">
           <span class="nav-toggle-bar"></span>
           <span class="nav-toggle-bar"></span>
           <span class="nav-toggle-bar"></span>
         </button>
         <ul id="nav-menu" class="nav-menu nav-dropdown">
-          <li><a href="/" aria-label="Ana sayfa" class="nav-link">İçindekiler</a></li>
-          <li><a href="/sss/" aria-label="Sık Sorulan Sorular" class="nav-link">SSS</a></li>
-          <li><a href="/egitim/" aria-label="Eğitim" class="nav-link">Eğitim</a></li>
-          <li><a href="/lisans/" aria-label="Lisans" class="nav-link">Lisans</a></li>
+          <li><a href="{{ site.Home.RelPermalink }}" aria-label="{{ T "home" }}" class="nav-link">{{ T "contents" }}</a></li>
+          <li><a href="{{ (site.GetPage "/sss").RelPermalink }}" aria-label="{{ T "faq_long" }}" class="nav-link">{{ T "faq" }}</a></li>
+          <li><a href="{{ (site.GetPage "/egitim").RelPermalink }}" class="nav-link">{{ T "training" }}</a></li>
+          <li><a href="{{ (site.GetPage "/lisans").RelPermalink }}" class="nav-link">{{ T "licence" }}</a></li>
         </ul>
       </div>
     </nav>
@@ -80,18 +87,18 @@
     <footer class="footer">
       <div class="footer-inner">
         <div class="footer-controls">
-          <button id="easy-read-toggle" aria-label="Kolay okuma modunu aç/kapa" aria-pressed="false">Kolay Okuma</button>
-          <span id="font-size-group" class="font-size-group" role="group" aria-label="Yazı boyutu">
-            <button id="font-shrink" aria-label="Yazı boyutunu küçült" aria-pressed="false" class="font-btn">A&#8722;</button>
-            <button id="font-reset" aria-label="Varsayılan yazı boyutu" aria-pressed="true" class="font-btn font-btn-active">A</button>
-            <button id="font-grow" aria-label="Yazı boyutunu büyüt" aria-pressed="false" class="font-btn">A&#43;</button>
+          <button id="easy-read-toggle" aria-label="{{ T "easy_read_label" }}" aria-pressed="false">{{ T "easy_read" }}</button>
+          <span id="font-size-group" class="font-size-group" role="group" aria-label="{{ T "font_size" }}">
+            <button id="font-shrink" aria-label="{{ T "font_smaller" }}" aria-pressed="false" class="font-btn">A&#8722;</button>
+            <button id="font-reset" aria-label="{{ T "font_default" }}" aria-pressed="true" class="font-btn font-btn-active">A</button>
+            <button id="font-grow" aria-label="{{ T "font_larger" }}" aria-pressed="false" class="font-btn">A&#43;</button>
           </span>
-          <button id="contrast-toggle" aria-label="Yüksek kontrast modunu aç/kapa" aria-pressed="false" class="contrast-btn">Yüksek Kontrast</button>
+          <button id="contrast-toggle" aria-label="{{ T "contrast_label" }}" aria-pressed="false" class="contrast-btn">{{ T "contrast" }}</button>
         </div>
         <hr class="footer-hr" />
         <div class="footer-copy">
-          <p>Telif Hakkı &copy; 2026 <a href="https://nuriacar.com" target="_blank" rel="noopener noreferrer" class="footer-link">Nuri ACAR &#8599;</a>. Tüm hakları saklıdır.</p>
-          <p><a href="/lisans/" class="footer-link">Kullanım Koşulları</a> <span class="footer-sep">&middot;</span> <span class="footer-version">v{{ $version }}</span></p>
+          <p>{{ T "copyright" }} &copy; 2026 <a href="https://nuriacar.com" target="_blank" rel="noopener noreferrer" class="footer-link">Nuri ACAR &#8599;</a>. {{ T "rights" }}</p>
+          <p><a href="{{ (site.GetPage "/lisans").RelPermalink }}" class="footer-link">{{ T "terms" }}</a> <span class="footer-sep">&middot;</span> <span class="footer-version">v{{ $version }}</span></p>
         </div>
       </div>
     </footer>

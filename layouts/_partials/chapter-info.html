@@ -2,7 +2,10 @@
 {{- $slug := .File.ContentBaseName -}}
 {{- $all := slice -}}
 {{- range $g := hugo.Data.chapters }}{{ range $g.chapters }}
-  {{- $all = $all | append (dict "slug" .slug "title" .title "group" (dict "id" $g.id "title" $g.title)) -}}
+  {{- $name := . -}}
+  {{- with site.GetPage (printf "/%s" $name) -}}
+    {{- $all = $all | append (dict "slug" $name "title" .Title "url" .RelPermalink "group" (dict "id" $g.id "title" (index $g.title site.Language.Lang))) -}}
+  {{- end -}}
 {{- end }}{{ end -}}
 {{- $info := dict -}}
 {{- range $i, $c := $all }}{{ if eq $c.slug $slug }}

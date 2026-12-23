@@ -1840,3 +1840,35 @@ a.i-btn-link:hover {
 .chroma :is(.nf, .fm, .nd, .nc, .ne) { color: var(--code-function); }
 .chroma :is(.m, .mb, .mf, .mh, .mi, .il, .mo, .kc, .na, .nb, .bp, .no) { color: var(--code-constant); }
 .chroma .nt { color: var(--code-tag); }
+
+/* Dil seçimi */
+.lang-switch {
+  display: flex;
+  align-items: center;
+  border: 1px solid var(--c-accent-border);
+  font-size: 0.9rem;
+  line-height: 1;
+}
+.lang-link {
+  padding: 0.65rem 0.5rem;
+  color: var(--c-accent);
+  text-decoration: none;
+}
+a.lang-link:hover {
+  text-decoration: underline;
+}
+.lang-current {
+  background: var(--c-accent);
+  color: var(--bg-dark);
+  font-weight: 700;
+}
+/* Dar ekranda yalnız diğer dil görünür; arama kutusuna yer kalır */
+@media (max-width: 480px) {
+  .lang-current { display: none; }
+  .nav-right { gap: 0.375rem; }
+  .search-wrapper.nav-search { position: static; }
+  .nav-search .search-input { padding-inline: 0.5rem; }
+  /* Aramaya dokununca kutu site adının yerini de alır */
+  .nav:has(.search-input:focus) :is(.nav-brands, .nav-spacer) { display: none; }
+  .nav:has(.search-input:focus) :is(.nav-right, .nav-search) { flex: 1; }
+}

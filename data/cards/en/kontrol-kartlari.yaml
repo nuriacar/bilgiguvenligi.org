@@ -1,0 +1,464 @@
+- slug: temel-kavramlar
+  do:
+    - 'Use a unique password for every account'
+    - 'Turn on two-factor authentication (2FA)'
+    - 'Install updates within 24 hours'
+    - 'On public Wi-Fi use a VPN, or switch to mobile data'
+    - 'Back up regularly'
+    - 'Review your app permissions'
+  dont:
+    - 'Don''t reuse a password anywhere'
+    - 'Don''t click links without checking who sent them'
+    - 'Don''t install apps from unknown sources'
+    - 'Don''t leave Bluetooth and location on all the time'
+    - 'Don''t put off updates'
+    - 'Don''t leave your phone without a screen lock'
+- slug: tehdit-modelleme
+  do:
+    - 'Write your threat model down and discuss it with your team'
+    - 'Choose a level of protection that fits your role'
+    - 'Make an action plan and put dates on it'
+    - 'Raise threat awareness across the whole team'
+    - 'Update your threat model regularly'
+  dont:
+    - 'Don''t apply the same level of protection to everyone'
+    - 'Don''t write a threat model and then forget it'
+    - 'Don''t get paranoid and cut off all communication'
+    - 'Don''t cover the technology and neglect the people'
+    - 'Don''t skip the basics because you think foreign spies are after you'
+- slug: sosyal-muhendislik
+  do:
+    - 'Verify any request through a different channel'
+    - 'Be suspicious of messages that push urgency'
+    - 'Turn on two-factor authentication (2FA)'
+    - 'Shred sensitive documents before throwing them away'
+    - 'Keep your password to yourself; not even tech support may ask for it'
+    - 'Hand any USB stick you find to your IT team'
+  dont:
+    - 'Don''t click links straight from a message'
+    - 'Don''t trust a phone request on the spot or give out a password'
+    - 'Don''t act in a panic because something is "urgent"'
+    - 'Don''t leave sensitive information on screen in a cafe or on public transport'
+    - 'Don''t hold the door for people you don''t know'
+    - 'Don''t download email attachments without checking them'
+- slug: cevrimici-dolandiricilik
+  do:
+    - 'Run a reverse image search on photos (e.g. Google Lens)'
+    - 'Notice how fast the emotional bond is growing'
+    - 'Question and verify any urgent request for money'
+    - 'Tell family or a friend about this person; an outsider sees more clearly'
+    - 'Research a crypto platform through independent sources before investing'
+  dont:
+    - 'Don''t send money to someone you have never met in person'
+    - 'Don''t share personal details (address, national ID or Social Security number) with strangers'
+    - 'Don''t tap links in delivery or bill text messages'
+    - 'Don''t trust job offers that ask for a training fee or deposit'
+- slug: cihaz-guvenligi
+  do:
+    - 'Set a passcode of 6 or more digits'
+    - 'Turn on face or fingerprint unlock'
+    - 'Install updates within 24 hours'
+    - 'Turn Bluetooth off when you''re not using it'
+    - 'Set a PIN on your SIM card'
+  dont:
+    - 'Don''t use 1234, your birthday or your phone number as a passcode'
+    - 'Don''t charge from public USB ports'
+    - 'Don''t plug unknown USB sticks into your computer'
+    - 'Don''t leave AirDrop or Bluetooth sharing open to "Everyone"'
+- slug: ag-ve-wifi-guvenligi
+  do:
+    - 'Change the router''s admin password (never keep the default)'
+    - 'Use a Wi-Fi password of at least 12 characters'
+    - 'Use WPA2 or WPA3 encryption'
+    - 'Update your router regularly'
+  dont:
+    - 'Don''t keep the default username and password (admin/admin)'
+    - 'Don''t use WEP encryption; it can be cracked in minutes'
+    - 'Don''t use a birthday, a surname or 123456 as a password'
+- slug: hesap-parola
+  do:
+    - 'Use a different password for every account'
+    - 'Use a password manager (e.g. Bitwarden)'
+    - 'Turn on two-factor authentication (all accounts)'
+    - 'Write your recovery codes on paper'
+  dont:
+    - 'Don''t use the same password in more than one place'
+    - 'Don''t give anyone the password to your government or tax account'
+    - 'Don''t let the browser "remember" your passwords'
+    - 'Don''t keep recovery codes on your phone'
+- slug: internet-tarayici-guvenligi
+  do:
+    - 'Use an up-to-date browser (Firefox, Brave)'
+    - 'Check the site name in the address bar letter by letter'
+    - 'Keep to 5 extensions at most, from trusted sources'
+    - 'Use an ad blocker (uBlock Origin, or uBlock Origin Lite in Chrome)'
+    - 'Block third-party cookies'
+  dont:
+    - 'Don''t install unknown extensions'
+    - 'Don''t accept all cookies'
+    - 'Don''t continue past a "Not secure" warning'
+    - 'Don''t save passwords in the browser'
+- slug: mesajlasma
+  do:
+    - 'Sign out of WhatsApp Web when you leave the computer'
+    - 'Limit group invitations to "My contacts"'
+    - 'Use Signal (the most secure option)'
+    - 'Fit a privacy screen protector'
+  dont:
+    - 'Don''t tell anyone a code you received by text'
+    - 'Don''t tap "shocking news" links'
+    - 'Don''t give out a password because "the bank" is calling'
+    - 'Don''t type your passcode in plain view in a crowd'
+- slug: eklenti-ve-uygulama-izinleri
+  do:
+    - 'Check every app''s permissions regularly'
+    - 'Choose "While using the app" for location'
+    - 'Grant only the permissions an app needs'
+    - 'Give limited access to photos'
+  dont:
+    - 'Don''t allow every permission just to get started'
+    - 'Don''t give every app background location access'
+    - 'Don''t install apps from unknown sources'
+- slug: veri-paylasimi
+  do:
+    - 'Turn on disappearing messages in all sensitive chats'
+    - 'Use Signal, or Telegram Secret Chats'
+    - 'Put a password on PDF and Office documents'
+    - 'Send the password through a different channel from the file'
+    - 'Connect through a VPN with the kill switch on'
+    - 'Prefer encrypted sharing tools such as Bitwarden Send'
+  dont:
+    - 'Don''t share sensitive files unprotected in a WhatsApp group'
+    - 'Don''t set Google Drive links to "Anyone with the link"'
+    - 'Don''t use free VPNs'
+    - 'Don''t browse on hotel or cafe Wi-Fi without a VPN'
+    - 'Don''t send the password with the file or in the same message'
+- slug: sosyal-medya
+  do:
+    - 'Make your profile private so only followers see it'
+    - 'Hide your phone number on your profile'
+    - 'Turn off location tagging'
+  dont:
+    - 'Don''t share your address, daily routine or location tags'
+    - 'Don''t let everyone see your profile and posts'
+    - 'Don''t leave your phone number public'
+- slug: guvenli-odeme
+  do:
+    - 'Pay with a virtual card and set its limit as you need it'
+    - 'Research the site and its reviews before you buy'
+    - 'Keep 3D Secure verification on at all times'
+  dont:
+    - 'Don''t enter card details on a site you don''t know'
+    - 'Don''t click on gift card or coupon promises'
+    - 'Don''t share card details by phone or message'
+- slug: dijital-ayak-izi-ve-mahremiyet
+  do:
+    - 'Use a private search engine such as DuckDuckGo'
+    - 'Make your social media profiles private'
+    - 'Clear cookies regularly'
+    - 'Delete apps you don''t need'
+    - 'Check your digital footprint regularly'
+  dont:
+    - 'Don''t share your location publicly'
+    - 'Don''t give your real details to every site'
+    - 'Don''t accept all cookies'
+    - 'Don''t give personal data to unknown apps'
+- slug: yapay-zeka-tehditleri
+  do:
+    - 'Agree on a safe word with your family and ask for it when money is "urgent"'
+    - 'If a caller asks for money, hang up and call back on a number you know'
+    - 'Verify the sender of personalized emails through another channel'
+    - 'At work, put in writing which data may be given to AI tools'
+  dont:
+    - 'Don''t send money because you recognized the voice on the phone'
+    - 'Don''t paste company code, passwords or customer data into ChatGPT, Claude, Gemini or similar tools'
+    - 'Don''t assume a message is real because it is well written'
+    - 'Don''t accept audio or video "proof" without verifying it'
+    - 'Don''t reply to tailor-made job offers before checking they are real'
+- slug: haftalik-kontrol
+  do:
+    - 'Aim for one check a week, one a month at the very least'
+    - 'Set a fixed day and time for your weekly check'
+    - 'Write down the result of each check and track changes'
+    - 'Stay calm if you find something suspicious'
+    - 'Go through connected devices and account sign-ins in order every week'
+  dont:
+    - 'Don''t skip a week and leave it for later'
+    - 'Don''t wait until you suspect something'
+    - 'Don''t skim the checklist and miss the details'
+    - 'Don''t ignore a suspicious app or sign-in'
+- slug: secim-gunu
+  do:
+    - 'Use your own mobile data'
+    - 'Carry your phone on you (in an inside pocket)'
+    - 'Keep faces and ballots out of photos'
+  dont:
+    - 'Don''t connect to Wi-Fi without a password'
+    - 'Don''t scan QR codes of unknown origin'
+    - 'Don''t sign in to accounts on a shared computer'
+    - 'Don''t spread unverified content'
+- slug: emanet-guvenligi
+  do:
+    - 'Turn on screen pinning or Guided Access, then hand over the phone'
+    - 'Before leaving it with someone, sign out and remove the SIM card'
+    - 'Check the app list when you get it back'
+  dont:
+    - 'Don''t let the phone out of your sight'
+    - 'Don''t skip the checks, even if it was factory reset'
+    - 'Don''t hand your unlocked phone to anyone'
+- slug: yedekleme-ve-veri-kurtarma
+  do:
+    - 'Follow the 3-2-1 rule: 3 copies, 2 media, 1 in another location'
+    - 'Set up an automatic weekly backup'
+    - 'Check once a month that your backups work'
+    - 'Keep backups encrypted'
+  dont:
+    - 'Don''t keep your data only on your phone'
+    - 'Don''t put off backups until "one day"'
+- slug: guvenli-silme
+  do:
+    - 'Back up, sign out of your account, then factory reset'
+    - 'Always reset a device before selling it'
+  dont:
+    - 'Don''t settle for just deleting files'
+    - 'Don''t leave Find My iPhone or your Google account active'
+- slug: seyahat-sinir
+  do:
+    - 'Travel with a clean device'
+    - 'Use a virtual private network (VPN)'
+    - 'Save your embassy''s phone numbers in advance'
+    - 'Set the device you carry to unlock with a passcode'
+  dont:
+    - 'Don''t leave valuable devices in the hotel safe'
+    - 'Don''t use Wi-Fi without a VPN'
+    - 'Don''t take your main phone on the trip'
+    - 'If your device is seized, don''t leave without asking for a written record or receipt'
+- slug: calinti-kayip
+  do:
+    - 'Lock the device remotely ("Find My" or "Find Hub")'
+    - 'Have the SIM card suspended immediately'
+    - 'Call your bank and have mobile banking temporarily blocked'
+    - 'Sign out of all accounts'
+    - 'Change your email and bank passwords'
+    - 'Report it to the police and ask your carrier to block the IMEI'
+  dont:
+    - 'Don''t waste time calling the phone'
+    - 'Don''t remove a stolen iPhone from your account'
+    - 'Don''t delay suspending the SIM card'
+- slug: tehdit-santaj
+  do:
+    - 'Send a screenshot of any suspicious message to your security contact'
+    - 'Have the source verified before clicking a link'
+    - 'If you are threatened, save the evidence first, then block and report'
+  dont:
+    - 'Don''t pay a blackmailer and don''t give in'
+    - 'Don''t touch a link until your security contact clears it'
+    - 'Don''t trust links in messages that flatter you with your title'
+    - 'Don''t click links in messages claiming to come from headquarters'
+- slug: santaj-ve-kriz
+  do:
+    - 'Save evidence immediately: screenshots, message logs, IP details'
+    - 'Once the evidence is saved, cut contact, report and block'
+    - 'Go to a lawyer and the police or prosecutor'
+    - 'Have an expert check whether the material is genuine'
+    - 'Review your account security, find the root cause and fix it'
+    - 'Work with a crisis communications adviser (if you are a public figure)'
+  dont:
+    - 'Don''t panic and pay'
+    - 'Don''t bargain with or threaten the blackmailer'
+    - 'Don''t delete messages that are evidence'
+    - 'Don''t make a statement without consulting your lawyer'
+    - 'Don''t ignore what happened'
+- slug: virus-ve-kotu-amacli-yazilimlar
+  do:
+    - 'Keep your operating system and apps up to date'
+    - 'Use the built-in Microsoft Defender on Windows; it is enough'
+    - 'Back up regularly (against ransomware)'
+    - 'Think before you click a suspicious link'
+  dont:
+    - 'Don''t install unnecessary free antivirus programs'
+    - 'Don''t download apps from unknown sources'
+    - 'Don''t plug in a USB stick you found lying on a desk'
+    - 'Don''t pay a ransomware demand'
+- slug: casus-yazilim
+  do:
+    - 'Photograph the suspicious app list with another device'
+    - 'Contact an expert from a clean device; decide together on powering off and backups'
+    - 'Change your email and bank passwords from another device you trust'
+    - 'Make sure two-factor authentication is on'
+  dont:
+    - 'Don''t delete apps, update or factory reset: evidence is lost'
+    - 'Don''t change your passwords from the suspect phone'
+    - 'Don''t trust or install "spyware cleaner" apps'
+    - 'Don''t type about your suspicion on that phone or talk about it nearby'
+- slug: casus-yazilim-teshisi
+  do:
+    - 'Restart your phone now and then (even without any suspicion)'
+    - 'Turn on Lockdown Mode on iPhone (if you are at high risk)'
+    - 'Do a weekly check'
+    - 'If you have a serious suspicion, ask an expert before switching off'
+  dont:
+    - 'Don''t download unknown .apk files'
+    - 'Don''t tap links in suspicious messages'
+    - 'Don''t overlook apps hiding behind names like "System Service"'
+- slug: hesap-calma
+  do:
+    - 'Stay calm, act fast'
+    - 'Try to sign in and change the password'
+    - 'If you can''t get in, use the platform''s official recovery process'
+    - 'Sign out on all devices and turn on two-factor authentication'
+  dont:
+    - 'Don''t put off taking action'
+    - 'Don''t use the same password again'
+    - 'Don''t delete the attacker''s posts before taking screenshots'
+- slug: cift-telefon
+  do:
+    - 'Use two separate phones for work and private life'
+    - 'Keep your private phone under your own control at all times'
+    - 'Share the work phone with your advisers'
+  dont:
+    - 'Don''t give your private phone to anyone'
+    - 'Don''t leave your private phone charging and walk away'
+    - 'Don''t leave your private phone unlocked on the meeting table'
+- slug: yakin-calisma-ekibi
+  do:
+    - 'In an emergency give temporary access, then change the password when the job is done'
+    - 'Use roles for social media (Meta Business, Teams features)'
+    - 'Revoke access the day someone leaves'
+  dont:
+    - 'Don''t give the principal''s account passwords to the inner team'
+    - 'Don''t share social media passwords with advisers'
+    - 'Don''t leave former staff with active access'
+- slug: yasal-haklar
+  do:
+    - 'Save evidence immediately: screenshots, message logs, IP details'
+    - 'File a report with the police or prosecutor without delay'
+    - 'Use your data protection rights (GDPR, KVKK or local law): ask for your data to be erased or corrected'
+    - 'Back up digital evidence: one cloud copy, one physical copy'
+  dont:
+    - 'Don''t ignore what happened'
+    - 'Don''t delete messages, emails or files that are evidence'
+    - 'Don''t accuse anyone publicly on social media (it can harm the legal case)'
+    - 'Don''t contact or threaten the suspect directly'
+- slug: dijital-miras
+  do:
+    - 'Set up Google''s Inactive Account Manager now'
+    - 'Add an Apple Legacy Contact'
+    - 'Set up emergency access in your password manager'
+    - 'List your digital assets and update the list once a year'
+    - 'Tell someone you trust where the list is (not what is in it)'
+  dont:
+    - 'Don''t write your passwords on paper and leave them in a drawer'
+    - 'Don''t put it off with "my family will sort it out"'
+    - 'Don''t keep crypto wallet keys only in your head'
+- slug: aile-guvenlik
+  do:
+    - 'Set up strong passwords and two-factor authentication for your family'
+    - 'Keep children''s social media accounts private'
+    - 'Teach family members to recognize phishing'
+    - 'Check WhatsApp Web and linked devices regularly'
+  dont:
+    - 'Don''t share your family''s location and schedule on social media'
+    - 'Don''t share an iCloud or Google account with your partner'
+    - 'Don''t keep work documents or strategy messages on your partner''s phone'
+    - 'Don''t trust strangers who message your family in your name'
+- slug: cocuk-dijital-guvenlik
+  do:
+    - 'Hide your child''s face when you post their photo'
+    - 'Turn on parental controls on your child''s devices'
+    - 'Turn off chat with strangers in your child''s games'
+    - 'Explain basic digital safety rules in words that fit their age'
+    - 'Turn on two-factor authentication on all of your child''s accounts'
+  dont:
+    - 'Don''t post your child''s name, school or routines'
+    - 'Don''t leave your child''s social media account public'
+    - 'Don''t leave your child''s friend lists unchecked'
+    - 'Don''t ignore signs of cyberbullying (withdrawal, falling grades)'
+- slug: siber-zorbalik-ve-dijital-siddet
+  do:
+    - 'Take screenshots and gather evidence'
+    - 'Once the evidence is saved, block the abuser and report them to the platform'
+    - 'Tell someone you trust; don''t face it alone'
+    - 'Get legal help (go to the police or prosecutor)'
+  dont:
+    - 'Don''t reply to the abuser; it feeds them'
+    - 'Don''t delete evidence'
+    - 'Don''t stay silent out of shame'
+- slug: bilgi-savasi
+  do:
+    - 'Watch for emotional triggers (anger, fear)'
+    - 'Check the source'
+    - 'Confirm with at least 2 independent sources'
+    - 'Wait 5 minutes before you share'
+  dont:
+    - 'Don''t believe anything sold to you as "the final result"'
+    - 'Don''t believe a photo before doing a reverse image search'
+    - 'Don''t give in to "share now or we lose"'
+- slug: dezenformasyon
+  do:
+    - 'Look for the story in at least two independent sources'
+    - 'Verify the photo with a reverse image search'
+    - 'Check the URL and how reliable the source is'
+    - 'Read the whole story, not just the headline'
+  dont:
+    - 'Don''t instantly share a story that stirs your emotions'
+    - 'Don''t join in without thinking because "everyone is sharing it"'
+    - 'Don''t trust a story because it carries a newspaper logo; logos are faked'
+    - 'Don''t forward unverified "breaking news"'
+- slug: bot-hesaplar
+  do:
+    - 'Note down suspicious accounts and take screenshots'
+    - 'Report them together as a coordinated network of fake accounts'
+    - 'Complain to your election authority, and to the police if a crime is involved'
+  dont:
+    - 'Don''t spread bot content with reposts or likes'
+    - 'Don''t believe something without evidence because "so many people say it"'
+    - 'Don''t react emotionally to a bot attack'
+    - 'Don''t ignore suspicious accounts and stay silent'
+- slug: secim-ihlalleri
+  do:
+    - 'Keep your posts within your country''s election law'
+    - 'Share results from the official election authority'
+    - 'Use personal data in line with the law (GDPR, KVKK or local rules)'
+    - 'If you spot a violation, preserve the evidence and report it to the authorities'
+  dont:
+    - 'Don''t post campaign content during an election silence period'
+    - 'Don''t share content about a candidate''s private life'
+    - 'Don''t forward unverified "breaking news"'
+    - 'Don''t take photos or stream at a polling station unless local rules allow it'
+- slug: deepfake
+  do:
+    - 'Agree on a safe word with your family and your team'
+    - 'Verify phone requests through a different channel'
+    - 'Check lip sync and facial movements in videos'
+    - 'Use pre-agreed verification channels for critical statements'
+  dont:
+    - 'Don''t immediately trust a call that rushes you with "it''s urgent"'
+    - 'Don''t rely on information from a single channel'
+    - 'Don''t assume audio or video is real because the quality is good'
+    - 'Don''t stay silent while a fake video of you spreads'
+- slug: kvkk-idari-tedbirler
+  do:
+    - 'Map your personal data: records of processing (GDPR Art. 30), data inventory and VERBIS registration unless exempt (KVKK)'
+    - 'Train staff in data security regularly'
+    - 'Sign written data processing agreements with your service providers'
+    - 'Work on the principle that everything is forbidden unless permitted'
+    - 'Collect only what you need and destroy the rest securely (data minimization)'
+  dont:
+    - 'Don''t keep data you don''t need because "it might come in handy"'
+    - 'Don''t leave data open to everyone'
+    - 'Don''t put off your records or registration duties'
+    - 'Don''t leave former employees with access to data'
+- slug: kvkk-teknik-tedbirler
+  do:
+    - 'Encrypt personal data at rest and in transit'
+    - 'Collect access logs centrally (SIEM) and review them regularly'
+    - 'Back up regularly and test the backups regularly'
+    - 'Turn on multi-factor authentication (MFA) for all critical accounts'
+    - 'GDPR: report a breach to the authority within 72 hours unless a risk is unlikely, and tell people without undue delay if the risk is high'
+    - 'KVKK: notify the Board within 72 hours and the people affected as soon as reasonably possible'
+  dont:
+    - 'Don''t neglect updates because you have antivirus'
+    - 'Don''t share one admin password with all staff'
+    - 'Don''t store special category (sensitive) data unencrypted'
+    - 'Don''t delay a breach notification hoping "it will blow over"'
