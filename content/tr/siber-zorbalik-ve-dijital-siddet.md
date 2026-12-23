@@ -144,3 +144,4 @@ Hayır. Bu en sık yapılan hata. Telefonu almak çocuğu cezalandırır ve seni
 - [Çocukların Dijital Güvenliği](/tr/cocuk-dijital-guvenlik/)
 - [Bot Hesaplar](/tr/bot-hesaplar/)
 - [Seçim İhlalleri](/tr/secim-ihlalleri/)
+- [Eşin veya Eski Sevgilin Seni Takip Ediyorsa](/tr/takip-edilmek/)

@@ -172,3 +172,6 @@ Monday morning, an email arrives: "Critical vulnerability in Log4j 2.14.1 (CVE-2
 - [Shadow IT](/en/shadow-it/)
 - [Injection Attacks and Defense](/en/injection-attacks/)
 - [Security Testing and DevSecOps](/en/security-testing-and-devsecops/)
+- [Errors, Logging and Business Logic](/en/errors-logging-and-business-logic/)
+- [File Uploads and External Data](/en/file-uploads-and-external-data/)
+- [Coding Safely with AI](/en/coding-safely-with-ai/)

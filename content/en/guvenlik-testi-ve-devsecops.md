@@ -378,3 +378,4 @@ Regular testing is also a legal expectation. Article 32 of the GDPR lists, among
 - [Injection Attacks and Defense](/en/injection-attacks/)
 - [Cryptography and Secrets Management](/en/cryptography-and-secrets/)
 - [Threat Modeling Frameworks](/en/threat-modeling-frameworks/)
+- [Coding Safely with AI](/en/coding-safely-with-ai/)

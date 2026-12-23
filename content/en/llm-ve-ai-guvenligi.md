@@ -365,6 +365,7 @@ Don't think of an LLM as a "smart database". It's an unverified source that spea
 - [Access Control and API Security](/en/access-control-and-api-security/): rate limits, scopes
 - [Cryptography and Secrets Management](/en/cryptography-and-secrets/): managing API keys
 - [Incident Response](/en/incident-response/): after an AI-related breach
+- [Coding Safely with AI](/en/coding-safely-with-ai/): checking code written with AI
 
 {{< accordion question="Can prompt injection be prevented completely?" id="llm-prompt-full" >}}
 No, it is still an open research problem. LLMs work with natural language, and there is no sharp line between a "hidden instruction" and "normal text from a user". The best strategy today is defense in depth: (1) Structured prompts. (2) Input sanitization (scan for harmful patterns). (3) Guardrails (NeMo, Lakera). (4) Output validation. (5) Tools with least privilege. (6) Human in the loop. (7) Anomaly detection in logs. These reduce the risk but don't remove it. Never leave a critical system to an LLM alone.

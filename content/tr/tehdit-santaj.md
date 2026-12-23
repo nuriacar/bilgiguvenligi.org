@@ -98,3 +98,4 @@ Telefona "Sayın Başkan, hakkında böyle bir haber çıktı: [link]" mesajı g
 - [Sosyal Mühendislik](/tr/sosyal-muhendislik/)
 - [Casus Yazılım](/tr/casus-yazilim/)
 - [Siber Zorbalık ve Dijital Şiddet](/tr/siber-zorbalik-ve-dijital-siddet/)
+- [Eşin veya Eski Sevgilin Seni Takip Ediyorsa](/tr/takip-edilmek/)

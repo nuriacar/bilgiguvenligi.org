@@ -474,3 +474,4 @@ Bir e-ticaret sitesinde ürün yorumları var. Kullanıcılar yorum yazabiliyor.
 - [Kimlik Doğrulama ve Oturum Yönetimi](/tr/kimlik-dogrulama-ve-yetkilendirme/)
 - [Erişim Kontrolü ve API Güvenliği](/tr/erisim-kontrolu-ve-api-guvenligi/)
 - [Tehdit Modelleme Çerçeveleri](/tr/tehdit-modelleme-cerceveleri/)
+- [Dosya Yükleme ve Dış Veri](/tr/dosya-yukleme-ve-dis-veri/)

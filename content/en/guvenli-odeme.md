@@ -112,3 +112,4 @@ Yes, and generally safer than handing over the card itself. The store doesn't re
 - [Social Engineering](/en/social-engineering/)
 - [Hacked Account: Emergency Protocol](/en/hacked-account-recovery/)
 - [Online Scams](/en/online-scams/)
+- [Security for Small Businesses and Shops](/en/small-business/)

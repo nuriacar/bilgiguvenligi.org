@@ -385,8 +385,8 @@ For the other OWASP categories:
 - A05:2025 - Injection: [Injection Attacks and Defense](/en/injection-attacks/)
 - A06:2025 - Insecure Design: [Secure Coding Fundamentals](/en/secure-coding-fundamentals/)
 - A07:2025 - Authentication Failures: [Authentication and Session Management](/en/authentication-and-sessions/)
-- A09:2025 - Security Logging and Alerting Failures: [Incident Response](/en/incident-response/)
-- A10:2025 - Mishandling of Exceptional Conditions: [Secure Coding Fundamentals](/en/secure-coding-fundamentals/) (fail-safe defaults)
+- A09:2025 - Security Logging and Alerting Failures: [Errors, Logging and Business Logic](/en/errors-logging-and-business-logic/), [Incident Response](/en/incident-response/)
+- A10:2025 - Mishandling of Exceptional Conditions: [Errors, Logging and Business Logic](/en/errors-logging-and-business-logic/), [Secure Coding Fundamentals](/en/secure-coding-fundamentals/) (fail-safe defaults)
 
 {{< checklist title="Other Web Vulnerabilities Checklist" >}}
 - SSRF: URL input goes through scheme + domain + IP checks, and the connection goes to the IP that was checked
@@ -422,6 +422,8 @@ The answer to each of them rests on the same principles: don't trust by default,
 - [Cryptography and Secrets Management](/en/cryptography-and-secrets/): encryption, keys
 - [Supply Chain Security](/en/supply-chain-security/): dependencies, SBOM
 - [Security Testing and DevSecOps](/en/security-testing-and-devsecops/): SAST, DAST, fuzzing
+- [Errors, Logging and Business Logic](/en/errors-logging-and-business-logic/): error messages, logs, race conditions
+- [File Uploads and External Data](/en/file-uploads-and-external-data/): file uploads, webhooks, XML, zip files
 
 {{< accordion question="Can SSRF be eliminated completely?" id="ssrf-elimination" >}}
 It's hard, but you can reduce the risk a great deal. (1) A URL allowlist with only the domains you need. (2) An IP check that rejects private (RFC 1918), link-local and localhost addresses. (3) DNS pinning: look the name up once, then connect to that IP, which prevents DNS rebinding. (4) AWS IMDSv2, the metadata service that requires a token. (5) A network policy that restricts outbound traffic from the application server. (6) A proxy layer, so that the application never goes out to the internet directly. No single measure is 100% effective. You need defense in depth.

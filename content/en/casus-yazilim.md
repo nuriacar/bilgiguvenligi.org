@@ -152,3 +152,4 @@ If you suspect spyware, follow these steps:
 - [Viruses and Malware](/en/viruses-and-malware/)
 - [Children's Digital Safety](/en/childrens-digital-safety/)
 - [Travel and Border Security](/en/travel-and-borders/)
+- [If Your Partner or Ex Is Tracking You](/en/if-your-partner-is-tracking-you/)

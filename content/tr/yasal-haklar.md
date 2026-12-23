@@ -285,3 +285,4 @@ Gazeteciler için en kritik yasal konulardan biri kaynaklarının gizliliğidir.
 - [Dijital Miras](/tr/dijital-miras/) dijital varlıkların ölüm sonrası yönetimi için
 - [Çalıntı veya Kayıp Telefon](/tr/calinti-kayip/) cihaz kaybında yasal adımlar için
 - [Mesajlaşma Güvenliği](/tr/mesajlasma/) kaynak iletişimi için güvenli mesajlaşma araçları
+- [Eşin veya Eski Sevgilin Seni Takip Ediyorsa](/tr/takip-edilmek/)

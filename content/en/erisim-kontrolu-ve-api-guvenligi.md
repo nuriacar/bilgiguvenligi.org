@@ -340,3 +340,5 @@ Users of a fintech app can see their own transactions at `/api/transactions/1234
 - [Secure Coding Fundamentals](/en/secure-coding-fundamentals/)
 - [Cryptography and Secrets Management](/en/cryptography-and-secrets/)
 - [Injection Attacks and Defense](/en/injection-attacks/)
+- [Errors, Logging and Business Logic](/en/errors-logging-and-business-logic/)
+- [File Uploads and External Data](/en/file-uploads-and-external-data/)

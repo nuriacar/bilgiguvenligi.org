@@ -115,3 +115,4 @@ O zaman kaybın, parolalarını yenilemekten ibaret olur. Kontrol etmek seni tak
 - [Siber Zorbalık ve Dijital Şiddet](/tr/siber-zorbalik-ve-dijital-siddet/)
 - [Tehdit ve Şantaj](/tr/tehdit-santaj/)
 - [Yasal Haklar](/tr/yasal-haklar/)
+- [Casus Yazılım](/tr/casus-yazilim/)

@@ -383,7 +383,7 @@ Diğer OWASP maddeleri için:
 - A06:2025 - Insecure Design → [Güvenli Kodlama Temelleri →](/tr/guvenli-kodlama-temelleri/)
 - A07:2025 - Authentication Failures → [Kimlik Doğrulama →](/tr/kimlik-dogrulama-ve-yetkilendirme/)
 - A09:2025 - Security Logging and Alerting Failures → [Hata Yönetimi, Loglama ve İş Mantığı →](/tr/hata-log-ve-is-mantigi/), [Olay Müdahalesi →](/tr/olay-mudahalesi/)
-- A10:2025 - Mishandling of Exceptional Conditions → [Güvenli Kodlama Temelleri →](/tr/guvenli-kodlama-temelleri/) (hata durumunda güvenli varsayılan)
+- A10:2025 - Mishandling of Exceptional Conditions → [Hata Yönetimi, Loglama ve İş Mantığı →](/tr/hata-log-ve-is-mantigi/), [Güvenli Kodlama Temelleri →](/tr/guvenli-kodlama-temelleri/) (hata durumunda güvenli varsayılan)
 
 {{< checklist title="Diğer Web Zafiyetleri Kontrol Listesi" >}}
 - SSRF: URL girdilerinde scheme + domain + IP kontrolü var, bağlantı kontrol edilen IP'ye yapılıyor
@@ -419,6 +419,8 @@ Her açığın çözümü aynı prensibe dayanır: varsayılan olarak güvenme, 
 - [Kriptografi ve Secret Yönetimi →](/tr/kriptografi-ve-secret-yonetimi/) — Şifreleme, anahtar
 - [Tedarik Zinciri Güvenliği →](/tr/tedarik-zinciri-guvenligi/) — Dependency, SBOM
 - [Güvenlik Testi ve DevSecOps →](/tr/guvenlik-testi-ve-devsecops/) — SAST, DAST, fuzzing
+- [Hata Yönetimi, Loglama ve İş Mantığı →](/tr/hata-log-ve-is-mantigi/) — Hata mesajı, log, yarış durumu
+- [Dosya Yükleme ve Dış Veri →](/tr/dosya-yukleme-ve-dis-veri/) — Dosya yükleme, webhook, XML, zip
 
 {{< accordion question="SSRF açığını tam kapatmak mümkün mü?" id="ssrf-tam" >}}
 Zor ama yüksek oranda azaltılabilir. (1) URL allowlist (sadece ihtiyaç duyulan domainler). (2) IP kontrolü (RFC 1918, link-local, localhost reddet). (3) DNS (Alan Adı Sistemi, İng. Domain Name System) pinning — DNS lookup bir kez, sonra IP'ye bağlan (DNS rebinding önlemi). (4) AWS IMDSv2 (token gerektiren metadata servisi). (5) Network policy: uygulama sunucusunun outbound trafiği kısıtlı. (6) Proxy katmanı: uygulama direkt dışarı çıkmasın, proxy üzerinden. Hiçbir tek çözüm %100 değil, derinlemesine savunma gerek.

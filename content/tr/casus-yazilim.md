@@ -146,3 +146,4 @@ Casus yazılımdan şüphelendiğinde izlemen gereken adımlar:
 - [Virüs ve Kötü Amaçlı Yazılımlar](/tr/virus-ve-kotu-amacli-yazilimlar/)
 - [Çocukların Dijital Güvenliği](/tr/cocuk-dijital-guvenlik/)
 - [Seyahat ve Sınır Güvenliği](/tr/seyahat-sinir/)
+- [Eşin veya Eski Sevgilin Seni Takip Ediyorsa](/tr/takip-edilmek/)

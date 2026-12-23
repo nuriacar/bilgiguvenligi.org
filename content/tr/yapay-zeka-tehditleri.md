@@ -105,6 +105,7 @@ Ama fabrikanın bir zayıf noktası var: senin başka bir kanaldan yaptığın d
 - [Bilgi Savaşı →](/tr/bilgi-savasi/) — AI ile üretilmiş dezenformasyon
 - [Dezenformasyon →](/tr/dezenformasyon/) — Sahte içerik tespiti
 - [LLM ve AI Güvenliği →](/tr/llm-ve-ai-guvenligi/) — Geliştiriciler için prompt injection
+- [Anne Babana Anlat: Buzdolabı Sayfası →](/tr/anne-babana-anlat/) — Anne baban için yazdırılabilir kart
 
 {{< accordion question="AI ile klonlanan sesi nasıl ayırt ederim?" id="ai-ses-ayirt" >}}
 Kulağınla güvenilir biçimde ayırt edemezsin. Güncel araçlar nefesi, duraksamayı ve vurguyu da taklit edebiliyor. Ses doğal geliyorsa bile güvenme. Şüphelenince: (1) Kapat ve kişiyi bildiğin numarasından kendin ara veya yüz yüze doğrula. (2) Sadece ikinizin bildiği bir detayı sor ("geçen hafta ne yemiştik?"). (3) Ailenle önceden bir "güvenli kelime" belirle ve acil para taleplerinde bu kelimeyi sor.

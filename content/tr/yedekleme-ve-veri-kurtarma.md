@@ -114,3 +114,4 @@ Yedeklerin aynı bilgisayarda veya sürekli bağlı bir harici diskteyse, evet. 
 - [Cihaz Güvenliği](/tr/cihaz-guvenligi/)
 - [Haftalık Kontrol Listesi](/tr/haftalik-kontrol/)
 - [Virüs ve Kötü Amaçlı Yazılımlar](/tr/virus-ve-kotu-amacli-yazilimlar/)
+- [Esnaf ve Küçük İşletme İçin Güvenlik](/tr/kucuk-isletme/)

@@ -352,6 +352,7 @@ LLM'i "akıllı veritabanı" gibi düşünmeyin. Sosyal mühendisliğe (social e
 - [Erişim Kontrolü ve API Güvenliği →](/tr/erisim-kontrolu-ve-api-guvenligi/) — Rate limit, scope
 - [Kriptografi ve Secret Yönetimi →](/tr/kriptografi-ve-secret-yonetimi/) — API key yönetimi
 - [Olay Müdahalesi →](/tr/olay-mudahalesi/) — AI ihlali sonrası
+- [Yapay Zekâyla Kod Yazarken Güvenlik →](/tr/yapay-zekayla-kod-yazma/) — AI ile yazılan kodu denetleme
 
 {{< accordion question="Prompt injection'ı tamamen engellemek mümkün mü?" id="llm-prompt-full" >}}
 Hayır, açık bir araştırma problemi. Neden: LLM'ler doğal dili anlar; "gizli talimat" ile "kullanıcıdan gelen normal metin" ayrımı kesin çizilemiyor. Mevcut en iyi strateji "derinlemesine savunma": (1) Structured prompting. (2) Input sanitization (zararlı pattern'leri tara). (3) Guardrail (NeMo, Lakera). (4) Output validation. (5) En az ayrıcalıklı tool'lar. (6) Human-in-the-loop. (7) Anomali tespiti log'larda. Bunlar riski azaltır ama sıfırlamaz. Kritik bir sistemi asla tek başına LLM'e bırakma.

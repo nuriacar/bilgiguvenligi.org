@@ -129,3 +129,4 @@ Envanter, hangi kişisel verinin nerede, nasıl, ne amaçla işlendiğini göste
 - [Yasal Haklar ve Başvuru Yolları](/tr/yasal-haklar/)
 - [Shadow IT](/tr/shadow-it/)
 - [Kurumsal Kontrol Kartları](/tr/kurumsal-kontrol-kartlari/)
+- [Esnaf ve Küçük İşletme İçin Güvenlik](/tr/kucuk-isletme/)

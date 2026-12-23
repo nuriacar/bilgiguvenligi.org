@@ -553,3 +553,4 @@ Zero Trust mimarisinde Passkeys çok değerli: MFA + phishing-proof + user-frien
 - [Güvenli Kodlama Temelleri](/tr/guvenli-kodlama-temelleri/)
 - [Enjeksiyon Saldırıları ve Savunma](/tr/enjeksiyon-saldirilari/)
 - [Erişim Kontrolü ve API Güvenliği](/tr/erisim-kontrolu-ve-api-guvenligi/)
+- [Hata Yönetimi, Loglama ve İş Mantığı](/tr/hata-log-ve-is-mantigi/)

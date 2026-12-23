@@ -221,3 +221,4 @@ e. **All of the above ✓**
 - [Data Protection (GDPR and KVKK): Organizational Measures](/en/data-protection-organizational-measures/)
 - [Device Security](/en/device-security/)
 - [Secure Coding Fundamentals](/en/secure-coding-fundamentals/)
+- [Coding Safely with AI](/en/coding-safely-with-ai/)

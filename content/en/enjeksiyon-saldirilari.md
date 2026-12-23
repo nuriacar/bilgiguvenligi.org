@@ -481,3 +481,4 @@ An online store lets customers write product reviews. An attacker writes this in
 - [Authentication and Session Management](/en/authentication-and-sessions/)
 - [Access Control and API Security](/en/access-control-and-api-security/)
 - [Threat Modeling Frameworks](/en/threat-modeling-frameworks/)
+- [File Uploads and External Data](/en/file-uploads-and-external-data/)

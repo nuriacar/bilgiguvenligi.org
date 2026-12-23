@@ -190,3 +190,4 @@ Bu saldırı türünü kendi başına tespit etmek çok zordur çünkü geride �
 - [Cihaz Güvenliği](/tr/cihaz-guvenligi/)
 - [Haftalık Kontrol](/tr/haftalik-kontrol/)
 - [Virüs ve Kötü Amaçlı Yazılımlar](/tr/virus-ve-kotu-amacli-yazilimlar/)
+- [Eşin veya Eski Sevgilin Seni Takip Ediyorsa](/tr/takip-edilmek/)

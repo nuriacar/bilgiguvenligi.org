@@ -210,3 +210,5 @@ Keeping your child's face off the internet keeps them safe, and it's also a way 
 - [Legal Rights and Where to Report](/en/legal-rights-and-reporting/)
 - [Digital Footprint and Privacy](/en/digital-footprint-and-privacy/)
 - [Cyberbullying and Digital Abuse](/en/cyberbullying-and-digital-abuse/)
+- [Explain It to Your Parents: The Fridge Page](/en/explain-it-to-your-parents/)
+- [If Your Partner or Ex Is Tracking You](/en/if-your-partner-is-tracking-you/)

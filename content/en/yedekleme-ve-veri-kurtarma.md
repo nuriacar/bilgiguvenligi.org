@@ -115,3 +115,4 @@ Yes, if the backup sits on the same computer or on a drive that is always plugge
 - [Device Security](/en/device-security/)
 - [Weekly Checklist](/en/weekly-checklist/)
 - [Viruses and Malware](/en/viruses-and-malware/)
+- [Security for Small Businesses and Shops](/en/small-business/)

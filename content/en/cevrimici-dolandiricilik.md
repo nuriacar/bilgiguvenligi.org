@@ -293,3 +293,5 @@ Software alone can't stop this. You need people who ask, rules that everyone fol
 - [Legal Rights and Where to Report](/en/legal-rights-and-reporting/)
 - [Deepfakes](/en/deepfakes/)
 - [Viruses and Malware](/en/viruses-and-malware/)
+- [Explain It to Your Parents: The Fridge Page](/en/explain-it-to-your-parents/)
+- [Security for Small Businesses and Shops](/en/small-business/)

@@ -201,3 +201,4 @@ Bir şirket iş başvuru sayfasında PDF kabul ediyor ve yalnızca uzantıya bak
 - [Diğer Kritik Web Zafiyetleri](/tr/diger-web-zafiyetleri/)
 - [Enjeksiyon Saldırıları](/tr/enjeksiyon-saldirilari/)
 - [Erişim Kontrolü ve API Güvenliği](/tr/erisim-kontrolu-ve-api-guvenligi/)
+- [Hata Yönetimi, Loglama ve İş Mantığı](/tr/hata-log-ve-is-mantigi/)

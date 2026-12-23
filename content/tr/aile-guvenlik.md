@@ -197,3 +197,5 @@ Evdeki İnternete bağlı cihazlar saldırganlar için kolay hedeflerdir. Akıll
 - [Yasal Haklar](/tr/yasal-haklar/)
 - [Dijital Ayak İzi ve Mahremiyet](/tr/dijital-ayak-izi-ve-mahremiyet/)
 - [Siber Zorbalık ve Dijital Şiddet](/tr/siber-zorbalik-ve-dijital-siddet/)
+- [Anne Babana Anlat: Buzdolabı Sayfası](/tr/anne-babana-anlat/)
+- [Eşin veya Eski Sevgilin Seni Takip Ediyorsa](/tr/takip-edilmek/)

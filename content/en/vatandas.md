@@ -101,3 +101,5 @@ Every chapter is for everyone. If you don't know where to begin, we suggest this
 - [Crisis Decision Tree →](/en/crisis-decision-tree/): Start here if you don't know what to do in an emergency
 - [Glossary →](/en/glossary/): Digital security terms
 - [Security Training →](/en/training/): More resources for personal security
+- [Explain It to Your Parents: The Fridge Page →](/en/explain-it-to-your-parents/): a printable card for your parents
+- [If Your Partner or Ex Is Tracking You →](/en/if-your-partner-is-tracking-you/): a safe plan if someone is secretly watching you

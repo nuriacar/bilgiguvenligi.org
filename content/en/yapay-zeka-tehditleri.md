@@ -121,3 +121,4 @@ A simple rule: if you wouldn't publish it, don't give it to an AI. General quest
 - [Information Warfare, Influence Operations and Public Defense](/en/information-warfare/): AI in influence campaigns
 - [Disinformation](/en/disinformation/): spotting false content
 - [LLM and AI Security](/en/llm-and-ai-security/): prompt injection, for developers
+- [Explain It to Your Parents: The Fridge Page](/en/explain-it-to-your-parents/): a printable card for your parents

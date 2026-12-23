@@ -212,3 +212,4 @@ e. **Hepsi ✓**
 - [KVKK: İdari Tedbirler](/tr/kvkk-idari-tedbirler/)
 - [Cihaz Güvenliği](/tr/cihaz-guvenligi/)
 - [Güvenli Kodlama Temelleri](/tr/guvenli-kodlama-temelleri/)
+- [Yapay Zekâyla Kod Yazarken Güvenlik](/tr/yapay-zekayla-kod-yazma/)

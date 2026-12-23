@@ -66,6 +66,8 @@ Pil hızla bitiyorsa, aşırı ısınıyorsa, tanımadığın uygulamalar çık�
 
 Tüm adımlar: [Casus Yazılım Teşhis ve Temizlik](/tr/casus-yazilim-teshisi/)
 
+**Seni eşin, sevgilin veya aileden biri izliyorsa:** Uygulamayı hemen silme, fark ettiğini anlar. Önce güvenliğin gelir. Onun ulaşamadığı bir telefondan ALO 183'ü ara, tehlikedeysen 112'yi ara. Adım adım plan: [Eşin veya Eski Sevgilin Seni Takip Ediyorsa](/tr/takip-edilmek/)
+
 **Sıradan bir reklam yazılımı veya zararlı uygulama gibi görünüyorsa:**
 
 1. Uygulamanın ekran görüntüsünü al, sonra kaldır.

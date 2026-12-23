@@ -395,3 +395,4 @@ For journalists, one of the biggest legal questions is this: can anyone force me
 - [Digital Legacy](/en/digital-legacy/) for what happens to digital assets after death
 - [Lost or Stolen Phone](/en/lost-or-stolen-phone/) for what to do when a device disappears
 - [Messaging Security](/en/messaging-security/) for safer ways to talk to sources
+- [If Your Partner or Ex Is Tracking You](/en/if-your-partner-is-tracking-you/)

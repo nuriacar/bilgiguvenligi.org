@@ -204,3 +204,4 @@ The personal security chapters (1-40 and 43) are for everyone who works with you
 - [Crisis Decision Tree →](/en/crisis-decision-tree/): Emergency protocol
 - [Glossary →](/en/glossary/): Digital security terms
 - [Security Training →](/en/training/): More resources for organizations
+- [Security for Small Businesses and Shops →](/en/small-business/): for workplaces without an IT team

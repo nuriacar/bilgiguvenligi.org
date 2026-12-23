@@ -83,3 +83,5 @@ Evde duran bir defter, her yerde aynı parolayı kullanmaktan çok daha güvenli
 - [Çevrimiçi Dolandırıcılık](/tr/cevrimici-dolandiricilik/)
 - [Yapay Zekâ Tehditleri](/tr/yapay-zeka-tehditleri/)
 - [Hesap ve Parola](/tr/hesap-parola/)
+- [Aile Üyelerinin Hedef Alınması](/tr/aile-guvenlik/)
+- [Hesap Çalındığında Acil Protokol](/tr/hesap-calma/)

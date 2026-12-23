@@ -334,3 +334,5 @@ Bir fintech uygulamasında kullanıcılar kendi hesap hareketlerini görebiliyor
 - [Güvenli Kodlama Temelleri](/tr/guvenli-kodlama-temelleri/)
 - [Kriptografi ve Secret Yönetimi](/tr/kriptografi-ve-secret-yonetimi/)
 - [Enjeksiyon Saldırıları ve Savunma](/tr/enjeksiyon-saldirilari/)
+- [Hata Yönetimi, Loglama ve İş Mantığı](/tr/hata-log-ve-is-mantigi/)
+- [Dosya Yükleme ve Dış Veri](/tr/dosya-yukleme-ve-dis-veri/)

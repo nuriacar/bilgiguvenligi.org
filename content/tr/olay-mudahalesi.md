@@ -172,6 +172,7 @@ SOAR (Security Orchestration, Automation and Response), tekrarlayan müdahale ad
 - [Kriptografi ve Secret Yönetimi →](/tr/kriptografi-ve-secret-yonetimi/) — Şifreleme ve anahtar yönetimi
 - [Güvenlik Testi ve DevSecOps →](/tr/guvenlik-testi-ve-devsecops/) — Önleyici güvenlik
 - [Kurumsal Kontrol Kartları →](/tr/kurumsal-kontrol-kartlari/)
+- [Hata Yönetimi, Loglama ve İş Mantığı →](/tr/hata-log-ve-is-mantigi/)
 
 {{< accordion question="Fidye yazılımına yakalandık, fidyeyi ödemeli miyiz?" id="ir-fidye" >}}
 Ödeme son çaredir, çünkü: (1) Veriyi geri alacağınız garanti değil. (2) İkinci şantaj ("double extortion") gelebilir. (3) Ödeme suçu teşvik eder ve bazı ülkelerde yasadışı olabilir. (4) OFAC (ABD Hazinesi yaptırım dairesi, İng. Office of Foreign Assets Control) yaptırım listesindeki gruplara ödeme ABD'de suç. Önce: çevrimdışı yedek kontrolü, forensik analiz, özel kurtarma araçları (NoMoreRansom.org), IR firmasıyla görüşme. Şirket iflas riski altındaysa ve son çareyse, uzman müzakereciyle çalış.

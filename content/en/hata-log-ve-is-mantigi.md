@@ -181,3 +181,5 @@ You've finished a new feature. Give someone on the team ten minutes with one job
 - [Access Control and API Security](/en/access-control-and-api-security/)
 - [Authentication and Session Management](/en/authentication-and-sessions/)
 - [Incident Response](/en/incident-response/)
+- [Other Critical Web Vulnerabilities](/en/other-web-vulnerabilities/)
+- [File Uploads and External Data](/en/file-uploads-and-external-data/)

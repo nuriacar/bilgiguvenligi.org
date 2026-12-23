@@ -159,3 +159,4 @@ Ayrıca bireysel güvenlik bölümleri (1-40 ve 43) tüm çalışanlar için ge�
 - [Kriz Karar Ağacı →](/tr/kriz/): Acil durum protokolü
 - [Sözlük →](/tr/sozluk/): Dijital güvenlik terimleri
 - [Güvenlik Eğitimleri →](/tr/egitim/): Kurumsal güvenlik için ek kaynaklar
+- [Esnaf ve Küçük İşletme İçin Güvenlik →](/tr/kucuk-isletme/): BT ekibi olmayan iş yerleri için

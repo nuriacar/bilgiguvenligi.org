@@ -100,3 +100,5 @@ Tüm bölümler herkes için geçerlidir. Halk için kritik öncelik sırası:
 - [Kriz Karar Ağacı →](/tr/kriz/): Acil durumda ne yapacağını bilmiyorsan buradan başla
 - [Sözlük →](/tr/sozluk/): Dijital güvenlik terimleri
 - [Güvenlik Eğitimleri →](/tr/egitim/): Bireysel güvenlik için ek kaynaklar
+- [Anne Babana Anlat: Buzdolabı Sayfası →](/tr/anne-babana-anlat/): Anne baban için yazdırılabilir kart
+- [Eşin veya Eski Sevgilin Seni Takip Ediyorsa →](/tr/takip-edilmek/): Gizlice izleniyorsan güvenli plan

@@ -170,3 +170,6 @@ Pazartesi sabahı bir e-posta geldi: "Log4j 2.14.1 sürümünde kritik açık (C
 - [Shadow IT](/tr/shadow-it/)
 - [Enjeksiyon Saldırıları ve Savunma](/tr/enjeksiyon-saldirilari/)
 - [Güvenlik Testi ve DevSecOps](/tr/guvenlik-testi-ve-devsecops/)
+- [Hata Yönetimi, Loglama ve İş Mantığı](/tr/hata-log-ve-is-mantigi/)
+- [Dosya Yükleme ve Dış Veri](/tr/dosya-yukleme-ve-dis-veri/)
+- [Yapay Zekâyla Kod Yazarken Güvenlik](/tr/yapay-zekayla-kod-yazma/)

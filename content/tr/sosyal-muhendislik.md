@@ -221,3 +221,4 @@ Bir kişinin hatası tüm kurumu riske atar. Tek bir oltalama e-postasına tıkl
 - [Sosyal Medya](/tr/sosyal-medya/)
 - [Temel Kavramlar](/tr/temel-kavramlar/)
 - [Tehdit ve Şantaj](/tr/tehdit-santaj/)
+- [Anne Babana Anlat: Buzdolabı Sayfası](/tr/anne-babana-anlat/)

@@ -195,3 +195,5 @@ BEC, sadece yazılım ile çözülemeyecek bir tehdit. İnsan + süreç + teknol
 - [Yasal Haklar ve Başvuru Yolları](/tr/yasal-haklar/)
 - [Derin Sahte (Deepfake)](/tr/deepfake/)
 - [Virüs ve Kötü Amaçlı Yazılımlar](/tr/virus-ve-kotu-amacli-yazilimlar/)
+- [Anne Babana Anlat: Buzdolabı Sayfası](/tr/anne-babana-anlat/)
+- [Esnaf ve Küçük İşletme İçin Güvenlik](/tr/kucuk-isletme/)

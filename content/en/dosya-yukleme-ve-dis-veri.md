@@ -202,3 +202,4 @@ A company accepts PDFs on its job application page and only looks at the extensi
 - [Other Critical Web Vulnerabilities](/en/other-web-vulnerabilities/)
 - [Injection Attacks and Defense](/en/injection-attacks/)
 - [Access Control and API Security](/en/access-control-and-api-security/)
+- [Errors, Logging and Business Logic](/en/errors-logging-and-business-logic/)

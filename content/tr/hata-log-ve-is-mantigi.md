@@ -180,3 +180,5 @@ Yeni özelliği bitirdin. Ekipten birine on dakika ver, tek görevi hile yapmak 
 - [Erişim Kontrolü ve API Güvenliği](/tr/erisim-kontrolu-ve-api-guvenligi/)
 - [Kimlik Doğrulama ve Oturum Yönetimi](/tr/kimlik-dogrulama-ve-yetkilendirme/)
 - [Olay Müdahalesi](/tr/olay-mudahalesi/)
+- [Diğer Kritik Web Zafiyetleri](/tr/diger-web-zafiyetleri/)
+- [Dosya Yükleme ve Dış Veri](/tr/dosya-yukleme-ve-dis-veri/)

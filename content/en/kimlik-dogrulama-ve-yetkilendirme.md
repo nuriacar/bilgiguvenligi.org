@@ -559,3 +559,4 @@ Passkeys fit well into a Zero Trust architecture: multi-factor, resistant to phi
 - [Secure Coding Fundamentals](/en/secure-coding-fundamentals/)
 - [Injection Attacks and Defense](/en/injection-attacks/)
 - [Access Control and API Security](/en/access-control-and-api-security/)
+- [Errors, Logging and Business Logic](/en/errors-logging-and-business-logic/)

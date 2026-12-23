@@ -274,3 +274,4 @@ Going from KVKK to the GDPR, look at DPIAs, the DPO, the wider set of individual
 - [Legal Rights and Where to Report](/en/legal-rights-and-reporting/)
 - [Shadow IT](/en/shadow-it/)
 - [Enterprise Control Cards](/en/enterprise-control-cards/)
+- [Security for Small Businesses and Shops](/en/small-business/)

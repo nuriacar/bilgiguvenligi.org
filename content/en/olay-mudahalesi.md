@@ -222,6 +222,7 @@ We covered this under risk transfer in [Risk Responses and Monitoring](/en/risk-
 - [Cryptography and Secrets Management](/en/cryptography-and-secrets/): encryption and key management
 - [Security Testing and DevSecOps](/en/security-testing-and-devsecops/): preventive security
 - [Enterprise Control Cards](/en/enterprise-control-cards/)
+- [Errors, Logging and Business Logic](/en/errors-logging-and-business-logic/)
 
 {{< accordion question="We have been hit by ransomware. Should we pay?" id="ir-ransom" >}}
 Payment is a last resort, because: (1) There is no guarantee you'll get your data back. (2) A second demand may follow, for example a threat to publish the stolen data ("double extortion"). (3) Payment funds crime. (4) It may be illegal. Paying a sanctioned group can breach sanctions law. In the US, the Treasury's Office of Foreign Assets Control (OFAC) can impose civil penalties even if you didn't know the recipient was sanctioned, and other countries have sanctions rules of their own. First: check your offline backups, run a forensic analysis, look for a free decryption tool (nomoreransom.org), contact the police and talk to an IR firm. If the survival of the company is at stake and nothing else is left, work with a specialist negotiator and a lawyer.

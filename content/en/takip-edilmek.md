@@ -113,3 +113,4 @@ Then all you've lost is the time it took to change some passwords. Checking does
 - [Cyberbullying and Digital Abuse](/en/cyberbullying-and-digital-abuse/)
 - [Threats and Blackmail](/en/threats-and-blackmail/)
 - [Legal Rights and Where to Report](/en/legal-rights-and-reporting/)
+- [Spyware](/en/spyware/)

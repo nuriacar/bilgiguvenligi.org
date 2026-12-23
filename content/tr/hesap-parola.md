@@ -135,3 +135,4 @@ Bir sabah uyanıp hesabının çalındığını görmektense, bugün bir parola 
 - [Sosyal Mühendislik](/tr/sosyal-muhendislik/)
 - [Güvenli Ödeme ve Alışveriş](/tr/guvenli-odeme/)
 - [Kimlik Doğrulama ve Oturum Yönetimi](/tr/kimlik-dogrulama-ve-yetkilendirme/)
+- [Eşin veya Eski Sevgilin Seni Takip Ediyorsa](/tr/takip-edilmek/)

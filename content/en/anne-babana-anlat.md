@@ -84,3 +84,5 @@ A hug first, then the bank. Say "fraud" and ask them to stop the payment. Then f
 - [Online Scams](/en/online-scams/)
 - [AI Threats](/en/ai-threats/)
 - [Accounts and Passwords](/en/accounts-and-passwords/)
+- [When Your Family Is Targeted](/en/when-family-is-targeted/)
+- [Hacked Account: Emergency Protocol](/en/hacked-account-recovery/)

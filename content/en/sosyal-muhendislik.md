@@ -224,3 +224,4 @@ One person's mistake can put everyone at risk. A single click on a phishing emai
 - [Social Media Security](/en/social-media-security/)
 - [Core Concepts](/en/core-concepts/)
 - [Threats and Blackmail](/en/threats-and-blackmail/)
+- [Explain It to Your Parents: The Fridge Page](/en/explain-it-to-your-parents/)

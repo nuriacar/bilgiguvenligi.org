@@ -144,3 +144,4 @@ Setting up a password manager today beats waking up one morning to find your acc
 - [Social Engineering](/en/social-engineering/)
 - [Safe Payments and Shopping](/en/safe-payments-and-shopping/)
 - [Authentication and Session Management](/en/authentication-and-sessions/)
+- [If Your Partner or Ex Is Tracking You](/en/if-your-partner-is-tracking-you/)
