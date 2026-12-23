@@ -129,8 +129,8 @@ Bir sabah uyanıp hesabının çalındığını görmektense, bugün bir parola 
 
 ## İlgili Bölümler
 
-- [Cihaz Güvenliği](/cihaz-guvenligi/)
-- [Hesap Çalındığında Acil Protokol](/hesap-calma/)
-- [Sosyal Mühendislik](/sosyal-muhendislik/)
-- [Güvenli Ödeme ve Alışveriş](/guvenli-odeme/)
-- [Kimlik Doğrulama ve Oturum Yönetimi](/kimlik-dogrulama-ve-yetkilendirme/)
+- [Cihaz Güvenliği](/tr/cihaz-guvenligi/)
+- [Hesap Çalındığında Acil Protokol](/tr/hesap-calma/)
+- [Sosyal Mühendislik](/tr/sosyal-muhendislik/)
+- [Güvenli Ödeme ve Alışveriş](/tr/guvenli-odeme/)
+- [Kimlik Doğrulama ve Oturum Yönetimi](/tr/kimlik-dogrulama-ve-yetkilendirme/)

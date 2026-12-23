@@ -73,8 +73,8 @@ Her platformun kendi engelleme ve bildirme yöntemi vardır. Genel kurallar:
 - Varsa e-posta başlıklarını (header) sakla
 - Tüm kanıtları birden fazla yerde sakla (bulut, bilgisayar, USB)
 - Kanıtları değiştirme, orijinal haliyle sakla
-- Çocuğa ait mahrem görüntüyü kopyalama ([çocuk mağdur için adımlar](/santaj-ve-kriz/#cocuk-magdur))
-- Ekran görüntüsü ve ses kaydının delil değeri: [Yasal Haklar, 31.6](/yasal-haklar/)
+- Çocuğa ait mahrem görüntüyü kopyalama ([çocuk mağdur için adımlar](/tr/santaj-ve-kriz/#cocuk-magdur))
+- Ekran görüntüsü ve ses kaydının delil değeri: [Yasal Haklar, 31.6](/tr/yasal-haklar/)
 
 ## 35.5 Hukuki Haklar
 
@@ -89,7 +89,7 @@ Türkiye'de dijital şiddet suçtur. Başvurabileceğin yasalar:
 - **KVKK (Kişisel Verilerin Korunması Kanunu):** Bir şirket veya kurum kişisel verilerini izinsiz kullandıysa önce ona yazılı başvur, sonuç alamazsan Kişisel Verileri Koruma Kurulu'na şikayet et
 
 {{< alert level="warning" >}}
-Hakaret, ısrarlı takip ve özel hayatın gizliliğini ihlal kural olarak şikayete bağlıdır. Süre, olayı ve failin kim olduğunu öğrendiğin günden itibaren 6 aydır. Bekleme. Ayrıntı: [Yasal Haklar ve Başvuru Yolları](/yasal-haklar/)
+Hakaret, ısrarlı takip ve özel hayatın gizliliğini ihlal kural olarak şikayete bağlıdır. Süre, olayı ve failin kim olduğunu öğrendiğin günden itibaren 6 aydır. Bekleme. Ayrıntı: [Yasal Haklar ve Başvuru Yolları](/tr/yasal-haklar/)
 {{< /alert >}}
 
 {{< scenario label="Senaryo: Sosyal Medyada Hedef Alındın" >}}
@@ -136,10 +136,10 @@ Hayır. Bu en sık yapılan hata. Telefonu almak çocuğu cezalandırır ve seni
 
 ## İlgili Bölümler
 
-- [Sosyal Medya Güvenliği](/sosyal-medya/)
-- [Tehdit ve Şantaj](/tehdit-santaj/)
-- [Şantaj ve Kriz Yönetimi](/santaj-ve-kriz/)
-- [Yasal Haklar ve Başvuru Yolları](/yasal-haklar/)
-- [Çocukların Dijital Güvenliği](/cocuk-dijital-guvenlik/)
-- [Bot Hesaplar](/bot-hesaplar/)
-- [Seçim İhlalleri](/secim-ihlalleri/)
+- [Sosyal Medya Güvenliği](/tr/sosyal-medya/)
+- [Tehdit ve Şantaj](/tr/tehdit-santaj/)
+- [Şantaj ve Kriz Yönetimi](/tr/santaj-ve-kriz/)
+- [Yasal Haklar ve Başvuru Yolları](/tr/yasal-haklar/)
+- [Çocukların Dijital Güvenliği](/tr/cocuk-dijital-guvenlik/)
+- [Bot Hesaplar](/tr/bot-hesaplar/)
+- [Seçim İhlalleri](/tr/secim-ihlalleri/)

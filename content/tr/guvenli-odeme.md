@@ -80,7 +80,7 @@ Evet, normal kredi kartından daha güvenlidir. Çünkü ödeme sırasında ger�
 
 ## İlgili Bölümler
 
-- [Hesap ve Parola Güvenliği](/hesap-parola/)
-- [Sosyal Mühendislik](/sosyal-muhendislik/)
-- [Hesap Çalındığında Acil Protokol](/hesap-calma/)
-- [Çevrimiçi Dolandırıcılık](/cevrimici-dolandiricilik/)
+- [Hesap ve Parola Güvenliği](/tr/hesap-parola/)
+- [Sosyal Mühendislik](/tr/sosyal-muhendislik/)
+- [Hesap Çalındığında Acil Protokol](/tr/hesap-calma/)
+- [Çevrimiçi Dolandırıcılık](/tr/cevrimici-dolandiricilik/)

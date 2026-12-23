@@ -26,7 +26,7 @@ Hesabına erişemiyorsan veya başkası adına işlem yapıldığını fark etti
 4. İki adımlı doğrulamayı (two-factor authentication, 2FA) aç.
 5. Saldırganın paylaşımlarını silmeden önce ekran görüntüsü al.
 
-Ayrıntılı adımlar için: [Hesap Çalındığında Acil Protokol](/hesap-calma/)
+Ayrıntılı adımlar için: [Hesap Çalındığında Acil Protokol](/tr/hesap-calma/)
 
 ## Şantaj veya tehdit alıyorum
 
@@ -37,7 +37,7 @@ Senden bilgi veya para talep eden, korkutucu mesajlar alıyorsan:
 3. Kanıtı kaydettikten sonra iletişimi kes ve engelle.
 4. Platforma ve savcılığa ya da en yakın karakola bildir. Can güvenliğin tehlikedeyse 112'yi ara.
 
-Ne yapacağını öğren: [Tehdit ve Şantaj](/tehdit-santaj/)
+Ne yapacağını öğren: [Tehdit ve Şantaj](/tr/tehdit-santaj/)
 
 ## Telefonum çalındı veya kayboldu
 
@@ -50,7 +50,7 @@ Cihazın elinden çıktıysa hızlı hareket etmelisin:
 5. Polise bildir, IMEI (Uluslararası Mobil Cihaz Kimliği, İng. International Mobile Equipment Identity) numarasını kapattır.
 6. Uzaktan silmeyi en son çare olarak kullan.
 
-Tüm adımlar: [Çalıntı veya Kayıp Telefon](/calinti-kayip/)
+Tüm adımlar: [Çalıntı veya Kayıp Telefon](/tr/calinti-kayip/)
 
 ## Telefonum garip davranıyor
 
@@ -63,7 +63,7 @@ Pil hızla bitiyorsa, aşırı ısınıyorsa, tanımadığın uygulamalar çık�
 3. Temiz, başka bir cihazdan uzmana ulaş. Kapatma ve yedek alma kararını onunla birlikte ver.
 4. Parolalarını temiz cihazdan değiştir.
 
-Tüm adımlar: [Casus Yazılım Teşhis ve Temizlik](/casus-yazilim-teshisi/)
+Tüm adımlar: [Casus Yazılım Teşhis ve Temizlik](/tr/casus-yazilim-teshisi/)
 
 **Sıradan bir reklam yazılımı veya zararlı uygulama gibi görünüyorsa:**
 
@@ -72,7 +72,7 @@ Tüm adımlar: [Casus Yazılım Teşhis ve Temizlik](/casus-yazilim-teshisi/)
 3. Parolalarını başka cihazdan değiştir.
 4. Düzelmezse fabrika ayarlarına dön.
 
-Hangisi olduğunu anlamak için: [Casus Yazılım](/casus-yazilim/)
+Hangisi olduğunu anlamak için: [Casus Yazılım](/tr/casus-yazilim/)
 
 ## Yurtdışına çıkacağım
 
@@ -83,7 +83,7 @@ Sınır geçişlerinde cihaz ve veri güvenliği için:
 3. Temiz bir seyahat telefonu taşı.
 4. Sınırda arama protokolünü bil.
 
-Hazırlık rehberi: [Seyahat ve Sınır Güvenliği](/seyahat-sinir/)
+Hazırlık rehberi: [Seyahat ve Sınır Güvenliği](/tr/seyahat-sinir/)
 
 ## Seçim günü güvenliği
 
@@ -94,7 +94,7 @@ Seçim döneminde iletişim ve veri güvenliği için:
 3. Fotoğraf ve video paylaşımına dikkat et.
 4. Yanlış bilgiye karşı tetikte ol.
 
-Tam rehber: [Seçim Günü Sahra Güvenliği](/secim-gunu/)
+Tam rehber: [Seçim Günü Sahra Güvenliği](/tr/secim-gunu/)
 
 ## Bilgi kirliliği gördüm
 
@@ -105,7 +105,7 @@ Sahte haber, manipüle edilmiş görsel veya yönlendirme fark ettiysen:
 3. Bağımsız kaynaklardan teyit et.
 4. Çevreni uyar.
 
-Mücadele yöntemleri: [Dezenformasyon](/dezenformasyon/)
+Mücadele yöntemleri: [Dezenformasyon](/tr/dezenformasyon/)
 
 ## Deepfake tespit ettim
 
@@ -116,7 +116,7 @@ Ses veya görüntünün sahte olduğunu düşünüyorsan:
 3. Orijinal kaynağı bul.
 4. İlgili kişiyi bilgilendir.
 
-Deepfake rehberi: [Derin Sahte (Deepfake)](/deepfake/)
+Deepfake rehberi: [Derin Sahte (Deepfake)](/tr/deepfake/)
 
 ## Bot saldırısı algıladım
 
@@ -127,7 +127,7 @@ Hesabına veya çevrene yönelik toplu sahte hesap saldırısı varsa:
 3. Raporla.
 4. Kişisel bilgilerini koru.
 
-Bot savunma: [Bot Hesaplar](/bot-hesaplar/)
+Bot savunma: [Bot Hesaplar](/tr/bot-hesaplar/)
 
 ## Yasal haklarımı bilmek istiyorum
 
@@ -138,7 +138,7 @@ Hukuki koruma ve haklarını öğren:
 3. Dijital delil toplama.
 4. Şikayet yolları.
 
-Haklar rehberi: [Yasal Haklar ve Başvuru Yolları](/yasal-haklar/)
+Haklar rehberi: [Yasal Haklar ve Başvuru Yolları](/tr/yasal-haklar/)
 
 ## Ailemi korumak istiyorum
 
@@ -149,30 +149,30 @@ Haklar rehberi: [Yasal Haklar ve Başvuru Yolları](/yasal-haklar/)
 3. Oltalama (phishing) yöntemlerini anlat.
 4. Düzenli kontrol mekanizması kur.
 
-Aile rehberi: [Aile Üyelerinin Hedef Alınması](/aile-guvenlik/)
+Aile rehberi: [Aile Üyelerinin Hedef Alınması](/tr/aile-guvenlik/)
 
 ## Temel kavramları öğrenmek istiyorum
 
 Dijital güvenliğe yeni başlıyorsan temel terim ve kavramları öğren:
 
-[Temel Kavramlar](/temel-kavramlar/)
+[Temel Kavramlar](/tr/temel-kavramlar/)
 
 **Benzetme:** Kriz anı, evde yangın çıkması gibidir. Ne yapacağını önceden bilmiyorsan, yangın söndürmek yerine yangının büyümesine seyirci kalırsın. Bu sayfa, yangın merdivenin nerede olduğunu gösterir.
 
 ## İlgili Bölümler
 
-- [Hesap Çalındığında Acil Protokol](/hesap-calma/)
-- [Tehdit ve Şantaj](/tehdit-santaj/)
-- [Çalıntı veya Kayıp Telefon](/calinti-kayip/)
-- [Casus Yazılım](/casus-yazilim/)
-- [Casus Yazılım Teşhis ve Temizlik](/casus-yazilim-teshisi/)
-- [Seyahat ve Sınır Güvenliği](/seyahat-sinir/)
-- [Seçim Günü Sahra Güvenliği](/secim-gunu/)
-- [Dezenformasyon](/dezenformasyon/)
-- [Derin Sahte (Deepfake)](/deepfake/)
-- [Bot Hesaplar](/bot-hesaplar/)
-- [Yasal Haklar ve Başvuru Yolları](/yasal-haklar/)
-- [Aile Üyelerinin Hedef Alınması](/aile-guvenlik/)
-- [Temel Kavramlar](/temel-kavramlar/)
-- [Yedekleme ve Veri Kurtarma](/yedekleme-ve-veri-kurtarma/)
-- [Siber Zorbalık ve Dijital Şiddet](/siber-zorbalik-ve-dijital-siddet/)
+- [Hesap Çalındığında Acil Protokol](/tr/hesap-calma/)
+- [Tehdit ve Şantaj](/tr/tehdit-santaj/)
+- [Çalıntı veya Kayıp Telefon](/tr/calinti-kayip/)
+- [Casus Yazılım](/tr/casus-yazilim/)
+- [Casus Yazılım Teşhis ve Temizlik](/tr/casus-yazilim-teshisi/)
+- [Seyahat ve Sınır Güvenliği](/tr/seyahat-sinir/)
+- [Seçim Günü Sahra Güvenliği](/tr/secim-gunu/)
+- [Dezenformasyon](/tr/dezenformasyon/)
+- [Derin Sahte (Deepfake)](/tr/deepfake/)
+- [Bot Hesaplar](/tr/bot-hesaplar/)
+- [Yasal Haklar ve Başvuru Yolları](/tr/yasal-haklar/)
+- [Aile Üyelerinin Hedef Alınması](/tr/aile-guvenlik/)
+- [Temel Kavramlar](/tr/temel-kavramlar/)
+- [Yedekleme ve Veri Kurtarma](/tr/yedekleme-ve-veri-kurtarma/)
+- [Siber Zorbalık ve Dijital Şiddet](/tr/siber-zorbalik-ve-dijital-siddet/)

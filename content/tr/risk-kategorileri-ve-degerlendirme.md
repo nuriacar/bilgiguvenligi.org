@@ -155,7 +155,7 @@ d. Matematiksel
 
 ## İlgili Bölümler
 
-- [Risk Temelleri](/risk-temelleri/)
-- [Risk Yanıtları ve İzleme](/risk-yanitlari-ve-izleme/)
-- [Tehdit Modelleme Çerçeveleri](/tehdit-modelleme-cerceveleri/)
-- [KVKK: İdari Tedbirler](/kvkk-idari-tedbirler/)
+- [Risk Temelleri](/tr/risk-temelleri/)
+- [Risk Yanıtları ve İzleme](/tr/risk-yanitlari-ve-izleme/)
+- [Tehdit Modelleme Çerçeveleri](/tr/tehdit-modelleme-cerceveleri/)
+- [KVKK: İdari Tedbirler](/tr/kvkk-idari-tedbirler/)

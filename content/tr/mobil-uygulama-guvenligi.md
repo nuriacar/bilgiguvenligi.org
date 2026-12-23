@@ -317,11 +317,11 @@ Her güvenlik katmanı tek başına yeterli değil. Bir banka ATM'sinin fiziksel
 
 ## İlgili Bölümler
 
-- [Kimlik Doğrulama ve Oturum Yönetimi →](/kimlik-dogrulama-ve-yetkilendirme/) — Token, OAuth, PKCE
-- [Diğer Kritik Web Zafiyetleri →](/diger-web-zafiyetleri/) — Mass assignment, misconfig
-- [Kriptografi ve Secret Yönetimi →](/kriptografi-ve-secret-yonetimi/) — Şifreleme, key management
-- [Bulut Güvenliği →](/bulut-guvenligi/) — Mobile backend API güvenliği
-- [Güvenlik Testi ve DevSecOps →](/guvenlik-testi-ve-devsecops/) — MobSF, static analysis
+- [Kimlik Doğrulama ve Oturum Yönetimi →](/tr/kimlik-dogrulama-ve-yetkilendirme/) — Token, OAuth, PKCE
+- [Diğer Kritik Web Zafiyetleri →](/tr/diger-web-zafiyetleri/) — Mass assignment, misconfig
+- [Kriptografi ve Secret Yönetimi →](/tr/kriptografi-ve-secret-yonetimi/) — Şifreleme, key management
+- [Bulut Güvenliği →](/tr/bulut-guvenligi/) — Mobile backend API güvenliği
+- [Güvenlik Testi ve DevSecOps →](/tr/guvenlik-testi-ve-devsecops/) — MobSF, static analysis
 
 {{< accordion question="Mobil app güvenlik testi nasıl yapılır?" id="mobile-test" >}}
 3 aşama: (1) **Statik analiz** — MobSF (Mobile Security Framework), NowSecure, Fortify ile APK/IPA'yı decompile edip kod analizi. Hardcoded secret, zafiyet (vulnerability), misconfig aranır. (2) **Dinamik analiz** — Çalışan app'i Frida, Objection ile hook'layıp runtime'da test. SSL pinning bypass, jailbreak detection bypass denenir. (3) **Penetration test** — Backend API ile birlikte, mobil app + server'ı uçtan uca test. OWASP MASVS checklist'i kullan. Yıllık olarak dış denetim.

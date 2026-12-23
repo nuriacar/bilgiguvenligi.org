@@ -16,9 +16,9 @@ Bu sayfa, bir gazetecinin toplum yararına haber yaparken ihtiyaç duyduğu role
 
 Gazeteciler, sahip oldukları bilgi nedeniyle üç cepheden hedef alınır:
 
-**Dijital tehditler:** Casus yazılımlar (Pegasus, Predator) gazetecilerin telefonlarına sıfır veya tek tıklamayla bulaşır, tüm kaynak iletişimini ifşa eder. Hesap ele geçirme ve oltalama, kaynaklarla iletişim kanallarını hedef alır. Detaylı bilgi: [Casus Yazılım Belirtileri →](/casus-yazilim/)
+**Dijital tehditler:** Casus yazılımlar (Pegasus, Predator) gazetecilerin telefonlarına sıfır veya tek tıklamayla bulaşır, tüm kaynak iletişimini ifşa eder. Hesap ele geçirme ve oltalama, kaynaklarla iletişim kanallarını hedef alır. Detaylı bilgi: [Casus Yazılım Belirtileri →](/tr/casus-yazilim/)
 
-**Yasal tehditler:** Kaynak göstermeme hakkına müdahale, mahkeme kararlarıyla dijital kayıtların istenmesi, sınır geçişlerinde cihaz incelemesi. Detaylı bilgi: [Seyahat ve Sınır Güvenliği →](/seyahat-sinir/) ve [Yasal Haklar →](/yasal-haklar/)
+**Yasal tehditler:** Kaynak göstermeme hakkına müdahale, mahkeme kararlarıyla dijital kayıtların istenmesi, sınır geçişlerinde cihaz incelemesi. Detaylı bilgi: [Seyahat ve Sınır Güvenliği →](/tr/seyahat-sinir/) ve [Yasal Haklar →](/tr/yasal-haklar/)
 
 **Fiziksel tehditler:** Gözaltı, cihazlara el koyma, ofis baskınları. Dijital güvenlik fiziksel güvenliğin yerini tutmaz: ikisi birden gerekir.
 
@@ -33,7 +33,7 @@ Bir gazetecinin en değerli varlığı haber kaynaklarıdır. Kaynak kimliğinin
 ### Kaynakla İlk Temas
 
 - Kaynağa ilk mesajında kendini tanıt ama doğrudan haber konusuna girme. "Merhaba, ben gazeteci [adın]. Seninle güvenli bir kanaldan konuşmak isterim. Signal kullanıyor musun?" gibi bir giriş yap.
-- Kaynağa Signal kurulumu ve kullanımı konusunda yardımcı ol. Kaynak teknik bilgiye sahip değilse adım adım rehberlik et. Signal kullanımı için: [Mesajlaşma Güvenliği →](/mesajlasma/)
+- Kaynağa Signal kurulumu ve kullanımı konusunda yardımcı ol. Kaynak teknik bilgiye sahip değilse adım adım rehberlik et. Signal kullanımı için: [Mesajlaşma Güvenliği →](/tr/mesajlasma/)
 - Kaynağın kullandığı cihazın güvenliğini sorgula. "Telefonunu başkası kullanıyor mu?" veya "Başkalarının erişebileceği bir uygulama var mı?"
 - İlk temas mümkünse yüz yüze yapılmalıdır. Mümkün değilse şifreli bir kanal seç.
 
@@ -43,7 +43,7 @@ Bir gazetecinin en değerli varlığı haber kaynaklarıdır. Kaynak kimliğinin
 - Kaynaklara kod adları ver. Tüm dijital iletişiminde ve notlarında bu kod adlarını kullan.
 - Kaynak iletişimini tek bir cihazda toplama. Farklı kaynaklar için farklı kanallar kullan.
 - Kaynak notlarını şifreli not uygulamasında (Standard Notes, Joplin, Cryptee) sakla.
-- Kaynaklardan aldığın belgeleri şifreli harici diskte sakla. Bulut depolama kullanma. Disk şifreleme için: [Cihaz Güvenliği →](/cihaz-guvenligi/)
+- Kaynaklardan aldığın belgeleri şifreli harici diskte sakla. Bulut depolama kullanma. Disk şifreleme için: [Cihaz Güvenliği →](/tr/cihaz-guvenligi/)
 
 ### Kaynak Doğrulama
 
@@ -75,7 +75,7 @@ Kaynakların sana güvenli bir şekilde belge gönderebilmesi için anonim sız�
 
 - **SecureDrop:** En yaygın kullanılan açık kaynaklı sızıntı platformudur. Tor ağı üzerinden çalışır. Hem kaynak hem gazeteci kimliği gizli kalır. Birçok büyük haber kuruluşu (The Guardian, Washington Post gibi) SecureDrop kullanır.
 - **Kendi SecureDrop instance'ını** kurmak teknik bilgi gerektirir. Alternatif olarak, kaynağını doğrudan sana e-posta göndermek yerine ProtonMail gibi şifreli bir servise yönlendir.
-- Tor Browser üzerinden .onion adreslerine erişmek, anonimlik için kritiktir. Tor kullanımı: [Mesajlaşma Güvenliği →](/mesajlasma/)
+- Tor Browser üzerinden .onion adreslerine erişmek, anonimlik için kritiktir. Tor kullanımı: [Mesajlaşma Güvenliği →](/tr/mesajlasma/)
 
 ## Gazeteci Araç Seti
 
@@ -98,7 +98,7 @@ Kaynakların sana güvenli bir şekilde belge gönderebilmesi için anonim sız�
 
 ## Gazeteciye Özgü Acil Durum Protokolü
 
-Hedef alındığını fark ettiğin anda standart acil durum adımlarına ([Kriz Karar Ağacı →](/kriz/)) ek olarak şunları yap:
+Hedef alındığını fark ettiğin anda standart acil durum adımlarına ([Kriz Karar Ağacı →](/tr/kriz/)) ek olarak şunları yap:
 
 **İlk 10 dakika:**
 1. O telefonda hassas konuşma ve işlem yapmayı bırak, telefonu hassas ortamlardan uzak tut. Uygulama silme, güncelleme yapma, sıfırlama: kanıt kaybolur.
@@ -120,24 +120,24 @@ Hedef alındığını fark ettiğin anda standart acil durum adımlarına ([Kriz
 
 Bu kılavuzdaki tüm bölümler tüm roller için geçerlidir. Gazeteciler için kritik öncelik sırası:
 
-1. **[Temel Kavramlar →](/temel-kavramlar/)**: Bilgi güvenliği temelleri
-2. **[Tehdit Modelleme →](/tehdit-modelleme/)**: Kendi tehdit profilini oluştur
-3. **[Cihaz Güvenliği →](/cihaz-guvenligi/)**: Telefon ve bilgisayar temel koruması, şifreleme, güncelleme
-4. **[Mesajlaşma Güvenliği →](/mesajlasma/)**: Signal, ProtonMail, Tor, Tails kurulum ve kullanımı
-5. **[Hesap ve Parola Güvenliği →](/hesap-parola/)**: Güçlü parola, iki adımlı doğrulama, parola yöneticisi
-6. **[Sosyal Medya Güvenliği →](/sosyal-medya/)**: Hesap koruma, sahte hesapları tespit
-7. **[Casus Yazılım Belirtileri →](/casus-yazilim/)**: Pegasus/Predator tespit ve korunma
-8. **[Casus Yazılım Teşhis ve Temizlik →](/casus-yazilim-teshisi/)**: Gelişmiş kontrol protokolü
-9. **[Seyahat ve Sınır Güvenliği →](/seyahat-sinir/)**: Sınırda cihaz koruma, seyahat önlemleri
-10. **[Şantaj ve Kriz Yönetimi →](/santaj-ve-kriz/)**: Kriz anında yapılacaklar
-11. **[Haftalık Kontrol Listesi →](/haftalik-kontrol/)**: Düzenli güvenlik taraması
-12. **[Yasal Haklar →](/yasal-haklar/)**: KVKK, kaynak gizliliği, başvuru yolları
+1. **[Temel Kavramlar →](/tr/temel-kavramlar/)**: Bilgi güvenliği temelleri
+2. **[Tehdit Modelleme →](/tr/tehdit-modelleme/)**: Kendi tehdit profilini oluştur
+3. **[Cihaz Güvenliği →](/tr/cihaz-guvenligi/)**: Telefon ve bilgisayar temel koruması, şifreleme, güncelleme
+4. **[Mesajlaşma Güvenliği →](/tr/mesajlasma/)**: Signal, ProtonMail, Tor, Tails kurulum ve kullanımı
+5. **[Hesap ve Parola Güvenliği →](/tr/hesap-parola/)**: Güçlü parola, iki adımlı doğrulama, parola yöneticisi
+6. **[Sosyal Medya Güvenliği →](/tr/sosyal-medya/)**: Hesap koruma, sahte hesapları tespit
+7. **[Casus Yazılım Belirtileri →](/tr/casus-yazilim/)**: Pegasus/Predator tespit ve korunma
+8. **[Casus Yazılım Teşhis ve Temizlik →](/tr/casus-yazilim-teshisi/)**: Gelişmiş kontrol protokolü
+9. **[Seyahat ve Sınır Güvenliği →](/tr/seyahat-sinir/)**: Sınırda cihaz koruma, seyahat önlemleri
+10. **[Şantaj ve Kriz Yönetimi →](/tr/santaj-ve-kriz/)**: Kriz anında yapılacaklar
+11. **[Haftalık Kontrol Listesi →](/tr/haftalik-kontrol/)**: Düzenli güvenlik taraması
+12. **[Yasal Haklar →](/tr/yasal-haklar/)**: KVKK, kaynak gizliliği, başvuru yolları
 
 ## İlgili Kaynaklar
 
-- [Kriz Karar Ağacı →](/kriz/): Acil durumda ne yapacağını bilmiyorsan buradan başla
-- [Sözlük →](/sozluk/): Dijital güvenlik terimleri
-- [Güvenlik Eğitimleri →](/egitim/): Bireysel güvenlik için ek kaynaklar
+- [Kriz Karar Ağacı →](/tr/kriz/): Acil durumda ne yapacağını bilmiyorsan buradan başla
+- [Sözlük →](/tr/sozluk/): Dijital güvenlik terimleri
+- [Güvenlik Eğitimleri →](/tr/egitim/): Bireysel güvenlik için ek kaynaklar
 
 ## Kaynakça
 

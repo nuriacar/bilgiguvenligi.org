@@ -205,9 +205,9 @@ e. **Hepsi ✓**
 
 ## İlgili Bölümler
 
-- [Risk Temelleri](/risk-temelleri/)
-- [STRIDE ve PASTA](/stride-ve-pasta/)
-- [KVKK: Teknik Tedbirler](/kvkk-teknik-tedbirler/)
-- [KVKK: İdari Tedbirler](/kvkk-idari-tedbirler/)
-- [Cihaz Güvenliği](/cihaz-guvenligi/)
-- [Güvenli Kodlama Temelleri](/guvenli-kodlama-temelleri/)
+- [Risk Temelleri](/tr/risk-temelleri/)
+- [STRIDE ve PASTA](/tr/stride-ve-pasta/)
+- [KVKK: Teknik Tedbirler](/tr/kvkk-teknik-tedbirler/)
+- [KVKK: İdari Tedbirler](/tr/kvkk-idari-tedbirler/)
+- [Cihaz Güvenliği](/tr/cihaz-guvenligi/)
+- [Güvenli Kodlama Temelleri](/tr/guvenli-kodlama-temelleri/)

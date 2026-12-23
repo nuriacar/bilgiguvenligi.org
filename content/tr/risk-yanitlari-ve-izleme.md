@@ -166,8 +166,8 @@ Siber sigorta bir "güvenlik" değildir; "mali risk azaltma"dır. Tek başına y
 
 ## İlgili Bölümler
 
-- [Risk Temelleri](/risk-temelleri/)
-- [Risk Kategorileri ve Değerlendirme](/risk-kategorileri-ve-degerlendirme/)
-- [KVKK: Teknik Tedbirler](/kvkk-teknik-tedbirler/)
-- [Haftalık Kontrol Listesi](/haftalik-kontrol/)
-- [Kurumsal Kontrol Kartları](/kurumsal-kontrol-kartlari/)
+- [Risk Temelleri](/tr/risk-temelleri/)
+- [Risk Kategorileri ve Değerlendirme](/tr/risk-kategorileri-ve-degerlendirme/)
+- [KVKK: Teknik Tedbirler](/tr/kvkk-teknik-tedbirler/)
+- [Haftalık Kontrol Listesi](/tr/haftalik-kontrol/)
+- [Kurumsal Kontrol Kartları](/tr/kurumsal-kontrol-kartlari/)

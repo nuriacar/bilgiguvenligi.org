@@ -112,7 +112,7 @@ En yaygın sosyal mühendislik tekniğidir. Sahte e-posta, SMS veya mesajla kurb
 
 **Balina avlama (Whaling):** Üst düzey yöneticilere yapılan vurgulama oltalamasıdır. CEO, bakan veya genel müdür hedeflenir. Mesajın inandırıcılığı daha yüksek, hasar potansiyeli daha büyüktür.
 
-**Sesli oltalama (Vishing):** Oltalamanın telefonla yapılan türüdür. Arayan kişi banka görevlisi, kargo şirketi ya da teknik destek rolü oynar. Gelen numara sahtelenebilir; telefonun ekranında bankanın resmi numarası görünür. Ön mesajlaşma (pretexting) tekniğinin telefon kanalında kullanımıdır. Son yıllarda yapay zekayla ses kopyalama da vishing'e katıldı: telefonda tanıdığın birinin sesini duyarsın ama ses sahtedir. Korunma: bankadan aradığını iddia eden kişiyi kapat, resmi numarayı kendin tuşla ve geri ara. Detaylı bilgi için [Derin Sahte (Deepfake)](/deepfake/) sayfasına bak.
+**Sesli oltalama (Vishing):** Oltalamanın telefonla yapılan türüdür. Arayan kişi banka görevlisi, kargo şirketi ya da teknik destek rolü oynar. Gelen numara sahtelenebilir; telefonun ekranında bankanın resmi numarası görünür. Ön mesajlaşma (pretexting) tekniğinin telefon kanalında kullanımıdır. Son yıllarda yapay zekayla ses kopyalama da vishing'e katıldı: telefonda tanıdığın birinin sesini duyarsın ama ses sahtedir. Korunma: bankadan aradığını iddia eden kişiyi kapat, resmi numarayı kendin tuşla ve geri ara. Detaylı bilgi için [Derin Sahte (Deepfake)](/tr/deepfake/) sayfasına bak.
 
 **SMS oltalaması (Smishing):** Kısa mesajla yapılan oltalamadır. "Kargon teslim edilemedi, adresi güncellemek için tıkla", "Hesabına şüpheli giriş yapıldı" gibi mesajlarla sahte linke yönlendirilirsin. Birçok kişi SMS'e e-postadan daha az şüpheyle bakar, saldırgan da buna güvenir. Kısaltılmış linkler (bit.ly, tinyurl.com) içeriğin gerçek hedefini gizler. Korunma: mesajdaki linke tıklama, kurumun resmi sitesine kendin gir.
 
@@ -122,7 +122,7 @@ En yaygın sosyal mühendislik tekniğidir. Sahte e-posta, SMS veya mesajla kurb
 
 Yapay zeka kullanılarak gerçek insanların yüzünü, sesini veya hareketlerini taklit eden sahte içerik üretilir. Ses kopyalama ile telefonda tanıdığın birinin sesini duyar, video montajı ile gerçekte söylemediği bir şeyi söylerken görürsün. Derin sahtekarlık, sosyal mühendisliğin en yeni ve en tehlikeli formudur.
 
-**Örnek senaryo:** Telefonda çocuklarının sesini duyarsın: "Baba hastanedeyim, acil para gönder." Ama ses yapay zekayla üretilmiştir. Benzer şekilde, videolu aramada patronun yüzünü görürsün ve para transferi talimatı alırsın. Video tamamen sahtedir. Derin sahtekarlık tehditleri ve korunma yöntemleri hakkında detaylı bilgi için [Derin Sahte (Deepfake)](/deepfake/) sayfasına bak.
+**Örnek senaryo:** Telefonda çocuklarının sesini duyarsın: "Baba hastanedeyim, acil para gönder." Ama ses yapay zekayla üretilmiştir. Benzer şekilde, videolu aramada patronun yüzünü görürsün ve para transferi talimatı alırsın. Video tamamen sahtedir. Derin sahtekarlık tehditleri ve korunma yöntemleri hakkında detaylı bilgi için [Derin Sahte (Deepfake)](/tr/deepfake/) sayfasına bak.
 
 ## 3.4 Korunma Stratejileri
 
@@ -175,7 +175,7 @@ Gerçek kuruluşlar bu şekilde iletişim kurmaz.
 {{< /accordion >}}
 
 {{< accordion question="Derin sahtekarlık (deepfake) saldırısına karşı nasıl korunurum?" id="deepfake-defense" >}}
-Aile üyeleri ve yakın çalışma arkadaşlarıyla önceden gizli bir güven kelimesi kararlaştır. Telefonla acil talep geldiğinde arayan kişiye bu kelimeyi sor. Bilemezse ses deepfake olabilir. Her telefon talebini farklı bir kanaldan doğrula. Detaylı bilgi için [Derin Sahte (Deepfake)](/deepfake/) sayfasına bak.
+Aile üyeleri ve yakın çalışma arkadaşlarıyla önceden gizli bir güven kelimesi kararlaştır. Telefonla acil talep geldiğinde arayan kişiye bu kelimeyi sor. Bilemezse ses deepfake olabilir. Her telefon talebini farklı bir kanaldan doğrula. Detaylı bilgi için [Derin Sahte (Deepfake)](/tr/deepfake/) sayfasına bak.
 {{< /accordion >}}
 
 {{< accordion question="Fiziksel sosyal mühendislik saldırılarına karşı ne yapmalıyım?" id="physical-se" >}}
@@ -215,8 +215,8 @@ Bir kişinin hatası tüm kurumu riske atar. Tek bir oltalama e-postasına tıkl
 
 ## İlgili Bölümler
 
-- [Derin Sahte (Deepfake)](/deepfake/)
-- [Çevrimiçi Dolandırıcılık](/cevrimici-dolandiricilik/)
-- [Sosyal Medya](/sosyal-medya/)
-- [Temel Kavramlar](/temel-kavramlar/)
-- [Tehdit ve Şantaj](/tehdit-santaj/)
+- [Derin Sahte (Deepfake)](/tr/deepfake/)
+- [Çevrimiçi Dolandırıcılık](/tr/cevrimici-dolandiricilik/)
+- [Sosyal Medya](/tr/sosyal-medya/)
+- [Temel Kavramlar](/tr/temel-kavramlar/)
+- [Tehdit ve Şantaj](/tr/tehdit-santaj/)

@@ -8,7 +8,7 @@ hero: '/img/hero/eklenti-ve-uygulama-izinleri.webp'
 
 Kimlik doğrulama (authentication) "kimsin?" sorusunu sorar. Erişim kontrolü (authorization) "bunu yapmana izin var mı?" sorusunu sorar. Bir kullanıcı giriş yapmış olabilir ama her şeye erişemez. Sıradan bir kullanıcı admin panelini göremez. Bir departman çalışanı başka departmanın verisini okuyamaz. Bu sınırı çizen, erişim kontrolüdür.
 
-**Özlü kural:** Her istekte, her kaynağa erişimde yetki kontrolü yapılır. "Kullanıcı giriş yaptı" demek "her şeye yetkisi var" demek değildir. [Kimlik doğrulama](/kimlik-dogrulama-ve-yetkilendirme/) kapıdan içeri sokar, erişim kontrolü hangi odalara girilebileceğine karar verir.
+**Özlü kural:** Her istekte, her kaynağa erişimde yetki kontrolü yapılır. "Kullanıcı giriş yaptı" demek "her şeye yetkisi var" demek değildir. [Kimlik doğrulama](/tr/kimlik-dogrulama-ve-yetkilendirme/) kapıdan içeri sokar, erişim kontrolü hangi odalara girilebileceğine karar verir.
 
 **Hızlı ipucu:** API uç noktalarında `/api/users/{id}` desenini ara. `{id}` değiştirildiğinde başka kullanıcının verisi geliyorsa, IDOR açığı var demektir.
 
@@ -327,7 +327,7 @@ Bir fintech uygulamasında kullanıcılar kendi hesap hareketlerini görebiliyor
 
 ## İlgili Bölümler
 
-- [Kimlik Doğrulama ve Oturum Yönetimi](/kimlik-dogrulama-ve-yetkilendirme/)
-- [Güvenli Kodlama Temelleri](/guvenli-kodlama-temelleri/)
-- [Kriptografi ve Secret Yönetimi](/kriptografi-ve-secret-yonetimi/)
-- [Enjeksiyon Saldırıları ve Savunma](/enjeksiyon-saldirilari/)
+- [Kimlik Doğrulama ve Oturum Yönetimi](/tr/kimlik-dogrulama-ve-yetkilendirme/)
+- [Güvenli Kodlama Temelleri](/tr/guvenli-kodlama-temelleri/)
+- [Kriptografi ve Secret Yönetimi](/tr/kriptografi-ve-secret-yonetimi/)
+- [Enjeksiyon Saldırıları ve Savunma](/tr/enjeksiyon-saldirilari/)

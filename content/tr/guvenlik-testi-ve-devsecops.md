@@ -136,7 +136,7 @@ cyclonedx-py requirements requirements.txt -o sbom.json
 ```
 
 {{< alert level="info" >}}
-Log4Shell (CVE-2021-44228) krizinde asıl soru "bu kütüphane bizde nerede var?" idi. SBOM'un varsa bu soruyu dakikalar içinde yanıtlarsın. Yoksa bütün projeleri tek tek taraman gerekir. SBOM, bağımlılık kriz anında hayati önem taşır. Ayrıntısı [Tedarik Zinciri Güvenliği](/tedarik-zinciri-guvenligi/) bölümünde.
+Log4Shell (CVE-2021-44228) krizinde asıl soru "bu kütüphane bizde nerede var?" idi. SBOM'un varsa bu soruyu dakikalar içinde yanıtlarsın. Yoksa bütün projeleri tek tek taraman gerekir. SBOM, bağımlılık kriz anında hayati önem taşır. Ayrıntısı [Tedarik Zinciri Güvenliği](/tr/tedarik-zinciri-guvenligi/) bölümünde.
 {{< /alert >}}
 
 ## 63.4 Fuzzing
@@ -364,7 +364,7 @@ Bir geliştirici, yeni bir özellik için bir görüntü işleme kütüphanesini
 
 ## İlgili Bölümler
 
-- [Güvenli Kodlama Temelleri](/guvenli-kodlama-temelleri/)
-- [Enjeksiyon Saldırıları ve Savunma](/enjeksiyon-saldirilari/)
-- [Kriptografi ve Secret Yönetimi](/kriptografi-ve-secret-yonetimi/)
-- [Tehdit Modelleme Çerçeveleri](/tehdit-modelleme-cerceveleri/)
+- [Güvenli Kodlama Temelleri](/tr/guvenli-kodlama-temelleri/)
+- [Enjeksiyon Saldırıları ve Savunma](/tr/enjeksiyon-saldirilari/)
+- [Kriptografi ve Secret Yönetimi](/tr/kriptografi-ve-secret-yonetimi/)
+- [Tehdit Modelleme Çerçeveleri](/tr/tehdit-modelleme-cerceveleri/)

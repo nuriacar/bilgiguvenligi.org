@@ -111,8 +111,8 @@ Gizlilik odaklı kullanım için Firefox veya Brave öneririz. İkisi de takip k
 
 ## İlgili Bölümler
 
-- [Hesap ve Parola Güvenliği](/hesap-parola/)
-- [Eklenti ve Uygulama İzinleri](/eklenti-ve-uygulama-izinleri/)
-- [Sosyal Mühendislik](/sosyal-muhendislik/)
-- [Güvenli Veri ve Dosya Paylaşımı](/veri-paylasimi/)
-- [Dijital Ayak İzi ve Mahremiyet](/dijital-ayak-izi-ve-mahremiyet/)
+- [Hesap ve Parola Güvenliği](/tr/hesap-parola/)
+- [Eklenti ve Uygulama İzinleri](/tr/eklenti-ve-uygulama-izinleri/)
+- [Sosyal Mühendislik](/tr/sosyal-muhendislik/)
+- [Güvenli Veri ve Dosya Paylaşımı](/tr/veri-paylasimi/)
+- [Dijital Ayak İzi ve Mahremiyet](/tr/dijital-ayak-izi-ve-mahremiyet/)

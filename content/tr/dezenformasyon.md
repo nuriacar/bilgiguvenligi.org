@@ -100,7 +100,7 @@ Bir fotoğraf gerçekten o haberle mi alakalı, yoksa yıllar önce çekilmiş b
 
 - Haber kim tarafından yayınlandı? Tanınmış, güvenilir bir kurum mu?
 - Orijinal kaynağa git: "...’den edinilen bilgiye göre" deniyorsa, o kaynağı bul.
-- URL'yi kontrol et: Sahte haber siteleri gerçek sitelere benzer adresler kullanır. (bkz. [Sosyal Medya Güvenliği](/sosyal-medya/) ve [Casus Yazılım](/casus-yazilim/))
+- URL'yi kontrol et: Sahte haber siteleri gerçek sitelere benzer adresler kullanır. (bkz. [Sosyal Medya Güvenliği](/tr/sosyal-medya/) ve [Casus Yazılım](/tr/casus-yazilim/))
 
 **4. Tarih kontrolü:**
 
@@ -134,7 +134,7 @@ Bir fotoğraf gerçekten o haberle mi alakalı, yoksa yıllar önce çekilmiş b
 
 ## 37.5 Temel Kural
 
-> **Paylaşmadan önce dur, düşün, doğrula.** Bir haber sana çok duygusal bir tepki verdiriyorsa (öfke, korku, aşırı sevinç), bu muhtemelen manipülasyonun amacıdır. (Duygusal tetikleyenlere karşı detaylı savunma: [Bilgi Savaşı, Algı Operasyonları ve Toplumsal Savunma](/bilgi-savasi/))
+> **Paylaşmadan önce dur, düşün, doğrula.** Bir haber sana çok duygusal bir tepki verdiriyorsa (öfke, korku, aşırı sevinç), bu muhtemelen manipülasyonun amacıdır. (Duygusal tetikleyenlere karşı detaylı savunma: [Bilgi Savaşı, Algı Operasyonları ve Toplumsal Savunma](/tr/bilgi-savasi/))
 
 {{< dodont >}}
 + [asgari] Haberi en az iki bağımsız kaynakta ara
@@ -186,7 +186,7 @@ Seçim günü WhatsApp gruplarında "X ilçesinde Y partisi sandığa fazladan o
 
 ## İlgili Bölümler
 
-- [Bilgi Savaşı, Algı Operasyonları ve Toplumsal Savunma](/bilgi-savasi/)
-- [Bot Hesaplar](/bot-hesaplar/)
-- [Derin Sahte (Deepfake)](/deepfake/)
-- [Sosyal Medya Güvenliği](/sosyal-medya/)
+- [Bilgi Savaşı, Algı Operasyonları ve Toplumsal Savunma](/tr/bilgi-savasi/)
+- [Bot Hesaplar](/tr/bot-hesaplar/)
+- [Derin Sahte (Deepfake)](/tr/deepfake/)
+- [Sosyal Medya Güvenliği](/tr/sosyal-medya/)

@@ -115,7 +115,7 @@ Sadece tanınmış geliştiricilerin eklentilerini yükle. Eklenti sayısını m
 
 ## İlgili Bölümler
 
-- [Cihaz Güvenliği](/cihaz-guvenligi/)
-- [İnternet Tarayıcı Güvenliği](/internet-tarayici-guvenligi/)
-- [Haftalık Kontrol Listesi](/haftalik-kontrol/)
-- [Aile Güvenliği](/aile-guvenlik/)
+- [Cihaz Güvenliği](/tr/cihaz-guvenligi/)
+- [İnternet Tarayıcı Güvenliği](/tr/internet-tarayici-guvenligi/)
+- [Haftalık Kontrol Listesi](/tr/haftalik-kontrol/)
+- [Aile Güvenliği](/tr/aile-guvenlik/)

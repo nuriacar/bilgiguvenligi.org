@@ -89,6 +89,6 @@ Siyasetçi önemli bir strateji toplantısına video konferans ile katılacak. T
 
 ## İlgili Bölümler
 
-- [Yakın Çalışma Ekibi Güvenliği](/yakin-calisma-ekibi/)
-- [Mesajlaşma Güvenliği](/mesajlasma/)
-- [Cihaz Güvenliği](/cihaz-guvenligi/)
+- [Yakın Çalışma Ekibi Güvenliği](/tr/yakin-calisma-ekibi/)
+- [Mesajlaşma Güvenliği](/tr/mesajlasma/)
+- [Cihaz Güvenliği](/tr/cihaz-guvenligi/)

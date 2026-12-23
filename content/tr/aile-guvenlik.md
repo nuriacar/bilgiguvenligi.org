@@ -123,7 +123,7 @@ Yaşlı kullanıcı dolandırıldığını veya hesabının ele geçirildiğini 
 2. Banka hesabıysa müşteri hizmetlerini ara ve hesabı dondur.
 3. E-postaysa parolayı değiştir, bağlı cihazlardan çıkış yap.
 4. Telefonsa SIM kartı askıya aldır, operatörü ara.
-5. Savcılığa suç duyurusunda bulun ([Yasal Haklar](/yasal-haklar/)).
+5. Savcılığa suç duyurusunda bulun ([Yasal Haklar](/tr/yasal-haklar/)).
 6. Tüm hesapların parolalarını değiştir.
 
 ### Yaşlı Kullanıcılar İçin Özet: Cüzdan Kartı
@@ -190,9 +190,9 @@ Evdeki İnternete bağlı cihazlar saldırganlar için kolay hedeflerdir. Akıll
 
 ## İlgili Bölümler
 
-- [Çocukların Dijital Güvenliği](/cocuk-dijital-guvenlik/)
-- [Tehdit ve Şantaj](/tehdit-santaj/)
-- [Casus Yazılım](/casus-yazilim/)
-- [Yasal Haklar](/yasal-haklar/)
-- [Dijital Ayak İzi ve Mahremiyet](/dijital-ayak-izi-ve-mahremiyet/)
-- [Siber Zorbalık ve Dijital Şiddet](/siber-zorbalik-ve-dijital-siddet/)
+- [Çocukların Dijital Güvenliği](/tr/cocuk-dijital-guvenlik/)
+- [Tehdit ve Şantaj](/tr/tehdit-santaj/)
+- [Casus Yazılım](/tr/casus-yazilim/)
+- [Yasal Haklar](/tr/yasal-haklar/)
+- [Dijital Ayak İzi ve Mahremiyet](/tr/dijital-ayak-izi-ve-mahremiyet/)
+- [Siber Zorbalık ve Dijital Şiddet](/tr/siber-zorbalik-ve-dijital-siddet/)

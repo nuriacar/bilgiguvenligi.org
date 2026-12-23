@@ -156,8 +156,8 @@ d. Sorun
 
 ## İlgili Bölümler
 
-- [Risk Kategorileri ve Değerlendirme](/risk-kategorileri-ve-degerlendirme/)
-- [Risk Yanıtları ve İzleme](/risk-yanitlari-ve-izleme/)
-- [Tehdit Modelleme](/tehdit-modelleme/)
-- [Temel Kavramlar](/temel-kavramlar/)
-- [KVKK: İdari Tedbirler](/kvkk-idari-tedbirler/)
+- [Risk Kategorileri ve Değerlendirme](/tr/risk-kategorileri-ve-degerlendirme/)
+- [Risk Yanıtları ve İzleme](/tr/risk-yanitlari-ve-izleme/)
+- [Tehdit Modelleme](/tr/tehdit-modelleme/)
+- [Temel Kavramlar](/tr/temel-kavramlar/)
+- [KVKK: İdari Tedbirler](/tr/kvkk-idari-tedbirler/)

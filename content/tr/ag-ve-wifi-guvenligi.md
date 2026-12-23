@@ -136,7 +136,7 @@ Akıllı cihazlar hayatı kolaylaştırır ama eve birer "arka kapı" olabilir. 
 
 ## İlgili Bölümler
 
-- [Cihaz Güvenliği](/cihaz-guvenligi/)
-- [Güvenli Veri ve Dosya Paylaşımı](/veri-paylasimi/)
-- [Seyahat ve Sınır Güvenliği](/seyahat-sinir/)
-- [Aile Güvenliği](/aile-guvenlik/)
+- [Cihaz Güvenliği](/tr/cihaz-guvenligi/)
+- [Güvenli Veri ve Dosya Paylaşımı](/tr/veri-paylasimi/)
+- [Seyahat ve Sınır Güvenliği](/tr/seyahat-sinir/)
+- [Aile Güvenliği](/tr/aile-guvenlik/)

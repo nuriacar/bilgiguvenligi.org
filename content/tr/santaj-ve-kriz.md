@@ -37,7 +37,7 @@ Sakin kal. Derin bir nefes al. Ardından aşağıdaki adımları izle.
 
 4. **Savcılığa suç duyurusunda bulun:** Cumhuriyet Başsavcılığına, en yakın karakola veya Siber Suçlarla Mücadele Şubesine başvur. Can güvenliğin tehlikedeyse 112'yi ara. Ekran görüntüleri, mesaj kayıtları, IP bilgileri varsa not et. Suç duyurusunda bulunmak seni korur, şantajcıyı yıldırır.
 
-5. **Hesap ve cihaz güvenliğini derhal gözden geçir:** Şantaj materyali nasıl ele geçirildi? Hangi açıktan sızdı? Kök nedeni (root cause) bul ve kapat. Eğer bir hesabından sızdıysa [Hesap Çalındığında Acil Protokol](/hesap-calma/) bölümüne git. Parolalarını değiştir, iki adımlı doğrulama (two-factor authentication, 2FA) aç.
+5. **Hesap ve cihaz güvenliğini derhal gözden geçir:** Şantaj materyali nasıl ele geçirildi? Hangi açıktan sızdı? Kök nedeni (root cause) bul ve kapat. Eğer bir hesabından sızdıysa [Hesap Çalındığında Acil Protokol](/tr/hesap-calma/) bölümüne git. Parolalarını değiştir, iki adımlı doğrulama (two-factor authentication, 2FA) aç.
 
 6. **Medya ve kamuoyu yönetimi:** Gerekirse kriz iletişim danışmanıyla birlikte bir açıklama hazırla. Sessiz kalmak her zaman en iyi strateji olmayabilir. Ancak her durumda avukatın onayı olmadan tek başına açıklama yapma.
 
@@ -153,7 +153,7 @@ Yapay zeka ile üretilmiş sahte içerik, şantajın yeni ve tehlikeli bir boyut
 - Basın açıklamasında "yapay zeka ile üretilmiş sahte içerik" vurgusu yapılabilir (sahte olduğu doğrulandıysa)
 - TCK 107 (şantaj) yanı sıra TCK 134 (özel hayatın gizliliğini ihlal) ve TCK 136 (kişisel verileri hukuka aykırı verme, yayma veya ele geçirme) maddeleri de gündeme gelebilir
 
-Bu konuda daha detaylı bilgi için [Derin Sahte (Deepfake)](/deepfake/) bölümüne bak. Derin sahte tespit yöntemleri ve koruma stratejileri orada ayrıntılı işleniyor.
+Bu konuda daha detaylı bilgi için [Derin Sahte (Deepfake)](/tr/deepfake/) bölümüne bak. Derin sahte tespit yöntemleri ve koruma stratejileri orada ayrıntılı işleniyor.
 
 {{< dodont >}}
 + [asgari] Kanıtları derhal kaydet: ekran görüntüsü, mesaj kayıtları, IP bilgileri
@@ -177,7 +177,7 @@ Bu konuda daha detaylı bilgi için [Derin Sahte (Deepfake)](/deepfake/) bölüm
 
 ## İlgili Bölümler
 
-- [Tehdit ve Şantaj](/tehdit-santaj/)
-- [Derin Sahte (Deepfake)](/deepfake/)
-- [Sosyal Mühendislik](/sosyal-muhendislik/)
-- [Siber Zorbalık ve Dijital Şiddet](/siber-zorbalik-ve-dijital-siddet/)
+- [Tehdit ve Şantaj](/tr/tehdit-santaj/)
+- [Derin Sahte (Deepfake)](/tr/deepfake/)
+- [Sosyal Mühendislik](/tr/sosyal-muhendislik/)
+- [Siber Zorbalık ve Dijital Şiddet](/tr/siber-zorbalik-ve-dijital-siddet/)

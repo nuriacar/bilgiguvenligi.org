@@ -65,7 +65,7 @@ Hibrit harbin en etkili araçlarından biri, toplumu iç çatışmaya sürüklem
 - **Duygusal tetikleyene dikkat:** Bir haber sana öfke, korku veya aşırı sevinç veriyorsa, dur. Bu manipülasyonun amacıdır.
 - **Kaynağı kontrol et:** Haberi kim yayıyor? Tanınmış bir kurum mu, yoksa isimsiz bir sosyal medya hesabı mı?
 - **Çapraz doğrula:** Aynı haberi en az iki bağımsız kaynakta ara.
-- **Paylaşmadan önce bekle:** 5 dakika bekle, düşün, doğrula. (Detay: [Dezenformasyon](/dezenformasyon/))
+- **Paylaşmadan önce bekle:** 5 dakika bekle, düşün, doğrula. (Detay: [Dezenformasyon](/tr/dezenformasyon/))
 - **"Kesin sonuç" gibi sunulan hiçbir şeye inanma:** Seçim gecesi bile sonuçlar resmi olarak açıklanana kadar her şey spekülasyondur.
 
 {{< dodont >}}
@@ -121,9 +121,9 @@ Hibrit harp en tehlikeli saldırı türüdür çünkü gerçekle sahte iç içe 
 
 ## İlgili Bölümler
 
-- [Dezenformasyon](/dezenformasyon/)
-- [Bot Hesaplar](/bot-hesaplar/)
-- [Seçim İhlalleri](/secim-ihlalleri/)
-- [Derin Sahte (Deepfake)](/deepfake/)
-- [Sosyal Mühendislik](/sosyal-muhendislik/)
-- [Tehdit Modelleme](/tehdit-modelleme/)
+- [Dezenformasyon](/tr/dezenformasyon/)
+- [Bot Hesaplar](/tr/bot-hesaplar/)
+- [Seçim İhlalleri](/tr/secim-ihlalleri/)
+- [Derin Sahte (Deepfake)](/tr/deepfake/)
+- [Sosyal Mühendislik](/tr/sosyal-muhendislik/)
+- [Tehdit Modelleme](/tr/tehdit-modelleme/)

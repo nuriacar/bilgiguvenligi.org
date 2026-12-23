@@ -133,9 +133,9 @@ Bilinen bir zafiyetin yaması çıktıktan sonra kapatılmaması, "gerekli tekni
 
 ## İlgili Bölümler
 
-- [KVKK: İdari Tedbirler](/kvkk-idari-tedbirler/)
-- [Risk Yanıtları ve İzleme](/risk-yanitlari-ve-izleme/)
-- [Shadow IT](/shadow-it/)
-- [Hesap ve Parola Güvenliği](/hesap-parola/)
-- [Ağ ve Wi-Fi Güvenliği](/ag-ve-wifi-guvenligi/)
-- [Kriptografi ve Secret Yönetimi](/kriptografi-ve-secret-yonetimi/)
+- [KVKK: İdari Tedbirler](/tr/kvkk-idari-tedbirler/)
+- [Risk Yanıtları ve İzleme](/tr/risk-yanitlari-ve-izleme/)
+- [Shadow IT](/tr/shadow-it/)
+- [Hesap ve Parola Güvenliği](/tr/hesap-parola/)
+- [Ağ ve Wi-Fi Güvenliği](/tr/ag-ve-wifi-guvenligi/)
+- [Kriptografi ve Secret Yönetimi](/tr/kriptografi-ve-secret-yonetimi/)

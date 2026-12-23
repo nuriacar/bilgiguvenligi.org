@@ -85,6 +85,6 @@ Ekipte iki yıldır çalışan danışman ayrılıyor. Ayrılış anında: Busin
 
 ## İlgili Bölümler
 
-- [Çift Telefon Sistemi](/cift-telefon/)
-- [Mesajlaşma Güvenliği](/mesajlasma/)
-- [Aile Üyelerinin Hedef Alınması](/aile-guvenlik/)
+- [Çift Telefon Sistemi](/tr/cift-telefon/)
+- [Mesajlaşma Güvenliği](/tr/mesajlasma/)
+- [Aile Üyelerinin Hedef Alınması](/tr/aile-guvenlik/)

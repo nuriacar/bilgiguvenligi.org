@@ -73,7 +73,7 @@ Telefonunda bir uygulama kullanıyorsun. O uygulama, senin kim olduğunu, nerede
 
 - **Kural:** Çocuğunun fotoğraflarını sosyal medyada paylaşmadan önce düşün. O fotoğraf bir gün çocuğunun karşısına çıkabilir.
 - **Yapma:** Çocuğunun okulunu, adresini, günlük rutinini paylaşma.
-- **Yap:** Çocuğunun fotoğraflarını paylaşırken yüzünü kapat veya siluet kullan. (bkz. [Aile Üyelerinin Hedef Alınması](/aile-guvenlik/), 33.7)
+- **Yap:** Çocuğunun fotoğraflarını paylaşırken yüzünü kapat veya siluet kullan. (bkz. [Aile Üyelerinin Hedef Alınması](/tr/aile-guvenlik/), 33.7)
 
 **Benzetme:** Dijital ayak izin (digital footprint), kumsalda yürürken bıraktığın ayak izlerine benzer. Gelgit geldiğinde çoğu iz silinir ama bazıları kalıcı olur. İnternette de bıraktığın izlerin çoğu kalıcıdır. O yüzden kumsalda yürür gibi dikkatli adım at.
 
@@ -105,8 +105,8 @@ haveibeenpwned.com sitesine gir, e-posta adresini yaz. Sitede hangi veri sızın
 
 ## İlgili Bölümler
 
-- [Sosyal Medya Güvenliği](/sosyal-medya/)
-- [Haftalık Kontrol Listesi](/haftalik-kontrol/)
-- [Çocukların Dijital Güvenliği](/cocuk-dijital-guvenlik/)
-- [Aile Güvenliği](/aile-guvenlik/)
-- [İnternet Tarayıcı Güvenliği](/internet-tarayici-guvenligi/)
+- [Sosyal Medya Güvenliği](/tr/sosyal-medya/)
+- [Haftalık Kontrol Listesi](/tr/haftalik-kontrol/)
+- [Çocukların Dijital Güvenliği](/tr/cocuk-dijital-guvenlik/)
+- [Aile Güvenliği](/tr/aile-guvenlik/)
+- [İnternet Tarayıcı Güvenliği](/tr/internet-tarayici-guvenligi/)

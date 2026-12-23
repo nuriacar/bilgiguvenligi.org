@@ -3,7 +3,7 @@
   "private": true,
   "scripts": {
     "dev": "hugo server",
-    "build": "hugo --cleanDestinationDir && node scripts/check-site.mjs",
+    "build": "hugo --cleanDestinationDir && cp dist/tr/404.html dist/404.html && node scripts/check-site.mjs",
     "check": "node scripts/check-site.mjs"
   },
   "engines": {

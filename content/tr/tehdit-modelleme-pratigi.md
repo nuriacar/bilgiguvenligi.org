@@ -88,7 +88,7 @@ En azından sistemi bilen biri (mimarı), kodu yazan biri (geliştirici), sistem
 
 ## İlgili Bölümler
 
-- [STRIDE ve PASTA](/stride-ve-pasta/)
-- [Tehdit Modelleme Çerçeveleri](/tehdit-modelleme-cerceveleri/)
-- [Haftalık Kontrol Listesi](/haftalik-kontrol/)
-- [Kurumsal Kontrol Kartları](/kurumsal-kontrol-kartlari/)
+- [STRIDE ve PASTA](/tr/stride-ve-pasta/)
+- [Tehdit Modelleme Çerçeveleri](/tr/tehdit-modelleme-cerceveleri/)
+- [Haftalık Kontrol Listesi](/tr/haftalik-kontrol/)
+- [Kurumsal Kontrol Kartları](/tr/kurumsal-kontrol-kartlari/)

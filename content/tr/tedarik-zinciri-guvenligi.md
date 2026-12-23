@@ -259,11 +259,11 @@ SolarWinds olayı, restoran'ın mutfak temizliğine güvenerek yiyen müşterile
 
 ## İlgili Bölümler
 
-- [Güvenlik Testi ve DevSecOps →](/guvenlik-testi-ve-devsecops/) — CI/CD pipeline, SAST/DAST
-- [Güvenli Kodlama Temelleri →](/guvenli-kodlama-temelleri/) — Kod inceleme, sola kaydırma
-- [Kriptografi ve Secret Yönetimi →](/kriptografi-ve-secret-yonetimi/) — İmzalama, hash
-- [Bulut Güvenliği →](/bulut-guvenligi/) — Container registry, image scan
-- [Olay Müdahalesi →](/olay-mudahalesi/) — Tedarik zinciri ihlali sonrası
+- [Güvenlik Testi ve DevSecOps →](/tr/guvenlik-testi-ve-devsecops/) — CI/CD pipeline, SAST/DAST
+- [Güvenli Kodlama Temelleri →](/tr/guvenli-kodlama-temelleri/) — Kod inceleme, sola kaydırma
+- [Kriptografi ve Secret Yönetimi →](/tr/kriptografi-ve-secret-yonetimi/) — İmzalama, hash
+- [Bulut Güvenliği →](/tr/bulut-guvenligi/) — Container registry, image scan
+- [Olay Müdahalesi →](/tr/olay-mudahalesi/) — Tedarik zinciri ihlali sonrası
 
 {{< accordion question="Yüzlerce dependency'miz var, hepsini nasıl denetleyelim?" id="supply-audit" >}}
 Pratik yaklaşım: (1) **SBOM üret** (Syft ile). (2) **Vulnerability tara** (Grype, Trivy, Snyk). (3) **Popülerlik/bakım kontrolü:** 10+ yıldır güncellenmeyen veya 100 indirme/hafta'nın altındaki paketler riskli. (4) **Critical path analizi:** Ana fonksiyonu etkileyen dependency'leri derin denetle. (5) **License kontrolü:** GPL gibi lisansların yükümlülükleri vardır; ticari ürününüze uygunluğunu kontrol edin. (6) **Renovate/Dependabot:** Otomatik PR'lar ile güncel tut. (7) **Yıllık dış denetim:** Tüm dependency'lerin statik analizi. Hepsini manuel denetlemek imkansız — araçlar + önceliklendirme.

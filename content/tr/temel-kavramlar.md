@@ -173,8 +173,8 @@ Sabah işe gidiyorsun. Telefonunda bir bildirim var: "Google hesabına yeni bir 
 
 ## İlgili Bölümler
 
-- [Sosyal Mühendislik](/sosyal-muhendislik/)
-- [Tehdit Modelleme](/tehdit-modelleme/)
-- [Risk Temelleri](/risk-temelleri/)
-- [Sözlük](/sozluk/)
-- [Hesap ve Parola](/hesap-parola/)
+- [Sosyal Mühendislik](/tr/sosyal-muhendislik/)
+- [Tehdit Modelleme](/tr/tehdit-modelleme/)
+- [Risk Temelleri](/tr/risk-temelleri/)
+- [Sözlük](/tr/sozluk/)
+- [Hesap ve Parola](/tr/hesap-parola/)

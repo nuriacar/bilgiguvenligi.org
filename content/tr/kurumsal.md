@@ -21,7 +21,7 @@ Bir kurumun tehdit yüzeyi, bireysel tehdit yüzünden çok daha geniştir. Sade
 
 **Yasal ve düzenleyici tehditler:** KVKK (Kişisel Verilerin Korunması Kanunu) uyumsuzluğu, idari para cezaları, itibar kaybı, lisans iptali. Teknik bir güvenlik açığı kadar, yasal bir boşluk da kurumu yıkabilir.
 
-**Shadow IT:** Çalışanların BT departmanından habersiz kullandığı bulut servisleri, uygulamalar ve araçlar. Gölge BT, kurumun veri akışını görmezden geldiği ve denetleyemediği alanlar yaratır. Detaylı bilgi: [Shadow IT](/shadow-it/)
+**Shadow IT:** Çalışanların BT departmanından habersiz kullandığı bulut servisleri, uygulamalar ve araçlar. Gölge BT, kurumun veri akışını görmezden geldiği ve denetleyemediği alanlar yaratır. Detaylı bilgi: [Shadow IT](/tr/shadow-it/)
 
 ## Kimler Bu Kategoride?
 
@@ -65,18 +65,18 @@ Bir güvenlik olayı olduğunda panik yapmamak için önceden bir planın olsun:
 4. **Bildirim:** İhlali en geç 72 saat içinde Kurula, makul olan en kısa sürede ilgili kişilere bildir. Gerekirse kamuyu bilgilendir
 5. **Sonuç Çıkarma:** Olay sonrası analiz, kök neden (root cause) tespiti, iyileştirme
 
-Detaylı bilgi: [KVKK: İdari Tedbirler](/kvkk-idari-tedbirler/) ve [KVKK: Teknik Tedbirler](/kvkk-teknik-tedbirler/)
+Detaylı bilgi: [KVKK: İdari Tedbirler](/tr/kvkk-idari-tedbirler/) ve [KVKK: Teknik Tedbirler](/tr/kvkk-teknik-tedbirler/)
 
 ## KVKK Uyumunda Kritik Noktalar
 
 KVKK uyumu tek seferlik bir proje değil, sürekli bir süreçtir. İşte kritik başlıklar:
 
 {{< accordion question="VERBİS kaydı ne zaman yapılmalı?" id="verbis-kayit" >}}
-Kural olarak veri işlemeye başlamadan önce VERBİS'e (Veri Sorumluları Sicil Bilgi Sistemi) kaydolmak gerekir. Kurul bazı veri sorumlularını (data controller) kayıttan istisna tutar. Kapsamda olup olmadığını kvkk.gov.tr'deki güncel ölçütlerden kontrol et. Yükümlüysen kaydolmamanın idari para cezası vardır. Detaylı bilgi: [KVKK: İdari Tedbirler](/kvkk-idari-tedbirler/)
+Kural olarak veri işlemeye başlamadan önce VERBİS'e (Veri Sorumluları Sicil Bilgi Sistemi) kaydolmak gerekir. Kurul bazı veri sorumlularını (data controller) kayıttan istisna tutar. Kapsamda olup olmadığını kvkk.gov.tr'deki güncel ölçütlerden kontrol et. Yükümlüysen kaydolmamanın idari para cezası vardır. Detaylı bilgi: [KVKK: İdari Tedbirler](/tr/kvkk-idari-tedbirler/)
 {{< /accordion >}}
 
 {{< accordion question="Özel nitelikli kişisel veri nedir ve nasıl korunur?" id="ozel-nitelikli" >}}
-Irk, etnik köken, siyasi düşünce, felsefi inanç, din, mezhep veya diğer inançlar, kılık ve kıyafet, dernek, vakıf veya sendika üyeliği, sağlık, cinsel hayat, ceza mahkûmiyeti ve güvenlik tedbirleri ile biyometrik ve genetik veriler özel nitelikli veridir. Bu veriler KVKK Madde 6 kapsamında ek koruma gerektirir. Kural olarak işlenmesi yasaktır. Ancak kanunda sayılan şartlardan biri varsa ve Kurulun belirlediği yeterli önlemler alınmışsa işlenebilir. Detaylı bilgi: [KVKK: Teknik Tedbirler](/kvkk-teknik-tedbirler/)
+Irk, etnik köken, siyasi düşünce, felsefi inanç, din, mezhep veya diğer inançlar, kılık ve kıyafet, dernek, vakıf veya sendika üyeliği, sağlık, cinsel hayat, ceza mahkûmiyeti ve güvenlik tedbirleri ile biyometrik ve genetik veriler özel nitelikli veridir. Bu veriler KVKK Madde 6 kapsamında ek koruma gerektirir. Kural olarak işlenmesi yasaktır. Ancak kanunda sayılan şartlardan biri varsa ve Kurulun belirlediği yeterli önlemler alınmışsa işlenebilir. Detaylı bilgi: [KVKK: Teknik Tedbirler](/tr/kvkk-teknik-tedbirler/)
 {{< /accordion >}}
 
 {{< accordion question="İdari para cezaları ne kadar?" id="cezalar" >}}
@@ -95,13 +95,13 @@ Süreç şöyle işler:
 4. **Risk yanıtı:** Kabul et, azalt, devret, kaçın
 5. **İzleme ve güncelleme:** Riskler statik değildir, düzenli güncelle
 
-Detaylı bilgi: [Risk Temelleri](/risk-temelleri/), [Risk Kategorileri](/risk-kategorileri-ve-degerlendirme/), [Risk Yanıtları](/risk-yanitlari-ve-izleme/)
+Detaylı bilgi: [Risk Temelleri](/tr/risk-temelleri/), [Risk Kategorileri](/tr/risk-kategorileri-ve-degerlendirme/), [Risk Yanıtları](/tr/risk-yanitlari-ve-izleme/)
 
 ## Tehdit Modelleme
 
 Kurumsal tehdit modelleme (threat modeling), bireysel tehdit modellemeden farklıdır. Sistem mimarisini, veri akışını, güven sınırlarını ve çoklu aktörleri kapsar. DFD (Veri Akış Diyagramı) çizerek sistemi görselleştir, STRIDE (Spoofing, Tampering, Repudiation, Information Disclosure, Denial of Service, Elevation of Privilege) veya PASTA çerçeveleriyle tehditleri sınıflandır.
 
-Temel tehdit modelleme kavramları için: [Tehdit Modelleme](/tehdit-modelleme/). Kurumsal çerçeveler için: [Tehdit Modelleme Çerçeveleri](/tehdit-modelleme-cerceveleri/) ve [STRIDE ve PASTA](/stride-ve-pasta/).
+Temel tehdit modelleme kavramları için: [Tehdit Modelleme](/tr/tehdit-modelleme/). Kurumsal çerçeveler için: [Tehdit Modelleme Çerçeveleri](/tr/tehdit-modelleme-cerceveleri/) ve [STRIDE ve PASTA](/tr/stride-ve-pasta/).
 
 {{< dodont >}}
 + Risk değerlendirmesini yılda en az bir kez güncelle
@@ -131,30 +131,30 @@ Temel tehdit modelleme kavramları için: [Tehdit Modelleme](/tehdit-modelleme/)
 
 Tüm bölümler bu kılavuzda herkes için geçerlidir. BT ve kurumsal güvenlik için kritik öncelik sırası:
 
-1. **[KVKK: İdari Tedbirler →](/kvkk-idari-tedbirler/)**: VERBİS, süreçler, politika, ihlal bildirimi
-2. **[KVKK: Teknik Tedbirler →](/kvkk-teknik-tedbirler/)**: Şifreleme, erişim kontrolü, log, yedekleme
-3. **[Risk Temelleri →](/risk-temelleri/)**: Risk yönetimi kavramları, varlık-envanter yaklaşımı
-4. **[Risk Kategorileri ve Değerlendirme →](/risk-kategorileri-ve-degerlendirme/)**: Risk sınıflandırma, değerlendirme yöntemleri
-5. **[Risk Yanıtları ve İzleme →](/risk-yanitlari-ve-izleme/)**: Risk yanıtı stratejileri, sürekli izleme
-6. **[Tehdit Modelleme Çerçeveleri →](/tehdit-modelleme-cerceveleri/)**: Kurumsal çerçeveler (SDL, DREAD)
-7. **[STRIDE ve PASTA →](/stride-ve-pasta/)**: Uygulamalı tehdit sınıflandırma
-8. **[Tehdit Modelleme Pratiği →](/tehdit-modelleme-pratigi/)**: Oturum planlama, uygulama
-9. **[Shadow IT →](/shadow-it/)**: Gölge BT tespiti ve yönetimi
-10. **[Kurumsal Kontrol Kartları →](/kurumsal-kontrol-kartlari/)**: Hazır kontrol şablonları
-11. **[Güvenli Kodlama Temelleri →](/guvenli-kodlama-temelleri/)**: SDLC, sola kaydırma, güvenli tasarım prensipleri
-12. **[Enjeksiyon Saldırıları ve Savunma →](/enjeksiyon-saldirilari/)**: SQL injection, XSS, CSRF ve Python kod örnekleri
-13. **[Kimlik Doğrulama ve Oturum Yönetimi →](/kimlik-dogrulama-ve-yetkilendirme/)**: bcrypt, JWT, OAuth, MFA mimarisi
-14. **[Erişim Kontrolü ve API Güvenliği →](/erisim-kontrolu-ve-api-guvenligi/)**: RBAC, IDOR, CORS, rate limiting
-15. **[Kriptografi ve Secret Yönetimi →](/kriptografi-ve-secret-yonetimi/)**: AES, Fernet, Vault, anahtar rotasyonu
-16. **[Güvenlik Testi ve DevSecOps →](/guvenlik-testi-ve-devsecops/)**: SAST, DAST, SCA, CI/CD pipeline
+1. **[KVKK: İdari Tedbirler →](/tr/kvkk-idari-tedbirler/)**: VERBİS, süreçler, politika, ihlal bildirimi
+2. **[KVKK: Teknik Tedbirler →](/tr/kvkk-teknik-tedbirler/)**: Şifreleme, erişim kontrolü, log, yedekleme
+3. **[Risk Temelleri →](/tr/risk-temelleri/)**: Risk yönetimi kavramları, varlık-envanter yaklaşımı
+4. **[Risk Kategorileri ve Değerlendirme →](/tr/risk-kategorileri-ve-degerlendirme/)**: Risk sınıflandırma, değerlendirme yöntemleri
+5. **[Risk Yanıtları ve İzleme →](/tr/risk-yanitlari-ve-izleme/)**: Risk yanıtı stratejileri, sürekli izleme
+6. **[Tehdit Modelleme Çerçeveleri →](/tr/tehdit-modelleme-cerceveleri/)**: Kurumsal çerçeveler (SDL, DREAD)
+7. **[STRIDE ve PASTA →](/tr/stride-ve-pasta/)**: Uygulamalı tehdit sınıflandırma
+8. **[Tehdit Modelleme Pratiği →](/tr/tehdit-modelleme-pratigi/)**: Oturum planlama, uygulama
+9. **[Shadow IT →](/tr/shadow-it/)**: Gölge BT tespiti ve yönetimi
+10. **[Kurumsal Kontrol Kartları →](/tr/kurumsal-kontrol-kartlari/)**: Hazır kontrol şablonları
+11. **[Güvenli Kodlama Temelleri →](/tr/guvenli-kodlama-temelleri/)**: SDLC, sola kaydırma, güvenli tasarım prensipleri
+12. **[Enjeksiyon Saldırıları ve Savunma →](/tr/enjeksiyon-saldirilari/)**: SQL injection, XSS, CSRF ve Python kod örnekleri
+13. **[Kimlik Doğrulama ve Oturum Yönetimi →](/tr/kimlik-dogrulama-ve-yetkilendirme/)**: bcrypt, JWT, OAuth, MFA mimarisi
+14. **[Erişim Kontrolü ve API Güvenliği →](/tr/erisim-kontrolu-ve-api-guvenligi/)**: RBAC, IDOR, CORS, rate limiting
+15. **[Kriptografi ve Secret Yönetimi →](/tr/kriptografi-ve-secret-yonetimi/)**: AES, Fernet, Vault, anahtar rotasyonu
+16. **[Güvenlik Testi ve DevSecOps →](/tr/guvenlik-testi-ve-devsecops/)**: SAST, DAST, SCA, CI/CD pipeline
 
 Ayrıca bireysel güvenlik bölümleri (1-40 ve 43) tüm çalışanlar için geçerlidir. Kurumunuzu korumak için önce kendinizi ve ekibinizi koruyun.
 
 ## İlgili Kaynaklar
 
-- [Kurumsal Kontrol Kartları →](/kurumsal-kontrol-kartlari/): Yazdırılabilir kontrol kartları
-- [Tehdit Modelleme →](/tehdit-modelleme/): Bireysel tehdit modelleme temelleri
-- [Temel Kavramlar →](/temel-kavramlar/): CIA üçgeni, temel güvenlik kavramları
-- [Kriz Karar Ağacı →](/kriz/): Acil durum protokolü
-- [Sözlük →](/sozluk/): Dijital güvenlik terimleri
-- [Güvenlik Eğitimleri →](/egitim/): Kurumsal güvenlik için ek kaynaklar
+- [Kurumsal Kontrol Kartları →](/tr/kurumsal-kontrol-kartlari/): Yazdırılabilir kontrol kartları
+- [Tehdit Modelleme →](/tr/tehdit-modelleme/): Bireysel tehdit modelleme temelleri
+- [Temel Kavramlar →](/tr/temel-kavramlar/): CIA üçgeni, temel güvenlik kavramları
+- [Kriz Karar Ağacı →](/tr/kriz/): Acil durum protokolü
+- [Sözlük →](/tr/sozluk/): Dijital güvenlik terimleri
+- [Güvenlik Eğitimleri →](/tr/egitim/): Kurumsal güvenlik için ek kaynaklar

@@ -32,7 +32,7 @@ Güvenli SDLC, güvenliği sürecin her aşamasına gömer:
 </table>
 
 {{< alert level="tip" >}}
-Güvenli SDLC'nin en bilinen çerçevesi Microsoft SDL'dir. [Tehdit Modelleme Çerçeveleri](/tehdit-modelleme-cerceveleri/) bölümünde SDL'nin detaylarını bulabilirsin.
+Güvenli SDLC'nin en bilinen çerçevesi Microsoft SDL'dir. [Tehdit Modelleme Çerçeveleri](/tr/tehdit-modelleme-cerceveleri/) bölümünde SDL'nin detaylarını bulabilirsin.
 {{< /alert >}}
 
 **Maliyet farkı:** Bir güvenlik hatasını gereksinim aşamasında düzeltmek için planı değiştirmen yeter. Aynı hata üretime çıktıktan sonra bulunursa kodu, testleri ve dağıtımı yeniden yaparsın; üstüne ihlalin bedelini de ödersin.
@@ -137,7 +137,7 @@ CWE zafiyet türünü tanımlar (örneğin CWE-89 SQL Injection). CVE, o türün
 {{< /accordion >}}
 
 {{< accordion question="SBOM nedir, neden önemli?" id="sbom" >}}
-SBOM (Yazılım Bileşen Listesi), bir yazılımın kullandığı tüm bileşenlerin (kütüphaneler, sürümler, lisanslar) listesidir. Tıpkı bir yemek tarifindeki malzeme listesi gibi. Yeni bir CVE yayınlandığında SBOM'un varsa, "bu kütüphaneyi kullanıyor muyum?" sorusunu saniyeler içinde cevaplarsın. SBOM yoksa, tüm projeyi tarayıp manuel arama yapmak gerekir. ABD'de federal kurumlar yazılım tedarikçisinden SBOM isteyebilir; Ocak 2026'dan beri bu karar kurumlara bırakılmıştır. [Güvenlik Testi ve DevSecOps](/guvenlik-testi-ve-devsecops/) bölümünde detaylıca inceleyeceğiz.
+SBOM (Yazılım Bileşen Listesi), bir yazılımın kullandığı tüm bileşenlerin (kütüphaneler, sürümler, lisanslar) listesidir. Tıpkı bir yemek tarifindeki malzeme listesi gibi. Yeni bir CVE yayınlandığında SBOM'un varsa, "bu kütüphaneyi kullanıyor muyum?" sorusunu saniyeler içinde cevaplarsın. SBOM yoksa, tüm projeyi tarayıp manuel arama yapmak gerekir. ABD'de federal kurumlar yazılım tedarikçisinden SBOM isteyebilir; Ocak 2026'dan beri bu karar kurumlara bırakılmıştır. [Güvenlik Testi ve DevSecOps](/tr/guvenlik-testi-ve-devsecops/) bölümünde detaylıca inceleyeceğiz.
 {{< /accordion >}}
 
 {{< accordion question="STRIDE ile OWASP Top 10 farkı nedir?" id="stride-owasp" >}}
@@ -165,7 +165,7 @@ Pazartesi sabahı bir e-posta geldi: "Log4j 2.14.1 sürümünde kritik açık (C
 
 ## İlgili Bölümler
 
-- [Tehdit Modelleme Çerçeveleri](/tehdit-modelleme-cerceveleri/)
-- [Shadow IT](/shadow-it/)
-- [Enjeksiyon Saldırıları ve Savunma](/enjeksiyon-saldirilari/)
-- [Güvenlik Testi ve DevSecOps](/guvenlik-testi-ve-devsecops/)
+- [Tehdit Modelleme Çerçeveleri](/tr/tehdit-modelleme-cerceveleri/)
+- [Shadow IT](/tr/shadow-it/)
+- [Enjeksiyon Saldırıları ve Savunma](/tr/enjeksiyon-saldirilari/)
+- [Güvenlik Testi ve DevSecOps](/tr/guvenlik-testi-ve-devsecops/)

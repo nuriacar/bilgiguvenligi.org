@@ -175,7 +175,7 @@ Seçim stratejisi belgesini hazırladın ve beş danışmanına göndermen gerek
 
 ## İlgili Bölümler
 
-- [Mesajlaşma Güvenliği](/mesajlasma/)
-- [Cihaz Güvenliği](/cihaz-guvenligi/)
-- [Hesap ve Parola Güvenliği](/hesap-parola/)
-- [Ağ ve Wi-Fi Güvenliği](/ag-ve-wifi-guvenligi/)
+- [Mesajlaşma Güvenliği](/tr/mesajlasma/)
+- [Cihaz Güvenliği](/tr/cihaz-guvenligi/)
+- [Hesap ve Parola Güvenliği](/tr/hesap-parola/)
+- [Ağ ve Wi-Fi Güvenliği](/tr/ag-ve-wifi-guvenligi/)

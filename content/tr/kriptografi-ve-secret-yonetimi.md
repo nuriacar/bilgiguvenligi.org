@@ -357,7 +357,7 @@ Bir geliştirici, AWS access key'i kod içinde bırakıp GitHub public reposuna 
 
 ## İlgili Bölümler
 
-- [Kimlik Doğrulama ve Oturum Yönetimi](/kimlik-dogrulama-ve-yetkilendirme/)
-- [Erişim Kontrolü ve API Güvenliği](/erisim-kontrolu-ve-api-guvenligi/)
-- [Shadow IT](/shadow-it/)
-- [Güvenli Kodlama Temelleri](/guvenli-kodlama-temelleri/)
+- [Kimlik Doğrulama ve Oturum Yönetimi](/tr/kimlik-dogrulama-ve-yetkilendirme/)
+- [Erişim Kontrolü ve API Güvenliği](/tr/erisim-kontrolu-ve-api-guvenligi/)
+- [Shadow IT](/tr/shadow-it/)
+- [Güvenli Kodlama Temelleri](/tr/guvenli-kodlama-temelleri/)

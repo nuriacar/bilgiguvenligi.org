@@ -182,15 +182,15 @@ BEC (Business Email Compromise), iş dünyasında en büyük mali kayıplara yol
 - **Sesli doğrulama:** Yeni IBAN, acil transfer, alışılmadık talep → telefona sarıl, göndereni arayıp doğrula
 - **"Yeni IBAN" alarmı:** İlk kez görünen IBAN'a transferde otomatik uyarı, manuel onay adımı
 - **Çalışan eğitimi:** Çeyrekte bir BEC (İş e-postası dolandırıcılığı, İng. Business Email Compromise) simülasyonu
-- **SPF/DKIM/DMARC:** Şirket mail altyapısı bunlarla korunmazsa saldırganın işi çok kolaylaşır. Detay için [E-posta Altyapı Güvenliği →](/eposta-altyapi-guvenligi/) bölümüne bak.
+- **SPF/DKIM/DMARC:** Şirket mail altyapısı bunlarla korunmazsa saldırganın işi çok kolaylaşır. Detay için [E-posta Altyapı Güvenliği →](/tr/eposta-altyapi-guvenligi/) bölümüne bak.
 
 BEC, sadece yazılım ile çözülemeyecek bir tehdit. İnsan + süreç + teknoloji kombinasyonu gerekir. Kural basit: **acil + para + yeni detay = telefonla doğrula.**
 
 ## İlgili Bölümler
 
-- [Sosyal Mühendislik](/sosyal-muhendislik/)
-- [Güvenli Ödeme ve Alışveriş](/guvenli-odeme/)
-- [Tehdit ve Şantaj](/tehdit-santaj/)
-- [Yasal Haklar ve Başvuru Yolları](/yasal-haklar/)
-- [Derin Sahte (Deepfake)](/deepfake/)
-- [Virüs ve Kötü Amaçlı Yazılımlar](/virus-ve-kotu-amacli-yazilimlar/)
+- [Sosyal Mühendislik](/tr/sosyal-muhendislik/)
+- [Güvenli Ödeme ve Alışveriş](/tr/guvenli-odeme/)
+- [Tehdit ve Şantaj](/tr/tehdit-santaj/)
+- [Yasal Haklar ve Başvuru Yolları](/tr/yasal-haklar/)
+- [Derin Sahte (Deepfake)](/tr/deepfake/)
+- [Virüs ve Kötü Amaçlı Yazılımlar](/tr/virus-ve-kotu-amacli-yazilimlar/)

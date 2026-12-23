@@ -88,7 +88,7 @@ Belirtileri fark ettikten sonra telefonunu detaylıca incele. Hem Android hem iP
 5. iOS güncellemesinin en son sürümde olduğundan emin ol. Apple güvenlik yamalarını düzenli olarak yayımlar. Ama ciddi bir casus yazılım şüphen varsa güncellemeden önce uzmana danış: kanıt kaybolabilir.
 
 {{< accordion question="Telefonda casus yazılım taraması yapan bir uygulama kullanabilir miyim?" id="tarama-uygulamasi" >}}
-Evet ama dikkatli ol. Malwarebytes, Certo ve benzeri uygulamalar temel bir tarama yapabilir. Ancak Pegasus ve Predator gibi üst düzey casus yazılımlar bu taramalardan gizlenmek için tasarlanır. Güvenilir bir tarama sonucu "temiz" çıktığında bile %100 güvende olduğun anlamına gelmez. Ciddi bir şüphen varsa [Casus Yazılım Teşhis ve Temizlik](/casus-yazilim-teshisi/) bölümündeki protokole geç.
+Evet ama dikkatli ol. Malwarebytes, Certo ve benzeri uygulamalar temel bir tarama yapabilir. Ancak Pegasus ve Predator gibi üst düzey casus yazılımlar bu taramalardan gizlenmek için tasarlanır. Güvenilir bir tarama sonucu "temiz" çıktığında bile %100 güvende olduğun anlamına gelmez. Ciddi bir şüphen varsa [Casus Yazılım Teşhis ve Temizlik](/tr/casus-yazilim-teshisi/) bölümündeki protokole geç.
 {{< /accordion >}}
 
 {{< accordion question="Eşim veya partnerim casus yazılım yükleyebilir mi?" id="yakin-cevresi" >}}
@@ -106,7 +106,7 @@ Casus yazılımdan şüphelendiğinde izlemen gereken adımlar:
 3. **Kanıtları koru.** Uygulama silme, güncelleme yapma, fabrika ayarlarına dönme. Pil ve veri kullanım ekranlarını, şüpheli uygulama listesini başka bir cihazla fotoğrafla.
 4. **Temiz, başka bir cihazdan uzmana ulaş.** Gazeteci veya sivil toplum çalışanıysan [Access Now Dijital Güvenlik Yardım Hattı](https://www.accessnow.org/help/)'na, değilsen güvenilir bir adli bilişim (digital forensics) uzmanına başvur. Telefonu kapatma, yeniden başlatma ve yedek alma kararını uzmanla birlikte ver.
 5. **Parolalarını temiz cihazdan değiştir.** Şüphelendiğin telefondan giriş yapma. Önce e-posta ve banka hesaplarını hallet, tüm oturumları kapat, iki adımlı doğrulamayı (two-factor authentication, 2FA) aç.
-6. **Casus Yazılım Teşhis bölümüne geç.** Üst düzey casus yazılım (Pegasus, Predator) şüphesi varsa [Casus Yazılım Teşhis ve Temizlik](/casus-yazilim-teshisi/) bölümündeki "Sızıldığından Şüpheleniyorsan" protokolünü uygula.
+6. **Casus Yazılım Teşhis bölümüne geç.** Üst düzey casus yazılım (Pegasus, Predator) şüphesi varsa [Casus Yazılım Teşhis ve Temizlik](/tr/casus-yazilim-teshisi/) bölümündeki "Sızıldığından Şüpheleniyorsan" protokolünü uygula.
 
 {{< dodont >}}
 + Şüpheli uygulama listesini başka bir cihazla fotoğrafla
@@ -137,11 +137,11 @@ Casus yazılımdan şüphelendiğinde izlemen gereken adımlar:
 
 ## İlgili Bölümler
 
-- [Casus Yazılım Teşhis ve Temizlik](/casus-yazilim-teshisi/)
-- [Cihaz Güvenliği](/cihaz-guvenligi/)
-- [Haftalık Kontrol](/haftalik-kontrol/)
-- [Sosyal Mühendislik](/sosyal-muhendislik/)
-- [Emanet Güvenliği](/emanet-guvenligi/)
-- [Virüs ve Kötü Amaçlı Yazılımlar](/virus-ve-kotu-amacli-yazilimlar/)
-- [Çocukların Dijital Güvenliği](/cocuk-dijital-guvenlik/)
-- [Seyahat ve Sınır Güvenliği](/seyahat-sinir/)
+- [Casus Yazılım Teşhis ve Temizlik](/tr/casus-yazilim-teshisi/)
+- [Cihaz Güvenliği](/tr/cihaz-guvenligi/)
+- [Haftalık Kontrol](/tr/haftalik-kontrol/)
+- [Sosyal Mühendislik](/tr/sosyal-muhendislik/)
+- [Emanet Güvenliği](/tr/emanet-guvenligi/)
+- [Virüs ve Kötü Amaçlı Yazılımlar](/tr/virus-ve-kotu-amacli-yazilimlar/)
+- [Çocukların Dijital Güvenliği](/tr/cocuk-dijital-guvenlik/)
+- [Seyahat ve Sınır Güvenliği](/tr/seyahat-sinir/)

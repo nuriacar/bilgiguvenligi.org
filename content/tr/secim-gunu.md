@@ -113,7 +113,7 @@ Sandık başında müşahit olarak bulunduğunda dijital güvenlik açısından 
 - Canlı yayında senin konumun açıkça belli olur. Bu bilgi kötü niyetli kişiler tarafından kullanılabilir.
 - Yayın sırasında arka planda hassas belge, pusula veya liste görünebilir.
 
-Sandık başında dijital güvenlik hak ve sorumluluklarının tamamı için [Seçim İhlalleri](/secim-ihlalleri/) bölümüne bak.
+Sandık başında dijital güvenlik hak ve sorumluluklarının tamamı için [Seçim İhlalleri](/tr/secim-ihlalleri/) bölümüne bak.
 
 ## 17.8 Seçim Günü İletişim Planı
 
@@ -136,7 +136,7 @@ Seçim günü iletişim ağı hayati önem taşır. Önceden bir plan hazırla. 
 ### Güvenli İletişim Araçları
 
 - Hassas konuşmalar için Signal kullan. Mesajlar uçtan uca şifreli ve kaybolan mesajlar özelliği var.
-- Telegram'ın normal sohbeti uçtan uca şifreli değil. Hassas bilgi gönderme. Detaylı karşılaştırma için [Mesajlaşma Güvenliği](/mesajlasma/) bölümüne bak.
+- Telegram'ın normal sohbeti uçtan uca şifreli değil. Hassas bilgi gönderme. Detaylı karşılaştırma için [Mesajlaşma Güvenliği](/tr/mesajlasma/) bölümüne bak.
 - Telefon görüşmesi yaparken yakınında kimse olduğunu kontrol et. Omuz sörfü riskini unutma.
 
 {{< dodont >}}
@@ -177,9 +177,9 @@ Sandık kapanıyor, oyları saydın. Sonucu parti merkez ofisine iletmen gerekiy
 
 ## İlgili Bölümler
 
-- [Seçim İhlalleri](/secim-ihlalleri/)
-- [Dezenformasyon](/dezenformasyon/)
-- [Mesajlaşma Güvenliği](/mesajlasma/)
-- [Kriz Karar Ağacı](/kriz/)
-- [Acil Durum Kartı](/acil-durum-karti/)
-- [Ağ ve Wi-Fi Güvenliği](/ag-ve-wifi-guvenligi/)
+- [Seçim İhlalleri](/tr/secim-ihlalleri/)
+- [Dezenformasyon](/tr/dezenformasyon/)
+- [Mesajlaşma Güvenliği](/tr/mesajlasma/)
+- [Kriz Karar Ağacı](/tr/kriz/)
+- [Acil Durum Kartı](/tr/acil-durum-karti/)
+- [Ağ ve Wi-Fi Güvenliği](/tr/ag-ve-wifi-guvenligi/)

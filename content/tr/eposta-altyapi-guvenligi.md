@@ -181,12 +181,12 @@ Ama BEC, içeriden biri — postanenin kendi çalışanı veya üniforma giymiş
 
 ## İlgili Bölümler
 
-- [Sosyal Mühendislik →](/sosyal-muhendislik/) — Phishing, oltalama psikolojisi
-- [Çevrimiçi Dolandırıcılık →](/cevrimici-dolandiricilik/) — Dolandırıcılık senaryoları, BEC
-- [Risk Yanıtları ve İzleme →](/risk-yanitlari-ve-izleme/) — Siber sigorta
-- [Olay Müdahalesi →](/olay-mudahalesi/) — İhlalde ne yapılır
-- [Zero Trust Mimarisi (Sıfır Güven Mimarisi) →](/zero-trust-mimarisi/) — Sürekli doğrulama felsefesi
-- [KVKK: Teknik Tedbirler →](/kvkk-teknik-tedbirler/) — KVKK zorunlulukları
+- [Sosyal Mühendislik →](/tr/sosyal-muhendislik/) — Phishing, oltalama psikolojisi
+- [Çevrimiçi Dolandırıcılık →](/tr/cevrimici-dolandiricilik/) — Dolandırıcılık senaryoları, BEC
+- [Risk Yanıtları ve İzleme →](/tr/risk-yanitlari-ve-izleme/) — Siber sigorta
+- [Olay Müdahalesi →](/tr/olay-mudahalesi/) — İhlalde ne yapılır
+- [Zero Trust Mimarisi (Sıfır Güven Mimarisi) →](/tr/zero-trust-mimarisi/) — Sürekli doğrulama felsefesi
+- [KVKK: Teknik Tedbirler →](/tr/kvkk-teknik-tedbirler/) — KVKK zorunlulukları
 
 {{< accordion question="SPF kaydımız var ama DMARC yok, sorun mu?" id="email-spf-dmarc" >}}
 Evet, eksik koruma. SPF sadece "hangi IP'ler bizim adımıza mail atabilir" tanımlar ama "geçersizse ne yapalım" demez. Alıcı sunucu (Gmail, Outlook) "geçersiz" maili yine inbox'a atabilir. DMARC, "geçersizse şu aksiyonu al" politika katmanıdır. DMARC olmadan, saldırganlar domaininizi taklit eder, SPF'ten geçemese bile bazı alıcılar maili yine de gösterir. SPF + DKIM + DMARC üçlüsü bir arada çalışır.

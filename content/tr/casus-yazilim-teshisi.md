@@ -185,7 +185,7 @@ Bu saldırı türünü kendi başına tespit etmek çok zordur çünkü geride �
 
 ## İlgili Bölümler
 
-- [Casus Yazılım](/casus-yazilim/)
-- [Cihaz Güvenliği](/cihaz-guvenligi/)
-- [Haftalık Kontrol](/haftalik-kontrol/)
-- [Virüs ve Kötü Amaçlı Yazılımlar](/virus-ve-kotu-amacli-yazilimlar/)
+- [Casus Yazılım](/tr/casus-yazilim/)
+- [Cihaz Güvenliği](/tr/cihaz-guvenligi/)
+- [Haftalık Kontrol](/tr/haftalik-kontrol/)
+- [Virüs ve Kötü Amaçlı Yazılımlar](/tr/virus-ve-kotu-amacli-yazilimlar/)

@@ -40,7 +40,7 @@ Seçim dönemlerinde dezenformasyon (yalan haber, manipülasyon, bot saldırıla
 - **Doğrulama alışkanlığı:** Bir haberin doğruluğunu bağımsız doğrulama platformlarından kontrol et.
 - **Paylaşmadan önce dur:** Bir haberi paylaşmadan önce üç saniye durup düşün: bu doğru olabilir mi? Neden bana ulaştı? Kimin işine yarar?
 
-Detaylı bilgi: [Yalan Haber ve Doğrulama →](/dezenformasyon/), [Bot Saldırıları →](/bot-hesaplar/)
+Detaylı bilgi: [Yalan Haber ve Doğrulama →](/tr/dezenformasyon/), [Bot Saldırıları →](/tr/bot-hesaplar/)
 
 ## Müşahit İçin Güvenlik Kuralları
 
@@ -57,7 +57,7 @@ Sandık görevlisi veya müşahit olarak seçim günü şunlara dikkat et:
 - Şüpheli bir durumda (sandığa müdahale, oy hırsızlığı) önce sandık kuruluna itiraz et ve itirazını tutanağa yazdır, sonra iletişim kanalından bildir. Çekim yapacaksan yüzler ve oy pusulaları görünmesin, oy verme kabinini çekme.
 - Sandık çevresinde tartışma çıkarsa önce kendi güvenliğini sağla, sonra raporla.
 
-Detaylı bilgi: [Seçim Günü Sahra →](/secim-gunu/)
+Detaylı bilgi: [Seçim Günü Sahra →](/tr/secim-gunu/)
 
 ## Kritik Kurum Çalışanı İçin Notlar
 
@@ -81,21 +81,21 @@ Bir seçim döneminde sahip olduğun bilgi seni hedef yapar. Unutma:
 
 Tüm bölümler herkes için geçerlidir. Halk için kritik öncelik sırası:
 
-1. **[Temel Kavramlar →](/temel-kavramlar/)**: Bilgi güvenliği temelleri
-2. **[Tehdit Modelleme →](/tehdit-modelleme/)**: Kendi tehdit profilini oluştur
-3. **[Cihaz Güvenliği →](/cihaz-guvenligi/)**: Telefon ve bilgisayar temel koruması
-4. **[Hesap ve Parola →](/hesap-parola/)**: Güçlü parola, iki adımlı doğrulama
-5. **[Mesajlaşma Güvenliği →](/mesajlasma/)**: Signal kurulumu, şifreli iletişim
-6. **[Sosyal Medya →](/sosyal-medya/)**: Hesap koruma, sahte hesapları tespit
-7. **[Sosyal Mühendislik →](/sosyal-muhendislik/)**: 12 saldırı tekniği
-8. **[Seçim Günü Sahra →](/secim-gunu/)**: Müşahit ve sandık görevlisi için
-9. **[Güvenli Ödeme →](/guvenli-odeme/)**: Kredi kartı ve online alışveriş güvenliği
-10. **[Yalan Haber →](/dezenformasyon/)**: Doğrulama yöntemleri
-11. **[Haftalık Kontrol →](/haftalik-kontrol/)**: Düzenli güvenlik taraması
-12. **[Hesap Çalındığında →](/hesap-calma/)**: Acil durum protokolü
+1. **[Temel Kavramlar →](/tr/temel-kavramlar/)**: Bilgi güvenliği temelleri
+2. **[Tehdit Modelleme →](/tr/tehdit-modelleme/)**: Kendi tehdit profilini oluştur
+3. **[Cihaz Güvenliği →](/tr/cihaz-guvenligi/)**: Telefon ve bilgisayar temel koruması
+4. **[Hesap ve Parola →](/tr/hesap-parola/)**: Güçlü parola, iki adımlı doğrulama
+5. **[Mesajlaşma Güvenliği →](/tr/mesajlasma/)**: Signal kurulumu, şifreli iletişim
+6. **[Sosyal Medya →](/tr/sosyal-medya/)**: Hesap koruma, sahte hesapları tespit
+7. **[Sosyal Mühendislik →](/tr/sosyal-muhendislik/)**: 12 saldırı tekniği
+8. **[Seçim Günü Sahra →](/tr/secim-gunu/)**: Müşahit ve sandık görevlisi için
+9. **[Güvenli Ödeme →](/tr/guvenli-odeme/)**: Kredi kartı ve online alışveriş güvenliği
+10. **[Yalan Haber →](/tr/dezenformasyon/)**: Doğrulama yöntemleri
+11. **[Haftalık Kontrol →](/tr/haftalik-kontrol/)**: Düzenli güvenlik taraması
+12. **[Hesap Çalındığında →](/tr/hesap-calma/)**: Acil durum protokolü
 
 ## İlgili Kaynaklar
 
-- [Kriz Karar Ağacı →](/kriz/): Acil durumda ne yapacağını bilmiyorsan buradan başla
-- [Sözlük →](/sozluk/): Dijital güvenlik terimleri
-- [Güvenlik Eğitimleri →](/egitim/): Bireysel güvenlik için ek kaynaklar
+- [Kriz Karar Ağacı →](/tr/kriz/): Acil durumda ne yapacağını bilmiyorsan buradan başla
+- [Sözlük →](/tr/sozluk/): Dijital güvenlik terimleri
+- [Güvenlik Eğitimleri →](/tr/egitim/): Bireysel güvenlik için ek kaynaklar

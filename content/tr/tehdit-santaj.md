@@ -39,7 +39,7 @@ Bir akşam telefonuna tanımadığın bir numaradan mesaj geliyor. Senin adına 
 - **Kural:** Tanınmayan numaralardan gelen görüntülü aramalar asla açılmaz.
 - **Neden:** Karşı taraf ekran kaydı alıp siyasetçinin yüzünü uygunsuz içeriğe derin sahte (deepfake) video olarak monte edebilir. Anlık bir görüntü bile şantaj malzemesi olur.
 - **Kural:** Görüşme mutlaka yapılacaksa, numara doğrulanır ve görüşme öncesi karşı tarafın da kimliği teyit edilir.
-- **Derin sahte tehditleri hakkında detay: [Derin Sahte (Deepfake)](/deepfake/).**
+- **Derin sahte tehditleri hakkında detay: [Derin Sahte (Deepfake)](/tr/deepfake/).**
 
 ## 23.4 Ses Kaydı ve "Algoritma Dinleme" Riski
 
@@ -76,7 +76,7 @@ Telefona "Sayın Başkan, hakkında böyle bir haber çıktı: [link]" mesajı g
 
 **2. Asla para gönderme.** Para gönderdiğin an şantajcı elini güçlendirir. Ödedikçe daha çok ister. Bitmez.
 
-**3. Kanıt topla.** Mesajları silme. Tüm yazışmanın ekran görüntüsünü al. Tehdit eden hesabın adını, profil adresini (URL), tarih ve saati kaydet. Mesajların aslı telefonunda kalsın, savcılık onu inceleyebilir. Mahrem görüntüdeki kişi 18 yaşından küçükse görüntünün kendisini kopyalama ([çocuk mağdur için adımlar](/santaj-ve-kriz/#cocuk-magdur)).
+**3. Kanıt topla.** Mesajları silme. Tüm yazışmanın ekran görüntüsünü al. Tehdit eden hesabın adını, profil adresini (URL), tarih ve saati kaydet. Mesajların aslı telefonunda kalsın, savcılık onu inceleyebilir. Mahrem görüntüdeki kişi 18 yaşından küçükse görüntünün kendisini kopyalama ([çocuk mağdur için adımlar](/tr/santaj-ve-kriz/#cocuk-magdur)).
 
 **4. İletişimi kes ve engelle.** Kanıtı kaydettikten sonra cevap yazma, hesabı platforma bildir ve engelle.
 
@@ -93,7 +93,7 @@ Telefona "Sayın Başkan, hakkında böyle bir haber çıktı: [link]" mesajı g
 
 ## İlgili Bölümler
 
-- [Şantaj ve Kriz Yönetimi](/santaj-ve-kriz/)
-- [Sosyal Mühendislik](/sosyal-muhendislik/)
-- [Casus Yazılım](/casus-yazilim/)
-- [Siber Zorbalık ve Dijital Şiddet](/siber-zorbalik-ve-dijital-siddet/)
+- [Şantaj ve Kriz Yönetimi](/tr/santaj-ve-kriz/)
+- [Sosyal Mühendislik](/tr/sosyal-muhendislik/)
+- [Casus Yazılım](/tr/casus-yazilim/)
+- [Siber Zorbalık ve Dijital Şiddet](/tr/siber-zorbalik-ve-dijital-siddet/)

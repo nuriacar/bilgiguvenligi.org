@@ -43,9 +43,9 @@ Bu sözlük, rehber boyunca karşılaşacağın terimleri kısaca açıklar. Her
 {{< accordion question="B" id="letter-b" >}}
 
 - <span id="badusb"></span>**BadUSB**: Sıradan USB bellek gibi görünüp takıldığında klavye gibi davranan sahte cihaz. Saniyeler içinde cihazına zararlı yükler. Bulduğun USB'yi asla takma.
-- <span id="baiting"></span>**Baiting** (Yemleme): Kurbanı bir ödül veya merak uyandıran dosyayla kandırma. [Sosyal mühendislik](/sosyal-muhendislik/) yöntemlerinden biridir.
+- <span id="baiting"></span>**Baiting** (Yemleme): Kurbanı bir ödül veya merak uyandıran dosyayla kandırma. [Sosyal mühendislik](/tr/sosyal-muhendislik/) yöntemlerinden biridir.
 - <span id="bddk"></span>**BDDK / SPK** (Bankacılık Düzenleme ve Denetleme Kurumu / Sermaye Piyasası Kurulu): Bankaları (BDDK) ve yatırım kuruluşlarını (SPK) denetleyen kurumlar. Para yatırmadan önce firmanın listede olup olmadığına bak.
-- <span id="bec"></span>**BEC** (İş e-postası dolandırıcılığı, İng. Business Email Compromise): Kurumsal e-posta dolandırıcılığı. Saldırgan CEO/CFO taklidi yaparak para transferi sağlar. FBI'a 2023'te bildirilen kayıp 2,9 milyar dolar. [E-posta Altyapı Güvenliği](/eposta-altyapi-guvenligi/) bölümüne bak.
+- <span id="bec"></span>**BEC** (İş e-postası dolandırıcılığı, İng. Business Email Compromise): Kurumsal e-posta dolandırıcılığı. Saldırgan CEO/CFO taklidi yaparak para transferi sağlar. FBI'a 2023'te bildirilen kayıp 2,9 milyar dolar. [E-posta Altyapı Güvenliği](/tr/eposta-altyapi-guvenligi/) bölümüne bak.
 - <span id="bimi"></span>**BIMI** (Brand Indicators for Message Identification): DMARC geçerli maillerde marka logosunun gösterilmesi. DMARC `p=reject` ile birlikte kullanılır.
 - <span id="biyometrik"></span>**Biyometrik** (Biometrics): Parmak izi, yüz tanıma gibi sana özgü bedensel özelliklerle kimlik doğrulama. Pratiktir ama uykuda yüzüne tutarak açabilir; parolanla birlikte kullan.
 - <span id="bot"></span>**Bot** (robot sözcüğünden): Otomatik yazılım. Hesapları taklit ederek sahte etkileşim üretir. Botlar yönlendirme, propaganda ve spam amaçlı kullanılır.
@@ -61,12 +61,12 @@ Bu sözlük, rehber boyunca karşılaşacağın terimleri kısaca açıklar. Her
 - <span id="casus-yazilim"></span>**Casus yazılım** (spyware): Cihazını izleyen, ses kaydeden, ekran okuyan gizli yazılım.
 - <span id="cdn"></span>**CDN** (İçerik Dağıtım Ağı, İng. Content Delivery Network): Bir sitenin kopyalarını dünyanın birçok yerinde tutup sana en yakın olandan sunan ağ.
 - <span id="cert"></span>**CERT / CSIRT** (Bilgisayar Acil Müdahale Ekibi, İng. Computer Emergency Response Team): Siber olaylara müdahale eden ve duyuru yayımlayan ekip. Türkiye'de bu işi USOM yürütür.
-- <span id="certificate-pinning"></span>**Certificate Pinning** (Sertifika Sabitleme): Mobil uygulamanın sadece belirli sertifikaları kabul etmesi. MITM (ortadaki adam) saldırılarını engeller. [Mobil Uygulama Güvenliği](/mobil-uygulama-guvenligi/) bölümüne bak.
+- <span id="certificate-pinning"></span>**Certificate Pinning** (Sertifika Sabitleme): Mobil uygulamanın sadece belirli sertifikaları kabul etmesi. MITM (ortadaki adam) saldırılarını engeller. [Mobil Uygulama Güvenliği](/tr/mobil-uygulama-guvenligi/) bölümüne bak.
 - <span id="cia"></span>**CIA** (Gizlilik, Bütünlük, Erişilebilirlik, İng. Confidentiality, Integrity, Availability): Bilgi güvenliğinin üç temel ilkesi.
 - <span id="ci-cd"></span>**CI/CD** (Continuous Integration / Continuous Deployment): Sürekli entegrasyon ve sürekli dağıtım. Kodun yazıldığı andan üretime çıkana kadar otomatik test ve dağıtım sürecini yöneten sistem.
 - <span id="cis"></span>**CIS** (İnternet Güvenliği Merkezi, İng. Center for Internet Security): Sistemlerin güvenli ayarlanması için ücretsiz kontrol listeleri (CIS Benchmarks) yayımlayan kuruluş.
 - <span id="ciso"></span>**CISO** (Bilgi Güvenliği Yöneticisi, İng. Chief Information Security Officer): Bir kurumda bilgi güvenliğinden sorumlu üst yönetici.
-- <span id="cloud-misconfiguration"></span>**Cloud Misconfiguration** (Bulut Yanlış Yapılandırması): Bulut kaynaklarının yanlış ayarlanması. Public S3 bucket, geniş IAM policy, açık yönetim portları en yaygın örnekler. Buluttaki güvenlik olaylarının önemli bir bölümü bu tür müşteri hatalarından doğar. [Bulut Güvenliği](/bulut-guvenligi/) bölümüne bak.
+- <span id="cloud-misconfiguration"></span>**Cloud Misconfiguration** (Bulut Yanlış Yapılandırması): Bulut kaynaklarının yanlış ayarlanması. Public S3 bucket, geniş IAM policy, açık yönetim portları en yaygın örnekler. Buluttaki güvenlik olaylarının önemli bir bölümü bu tür müşteri hatalarından doğar. [Bulut Güvenliği](/tr/bulut-guvenligi/) bölümüne bak.
 - <span id="cmk"></span>**CMK** (Ceza Muhakemesi Kanunu): Soruşturma ve yargılamanın nasıl yapılacağını, delilin nasıl toplanacağını düzenleyen yasa.
 - <span id="cname"></span>**CNAME** (Canonical Name): Bir alan adını başka bir alan adına yönlendiren DNS kaydı. Sahipsiz kalırsa alt alan adın ele geçirilebilir.
 - <span id="container"></span>**Container** (Kapsayıcı): Uygulamayı ihtiyaç duyduğu her şeyle birlikte paketleyen kutu. Docker en bilinen örneğidir.
@@ -90,14 +90,14 @@ Bu sözlük, rehber boyunca karşılaşacağın terimleri kısaca açıklar. Her
 - <span id="dbir"></span>**DBIR** (Veri İhlali Araştırmaları Raporu, İng. Data Breach Investigations Report): Verizon'un her yıl yayımladığı, binlerce olaya dayanan veri ihlali raporu.
 - <span id="ddos"></span>**DDoS** (Distributed Denial of Service): Dağıtık hizmet engelleme. Binlerce cihazdan aynı anda gelen trafikle bir siteyi çökertme.
 - <span id="deepfake"></span>**Deepfake** (Derin Sahte): Yapay zekayla üretilmiş sahte görüntü veya ses. Kişilerin yüzünü veya sesini taklit eder.
-- <span id="dependency-confusion"></span>**Dependency Confusion** (Bağımlılık Karışıklığı): Public ve private package isim çakışması sömürüsü. Saldırgan public registry'de aynı isimle yüksek sürüm yayınlar, build'iniz kötü amaçlı kodu çeker. [Tedarik Zinciri Güvenliği](/tedarik-zinciri-guvenligi/) bölümüne bak.
+- <span id="dependency-confusion"></span>**Dependency Confusion** (Bağımlılık Karışıklığı): Public ve private package isim çakışması sömürüsü. Saldırgan public registry'de aynı isimle yüksek sürüm yayınlar, build'iniz kötü amaçlı kodu çeker. [Tedarik Zinciri Güvenliği](/tr/tedarik-zinciri-guvenligi/) bölümüne bak.
 - <span id="deserialization"></span>**Deserialization** (Ters Serileştirme): Verinin nesneye dönüştürülmesi. Güvenilmeyen veri ile yapıldığında (Python pickle, PHP unserialize, Java ObjectInputStream) uzaktan kod çalıştırmaya yol açar. JSON + şema doğrulama güvenli alternatif.
 - <span id="devsecops"></span>**DevSecOps**: Geliştirme (Dev), güvenlik (Sec) ve operasyon (Ops) süreçlerini birleştiren yaklaşım. Güvenlik testlerinin kod yazımından üretime kadar otomatik çalışmasını sağlar.
 - <span id="dezenformasyon"></span>**Dezenformasyon** (Disinformation): Bilerek, zarar vermek için yayılan yanlış bilgi. Bilmeden yayılanına yanlış bilgi (misinformation) denir.
 - <span id="dfd"></span>**DFD** (Data Flow Diagram): Veri akış diyagramı. Verinin sistem içinde nasıl hareket ettiğini gösteren diyagram, tehdit modellemenin temel aracı.
 - <span id="dijital-ayak-izi"></span>**Dijital Ayak İzi** (Digital Footprint): İnternette her tıklaman, araman, gezdiğin sayfayla bıraktığın izlerin toplamı. Bu izlerden senin dijital kopyan çıkar; izlerini bilerek bırak.
 - <span id="dijital-imza"></span>**Dijital İmza** (Digital Signature): Bir belgenin veya mesajın kimden geldiğini ve yolda değişmediğini gösteren matematiksel mühür.
-- <span id="dkim"></span>**DKIM** (DomainKeys Identified Mail): E-postaya kriptografik imza ekleyen standart. Alıcı, DNS'te yayınlanan public key ile imzayı doğrular. [E-posta Altyapı Güvenliği](/eposta-altyapi-guvenligi/) bölümüne bak.
+- <span id="dkim"></span>**DKIM** (DomainKeys Identified Mail): E-postaya kriptografik imza ekleyen standart. Alıcı, DNS'te yayınlanan public key ile imzayı doğrular. [E-posta Altyapı Güvenliği](/tr/eposta-altyapi-guvenligi/) bölümüne bak.
 - <span id="dlp"></span>**DLP** (Data Loss Prevention): Veri sızıntısını önleme. Hassas verilerin kurum dışına yetkisiz olarak gönderilmesini veya kopyalanmasını engelleyen teknoloji.
 - <span id="dmarc"></span>**DMARC** (Domain-based Message Authentication, Reporting and Conformance): SPF ve DKIM'e dayalı e-posta kimlik doğrulama politikası katmanı. "Geçersiz mail ne yapalım?" sorusuna cevap verir (none/quarantine/reject).
 - <span id="dns"></span>**DNS** (Domain Name System): Alan adı sistemi. Web adreslerini IP adreslerine çeviren telefon rehberi gibi çalışır.
@@ -149,7 +149,7 @@ Bu sözlük, rehber boyunca karşılaşacağın terimleri kısaca açıklar. Her
 
 {{< accordion question="H" id="letter-h" >}}
 
-- <span id="hallucination"></span>**Hallucination** (Halüsinasyon): LLM'in gerçeği olmayan bilgiyi yüksek güvenle üretmesi. Hukuk, sağlık, finans gibi kritik alanlarda yanlış karar alma riski. [LLM ve AI Güvenliği](/llm-ve-ai-guvenligi/) bölümüne bak.
+- <span id="hallucination"></span>**Hallucination** (Halüsinasyon): LLM'in gerçeği olmayan bilgiyi yüksek güvenle üretmesi. Hukuk, sağlık, finans gibi kritik alanlarda yanlış karar alma riski. [LLM ve AI Güvenliği](/tr/llm-ve-ai-guvenligi/) bölümüne bak.
 - <span id="hash"></span>**Hash** (Özet): Parolanı veya veriyi matematiksel işlemden geçirip elde edilen tek yönlü özet. Siteden parolan geri okunamaz; ama zayıf parolanın hash'i saniyeler içinde kırılır.
 - <span id="hibrit-harp"></span>**Hibrit Harp** (Melez Savaş): Tank yerine dezenformasyon, siber saldırı ve algı manipülasyonuyla yürütülen savaş. Seni savaş alanında değil, zihninde vurur.
 - <span id="hmac"></span>**HMAC** (Anahtarlı Özet Doğrulama Kodu, İng. Hash-based Message Authentication Code): Gizli bir anahtarla üretilen özet. Verinin değişmediğini ve anahtarı bilen birinden geldiğini gösterir.
@@ -163,7 +163,7 @@ Bu sözlük, rehber boyunca karşılaşacağın terimleri kısaca açıklar. Her
 
 - <span id="iaas"></span>**IaaS / PaaS** (Hizmet Olarak Altyapı / Platform, İng. Infrastructure / Platform as a Service): Sunucu kiralamak (IaaS) veya uygulamanı hazır bir platformda çalıştırmak (PaaS).
 - <span id="iac"></span>**IaC** (Kod Olarak Altyapı, İng. Infrastructure as Code): Sunucu ve ağları elle değil, dosyalarla tanımlayıp kurmak. Terraform en bilinen araçtır.
-- <span id="iam"></span>**IAM** (Kimlik ve Erişim Yönetimi, İng. Identity and Access Management): Bulutta kimlik ve erişim yönetimi. AWS IAM, Azure RBAC, Google Cloud IAM. En az ayrıcallık ilkesi kritik. [Bulut Güvenliği](/bulut-guvenligi/) bölümüne bak.
+- <span id="iam"></span>**IAM** (Kimlik ve Erişim Yönetimi, İng. Identity and Access Management): Bulutta kimlik ve erişim yönetimi. AWS IAM, Azure RBAC, Google Cloud IAM. En az ayrıcallık ilkesi kritik. [Bulut Güvenliği](/tr/bulut-guvenligi/) bölümüne bak.
 - <span id="iban"></span>**IBAN** (Uluslararası Banka Hesap Numarası, İng. International Bank Account Number): Hesabına para gönderilmesini sağlayan numara. Hesabını veya IBAN'ını başkasına kullandırma, suça karışabilirsin.
 - <span id="ic3"></span>**IC3** (Internet Crime Complaint Center): FBI'ın İnternet suçları şikayet merkezi. Her yıl kayıp rakamlarını yayımlar.
 - <span id="insider-tehdit"></span>**İç Tehdit** (Insider Threat): Kurum içinden gelen tehdit. Kötü niyetli veya dikkatsiz çalışan, yüklenici veya eski personelin kurum verilerine erişimi.
@@ -178,7 +178,7 @@ Bu sözlük, rehber boyunca karşılaşacağın terimleri kısaca açıklar. Her
 - <span id="iot"></span>**IoT** (Nesnelerin İnterneti): İnternete bağlı akıllı cihazlar (kamera, lamba, termostat). Güvenlikleri genelde zayıftır; misafir ağına bağla ki ele geçirilince tüm ağa sıçramasın.
 - <span id="ip-adresi"></span>**IP adresi** (İnternet Protokolü, İng. Internet Protocol): Cihazının İnternet üzerindeki adresi. Her bağlantıda bir IP atanır. VPN ile gizlenebilir.
 - <span id="ipc"></span>**IPC** (Süreçler Arası İletişim, İng. Inter-Process Communication): Aynı cihazdaki uygulamaların birbirine veri iletmesi.
-- <span id="ir-playbook"></span>**IR Playbook** (Olay Müdahale Kılavuzu, İng. Incident Response Playbook): Olay müdahale senaryo kitabı. Fidye yazılımı, veri sızıntısı, DDoS gibi olay tipleri için adım adım ne yapılacağını tanımlar. [Olay Müdahalesi](/olay-mudahalesi/) bölümüne bak.
+- <span id="ir-playbook"></span>**IR Playbook** (Olay Müdahale Kılavuzu, İng. Incident Response Playbook): Olay müdahale senaryo kitabı. Fidye yazılımı, veri sızıntısı, DDoS gibi olay tipleri için adım adım ne yapılacağını tanımlar. [Olay Müdahalesi](/tr/olay-mudahalesi/) bölümüne bak.
 - <span id="iso"></span>**ISO 27001** (International Organization for Standardization): Kurumların bilgi güvenliğini nasıl yöneteceğini anlatan uluslararası standart.
 - <span id="isp"></span>**ISP** (İnternet Servis Sağlayıcı, İng. Internet Service Provider): Sana İnternet bağlantısını satan şirket. Hangi sitelere girdiğini çoğu zaman görebilir.
 - <span id="israrli-takip"></span>**Israrlı Takip** (Stalking): Birini fiziksel veya dijital olarak ısrarla izlemek, ona ulaşmaya çalışmak ve huzurunu bozmak. Türkiye'de suçtur (TCK 123/A).
@@ -188,7 +188,7 @@ Bu sözlük, rehber boyunca karşılaşacağın terimleri kısaca açıklar. Her
 {{< accordion question="J" id="letter-j" >}}
 
 - <span id="jailbreak"></span>**Jailbreak**: Telefonun güvenlik kısıtlamalarını kaldırma işlemi. Saldırgan cihazda kalıcı olmak için yapar; kendi cihazına da yapma, tüm güvenlik duvarını düşürür.
-- <span id="jailbreak-llm"></span>**Jailbreak (LLM)**: LLM'in güvenlik guardrail'lerini aşma. "DAN" gibi prompt'larla model, zararlı içerik üretmeye ikna edilir. [LLM ve AI Güvenliği](/llm-ve-ai-guvenligi/) bölümüne bak.
+- <span id="jailbreak-llm"></span>**Jailbreak (LLM)**: LLM'in güvenlik guardrail'lerini aşma. "DAN" gibi prompt'larla model, zararlı içerik üretmeye ikna edilir. [LLM ve AI Güvenliği](/tr/llm-ve-ai-guvenligi/) bölümüne bak.
 - <span id="jwt"></span>**JWT** (JSON Ağ Jetonu, İng. JSON Web Token): Oturum bilgisini JSON olarak taşıyan, dijital imzalı token. Tarayıcıdan sunucuya her istekte gönderilir. Payload Base64 ile encode edilir, şifrelenmez; hassas veri konmaz.
 
 {{< /accordion >}}
@@ -216,7 +216,7 @@ Bu sözlük, rehber boyunca karşılaşacağın terimleri kısaca açıklar. Her
 - <span id="lateral-movement"></span>**Lateral Movement** (Yanal Hareket): Bir cihaza giren saldırganın ağdaki diğer cihazlara geçmesi.
 - <span id="least-privilege"></span>**Least Privilege** (En Az Yetki): Bir kullanıcının veya sistemin yalnızca görevini yerine getirmek için gereken en düşük yetki seviyesine sahip olması prensibi.
 - <span id="linddun"></span>**LINDDUN** (Linking, Identifying, Non-repudiation, Detecting, Data Disclosure, Unawareness, Non-compliance): Mahremiyet tehditlerine odaklanan tehdit modelleme yöntemi. STRIDE'ın mahremiyet kardeşi.
-- <span id="llm"></span>**LLM** (Large Language Model): ChatGPT, Claude, Gemini gibi büyük dil modelleri. Prompt injection, hallucination, veri sızıntısı gibi yeni güvenlik riskleri getirir. [LLM ve AI Güvenliği](/llm-ve-ai-guvenligi/) bölümüne bak.
+- <span id="llm"></span>**LLM** (Large Language Model): ChatGPT, Claude, Gemini gibi büyük dil modelleri. Prompt injection, hallucination, veri sızıntısı gibi yeni güvenlik riskleri getirir. [LLM ve AI Güvenliği](/tr/llm-ve-ai-guvenligi/) bölümüne bak.
 - <span id="lockdown-mode"></span>**Lockdown Mode** (Kilit Modu): Kilitleme modu. iPhone'da yüksek riskli kullanıcılar için azaltılmış özellikli güvenlik modu.
 - <span id="lotl"></span>**LotL** (Living off the Land): Sistemde halihazırda var olan yasal araçları (PowerShell, WMI, BitLocker vb.) kullanarak yapılan dosyasız saldırı. Zararlı yazılım indirmeden, sadece sistemin kendi araçlarıyla saldırma tekniği.
 
@@ -227,15 +227,15 @@ Bu sözlük, rehber boyunca karşılaşacağın terimleri kısaca açıklar. Her
 - <span id="mac-adresi"></span>**MAC Adresi** (Media Access Control): Cihazına özgü sabit ağ kimlik numarası. Modemdeki MAC filtrelemeye güvenme: MAC adresi kolayca taklit edilir. Asıl koruma güçlü parola ve WPA2/WPA3'tür.
 - <span id="malware"></span>**Malware** (Kötü Amaçlı Yazılım): Virüs, trojan, fidye yazılımı, casus yazılım gibi zarar vermek amacıyla yazılmış tüm yazılımların ortak (şemsiye) adı.
 - <span id="man-in-the-middle"></span>**Man-in-the-Middle** (Aradaki Adam Saldırısı, kısaca MitM): İki taraf arasına girerek haberleşmeyi dinleme veya değiştirme.
-- <span id="mass-assignment"></span>**Mass Assignment** (Toplu Atama): Framework'lerin form verisini otomatik modele ataması. Saldırgan forma `is_admin=true` eklerse admin olur. Whitelist/DTO ile önlenir. [Diğer Kritik Web Zafiyetleri](/diger-web-zafiyetleri/) bölümüne bak.
+- <span id="mass-assignment"></span>**Mass Assignment** (Toplu Atama): Framework'lerin form verisini otomatik modele ataması. Saldırgan forma `is_admin=true` eklerse admin olur. Whitelist/DTO ile önlenir. [Diğer Kritik Web Zafiyetleri](/tr/diger-web-zafiyetleri/) bölümüne bak.
 - <span id="masvs"></span>**MASVS** (Mobile Application Security Verification Standard): OWASP'ın mobil uygulamalar için güvenlik kontrol listesi.
 - <span id="md5"></span>**MD5** (Message Digest 5): Eski bir özet algoritması. Kırılmıştır, güvenlik için kullanılmaz.
 - <span id="mdm"></span>**MDM** (Mobil Cihaz Yönetimi, İng. Mobile Device Management): Mobil cihaz yönetimi. Kurum içindeki mobil cihazları güvenlik politikalarıyla yöneten sistem.
 - <span id="mdr"></span>**MDR** (Yönetilen Tespit ve Yanıt, İng. Managed Detection and Response): Saldırıları senin yerine izleyip müdahale eden dış hizmet.
 - <span id="metadata"></span>**Metadata** (Üst Veri): Veri hakkında veri. Dosyanın oluşturulma tarihi, yazarı, konumu gibi bilgiler.
 - <span id="mfa"></span>**MFA** (Çok Faktörlü Doğrulama, İng. Multi-Factor Authentication): Çok faktörlü doğrulama. Farklı türden iki veya daha fazla kanıtla (bildiğin, sahip olduğun, bedenine ait) kimlik doğrulama. 2FA, tam iki kanıt kullanan MFA'dır.
-- <span id="model-poisoning"></span>**Model Poisoning** (Model Zehirleme): LLM'in eğitim verisinin manipüle edilmesi. Model, belirli girdilerde kötü çıktı verir. [LLM ve AI Güvenliği](/llm-ve-ai-guvenligi/) bölümüne bak.
-- <span id="mta-sts"></span>**MTA-STS** (MTA Strict Transport Security): E-posta transferinde TLS zorunluluğu. Downgrade saldırılarına karşı korur. [E-posta Altyapı Güvenliği](/eposta-altyapi-guvenligi/) bölümüne bak.
+- <span id="model-poisoning"></span>**Model Poisoning** (Model Zehirleme): LLM'in eğitim verisinin manipüle edilmesi. Model, belirli girdilerde kötü çıktı verir. [LLM ve AI Güvenliği](/tr/llm-ve-ai-guvenligi/) bölümüne bak.
+- <span id="mta-sts"></span>**MTA-STS** (MTA Strict Transport Security): E-posta transferinde TLS zorunluluğu. Downgrade saldırılarına karşı korur. [E-posta Altyapı Güvenliği](/tr/eposta-altyapi-guvenligi/) bölümüne bak.
 - <span id="mttc"></span>**MTTC** (İzolasyon Süresi, İng. Mean Time to Contain): Saldırıyı fark ettikten sonra yayılmasını durdurana kadar geçen ortalama süre.
 - <span id="mttd"></span>**MTTD** (Tespit Süresi, İng. Mean Time to Detect): Sızma ile tespit arası ortalama süre. Hedef: 24 saatten az.
 - <span id="mttr"></span>**MTTR** (Müdahale Süresi, İng. Mean Time to Respond): Tespit ile izolasyon arası ortalama süre. Hedef: 1 saatten az.
@@ -270,8 +270,8 @@ Bu sözlük, rehber boyunca karşılaşacağın terimleri kısaca açıklar. Her
 
 - <span id="parametreli-sorgu"></span>**Parametreli Sorgu** (Parameterized Query): SQL enjeksiyonunu önleyen veritabanı sorgu yöntemi. Veri ile SQL komutunu ayrı işler; kullanıcı girdisi asla SQL kodu olarak yorumlanmaz.
 - <span id="parola-yoneticisi"></span>**Parola Yöneticisi** (Password Manager): Bütün parolalarını şifreli bir kasada tutan uygulama. Tek bir güçlü ana parolayı hatırlarsın, gerisini o halleder.
-- <span id="passkey"></span>**Passkey** (Geçiş Anahtarı): Parolanın yerini alan kriptografik kimlik doğrulama. Face ID/Touch ID ile cihazda private key, sunucuda public key. Phishing-proof. [Kimlik Doğrulama](/kimlik-dogrulama-ve-yetkilendirme/) bölümüne bak.
-- <span id="pasta"></span>**PASTA** (Process for Attack Simulation and Threat Analysis): Saldırı simülasyonu ve tehdit analizi sürecini tanımlayan tehdit modelleme çerçevesi. [STRIDE ve PASTA](/stride-ve-pasta/) bölümünde daha fazla bilgi bulabilirsin.
+- <span id="passkey"></span>**Passkey** (Geçiş Anahtarı): Parolanın yerini alan kriptografik kimlik doğrulama. Face ID/Touch ID ile cihazda private key, sunucuda public key. Phishing-proof. [Kimlik Doğrulama](/tr/kimlik-dogrulama-ve-yetkilendirme/) bölümüne bak.
+- <span id="pasta"></span>**PASTA** (Process for Attack Simulation and Threat Analysis): Saldırı simülasyonu ve tehdit analizi sürecini tanımlayan tehdit modelleme çerçevesi. [STRIDE ve PASTA](/tr/stride-ve-pasta/) bölümünde daha fazla bilgi bulabilirsin.
 - <span id="patch"></span>**Patch** (Yama): Bir güvenlik açığını kapatan güncelleme. Telefonundaki "güncelle" uyarısı çoğu zaman budur.
 - <span id="path-traversal"></span>**Path Traversal** (Dizin Geçişi): Saldırganın `../../etc/passwd` gibi yollarla yetkisiz dizinlere erişmesi. Dosya adı doğrulaması ve yol çözümlemesi ile önlenir.
 - <span id="pegasus"></span>**Pegasus**: NSO Group tarafından geliştirilen ticari casus yazılım. Sıfır tıklamayla cihaza bulaşabilir.
@@ -284,7 +284,7 @@ Bu sözlük, rehber boyunca karşılaşacağın terimleri kısaca açıklar. Her
 - <span id="pretexting"></span>**Pretexting** (Bahane Uydurma): Önce bir hikaye uydurup sonra güvenini kazanarak bilgi çalma sosyal mühendislik yöntemi.
 - <span id="private-key"></span>**Private Key / Public Key** (Özel Anahtar / Açık Anahtar): Birlikte çalışan iki anahtar. Açık olanı herkese verebilirsin, özel olan yalnızca sende kalır.
 - <span id="profilleme"></span>**Profilleme** (Profiling): Dijital izlerinden senin psikoloji, alışkanlık ve tercihler hakkında profil çıkarma. Sonra bu profille sana hedefli reklam, sahte haber veya oltalama gösterilir.
-- <span id="prompt-injection"></span>**Prompt Injection** (İstem Enjeksiyonu): LLM'e komut enjekte etme. SQL injection'un AI eşdeğeri. Indirect prompt injection en tehlikelisi — veriye gizlenmiş talimatlar. [LLM ve AI Güvenliği](/llm-ve-ai-guvenligi/) bölümüne bak.
+- <span id="prompt-injection"></span>**Prompt Injection** (İstem Enjeksiyonu): LLM'e komut enjekte etme. SQL injection'un AI eşdeğeri. Indirect prompt injection en tehlikelisi — veriye gizlenmiş talimatlar. [LLM ve AI Güvenliği](/tr/llm-ve-ai-guvenligi/) bölümüne bak.
 - <span id="pseudonymization"></span>**Pseudonymization** (Takma Adlı Hale Getirme): Adı bir kodla değiştirmek. Kodun kime ait olduğu ayrı yerde durur, yani veri hâlâ kişiseldir.
 
 {{< /accordion >}}
@@ -292,14 +292,14 @@ Bu sözlük, rehber boyunca karşılaşacağın terimleri kısaca açıklar. Her
 {{< accordion question="Q" id="letter-q" >}}
 
 - <span id="qr"></span>**QR Kod** (Quick Response): Kamerayla okutulan kare kod. İçinde çoğu zaman bir link vardır; nereye gittiğini görmeden açma.
-- <span id="quid-pro-quo"></span>**Quid Pro Quo** (Bir Şey İçin Bir Şey): Saldırganın bir hizmet veya fayda sunup karşılığında bilgi istemesi. [Sosyal mühendislik](/sosyal-muhendislik/) saldırı türüdür.
+- <span id="quid-pro-quo"></span>**Quid Pro Quo** (Bir Şey İçin Bir Şey): Saldırganın bir hizmet veya fayda sunup karşılığında bilgi istemesi. [Sosyal mühendislik](/tr/sosyal-muhendislik/) saldırı türüdür.
 
 {{< /accordion >}}
 
 {{< accordion question="R" id="letter-r" >}}
 
 - <span id="race-condition"></span>**Race Condition** (Yarış Durumu): İki işlemin aynı kaynağa aynı anda erişmesi sonucu oluşan güvenlik açığı. Örneğin rate limiting sayaçları birden çok işlemci arasında kilitlenmezse atlanabilir.
-- <span id="rag"></span>**RAG** (Getirme Artırılmış Üretim, İng. Retrieval-Augmented Generation): LLM'e harici bilgi tabanından belge getirterek yanıt üretme. ACL'lere dikkat: kullanıcı yetkisiz belge görmemeli. [LLM ve AI Güvenliği](/llm-ve-ai-guvenligi/) bölümüne bak.
+- <span id="rag"></span>**RAG** (Getirme Artırılmış Üretim, İng. Retrieval-Augmented Generation): LLM'e harici bilgi tabanından belge getirterek yanıt üretme. ACL'lere dikkat: kullanıcı yetkisiz belge görmemeli. [LLM ve AI Güvenliği](/tr/llm-ve-ai-guvenligi/) bölümüne bak.
 - <span id="ram"></span>**RAM** (Rastgele Erişimli Bellek, İng. Random Access Memory): Cihazın geçici belleği. Kapatınca silinir, bu yüzden bir saldırıda oradaki izler de kaybolur.
 - <span id="rasp"></span>**RASP** (Çalışma Anında Uygulama Koruması, İng. Runtime Application Self-Protection): Uygulamanın çalışırken kendini izleyip saldırıyı durdurması.
 - <span id="rate-limiting"></span>**Rate Limiting** (Hız Sınırlandırma): Bir kullanıcının belirli süre içinde yapabileceği istek sayısını sınırlama. Brute force ve DDoS saldırılarına karşı ilk savunma hattı.
@@ -321,14 +321,14 @@ Bu sözlük, rehber boyunca karşılaşacağın terimleri kısaca açıklar. Her
 {{< accordion question="S" id="letter-s" >}}
 
 - <span id="saas"></span>**SaaS** (Hizmet Olarak Yazılım, İng. Software as a Service): Bilgisayara kurmadan, tarayıcıdan kullandığın yazılım. Gmail ve Google Drive gibi.
-- <span id="saldiri-agaci"></span>**Saldırı Ağacı** (Attack Tree): Saldırı senaryolarını ağaç yapısında modelleme yöntemi. [Tehdit modelleme](/tehdit-modelleme/) sayfasında detayları bulabilirsin.
+- <span id="saldiri-agaci"></span>**Saldırı Ağacı** (Attack Tree): Saldırı senaryolarını ağaç yapısında modelleme yöntemi. [Tehdit modelleme](/tr/tehdit-modelleme/) sayfasında detayları bulabilirsin.
 - <span id="saldiri-vektoru"></span>**Saldırı Vektörü** (Attack Vector): Saldırganın hedefe ulaşmak için kullandığı yol veya yöntem. E-posta, USB, web sitesi gibi çeşitli vektörler vardır.
 - <span id="saldiri-yuzeyi"></span>**Saldırı Yüzeyi** (Attack Surface): Saldırganın deneyebileceği bütün giriş noktaları. Kullanmadığın her hesap ve uygulama bu yüzeyi büyütür.
 - <span id="salt"></span>**Salt** (Tuz): Parola hash'ine eklenen, her kullanıcı için benzersiz rastgele değer. Aynı parola farklı tuzlarla farklı hash üretir; böylece rainbow table saldırıları engellenir.
 - <span id="saml"></span>**SAML** (Security Assertion Markup Language): Kurumlarda tek girişle birçok uygulamaya geçmeyi sağlayan standart.
 - <span id="sandbox"></span>**Sandbox** (Kum Havuzu): Şüpheli bir dosyayı güvenli, izole ortamda çalıştırma yöntemi. Dosya zararlı olsa bile gerçek sistemine sıçrayamaz.
 - <span id="sast"></span>**SAST** (Static Application Security Testing): Kaynak kodu çalıştırmadan analiz eden güvenlik testi. Kodu tarar ve bilinen güvenlik açığı kalıpları arar.
-- <span id="sbom"></span>**SBOM** (Yazılım Bileşen Listesi, İng. Software Bill of Materials): Yazılımın "içindekiler etiketi". Hangi dependency, hangi sürüm, hangi license. Log4Shell gibi bir zafiyette hangi sistemlerde olduğu bilinir. [Tedarik Zinciri Güvenliği](/tedarik-zinciri-guvenligi/) bölümüne bak.
+- <span id="sbom"></span>**SBOM** (Yazılım Bileşen Listesi, İng. Software Bill of Materials): Yazılımın "içindekiler etiketi". Hangi dependency, hangi sürüm, hangi license. Log4Shell gibi bir zafiyette hangi sistemlerde olduğu bilinir. [Tedarik Zinciri Güvenliği](/tr/tedarik-zinciri-guvenligi/) bölümüne bak.
 - <span id="sca"></span>**SCA** (Software Composition Analysis): Projenin kullandığı üçüncü parti kütüphanelerdeki bilinen güvenlik açıklarını tarayan analiz yöntemi.
 - <span id="scareware"></span>**Scareware** (Korkutma Yazılımı): Sahte uyarılarla kullanıcıyı korkutup gereksiz yazılım satın almaya ikna eden saldırı yöntemi.
 - <span id="sdk"></span>**SDK** (Yazılım Geliştirme Kiti, İng. Software Development Kit): Bir hizmeti kendi uygulamana eklemek için verilen hazır araç takımı.
@@ -336,32 +336,32 @@ Bu sözlük, rehber boyunca karşılaşacağın terimleri kısaca açıklar. Her
 - <span id="sdlc"></span>**SDLC** (Software Development Life Cycle): Yazılım geliştirme yaşam döngüsü. Yazılımın gereksinimden bakıma kadar geçtiği tüm aşamalar.
 - <span id="sdp"></span>**SDP** (Yazılım Tanımlı Çevre, İng. Software-Defined Perimeter): Sistemleri herkesten gizleyip yalnızca yetkili kişiye açan erişim yöntemi.
 - <span id="secret-management"></span>**Secret Management** (Gizli Anahtar Yönetimi): API anahtarları, parolalar ve şifreleme anahtarlarının koda gömülmeden, güvenli biçimde saklanması ve yönetilmesi. Vault, KMS gibi araçlarla yapılır.
-- <span id="sender-reputation"></span>**Sender Reputation** (Gönderen İtibarı): E-posta gönderen IP/domain için ISP'lerin tuttuğu güven puanı. Düşük skor = spam'a düşme. [E-posta Altyapı Güvenliği](/eposta-altyapi-guvenligi/) bölümüne bak.
+- <span id="sender-reputation"></span>**Sender Reputation** (Gönderen İtibarı): E-posta gönderen IP/domain için ISP'lerin tuttuğu güven puanı. Düşük skor = spam'a düşme. [E-posta Altyapı Güvenliği](/tr/eposta-altyapi-guvenligi/) bölümüne bak.
 - <span id="session-hijacking"></span>**Session Hijacking** (Oturum Çalma): Parolanı bilmeden, açık oturumunun çerezini çalarak hesabına girmek.
-- <span id="sextortion"></span>**Sextortion** (Cinsel İçerikli Şantaj): Mahrem görüntüyü yaymakla tehdit edip para veya yeni görüntü istemek. Ödeme yapma, yalnız kalma. [Şantaj ve Kriz Yönetimi](/santaj-ve-kriz/) bölümüne bak.
+- <span id="sextortion"></span>**Sextortion** (Cinsel İçerikli Şantaj): Mahrem görüntüyü yaymakla tehdit edip para veya yeni görüntü istemek. Ödeme yapma, yalnız kalma. [Şantaj ve Kriz Yönetimi](/tr/santaj-ve-kriz/) bölümüne bak.
 - <span id="sha"></span>**SHA** (Güvenli Özet Algoritması, İng. Secure Hash Algorithm): Veriden sabit uzunlukta özet üreten algoritma ailesi. SHA-256 güvenlidir, SHA-1 artık değildir. Parola saklamak için ikisi de uygun değildir.
 - <span id="shadow-it"></span>**Shadow IT** (Gölge BT): Çalışanların BT departmanından habersiz kullandığı yazılım, hizmet ve cihazlar. Güvenlik riskleri taşır.
-- <span id="shared-responsibility"></span>**Shared Responsibility Model** (Sorumluluk Paylaşımı): Bulut sağlayıcı ve müşteri arasındaki sorumluluk paylaşımı. Sağlayıcı bulutun altyapısını, müşteri üzerindekileri korur. [Bulut Güvenliği](/bulut-guvenligi/) bölümüne bak.
+- <span id="shared-responsibility"></span>**Shared Responsibility Model** (Sorumluluk Paylaşımı): Bulut sağlayıcı ve müşteri arasındaki sorumluluk paylaşımı. Sağlayıcı bulutun altyapısını, müşteri üzerindekileri korur. [Bulut Güvenliği](/tr/bulut-guvenligi/) bölümüne bak.
 - <span id="shift-left"></span>**Shift-Left** (Sola Kaydırma): Güvenliği sürecin en başına, yani tasarım ve geliştirme aşamasına çekme felsefesi. Hata ne kadar erken yakalanırsa düzeltme o kadar ucuz olur.
-- <span id="siber-zorbalik"></span>**Siber Zorbalık** (Cyberbullying): İnternet üzerinden bilerek ve tekrar tekrar birini incitmek. [Siber Zorbalık ve Dijital Şiddet](/siber-zorbalik-ve-dijital-siddet/) bölümüne bak.
+- <span id="siber-zorbalik"></span>**Siber Zorbalık** (Cyberbullying): İnternet üzerinden bilerek ve tekrar tekrar birini incitmek. [Siber Zorbalık ve Dijital Şiddet](/tr/siber-zorbalik-ve-dijital-siddet/) bölümüne bak.
 - <span id="siem"></span>**SIEM** (Güvenlik Bilgi ve Olay Yönetimi, İng. Security Information and Event Management): Güvenlik bilgi ve olay yönetimi. Sistem loglarını merkezi olarak toplayan ve analiz eden sistem.
-- <span id="sigstore"></span>**Sigstore**: Yazılım artifact'lerini imzalamak için modern araç seti. Cosign (imzalama), Rekor (transparency log), Fulcio (CA). [Tedarik Zinciri Güvenliği](/tedarik-zinciri-guvenligi/) bölümüne bak.
+- <span id="sigstore"></span>**Sigstore**: Yazılım artifact'lerini imzalamak için modern araç seti. Cosign (imzalama), Rekor (transparency log), Fulcio (CA). [Tedarik Zinciri Güvenliği](/tr/tedarik-zinciri-guvenligi/) bölümüne bak.
 - <span id="sim"></span>**SIM** (Abone Kimlik Modülü, İng. Subscriber Identity Module): Telefon numaranı taşıyan kart. Telefonun içine gömülü olanına eSIM denir.
 - <span id="sim-swap"></span>**SIM swap** (SIM Kart Değiştirme Dolandırıcılığı): Telefon numaranı başka bir SIM karta aktarıp hesaplarına erişme saldırısı.
 - <span id="sizma-testi"></span>**Sızma Testi** (Pentest): Sistemin zafiyetlerini bulmak için etik hackerlara yaptırılan sahte saldırı. Hangi açığın gerçekten sömürülebilir olduğunu kanıtlar.
-- <span id="solo-kayip"></span>**SKB / YMGS** (Solo Kayıp Beklentisi / Yıllık Meydana Gelme Sıklığı): Riski paraya çevirmek için kullanılan iki değer: tek olayın maliyeti ve yılda kaç kez olduğu. [Risk Kategorileri ve Değerlendirme](/risk-kategorileri-ve-degerlendirme/) bölümüne bak.
+- <span id="solo-kayip"></span>**SKB / YMGS** (Solo Kayıp Beklentisi / Yıllık Meydana Gelme Sıklığı): Riski paraya çevirmek için kullanılan iki değer: tek olayın maliyeti ve yılda kaç kez olduğu. [Risk Kategorileri ve Değerlendirme](/tr/risk-kategorileri-ve-degerlendirme/) bölümüne bak.
 - <span id="sla"></span>**SLA** (Hizmet Seviyesi Anlaşması, İng. Service Level Agreement): Bir işin ne kadar sürede yapılacağına dair yazılı söz. "Kritik yama 48 saatte" gibi.
-- <span id="slsa"></span>**SLSA** (Yazılım Tedarik Zinciri Seviyeleri, İng. Supply-chain Levels for Software Artifacts): Yazılım tedarik zinciri güvenlik çerçevesi. Build seviyeleri 1'den 3'e kadar çıkar, her seviye build sürecini daha çok sertleştirir. [Tedarik Zinciri Güvenliği](/tedarik-zinciri-guvenligi/) bölümüne bak.
+- <span id="slsa"></span>**SLSA** (Yazılım Tedarik Zinciri Seviyeleri, İng. Supply-chain Levels for Software Artifacts): Yazılım tedarik zinciri güvenlik çerçevesi. Build seviyeleri 1'den 3'e kadar çıkar, her seviye build sürecini daha çok sertleştirir. [Tedarik Zinciri Güvenliği](/tr/tedarik-zinciri-guvenligi/) bölümüne bak.
 - <span id="smb"></span>**SMB** (Server Message Block): Windows'un dosya ve yazıcı paylaşım protokolü. WannaCry buradaki bir açıkla yayıldı.
 - <span id="smishing"></span>**Smishing** (SMS Oltalaması): SMS ile yapılan oltalama. "Kargon teslim edilemedi, tıkla" tarzı mesajlarla sahte siteye çekilirsin; mesajdaki kısa linke tıklama.
 - <span id="sms"></span>**SMS** (Kısa Mesaj Servisi, İng. Short Message Service): Şifresiz kısa mesaj. Gönderen adı taklit edilebilir, bu yüzden "bankandan" gelmiş görünmesi bir şey kanıtlamaz.
 - <span id="smtp"></span>**SMTP** (Simple Mail Transfer Protocol): E-postanın sunucudan sunucuya gitmesini sağlayan kural seti.
-- <span id="soar"></span>**SOAR** (Security Orchestration, Automation and Response): Tekrarlayan güvenlik müdahale adımlarını otomatikleştiren araç. [Olay Müdahalesi](/olay-mudahalesi/) bölümüne bak.
+- <span id="soar"></span>**SOAR** (Security Orchestration, Automation and Response): Tekrarlayan güvenlik müdahale adımlarını otomatikleştiren araç. [Olay Müdahalesi](/tr/olay-mudahalesi/) bölümüne bak.
 - <span id="soc"></span>**SOC** (Güvenlik Operasyon Merkezi, İng. Security Operations Center): Bir kurumun sistemlerini gece gündüz izleyen güvenlik ekibi.
-- <span id="social-engineering"></span>**Sosyal Mühendislik** (Social Engineering): Sistemi değil insanı kandırmak. Acele, korku ve güven duygusunu kullanır. [Sosyal Mühendislik](/sosyal-muhendislik/) bölümüne bak.
+- <span id="social-engineering"></span>**Sosyal Mühendislik** (Social Engineering): Sistemi değil insanı kandırmak. Acele, korku ve güven duygusunu kullanır. [Sosyal Mühendislik](/tr/sosyal-muhendislik/) bölümüne bak.
 - <span id="spdx"></span>**SPDX / CycloneDX** (System Package Data Exchange): Yazılım bileşen listesi (SBOM) yazmak için kullanılan iki yaygın biçim.
 - <span id="spear-phishing"></span>**Spear Phishing** (Hedefli Oltalama): Sana özel hazırlanan oltalama. Saldırgan senin hakkında bilgi toplamış, mesajı inandırıcı kılmış; siyasetçi ve üst düzey yöneticiler birinci hedeftir.
-- <span id="spf"></span>**SPF** (Sender Policy Framework): "Benim domainimden sadece şu IP'ler mail atabilir" DNS kaydı. [E-posta Altyapı Güvenliği](/eposta-altyapi-guvenligi/) bölümüne bak.
+- <span id="spf"></span>**SPF** (Sender Policy Framework): "Benim domainimden sadece şu IP'ler mail atabilir" DNS kaydı. [E-posta Altyapı Güvenliği](/tr/eposta-altyapi-guvenligi/) bölümüne bak.
 - <span id="spoofing"></span>**Spoofing** (Kimlik Taklidi): Kimlik taklidi. Telefon numarası, e-posta veya web adresini sahte gösterme.
 - <span id="sql"></span>**SQL** (Yapılandırılmış Sorgu Dili, İng. Structured Query Language): Veritabanına soru sormak için kullanılan dil.
 - <span id="sql-injection"></span>**SQL Injection** (SQL Enjeksiyonu): Kullanıcı girdisinin SQL sorgusuna enjekte edilmesiyle veritabanına sızma saldırısı. Parametreli sorgu ile önlenir.
@@ -380,7 +380,7 @@ Bu sözlük, rehber boyunca karşılaşacağın terimleri kısaca açıklar. Her
 
 {{< accordion question="T" id="letter-t" >}}
 
-- <span id="tabletop"></span>**Tabletop Exercise** (Masa Başı Tatbikatı): IR ekibinin bir senaryo üzerinden sözlü olarak müdahale tatbikatı. Yılda en az 2 önerilir. [Olay Müdahalesi](/olay-mudahalesi/) bölümüne bak.
+- <span id="tabletop"></span>**Tabletop Exercise** (Masa Başı Tatbikatı): IR ekibinin bir senaryo üzerinden sözlü olarak müdahale tatbikatı. Yılda en az 2 önerilir. [Olay Müdahalesi](/tr/olay-mudahalesi/) bölümüne bak.
 - <span id="tailgating"></span>**Tailgating** (Peşine Takılma): Arkana takılma. Fiziksel güvenliği aşmak için yetkisiz kişinin senin peşinden geçmesi.
 - <span id="tails"></span>**Tails**: USB'ye kurulan ve bilgisayarda hiç iz bırakmayan işletim sistemi. USB'yi çıkarınca ne yaptığın unutulur; gazeteci ve aktivistlerin yüksek riskli aracı.
 - <span id="take-it-down"></span>**Take It Down**: 18 yaşından küçükken çekilen mahrem görüntüler için NCMEC'in ücretsiz hizmeti. Türkçesi var, görüntü cihazdan çıkmaz.
@@ -388,7 +388,7 @@ Bu sözlük, rehber boyunca karşılaşacağın terimleri kısaca açıklar. Her
 - <span id="tck"></span>**TCK** (Türk Ceza Kanunu): Bilişim suçlarını ve cezalarını düzenleyen temel yasa. Bilişim alanındaki suçlar TCK'nın çeşitli maddelerinde tanımlanır.
 - <span id="tde"></span>**TDE** (Şeffaf Veri Şifreleme, İng. Transparent Data Encryption): Veritabanı dosyalarını diskte kendiliğinden şifreleyen özellik.
 - <span id="tedarik-zinciri"></span>**Tedarik Zinciri Saldırısı** (Supply Chain Attack): Saldırganın hedef kuruma ulaşmak için önce kurumun tedarikçilerinden veya üçüncü taraf servislerinden birini hedef aldığı saldırı türü.
-- <span id="tehdit-agaci"></span>**Tehdit Ağacı** (Threat Tree): "Ne olabilir?" sorusuna odaklanan, tehditleri stratejik düzeyde modelleme yöntemi. [STRIDE ve PASTA](/stride-ve-pasta/) bölümünde detayları bulabilirsin.
+- <span id="tehdit-agaci"></span>**Tehdit Ağacı** (Threat Tree): "Ne olabilir?" sorusuna odaklanan, tehditleri stratejik düzeyde modelleme yöntemi. [STRIDE ve PASTA](/tr/stride-ve-pasta/) bölümünde detayları bulabilirsin.
 - <span id="tehdit-istihbarati"></span>**Tehdit İstihbaratı** (Threat Intelligence): Kimin, nasıl saldırdığına dair toplanan güncel bilgi. Önlemi doğru yere koymaya yarar.
 - <span id="ters-gorsel-arama"></span>**Ters Görsel Arama** (Reverse Image Search): Bir fotoğrafın İnternette başka nerede geçtiğini bulmak. Sahte profil ve eski haber fotoğrafını yakalamanın en kolay yolu.
 - <span id="tersine-muhendislik"></span>**Tersine Mühendislik** (Reverse Engineering): Bitmiş bir programı söküp nasıl çalıştığını anlamak.
@@ -401,7 +401,7 @@ Bu sözlük, rehber boyunca karşılaşacağın terimleri kısaca açıklar. Her
 - <span id="trojan"></span>**Trojan** (Truva Atı): Faydalı bir program gibi görünüp içinde zararlı taşıyan yazılım. "Ücretsiz oyun", "video indirici", "hızlandırıcı" kılığında gelir.
 - <span id="trust-boundary"></span>**Trust Boundary** (Güven Sınırı): Verinin güvenilen bir alandan güvenilmeyene geçtiği çizgi. Kontrolü tam orada yaparsın.
 - <span id="ttp"></span>**TTP** (Taktik, Teknik ve Prosedürler, İng. Tactics, Techniques and Procedures): Bir saldırganın çalışma biçimi. Parmak izi gibi, kim olduğunu ele verebilir.
-- <span id="typosquatting"></span>**Typosquatting** (Yazım Hatası Tuzağı): Yaygın paket adlarına benzer sahte paketler. `requests` yerine `request` gibi. Yorgun geliştirici yanlış yazınca kötü amaçlı kod yüklenir. [Tedarik Zinciri Güvenliği](/tedarik-zinciri-guvenligi/) bölümüne bak.
+- <span id="typosquatting"></span>**Typosquatting** (Yazım Hatası Tuzağı): Yaygın paket adlarına benzer sahte paketler. `requests` yerine `request` gibi. Yorgun geliştirici yanlış yazınca kötü amaçlı kod yüklenir. [Tedarik Zinciri Güvenliği](/tr/tedarik-zinciri-guvenligi/) bölümüne bak.
 
 {{< /accordion >}}
 
@@ -437,7 +437,7 @@ Bu sözlük, rehber boyunca karşılaşacağın terimleri kısaca açıklar. Her
 {{< accordion question="W" id="letter-w" >}}
 
 - <span id="waf"></span>**WAF** (Web Uygulama Güvenlik Duvarı, İng. Web Application Firewall): Web sitesine gelen istekleri süzüp bilinen saldırıları durduran koruma. Hatalı kodun yerini tutmaz.
-- <span id="webauthn"></span>**WebAuthn** (Web Kimlik Doğrulama, İng. Web Authentication): W3C standardı, Passkeys'in temel API'si. Tarayıcıdan parolasız kimlik doğrulama. [Kimlik Doğrulama](/kimlik-dogrulama-ve-yetkilendirme/) bölümüne bak.
+- <span id="webauthn"></span>**WebAuthn** (Web Kimlik Doğrulama, İng. Web Authentication): W3C standardı, Passkeys'in temel API'si. Tarayıcıdan parolasız kimlik doğrulama. [Kimlik Doğrulama](/tr/kimlik-dogrulama-ve-yetkilendirme/) bölümüne bak.
 - <span id="webview"></span>**WebView**: Uygulamanın içinde açılan küçük tarayıcı penceresi. Kötü ayarlanırsa uygulamanın verisine kapı açar.
 - <span id="whaling"></span>**Whaling** (Balina Avlama): Üst düzey yöneticilere (CEO, bakan, genel müdür) yapılan hedefli oltalama. Spear phishing'in en üstü; inandırıcılığı ve hasarı daha büyüktür.
 - <span id="wpa"></span>**WPA2 / WPA3** (Wi-Fi Protected Access): Wi-Fi ağının şifreleme standartları. Modem ayarında bunlardan biri olsun; eski WEP ise dakikalar içinde kırılır.
@@ -459,16 +459,16 @@ Bu sözlük, rehber boyunca karşılaşacağın terimleri kısaca açıklar. Her
 
 {{< accordion question="Z" id="letter-z" >}}
 
-- <span id="zafiyet"></span>**Zafiyet** (Vulnerability): Bir sistemdeki güvenlik açığı. [Temel kavramlar](/temel-kavramlar/) sayfasında daha fazla bilgi bulabilirsin.
+- <span id="zafiyet"></span>**Zafiyet** (Vulnerability): Bir sistemdeki güvenlik açığı. [Temel kavramlar](/tr/temel-kavramlar/) sayfasında daha fazla bilgi bulabilirsin.
 - <span id="zero-click"></span>**Zero-click** (Sıfır Tıklama): Sıfır tıklama açığı. Kullanıcı hiçbir şey yapmadan cihaza bulaşan saldırı.
 - <span id="zero-day"></span>**Zero-day** (Sıfırıncı Gün): Sıfırıncı gün açığı. Üreticinin henüz farkında olmadığı veya yaması çıkmamış güvenlik açığı.
-- <span id="zero-trust"></span>**Zero Trust** (Sıfır Güven): "Asla güvenme, sürekli doğrula" felsefesi. Klasik sınır güvenliğinin (firewall, VPN) aksine, her erişim isteğini her seferinde doğrular. NIST SP 800-207 standardı. [Zero Trust Mimarisi](/zero-trust-mimarisi/) bölümüne bak.
+- <span id="zero-trust"></span>**Zero Trust** (Sıfır Güven): "Asla güvenme, sürekli doğrula" felsefesi. Klasik sınır güvenliğinin (firewall, VPN) aksine, her erişim isteğini her seferinde doğrular. NIST SP 800-207 standardı. [Zero Trust Mimarisi](/tr/zero-trust-mimarisi/) bölümüne bak.
 - <span id="ztna"></span>**ZTNA** (Sıfır Güven Ağ Erişimi, İng. Zero Trust Network Access): VPN'in yerini alan modern erişim mimarisi. Tüm ağ yerine, uygulama düzeyinde erişim. Cloudflare Access, Zscaler, Netskope örnek.
 
 {{< /accordion >}}
 
 ## İlgili Bölümler
 
-- [Temel Kavramlar](/temel-kavramlar/)
-- [Tehdit Modelleme](/tehdit-modelleme/)
-- [Sosyal Mühendislik](/sosyal-muhendislik/)
+- [Temel Kavramlar](/tr/temel-kavramlar/)
+- [Tehdit Modelleme](/tr/tehdit-modelleme/)
+- [Sosyal Mühendislik](/tr/sosyal-muhendislik/)

@@ -168,11 +168,11 @@ En gelişmiş telefon kilidi bile, telefonu elinden "acil bir şey" diyerek alan
 
 ## İlgili Bölümler
 
-- [Hesap ve Parola](/hesap-parola/)
-- [Casus Yazılım](/casus-yazilim/)
-- [Haftalık Kontrol Listesi](/haftalik-kontrol/)
-- [Çift Telefon Sistemi](/cift-telefon/)
-- [Güvenli Silme ve Cihaz Devri](/guvenli-silme/)
-- [Ağ ve Wi-Fi Güvenliği](/ag-ve-wifi-guvenligi/)
-- [Yedekleme ve Veri Kurtarma](/yedekleme-ve-veri-kurtarma/)
-- [Virüs ve Kötü Amaçlı Yazılımlar](/virus-ve-kotu-amacli-yazilimlar/)
+- [Hesap ve Parola](/tr/hesap-parola/)
+- [Casus Yazılım](/tr/casus-yazilim/)
+- [Haftalık Kontrol Listesi](/tr/haftalik-kontrol/)
+- [Çift Telefon Sistemi](/tr/cift-telefon/)
+- [Güvenli Silme ve Cihaz Devri](/tr/guvenli-silme/)
+- [Ağ ve Wi-Fi Güvenliği](/tr/ag-ve-wifi-guvenligi/)
+- [Yedekleme ve Veri Kurtarma](/tr/yedekleme-ve-veri-kurtarma/)
+- [Virüs ve Kötü Amaçlı Yazılımlar](/tr/virus-ve-kotu-amacli-yazilimlar/)

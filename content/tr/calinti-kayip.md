@@ -94,7 +94,7 @@ Telefonun kaybolur, çalınır veya çöker. Cihaz yerine konur, veri yerine kon
 - **Şifreli:** Yedek şifresiz kalmamalıdır. Bulut yedekleme kullanılıyorsa hesabın iki adımlı doğrulama (two-factor authentication, 2FA) ile korunmalı.
 - **Çift kopya:** Bir yedek bulutta, bir yedek fiziksel (şifreli harici disk) olsun.
 - **Test et:** Yedeğin gerçekten çalıştığını ayda bir kontrol et. Bozuk yedek, yedek değildir.
-- **Bulut yedekleme uyarısı:** Özel fotoğraf ve videoların buluta otomatik yüklenmesi güvenlik riski oluşturur. Bulut hesabı ele geçirilirse tüm arşiv sızdırılır. Kamu görevlileri için fiziksel, şifreli harici diske yedekleme tercih edilmelidir (bkz. [Tehdit ve Şantaj](/tehdit-santaj/)).
+- **Bulut yedekleme uyarısı:** Özel fotoğraf ve videoların buluta otomatik yüklenmesi güvenlik riski oluşturur. Bulut hesabı ele geçirilirse tüm arşiv sızdırılır. Kamu görevlileri için fiziksel, şifreli harici diske yedekleme tercih edilmelidir (bkz. [Tehdit ve Şantaj](/tr/tehdit-santaj/)).
 
 **iPhone yedekleme:**
 - Ayarlar > Apple ID > iCloud > iCloud Yedekleme açık
@@ -115,7 +115,7 @@ Telefonun kaybolur, çalınır veya çöker. Cihaz yerine konur, veri yerine kon
 
 ## İlgili Bölümler
 
-- [Hesap Çalındığında Acil Protokol](/hesap-calma/)
-- [Cihaz Güvenliği](/cihaz-guvenligi/)
-- [Kriz Karar Ağacı](/kriz/)
-- [Güvenli Silme ve Cihaz Devri](/guvenli-silme/)
+- [Hesap Çalındığında Acil Protokol](/tr/hesap-calma/)
+- [Cihaz Güvenliği](/tr/cihaz-guvenligi/)
+- [Kriz Karar Ağacı](/tr/kriz/)
+- [Güvenli Silme ve Cihaz Devri](/tr/guvenli-silme/)

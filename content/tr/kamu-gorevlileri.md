@@ -16,13 +16,13 @@ Bu sayfa, bir kamu görevlisinin ekibinde çalışan herkes için role özgü g�
 
 Bir kamu görevlisi veya ekibi olarak dört cepheden hedef alınırsın:
 
-**Devlet destekli saldırılar:** Pegasus, Predator gibi casus yazılımlar kamu görevlilerini birincil hedef alır. Telefonundaki tüm mesajlar, aramalar, konum bilgisi izlenebilir. Detaylı bilgi: [Casus Yazılım Belirtileri →](/casus-yazilim/)
+**Devlet destekli saldırılar:** Pegasus, Predator gibi casus yazılımlar kamu görevlilerini birincil hedef alır. Telefonundaki tüm mesajlar, aramalar, konum bilgisi izlenebilir. Detaylı bilgi: [Casus Yazılım Belirtileri →](/tr/casus-yazilim/)
 
 **Hedef sen değilsin, erişimin hedef:** Saldırgan kamu görevlisine ulaşmak için önce sana ulaşır. Senin telefonun, senin e-postan, senin sosyal medya hesabın: bunlar açılan kapılardır.
 
-**İtibar saldırıları:** Deepfake videolar, sahte ekran görüntüleri, uydurma yazışmalar. Özellikle seçim dönemlerinde itibarın hedef alınabilir. Detaylı bilgi: [Deepfake →](/deepfake/)
+**İtibar saldırıları:** Deepfake videolar, sahte ekran görüntüleri, uydurma yazışmalar. Özellikle seçim dönemlerinde itibarın hedef alınabilir. Detaylı bilgi: [Deepfake →](/tr/deepfake/)
 
-**Fiziksel tehditler:** Cihaz ele geçirme, ofis baskını, sınırda inceleme. Detaylı bilgi: [Seyahat ve Sınır →](/seyahat-sinir/)
+**Fiziksel tehditler:** Cihaz ele geçirme, ofis baskını, sınırda inceleme. Detaylı bilgi: [Seyahat ve Sınır →](/tr/seyahat-sinir/)
 
 {{< alert level="critical" >}}
 Yaygın bir saldırı deseni: saldırgan önce bir ekip üyesinin hesabını çalar. Rehberi tarayarak bağlantı ağını keşfeder. Ardından çaldığı hesap üzerinden diğer ekip üyelerine mesaj atar. Zincirleme sızma böyle başlar.
@@ -90,13 +90,13 @@ Ekip üyesi olarak görevin sadece kendini değil, kamu görevlisini de korumakt
 3. **Şüpheli durumu hemen bildir:** Oltalama (phishing) mesajı aldıysan, telefonunda anormal davranış fark ettiysen, güvenlik danışmanına derhal haber ver.
 4. **Görevin bitince bağlantıyı kes:** İşten ayrıldığında, kampanya bittiğinde veya görevin sona erdiğinde tüm erişimlerini kapat. Hesapların açık kalırsa senden sonra sızdırılabilir.
 
-Detaylı bilgi: [Özel Kalem ve Ekip Güvenliği →](/yakin-calisma-ekibi/)
+Detaylı bilgi: [Özel Kalem ve Ekip Güvenliği →](/tr/yakin-calisma-ekibi/)
 
 ## Kampanya Operasyonel Güvenliği (OpSec)
 
 ### Kozmik Oda Kuralı
 
-En hassas strateji konuşmalarını yaparken tüm elektronik cihazları odadan çıkar. Telefonlar, akıllı saatler, dizüstü bilgisayarlar: hepsi potansiyel bir dinleme cihazıdır. Çift telefon sistemi kullanıyorsan hassas toplantılara iş telefonunu bile sokma. Detaylı bilgi: [Çift Telefon Sistemi →](/cift-telefon/)
+En hassas strateji konuşmalarını yaparken tüm elektronik cihazları odadan çıkar. Telefonlar, akıllı saatler, dizüstü bilgisayarlar: hepsi potansiyel bir dinleme cihazıdır. Çift telefon sistemi kullanıyorsan hassas toplantılara iş telefonunu bile sokma. Detaylı bilgi: [Çift Telefon Sistemi →](/tr/cift-telefon/)
 
 {{< alert level="tip" >}}
 Kozmik oda kuralını test et: bir toplantı öncesi ekip üyelerinin telefonlarını bir kasaya koydur. "Acil gelebilir" diyen kişiler, kuralın en çok uygulanması gerekenlerdir.
@@ -105,13 +105,13 @@ Kozmik oda kuralını test et: bir toplantı öncesi ekip üyelerinin telefonlar
 ### Strateji Sırrı Yönetimi
 
 - Kampanya stratejisi, anket sonuçları, bütçe bilgisi gibi hassas belgeleri asla kişisel cihazlarda veya bulut depolamada saklama.
-- Hassas belgeler için şifreli harici disk kullan. Disk şifreleme: [Cihaz Güvenliği →](/cihaz-guvenligi/)
+- Hassas belgeler için şifreli harici disk kullan. Disk şifreleme: [Cihaz Güvenliği →](/tr/cihaz-guvenligi/)
 - Seçmen verilerini içeren dosyaları şifrele ve erişimi rol bazlı sınırla.
-- Kampanya içi iletişimde Signal kullan, kaybolan mesajları aktif et. Detaylı bilgi: [Güvenli Mesajlaşma →](/mesajlasma/)
+- Kampanya içi iletişimde Signal kullan, kaybolan mesajları aktif et. Detaylı bilgi: [Güvenli Mesajlaşma →](/tr/mesajlasma/)
 
 ### Ekip Güvenliği
 
-Ekibin güçlü ama aynı zamanda savunmasız. Bir danışmanın telefonu ele geçirildiğinde stratejinin bir kısmı tehlikeye girer. Detaylı bilgi: [Özel Kalem ve Ekip Güvenliği →](/yakin-calisma-ekibi/)
+Ekibin güçlü ama aynı zamanda savunmasız. Bir danışmanın telefonu ele geçirildiğinde stratejinin bir kısmı tehlikeye girer. Detaylı bilgi: [Özel Kalem ve Ekip Güvenliği →](/tr/yakin-calisma-ekibi/)
 
 {{< dodont >}}
 + Hassas toplantılara telefonsuz gir, kozmik oda kuralını uygula
@@ -134,7 +134,7 @@ Deepfake teknolojisi, bir kamu görevlisinin ağzından hiç söylemediği sözl
 3. Teknik analiz iste (gölge, göz kırpma, ses frekansı analizi).
 4. Hukuki süreç başlat.
 
-Detaylı bilgi: [Derin Sahte (Deepfake) →](/deepfake/) ve [Yalan Haber ve Dezenformasyon →](/dezenformasyon/)
+Detaylı bilgi: [Derin Sahte (Deepfake) →](/tr/deepfake/) ve [Yalan Haber ve Dezenformasyon →](/tr/dezenformasyon/)
 
 ## Kriz İletişim Planı
 
@@ -145,7 +145,7 @@ Bir bilgi sızıntısı, şantaj girişimi veya deepfake saldırısı anında pa
 3. **Önceden hazır açıklama metni:** "Hesabımız hedef alınmıştır, gerekli hukuki ve teknik önlemler alınmaktadır" gibi hazır şablonlar.
 4. **Kriz sonrası analiz:** Ne oldu, nasıl oldu, nasıl önlenebilirdi?
 
-Detaylı bilgi: [Kriz Karar Ağacı →](/kriz/), [Hesap Çalındığında →](/hesap-calma/), [Şantaj Durumunda →](/tehdit-santaj/)
+Detaylı bilgi: [Kriz Karar Ağacı →](/tr/kriz/), [Hesap Çalındığında →](/tr/hesap-calma/), [Şantaj Durumunda →](/tr/tehdit-santaj/)
 
 ## Şantaj ve Kaset Kumpasından Korunma
 
@@ -160,7 +160,7 @@ Detaylı bilgi: [Kriz Karar Ağacı →](/kriz/), [Hesap Çalındığında →](
 4. Platforma ve savcılığa bildir, hukuki destek al. Mahrem görüntü varsa StopNCII.org'u kullan (görüntüdeki kişi 18 yaşından küçükse Take It Down).
 5. Dijital güvenlik uzmanına danış.
 
-Detaylı bilgi: [Tehdit ve Şantaj →](/tehdit-santaj/) ve [Şantaj ve Kriz Yönetimi →](/santaj-ve-kriz/)
+Detaylı bilgi: [Tehdit ve Şantaj →](/tr/tehdit-santaj/) ve [Şantaj ve Kriz Yönetimi →](/tr/santaj-ve-kriz/)
 
 ## Saha Ekibi İçin Kurallar
 
@@ -176,32 +176,32 @@ Saha ekibi (miting organizatörü, stant görevlisi, seçim günü koordinatör�
 - Seçim günü sandık sonuçlarını iletirken şifreli kanal kullan. SMS'i ancak diğer kanallar çalışmıyorsa yedek olarak kullan.
 - Kalabalık ortamlarda telefonunu kilitli tut, biyometrik kilit açık olsun.
 
-Detaylı bilgi: [Seçim Günü Sahra Güvenliği →](/secim-gunu/) ve [Cihaz Güvenliği →](/cihaz-guvenligi/)
+Detaylı bilgi: [Seçim Günü Sahra Güvenliği →](/tr/secim-gunu/) ve [Cihaz Güvenliği →](/tr/cihaz-guvenligi/)
 
 ## Başlaman Gereken Bölümler
 
 Tüm bölümler tüm roller için geçerlidir. Kamu görevlileri için kritik öncelik sırası:
 
-1. **[Temel Kavramlar →](/temel-kavramlar/)**: Bilgi güvenliği temelleri
-2. **[Tehdit Modelleme →](/tehdit-modelleme/)**: Kendi tehdit profilini oluştur
-3. **[Cihaz Güvenliği →](/cihaz-guvenligi/)**: Telefon ve bilgisayar temel koruması
-4. **[Sosyal Mühendislik →](/sosyal-muhendislik/)**: En yaygın saldırı tekniği, ekibini tanı
-5. **[Çift Telefon Sistemi →](/cift-telefon/)**: İş ve özel telefon ayrımı, kozmik oda
-6. **[Özel Kalem ve Ekip Güvenliği →](/yakin-calisma-ekibi/)**: Parola devretme yasağı, rol bazlı yetki
-7. **[Güvenli Mesajlaşma →](/mesajlasma/)**: Kampanya içi iletişim kuralları
-8. **[Devlet Düzeyinde Casus Yazılımlar →](/casus-yazilim/)**: Pegasus, Predator
-9. **[Casus Yazılım Teşhis ve Temizlik →](/casus-yazilim-teshisi/)**: Gelişmiş kontrol protokolü
-10. **[Deepfake →](/deepfake/)**: İtibar saldırılarına karşı savunma
-11. **[Şantaj ve Kaset Kumpası →](/tehdit-santaj/)**: Korunma ve kriz anı protokolü
-12. **[Şantaj ve Kriz Yönetimi →](/santaj-ve-kriz/)**: Kriz anında yapılacaklar
-13. **[Aile Güvenliği →](/aile-guvenlik/)**: Ailenin de korunması
-14. **[Seçim Günü Sahra →](/secim-gunu/)**: Saha ekibi için kritik
-15. **[Seyahat ve Sınır →](/seyahat-sinir/)**: Sınırda cihaz koruma
-16. **[Haftalık Kontrol →](/haftalik-kontrol/)**: Düzenli güvenlik taraması
-17. **[Hesap Çalındığında →](/hesap-calma/)**: Acil durum protokolü
+1. **[Temel Kavramlar →](/tr/temel-kavramlar/)**: Bilgi güvenliği temelleri
+2. **[Tehdit Modelleme →](/tr/tehdit-modelleme/)**: Kendi tehdit profilini oluştur
+3. **[Cihaz Güvenliği →](/tr/cihaz-guvenligi/)**: Telefon ve bilgisayar temel koruması
+4. **[Sosyal Mühendislik →](/tr/sosyal-muhendislik/)**: En yaygın saldırı tekniği, ekibini tanı
+5. **[Çift Telefon Sistemi →](/tr/cift-telefon/)**: İş ve özel telefon ayrımı, kozmik oda
+6. **[Özel Kalem ve Ekip Güvenliği →](/tr/yakin-calisma-ekibi/)**: Parola devretme yasağı, rol bazlı yetki
+7. **[Güvenli Mesajlaşma →](/tr/mesajlasma/)**: Kampanya içi iletişim kuralları
+8. **[Devlet Düzeyinde Casus Yazılımlar →](/tr/casus-yazilim/)**: Pegasus, Predator
+9. **[Casus Yazılım Teşhis ve Temizlik →](/tr/casus-yazilim-teshisi/)**: Gelişmiş kontrol protokolü
+10. **[Deepfake →](/tr/deepfake/)**: İtibar saldırılarına karşı savunma
+11. **[Şantaj ve Kaset Kumpası →](/tr/tehdit-santaj/)**: Korunma ve kriz anı protokolü
+12. **[Şantaj ve Kriz Yönetimi →](/tr/santaj-ve-kriz/)**: Kriz anında yapılacaklar
+13. **[Aile Güvenliği →](/tr/aile-guvenlik/)**: Ailenin de korunması
+14. **[Seçim Günü Sahra →](/tr/secim-gunu/)**: Saha ekibi için kritik
+15. **[Seyahat ve Sınır →](/tr/seyahat-sinir/)**: Sınırda cihaz koruma
+16. **[Haftalık Kontrol →](/tr/haftalik-kontrol/)**: Düzenli güvenlik taraması
+17. **[Hesap Çalındığında →](/tr/hesap-calma/)**: Acil durum protokolü
 
 ## İlgili Kaynaklar
 
-- [Kriz Karar Ağacı →](/kriz/): Acil durumda ne yapacağını bilmiyorsan buradan başla
-- [Sözlük →](/sozluk/): Dijital güvenlik terimleri
-- [Güvenlik Eğitimleri →](/egitim/): Bireysel güvenlik için ek kaynaklar
+- [Kriz Karar Ağacı →](/tr/kriz/): Acil durumda ne yapacağını bilmiyorsan buradan başla
+- [Sözlük →](/tr/sozluk/): Dijital güvenlik terimleri
+- [Güvenlik Eğitimleri →](/tr/egitim/): Bireysel güvenlik için ek kaynaklar

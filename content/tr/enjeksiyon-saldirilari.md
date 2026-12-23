@@ -447,7 +447,7 @@ Bir e-ticaret sitesinde ürün yorumları var. Kullanıcılar yorum yazabiliyor.
 
 ## İlgili Bölümler
 
-- [Güvenli Kodlama Temelleri](/guvenli-kodlama-temelleri/)
-- [Kimlik Doğrulama ve Oturum Yönetimi](/kimlik-dogrulama-ve-yetkilendirme/)
-- [Erişim Kontrolü ve API Güvenliği](/erisim-kontrolu-ve-api-guvenligi/)
-- [Tehdit Modelleme Çerçeveleri](/tehdit-modelleme-cerceveleri/)
+- [Güvenli Kodlama Temelleri](/tr/guvenli-kodlama-temelleri/)
+- [Kimlik Doğrulama ve Oturum Yönetimi](/tr/kimlik-dogrulama-ve-yetkilendirme/)
+- [Erişim Kontrolü ve API Güvenliği](/tr/erisim-kontrolu-ve-api-guvenligi/)
+- [Tehdit Modelleme Çerçeveleri](/tr/tehdit-modelleme-cerceveleri/)

@@ -1,6 +1,6 @@
 baseURL = "https://bilgiguvenligi.org/"
 defaultContentLanguage = "tr"
-disableDefaultLanguageRedirect = true
+defaultContentLanguageInSubdir = true
 publishDir = "dist"
 enableRobotsTXT = true
 disableHugoGeneratorInject = true

@@ -32,7 +32,7 @@ Bu felsefe şu varsayımlara dayanır (NIST SP 800-207):
 - **Adaptive / Risk-based:** Olağandışı girişlerde ek faktör sor (yeni lokasyon, yeni saat, yeni cihaz)
 - **Single Sign-On (SSO):** Tek giriş, tüm uygulamalar — ama her uygulamaya geçişte bağlam kontrolü
 - **Directory service:** Azure AD (Entra ID), Okta, Google Workspace
-- **Passwordless:** [Kimlik Doğrulama ve Oturum Yönetimi →](/kimlik-dogrulama-ve-yetkilendirme/) bölümünde detaylı Passkeys/WebAuthn anlattık
+- **Passwordless:** [Kimlik Doğrulama ve Oturum Yönetimi →](/tr/kimlik-dogrulama-ve-yetkilendirme/) bölümünde detaylı Passkeys/WebAuthn anlattık
 
 ### 2. Cihaz (Device / Endpoint)
 
@@ -150,12 +150,12 @@ Zero Trust bir "otel" gibidir: lobi herkese açık ama oda anahtarı herkese far
 
 ## İlgili Bölümler
 
-- [Kimlik Doğrulama ve Oturum Yönetimi →](/kimlik-dogrulama-ve-yetkilendirme/) — MFA, Passkeys, oturum güvenliği
-- [Erişim Kontrolü ve API Güvenliği →](/erisim-kontrolu-ve-api-guvenligi/) — Yetkilendirme, IDOR, RBAC
-- [Tehdit Modelleme Çerçeveleri →](/tehdit-modelleme-cerceveleri/) — STRIDE, PASTA
-- [Shadow IT →](/shadow-it/) — Bilinmeyen uygulamalar, görünürlük
-- [Olay Müdahalesi →](/olay-mudahalesi/) — İhlalde ne yapılır
-- [Bulut Güvenliği →](/bulut-guvenligi/) — Bulutta Zero Trust (AWS/GCP)
+- [Kimlik Doğrulama ve Oturum Yönetimi →](/tr/kimlik-dogrulama-ve-yetkilendirme/) — MFA, Passkeys, oturum güvenliği
+- [Erişim Kontrolü ve API Güvenliği →](/tr/erisim-kontrolu-ve-api-guvenligi/) — Yetkilendirme, IDOR, RBAC
+- [Tehdit Modelleme Çerçeveleri →](/tr/tehdit-modelleme-cerceveleri/) — STRIDE, PASTA
+- [Shadow IT →](/tr/shadow-it/) — Bilinmeyen uygulamalar, görünürlük
+- [Olay Müdahalesi →](/tr/olay-mudahalesi/) — İhlalde ne yapılır
+- [Bulut Güvenliği →](/tr/bulut-guvenligi/) — Bulutta Zero Trust (AWS/GCP)
 
 {{< accordion question="Zero Trust'a geçiş ne kadar sürer?" id="zt-sure" >}}
 Tam Zero Trust olgunluğu tipik olarak 3-5 yıl alır. Genelde yol haritası: Yıl 1: SSO+MFA+cihaz envanteri. Yıl 2: Kritik uygulamalar ZTNA'ya taşınır, mikro-segmentasyon başlar. Yıl 3: Servisler arası mTLS, policy otomasyonu. Yıl 4-5: Tüm ağ, eski VPN kalkar, sürekli izleme. Ama ilk somut kazanımlar (örn. phishing'e karşı MFA) ilk 3-6 ayda gelir.

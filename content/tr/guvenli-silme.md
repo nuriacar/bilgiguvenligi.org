@@ -103,8 +103,8 @@ Telefonu fabrika ayarlarına döndür. Ardından çocuğun için yeni bir hesap 
 
 ## İlgili Bölümler
 
-- [Cihaz Güvenliği](/cihaz-guvenligi/)
-- [Emanet Güvenliği](/emanet-guvenligi/)
-- [Çalıntı veya Kayıp Telefon](/calinti-kayip/)
-- [Yakın Çalışma Ekibi Güvenliği](/yakin-calisma-ekibi/)
-- [Yedekleme ve Veri Kurtarma](/yedekleme-ve-veri-kurtarma/)
+- [Cihaz Güvenliği](/tr/cihaz-guvenligi/)
+- [Emanet Güvenliği](/tr/emanet-guvenligi/)
+- [Çalıntı veya Kayıp Telefon](/tr/calinti-kayip/)
+- [Yakın Çalışma Ekibi Güvenliği](/tr/yakin-calisma-ekibi/)
+- [Yedekleme ve Veri Kurtarma](/tr/yedekleme-ve-veri-kurtarma/)

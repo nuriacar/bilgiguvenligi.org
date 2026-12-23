@@ -59,10 +59,10 @@ Seçim dönemlerinde siyasetçilerin adını kullanarak bağış toplayan, sahte
 
 Rolüne göre tehdit seviyen ve önceliklerin değişir. Bu kılavuzda dört ana rol için ayrıntılı sayfalar var. Kendi rolünü bul ve o sayfadaki tüm rehberi takip et.
 
-- **[Vatandaş İçin Güvenlik](/vatandas/)**: Vatandaş, müşahit, sandık görevlisi, kritik kurum çalışanı
-- **[Kamu Görevlileri İçin Güvenlik](/kamu-gorevlileri/)**: Kamu görevlileri, danışman, saha ekibi, siyasetçi, aday
-- **[Gazeteciler İçin Güvenlik](/gazeteciler/)**: Gazeteci, iletişimci
-- **[Kurumsal Güvenlik](/kurumsal/)**: BT yöneticisi, sistem uzmanı, KVKK sorumlusu, karar verici
+- **[Vatandaş İçin Güvenlik](/tr/vatandas/)**: Vatandaş, müşahit, sandık görevlisi, kritik kurum çalışanı
+- **[Kamu Görevlileri İçin Güvenlik](/tr/kamu-gorevlileri/)**: Kamu görevlileri, danışman, saha ekibi, siyasetçi, aday
+- **[Gazeteciler İçin Güvenlik](/tr/gazeteciler/)**: Gazeteci, iletişimci
+- **[Kurumsal Güvenlik](/tr/kurumsal/)**: BT yöneticisi, sistem uzmanı, KVKK sorumlusu, karar verici
 
 Her sayfada rolüne özgü tehditler, korunma yöntemleri ve adım adım rehberler bulacaksın. Temel bilgiler (parola, cihaz, mesajlaşma, kriz müdahalesi gibi) tüm roller için ortaktır ve bu kılavuzun ana bölümlerinde ayrıntılı olarak anlatılır.
 
@@ -250,7 +250,7 @@ Seçim kampanyanının en kritik haftasındasın. Özel telefonuna sıfır tıkl
 {{< /scenario >}}
 
 {{< scenario label="Senaryo: Gazeteci" >}}
-Seçim haberleri için kaynaklarla görüşüyorsun. Kaynaklarının kimliği gizli kalmalı. Ama e-posta hesabın ele geçirilirse tüm kaynak iletişimin açığa çıkar. Signal kullanıyorsun ama bilgisayarında parolasız Excel dosyasında kaynak listesi tutuyorsun. Sızma olursa kaynakların tehlikeye girer. Şifreli depolama, anonim iletişim kanalları ve minimum veri saklama ilkesi kaynak korumasının temelidir. Detaylı gazeteci güvenlik rehberi için: [Gazeteciler İçin Güvenlik →](/gazeteciler/)
+Seçim haberleri için kaynaklarla görüşüyorsun. Kaynaklarının kimliği gizli kalmalı. Ama e-posta hesabın ele geçirilirse tüm kaynak iletişimin açığa çıkar. Signal kullanıyorsun ama bilgisayarında parolasız Excel dosyasında kaynak listesi tutuyorsun. Sızma olursa kaynakların tehlikeye girer. Şifreli depolama, anonim iletişim kanalları ve minimum veri saklama ilkesi kaynak korumasının temelidir. Detaylı gazeteci güvenlik rehberi için: [Gazeteciler İçin Güvenlik →](/tr/gazeteciler/)
 {{< /scenario >}}
 
 Tehdit modelleme, tek seferlik bir işlem değildir. Seçim süreci ilerledikçe tehditler de değişir. Modelini haftada bir gözden geçir, yeni gelişmelere göre güncelle. Hazırlıklı olmak, korkmak demek değildir. Bilinçli olmak, güvenli olmak demektir.
@@ -269,9 +269,9 @@ Tehdit modelleme, tek seferlik bir işlem değildir. Seçim süreci ilerledikçe
 
 ## İlgili Bölümler
 
-- [Temel Kavramlar](/temel-kavramlar/)
-- [Casus Yazılım](/casus-yazilim/)
-- [Yasal Haklar](/yasal-haklar/)
-- [Yedekleme ve Veri Kurtarma](/yedekleme-ve-veri-kurtarma/)
-- [Tehdit Modelleme Çerçeveleri](/tehdit-modelleme-cerceveleri/)
-- [STRIDE ve PASTA](/stride-ve-pasta/)
+- [Temel Kavramlar](/tr/temel-kavramlar/)
+- [Casus Yazılım](/tr/casus-yazilim/)
+- [Yasal Haklar](/tr/yasal-haklar/)
+- [Yedekleme ve Veri Kurtarma](/tr/yedekleme-ve-veri-kurtarma/)
+- [Tehdit Modelleme Çerçeveleri](/tr/tehdit-modelleme-cerceveleri/)
+- [STRIDE ve PASTA](/tr/stride-ve-pasta/)

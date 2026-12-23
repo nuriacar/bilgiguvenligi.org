@@ -209,7 +209,7 @@ Bu bulgular GitLab/Jira ticket'ına çevrilip düzeltilmeli. CSPM sadece bulur, 
 
 Bulut için yeniden düşün:
 
-- **Zero Trust (Sıfır Güven):** Bulutta "iç ağ" kavramı silinir. [Zero Trust Mimarisi →](/zero-trust-mimarisi/) bölümüne bak.
+- **Zero Trust (Sıfır Güven):** Bulutta "iç ağ" kavramı silinir. [Zero Trust Mimarisi →](/tr/zero-trust-mimarisi/) bölümüne bak.
 - **Service mesh:** Servisler arası mTLS, observability (Istio, Linkerd, Consul)
 - **Secret manager:** AWS Secrets Manager, GCP Secret Manager, Azure Key Vault. Environment variable, koda yazmaktan iyidir ama süreç listesi ve loglardan sızabilir; bulutta secret manager'ı tercih et
 - **VPC (Sanal Özel Bulut, İng. Virtual Private Cloud) ve private subnet:** Database'ler private subnet'te, sadece uygulama subnet'i ulaşır
@@ -240,12 +240,12 @@ Bulut bir "otel zinciri" gibidir. Otelin fiziksel güvenliğini (bina, kapıcı,
 
 ## İlgili Bölümler
 
-- [Diğer Kritik Web Zafiyetleri →](/diger-web-zafiyetleri/) — SSRF, misconfig
-- [Erişim Kontrolü ve API Güvenliği →](/erisim-kontrolu-ve-api-guvenligi/) — Yetkilendirme, RBAC
-- [Zero Trust Mimarisi →](/zero-trust-mimarisi/) — Bulutta Zero Trust
-- [Kriptografi ve Secret Yönetimi →](/kriptografi-ve-secret-yonetimi/) — KMS, Secret Manager
-- [Güvenlik Testi ve DevSecOps →](/guvenlik-testi-ve-devsecops/) — IaC scan, container scan
-- [Tedarik Zinciri Güvenliği →](/tedarik-zinciri-guvenligi/) — SBOM, dependency
+- [Diğer Kritik Web Zafiyetleri →](/tr/diger-web-zafiyetleri/) — SSRF, misconfig
+- [Erişim Kontrolü ve API Güvenliği →](/tr/erisim-kontrolu-ve-api-guvenligi/) — Yetkilendirme, RBAC
+- [Zero Trust Mimarisi →](/tr/zero-trust-mimarisi/) — Bulutta Zero Trust
+- [Kriptografi ve Secret Yönetimi →](/tr/kriptografi-ve-secret-yonetimi/) — KMS, Secret Manager
+- [Güvenlik Testi ve DevSecOps →](/tr/guvenlik-testi-ve-devsecops/) — IaC scan, container scan
+- [Tedarik Zinciri Güvenliği →](/tr/tedarik-zinciri-guvenligi/) — SBOM, dependency
 
 {{< accordion question="AWS root hesabı hiç kullanmayacak mıyım?" id="cloud-root" >}}
 Root sadece onun yapabildiği birkaç iş için gerekir: hesabı kapatmak, root e-postasını veya parolasını değiştirmek, tek yönetici kendi yetkisini sildiğinde IAM iznini geri vermek, herkesi reddeden bir S3 bucket policy'sini kurtarmak. Tam liste AWS belgelerindedir. Root'un MFA'sı hardware (YubiKey) olmalı, parolası uzun ve rastgele olmalı, parola yöneticisinde (password manager) saklanmalı. Root'a ait access key olmasın (long-lived). Günlük işler için "admin role" + MFA + STS session kullan.

@@ -75,7 +75,7 @@ Bilinmeyen bir kaynaktan gelen dosyayı asla indirme ve açma. "Ücretsiz", "Bed
 
 ## 25.5 Temizlik: Kötü Amaçlı Yazılımdan Kurtulma
 
-Bu adımlar sıradan zararlı yazılımlar içindir. Hedef alındığını düşünüyorsan (gazeteci, siyasetçi, aktivist gibi) hiçbir şeyi silme, önce [Casus Yazılım Teşhis ve Temizlik](/casus-yazilim-teshisi/) bölümündeki protokolü uygula.
+Bu adımlar sıradan zararlı yazılımlar içindir. Hedef alındığını düşünüyorsan (gazeteci, siyasetçi, aktivist gibi) hiçbir şeyi silme, önce [Casus Yazılım Teşhis ve Temizlik](/tr/casus-yazilim-teshisi/) bölümündeki protokolü uygula.
 
 - **Adım 1 - İnterneti kes:** Telefonunun veya bilgisayarının İnternet bağlantısını kes. Böylece veri sızıntısı durur.
 - **Adım 2 - Güvenli mod:** Bilgisayarı güvenli modda aç (Windows: Shift'e basılı tutup "Yeniden başlat"a tıkla. Intel Mac: açılışta Shift'e basılı tut. Apple silikonlu Mac: güç düğmesini basılı tut, diski seç, Shift ile "Güvenli Modda Sürdür"e tıkla). Böylece çoğu kötü amaçlı yazılım çalışmaz.
@@ -102,7 +102,7 @@ Salı sabahı ofise geldin. Tüm bilgisayarlar açık ama hiçbiri çalışmıyo
 {{< /scenario >}}
 
 {{< accordion question="Telefonuma virüs bulaştı, ne yapayım?" id="phone-virus" >}}
-Önce panik yapma. Telefonda gerçek virüs nadirdir (iPhone'da neredeyse yoktur, Android'de Google Play dışından uygulama yüklediysen olası). Adımlar: 1) Şüpheli uygulamanın ekran görüntüsünü al, sonra uygulamayı sil. 2) Android'de Google Play Koruması ile tara, telefonu güncelle. 3) Tüm parolaları başka bir cihazdan değiştir. 4) Sorun devam ederse fabrika ayarlarına dön (eski yedekten yalnızca fotoğraf ve belgeleri al). Hedef alındığını düşünüyorsan hiçbir şeyi silmeden [Casus Yazılım Teşhis ve Temizlik](/casus-yazilim-teshisi/) bölümüne geç.
+Önce panik yapma. Telefonda gerçek virüs nadirdir (iPhone'da neredeyse yoktur, Android'de Google Play dışından uygulama yüklediysen olası). Adımlar: 1) Şüpheli uygulamanın ekran görüntüsünü al, sonra uygulamayı sil. 2) Android'de Google Play Koruması ile tara, telefonu güncelle. 3) Tüm parolaları başka bir cihazdan değiştir. 4) Sorun devam ederse fabrika ayarlarına dön (eski yedekten yalnızca fotoğraf ve belgeleri al). Hedef alındığını düşünüyorsan hiçbir şeyi silmeden [Casus Yazılım Teşhis ve Temizlik](/tr/casus-yazilim-teshisi/) bölümüne geç.
 {{< /accordion >}}
 
 {{< accordion question="Antivirüs programları virüs buldu diyor, inanalım mı?" id="fake-antivirus" >}}
@@ -125,9 +125,9 @@ Hayır. Ödeme yapman dosyalarının açılacağını garanti etmez. Saldırgan 
 
 ## İlgili Bölümler
 
-- [Casus Yazılım](/casus-yazilim/)
-- [Casus Yazılım Teşhis ve Temizlik](/casus-yazilim-teshisi/)
-- [Cihaz Güvenliği](/cihaz-guvenligi/)
-- [Hesap Çalındığında Acil Protokol](/hesap-calma/)
-- [Haftalık Kontrol Listesi](/haftalik-kontrol/)
-- [Yedekleme ve Veri Kurtarma](/yedekleme-ve-veri-kurtarma/)
+- [Casus Yazılım](/tr/casus-yazilim/)
+- [Casus Yazılım Teşhis ve Temizlik](/tr/casus-yazilim-teshisi/)
+- [Cihaz Güvenliği](/tr/cihaz-guvenligi/)
+- [Hesap Çalındığında Acil Protokol](/tr/hesap-calma/)
+- [Haftalık Kontrol Listesi](/tr/haftalik-kontrol/)
+- [Yedekleme ve Veri Kurtarma](/tr/yedekleme-ve-veri-kurtarma/)

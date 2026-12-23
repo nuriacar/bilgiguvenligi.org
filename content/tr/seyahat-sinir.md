@@ -79,7 +79,7 @@ Siyasetçinin aracında dahili kamera veya mikrofon varsa bunun kontrolü siyase
 
 **Araç güvenliği kuralları:**
 
-- Şoförün telefonu da ekibin bir parçası olarak korunur ([Yakın Çalışma Ekibi Güvenliği](/yakin-calisma-ekibi/))
+- Şoförün telefonu da ekibin bir parçası olarak korunur ([Yakın Çalışma Ekibi Güvenliği](/tr/yakin-calisma-ekibi/))
 - Taksi veya araç kiralamada unutulan cihaz riskine karşı telefonu her inerken kontrol et
 - Araçta hassas konuşma yapma, kameranın ve mikrofonun kayıt yaptığını unutma
 - Araç kiralarken GPS geçmişini sil, önceki kullanıcının verileri kalabilir
@@ -151,9 +151,9 @@ Sınırda telefonuna el konulduğunda üç tür risk vardır:
 
 ## İlgili Bölümler
 
-- [Casus Yazılım](/casus-yazilim/)
-- [Çalıntı veya Kayıp Telefon](/calinti-kayip/)
-- [Kriz Karar Ağacı](/kriz/)
-- [Cihaz Güvenliği](/cihaz-guvenligi/)
-- [Çift Telefon Sistemi](/cift-telefon/)
-- [Ağ, Wi-Fi ve Akıllı Cihaz Güvenliği](/ag-ve-wifi-guvenligi/)
+- [Casus Yazılım](/tr/casus-yazilim/)
+- [Çalıntı veya Kayıp Telefon](/tr/calinti-kayip/)
+- [Kriz Karar Ağacı](/tr/kriz/)
+- [Cihaz Güvenliği](/tr/cihaz-guvenligi/)
+- [Çift Telefon Sistemi](/tr/cift-telefon/)
+- [Ağ, Wi-Fi ve Akıllı Cihaz Güvenliği](/tr/ag-ve-wifi-guvenligi/)

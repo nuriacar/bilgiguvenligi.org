@@ -528,11 +528,11 @@ Mevcut parola sisteminize Passkey'i ek seçenek olarak sunun. Kullanıcı kendis
 
 **Kurumsal geçiş:**
 
-Zero Trust mimarisinde Passkeys çok değerli: MFA + phishing-proof + user-friendly. [Zero Trust Mimarisi →](/zero-trust-mimarisi/) bölümünde Passkeys'i "identity" sütunu olarak konumlandırdık.
+Zero Trust mimarisinde Passkeys çok değerli: MFA + phishing-proof + user-friendly. [Zero Trust Mimarisi →](/tr/zero-trust-mimarisi/) bölümünde Passkeys'i "identity" sütunu olarak konumlandırdık.
 
 ## İlgili Bölümler
 
-- [Hesap ve Parola Güvenliği](/hesap-parola/)
-- [Güvenli Kodlama Temelleri](/guvenli-kodlama-temelleri/)
-- [Enjeksiyon Saldırıları ve Savunma](/enjeksiyon-saldirilari/)
-- [Erişim Kontrolü ve API Güvenliği](/erisim-kontrolu-ve-api-guvenligi/)
+- [Hesap ve Parola Güvenliği](/tr/hesap-parola/)
+- [Güvenli Kodlama Temelleri](/tr/guvenli-kodlama-temelleri/)
+- [Enjeksiyon Saldırıları ve Savunma](/tr/enjeksiyon-saldirilari/)
+- [Erişim Kontrolü ve API Güvenliği](/tr/erisim-kontrolu-ve-api-guvenligi/)

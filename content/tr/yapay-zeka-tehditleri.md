@@ -56,14 +56,14 @@ Hepsi veri sızıntısıdır. AI araçlarının gizlilik politikalarını okumad
 
 ## 15.3 Deepfake ve İçerik Üretimi
 
-[Derin Sahte (Deepfake) →](/deepfake/) bölümünde video deepfake'leri detaylı işledik. Burada AI ile üretilmiş diğer içeriklere odaklanıyoruz:
+[Derin Sahte (Deepfake) →](/tr/deepfake/) bölümünde video deepfake'leri detaylı işledik. Burada AI ile üretilmiş diğer içeriklere odaklanıyoruz:
 
 - **AI üretilmiş fotoğraf:** Profil fotoğrafı olarak kullanılan sahte yüzler, sahte kimlik belgeleri
 - **AI üretilmiş makale:** SEO amaçlı sahte içerik çiftlikleri, dezenformasyon (disinformation)
 - **AI üretilmiş ses kaydı:** "Kanıt" olarak sunulan sahte telefon görüşmesi kayıtları
 - **AI üretilmiş yorum:** Ürün/hizmet değerlendirmelerini manipüle eden binlerce sahte yorum
 
-[Dezenformasyon →](/dezenformasyon/) ve [Bilgi Savaşı →](/bilgi-savasi/) bölümlerinde bu içeriklerin toplumsal etkisi var.
+[Dezenformasyon →](/tr/dezenformasyon/) ve [Bilgi Savaşı →](/tr/bilgi-savasi/) bölümlerinde bu içeriklerin toplumsal etkisi var.
 
 ## 15.4 Savunma Stratejileri
 
@@ -98,12 +98,12 @@ Ama fabrikanın bir zayıf noktası var: senin başka bir kanaldan yaptığın d
 
 ## İlgili Bölümler
 
-- [Derin Sahte (Deepfake) →](/deepfake/) — AI ile üretilen videolar
-- [Sosyal Mühendislik →](/sosyal-muhendislik/) — İnsan psikolojisi sömürüsü
-- [Çevrimiçi Dolandırıcılık →](/cevrimici-dolandiricilik/) — Dolandırıcılık senaryoları
-- [Bilgi Savaşı →](/bilgi-savasi/) — AI ile üretilmiş dezenformasyon
-- [Dezenformasyon →](/dezenformasyon/) — Sahte içerik tespiti
-- [LLM ve AI Güvenliği →](/llm-ve-ai-guvenligi/) — Geliştiriciler için prompt injection
+- [Derin Sahte (Deepfake) →](/tr/deepfake/) — AI ile üretilen videolar
+- [Sosyal Mühendislik →](/tr/sosyal-muhendislik/) — İnsan psikolojisi sömürüsü
+- [Çevrimiçi Dolandırıcılık →](/tr/cevrimici-dolandiricilik/) — Dolandırıcılık senaryoları
+- [Bilgi Savaşı →](/tr/bilgi-savasi/) — AI ile üretilmiş dezenformasyon
+- [Dezenformasyon →](/tr/dezenformasyon/) — Sahte içerik tespiti
+- [LLM ve AI Güvenliği →](/tr/llm-ve-ai-guvenligi/) — Geliştiriciler için prompt injection
 
 {{< accordion question="AI ile klonlanan sesi nasıl ayırt ederim?" id="ai-ses-ayirt" >}}
 Kulağınla güvenilir biçimde ayırt edemezsin. Güncel araçlar nefesi, duraksamayı ve vurguyu da taklit edebiliyor. Ses doğal geliyorsa bile güvenme. Şüphelenince: (1) Kapat ve kişiyi bildiğin numarasından kendin ara veya yüz yüze doğrula. (2) Sadece ikinizin bildiği bir detayı sor ("geçen hafta ne yemiştik?"). (3) Ailenle önceden bir "güvenli kelime" belirle ve acil para taleplerinde bu kelimeyi sor.
@@ -114,5 +114,5 @@ Genel kural: yayınlayamayacağın bir şeyi AI'a da verme. Kişisel notların, 
 {{< /accordion >}}
 
 {{< accordion question="AI dolandırıcılığına kurban gittim, ne yapmalıyım?" id="ai-dolandiricilik" >}}
-1) Parayı gönderdiğin bankayı hemen ara ve "dolandırıcılık" diyerek işlemi geri almaya çalış (ne kadar erken ararsan şansın o kadar yüksek). 2) Parolanı veya kodunu da paylaştıysan [Hesap Çalındığında Acil Protokol →](/hesap-calma/) bölümündeki adımları izle. 3) Karşı tarafın "kanıt" olarak sunduğu ses/video dosyasını sakla (adli delil). 4) Cumhuriyet Başsavcılığı'na veya en yakın karakola suç duyurusunda bulun ([Siber Suçlarla Mücadele](https://www.egm.gov.tr/siber)). Zararlı bir link varsa ayrıca [USOM](https://www.usom.gov.tr)’a ihbar et. 5) KVKK kapsamında veri sızıntısı olduysa önce veriyi sızdıran kuruma, sonuç alamazsan [Kişisel Verileri Koruma Kurulu'na](https://www.kvkk.gov.tr) başvur.
+1) Parayı gönderdiğin bankayı hemen ara ve "dolandırıcılık" diyerek işlemi geri almaya çalış (ne kadar erken ararsan şansın o kadar yüksek). 2) Parolanı veya kodunu da paylaştıysan [Hesap Çalındığında Acil Protokol →](/tr/hesap-calma/) bölümündeki adımları izle. 3) Karşı tarafın "kanıt" olarak sunduğu ses/video dosyasını sakla (adli delil). 4) Cumhuriyet Başsavcılığı'na veya en yakın karakola suç duyurusunda bulun ([Siber Suçlarla Mücadele](https://www.egm.gov.tr/siber)). Zararlı bir link varsa ayrıca [USOM](https://www.usom.gov.tr)’a ihbar et. 5) KVKK kapsamında veri sızıntısı olduysa önce veriyi sızdıran kuruma, sonuç alamazsan [Kişisel Verileri Koruma Kurulu'na](https://www.kvkk.gov.tr) başvur.
 {{< /accordion >}}

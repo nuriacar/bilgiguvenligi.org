@@ -108,8 +108,8 @@ Yedeklerin aynı bilgisayarda veya sürekli bağlı bir harici diskteyse, evet. 
 
 ## İlgili Bölümler
 
-- [Güvenli Silme ve Cihaz Devri](/guvenli-silme/)
-- [Çalıntı veya Kayıp Telefon](/calinti-kayip/)
-- [Cihaz Güvenliği](/cihaz-guvenligi/)
-- [Haftalık Kontrol Listesi](/haftalik-kontrol/)
-- [Virüs ve Kötü Amaçlı Yazılımlar](/virus-ve-kotu-amacli-yazilimlar/)
+- [Güvenli Silme ve Cihaz Devri](/tr/guvenli-silme/)
+- [Çalıntı veya Kayıp Telefon](/tr/calinti-kayip/)
+- [Cihaz Güvenliği](/tr/cihaz-guvenligi/)
+- [Haftalık Kontrol Listesi](/tr/haftalik-kontrol/)
+- [Virüs ve Kötü Amaçlı Yazılımlar](/tr/virus-ve-kotu-amacli-yazilimlar/)

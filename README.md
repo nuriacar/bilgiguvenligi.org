@@ -6,7 +6,7 @@
 
 ## Ne Yapıyor?
 
-66 bölümlük dijital güvenlik rehberi. Türkçe ve İngilizce ([bilgiguvenligi.org/en/](https://bilgiguvenligi.org/en/)). İngilizcesi birebir çeviri değildir, uluslararası okura göre uyarlanmıştır. İçerik üç eğitim grubuna ayrılır:
+66 bölümlük dijital güvenlik rehberi. Türkçe ([bilgiguvenligi.org/tr/](https://bilgiguvenligi.org/tr/)) ve İngilizce ([bilgiguvenligi.org/en/](https://bilgiguvenligi.org/en/)). Kök adres Türkçe sürüme gider. İngilizcesi birebir çeviri değildir, uluslararası okura göre uyarlanmıştır. İçerik üç eğitim grubuna ayrılır:
 
 - **Herkes İçin Temel Bilgi Güvenliği Farkındalık Eğitimi** (43 bölüm): Temel kavramlardan dijital mirasa, sosyal mühendislikten casus yazılıma, yapay zeka tehditlerinden KVKK'ya kadar günlük hayatın her anında geçerli farkındalık
 - **İT/BT Risk Yönetimi, Tehdit Modelleme ve Shadow IT** (11 bölüm): Kurumsal risk yönetimi, tehdit modelleme çerçeveleri, olay müdahalesi, Zero Trust mimarisi, e-posta altyapı güvenliği ve shadow IT

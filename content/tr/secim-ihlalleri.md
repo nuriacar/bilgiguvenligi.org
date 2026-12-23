@@ -155,8 +155,8 @@ Seçim dönemlerinde kötü niyetli kişiler, hukuki bilgisizliğinden faydalanm
 
 ## İlgili Bölümler
 
-- [Yasal Haklar ve Başvuru Yolları](/yasal-haklar/)
-- [Dezenformasyon](/dezenformasyon/)
-- [Bilgi Savaşı, Algı Operasyonları ve Toplumsal Savunma](/bilgi-savasi/)
-- [Seçim Günü Sahra Güvenliği](/secim-gunu/)
-- [Siber Zorbalık ve Dijital Şiddet](/siber-zorbalik-ve-dijital-siddet/)
+- [Yasal Haklar ve Başvuru Yolları](/tr/yasal-haklar/)
+- [Dezenformasyon](/tr/dezenformasyon/)
+- [Bilgi Savaşı, Algı Operasyonları ve Toplumsal Savunma](/tr/bilgi-savasi/)
+- [Seçim Günü Sahra Güvenliği](/tr/secim-gunu/)
+- [Siber Zorbalık ve Dijital Şiddet](/tr/siber-zorbalik-ve-dijital-siddet/)

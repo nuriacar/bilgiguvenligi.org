@@ -7,7 +7,7 @@ hero: '/img/hero/tehdit-modelleme.webp'
 Tehdit modelleme, bir sistemi diyagramlarla görselleştirerek riskleri nesnelleştirme sürecidir. Risk yönetimini kağıt üzerinde yapar; tehditleri somut hale getirir. Risk yönetiminden farkı şudur: risk yönetimi soyut sayılarla çalışır, tehdit modelleme görsel diyagramlarla.
 
 {{< alert level="info" >}}
-Tehdit modellemenin temelleri (dört soru, tehdit aktörleri, kişisel tehdit profili) için <a href="/tehdit-modelleme/" class="link">Tehdit Modelleme</a> bölümüne bak. Bu bölüm kurumsal çerçevelere odaklanır.
+Tehdit modellemenin temelleri (dört soru, tehdit aktörleri, kişisel tehdit profili) için <a href="/tr/tehdit-modelleme/" class="link">Tehdit Modelleme</a> bölümüne bak. Bu bölüm kurumsal çerçevelere odaklanır.
 {{< /alert >}}
 
 **Özlü kural:** Tehdit modelleme yapmak için pahalı bir araca değil, kağıt ve kaleme ihtiyacın var. Önemli olan disiplin ve süreçtir.
@@ -106,8 +106,8 @@ d. **SDL - PASTA ✓**
 
 ## İlgili Bölümler
 
-- [STRIDE ve PASTA](/stride-ve-pasta/)
-- [Tehdit Modelleme Pratiği](/tehdit-modelleme-pratigi/)
-- [Tehdit Modelleme](/tehdit-modelleme/)
-- [Risk Kategorileri ve Değerlendirme](/risk-kategorileri-ve-degerlendirme/)
-- [Güvenli Kodlama Temelleri](/guvenli-kodlama-temelleri/)
+- [STRIDE ve PASTA](/tr/stride-ve-pasta/)
+- [Tehdit Modelleme Pratiği](/tr/tehdit-modelleme-pratigi/)
+- [Tehdit Modelleme](/tr/tehdit-modelleme/)
+- [Risk Kategorileri ve Değerlendirme](/tr/risk-kategorileri-ve-degerlendirme/)
+- [Güvenli Kodlama Temelleri](/tr/guvenli-kodlama-temelleri/)

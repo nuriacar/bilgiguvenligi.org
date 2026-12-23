@@ -140,7 +140,7 @@ SOAR (Security Orchestration, Automation and Response), tekrarlayan müdahale ad
 
 ## 47.8 Siber Sigorta
 
-[Risk Yanıtları ve İzleme →](/risk-yanitlari-ve-izleme/) bölümünde "risk transferi" altında değinmiştik. IR açısından siber sigorta:
+[Risk Yanıtları ve İzleme →](/tr/risk-yanitlari-ve-izleme/) bölümünde "risk transferi" altında değinmiştik. IR açısından siber sigorta:
 - İhlal sonrası IR maliyetini (uzman ekip, forensik, hukuk) karşılayabilir
 - Poliçe genelde "first-party" (kendi zararın) + "third-party" (başkasının zararı) bölümlerinden oluşur
 - Underwriting süreci mevcut IR planınızı değerlendirir — zayıfsa poliçe pahalı veya yok
@@ -166,11 +166,11 @@ SOAR (Security Orchestration, Automation and Response), tekrarlayan müdahale ad
 
 ## İlgili Bölümler
 
-- [Risk Yanıtları ve İzleme →](/risk-yanitlari-ve-izleme/) — Risk transferi ve Siber Sigorta
-- [Risk Kategorileri ve Değerlendirme →](/risk-kategorileri-ve-degerlendirme/) — Risk değerlendirme
-- [Kriptografi ve Secret Yönetimi →](/kriptografi-ve-secret-yonetimi/) — Şifreleme ve anahtar yönetimi
-- [Güvenlik Testi ve DevSecOps →](/guvenlik-testi-ve-devsecops/) — Önleyici güvenlik
-- [Kurumsal Kontrol Kartları →](/kurumsal-kontrol-kartlari/)
+- [Risk Yanıtları ve İzleme →](/tr/risk-yanitlari-ve-izleme/) — Risk transferi ve Siber Sigorta
+- [Risk Kategorileri ve Değerlendirme →](/tr/risk-kategorileri-ve-degerlendirme/) — Risk değerlendirme
+- [Kriptografi ve Secret Yönetimi →](/tr/kriptografi-ve-secret-yonetimi/) — Şifreleme ve anahtar yönetimi
+- [Güvenlik Testi ve DevSecOps →](/tr/guvenlik-testi-ve-devsecops/) — Önleyici güvenlik
+- [Kurumsal Kontrol Kartları →](/tr/kurumsal-kontrol-kartlari/)
 
 {{< accordion question="Fidye yazılımına yakalandık, fidyeyi ödemeli miyiz?" id="ir-fidye" >}}
 Ödeme son çaredir, çünkü: (1) Veriyi geri alacağınız garanti değil. (2) İkinci şantaj ("double extortion") gelebilir. (3) Ödeme suçu teşvik eder ve bazı ülkelerde yasadışı olabilir. (4) OFAC (ABD Hazinesi yaptırım dairesi, İng. Office of Foreign Assets Control) yaptırım listesindeki gruplara ödeme ABD'de suç. Önce: çevrimdışı yedek kontrolü, forensik analiz, özel kurtarma araçları (NoMoreRansom.org), IR firmasıyla görüşme. Şirket iflas riski altındaysa ve son çareyse, uzman müzakereciyle çalış.

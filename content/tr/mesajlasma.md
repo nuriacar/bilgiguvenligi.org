@@ -48,7 +48,7 @@ Bu kadar mı kolay? Evet. Her gün binlerce kişi bu bir saniyelik tereddütü a
 
 ## 9.5 Sosyal Mühendislik ve Telefonla Dolandırıcılık
 
-Bu bölümdeki saldırı türlerinin detaylı analizi ve korunma yöntemleri için [Sosyal Mühendislik](/sosyal-muhendislik/) sayfasına bak.
+Bu bölümdeki saldırı türlerinin detaylı analizi ve korunma yöntemleri için [Sosyal Mühendislik](/tr/sosyal-muhendislik/) sayfasına bak.
 
 - **Senaryo 1:** Arayan kişi kendini "Bankadan arıyorum", "E-Devlet'ten arıyorum", "Savcılıktan arıyorum" veya "Polisten arıyorum" diye tanıtır. Parolanı, kodunu veya kişisel bilgini ister.
 - **Senaryo 2:** "Oğlun/kızın hastanede, hemen para gönder" veya "Mahkemen var, ödeme yapmazsan..." şeklinde panik yaratan aramalar.
@@ -197,7 +197,7 @@ Tor, Tails ve ProtonMail gibi araçlar günlük kullanım için değil, özel du
 
 ## İlgili Bölümler
 
-- [Güvenli Veri ve Dosya Paylaşımı](/veri-paylasimi/)
-- [Cihaz Güvenliği](/cihaz-guvenligi/)
-- [Hesap ve Parola Güvenliği](/hesap-parola/)
-- [Çift Telefon Sistemi](/cift-telefon/)
+- [Güvenli Veri ve Dosya Paylaşımı](/tr/veri-paylasimi/)
+- [Cihaz Güvenliği](/tr/cihaz-guvenligi/)
+- [Hesap ve Parola Güvenliği](/tr/hesap-parola/)
+- [Çift Telefon Sistemi](/tr/cift-telefon/)

@@ -33,7 +33,7 @@ Dijital tehditler sabit kalmaz. Her hafta yeni bir güvenlik açığı keşfedil
 - Ayarlar > Erişilebilirlik
 - Senin yüklemediğin veya şüpheli görünen hiçbir uygulama "Açık" olmamalı.
 - Tanımadığın sıradan bir uygulamaysa: ekran görüntüsünü al, iznini kapat, uygulamayı sil.
-- Hedefli bir casus yazılımdan şüpheleniyorsan silme: kanıt kaybolur. Temiz bir cihazdan uzmana ulaş. (bkz. [Casus Yazılım Teşhis ve Temizlik](/casus-yazilim-teshisi/))
+- Hedefli bir casus yazılımdan şüpheleniyorsan silme: kanıt kaybolur. Temiz bir cihazdan uzmana ulaş. (bkz. [Casus Yazılım Teşhis ve Temizlik](/tr/casus-yazilim-teshisi/))
 - Telefonunu yakının (eş, partner) takip ediyor olabilirse, uygulamayı kaldırmak onu uyarabilir. Önce kendi güvenliğini planla.
 
 ## 16.3 Bilinmeyen Profiller (iPhone)
@@ -116,7 +116,7 @@ Cuma akşamı geldin. Hafta yorgunsun, kanepede dizi izlemek istiyorsun. Ama tel
 
 ## İlgili Bölümler
 
-- [Casus Yazılım](/casus-yazilim/)
-- [Cihaz Güvenliği](/cihaz-guvenligi/)
-- [Casus Yazılım Teşhisi](/casus-yazilim-teshisi/)
-- [Hesap ve Parola](/hesap-parola/)
+- [Casus Yazılım](/tr/casus-yazilim/)
+- [Cihaz Güvenliği](/tr/cihaz-guvenligi/)
+- [Casus Yazılım Teşhisi](/tr/casus-yazilim-teshisi/)
+- [Hesap ve Parola](/tr/hesap-parola/)

@@ -143,7 +143,7 @@ Emekli bir mühendis olan Mehmet Bey, 2018'de 10.000 dolarlık Bitcoin alır. 20
 
 ## İlgili Bölümler
 
-- [Yasal Haklar ve Başvuru Yolları](/yasal-haklar/)
-- [Hesap ve Parola Güvenliği](/hesap-parola/)
-- [Güvenli Ödeme ve Alışveriş](/guvenli-odeme/)
-- [Yedekleme ve Veri Kurtarma](/yedekleme-ve-veri-kurtarma/)
+- [Yasal Haklar ve Başvuru Yolları](/tr/yasal-haklar/)
+- [Hesap ve Parola Güvenliği](/tr/hesap-parola/)
+- [Güvenli Ödeme ve Alışveriş](/tr/guvenli-odeme/)
+- [Yedekleme ve Veri Kurtarma](/tr/yedekleme-ve-veri-kurtarma/)

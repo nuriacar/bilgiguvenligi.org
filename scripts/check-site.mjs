@@ -47,6 +47,11 @@ for (const [url, { html }] of pages) {
     const turkish = text.match(/.{0,20}(?<![\p{L}'’;])(ve|için|bir|değil|veya|bunu|şifre|parola|güvenlik|hesap)(?![\p{L}]).{0,20}/iu);
     if (turkish) fail(`çevrilmemiş metin "${turkish[0].trim()}"`);
   }
+  if (url.startsWith('/tr/')) {
+    for (const [, href] of main.matchAll(/<a\s[^>]*href="(\/[^"]*)"/g)) {
+      if (!href.startsWith('/tr/')) fail(`Türkçe sayfadan /tr/ dışına bağlantı ${href}`);
+    }
+  }
   if (/\*\*/.test(text)) fail('işlenmemiş ** işareti');
   if (/\|\s*:?-{3,}/.test(text)) fail('tabloya dönüşmemiş | satırı');
   const foreign = text.match(/.{0,20}[\u3040-\u9fff\uac00-\ud7af].{0,20}/);
@@ -54,6 +59,12 @@ for (const [url, { html }] of pages) {
   // Eski bir toplu değiştirmenin "-siz" ekini bozduğu sözcükler
   const damaged = text.match(/(yetki|belir|benzer|haber|ücret|gerek|egzer)sen(?![a-zçğıöşü])/i);
   if (damaged) fail(`bozuk sözcük "${damaged[0]}"`);
+}
+
+// _redirects hedefleri gerçekten var mı?
+for (const line of readFileSync(join(root, '_redirects'), 'utf8').split('\n')) {
+  const [from, to] = line.trim().split(/\s+/);
+  if (from?.startsWith('/') && !pages.has(to)) errors.push(`_redirects: hedefi olmayan yönlendirme ${from} ${to}`);
 }
 
 if (errors.length) {

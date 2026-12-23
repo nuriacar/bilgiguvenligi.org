@@ -176,7 +176,7 @@ Dijital deliller, savcılık sürecinin temelini oluşturur. Doğru toplanan del
 
 ### Adım Adım Kanıt Toplama
 
-1. **Ekran görüntüleri al:** Gelen mesajların ekran görüntüsünü al. Tarih, saat, gönderen numara veya profil görünsün. Tam ekran görünümü tercih et. Görüntüleri orijinal formatında (PNG) sakla. Mahrem görüntüdeki kişi 18 yaşından küçükse görüntüyü kopyalama ([çocuk mağdur için adımlar](/santaj-ve-kriz/#cocuk-magdur)).
+1. **Ekran görüntüleri al:** Gelen mesajların ekran görüntüsünü al. Tarih, saat, gönderen numara veya profil görünsün. Tam ekran görünümü tercih et. Görüntüleri orijinal formatında (PNG) sakla. Mahrem görüntüdeki kişi 18 yaşından küçükse görüntüyü kopyalama ([çocuk mağdur için adımlar](/tr/santaj-ve-kriz/#cocuk-magdur)).
 
 2. **E-posta başlıklarını koru:** Şüpheli e-postaları silme. E-postanın kaynak kodunu göster seçeneğiyle orijinal başlıkları kaydet. Başlıklarda sunucu bilgileri, bazen de gönderenin IP adresi bulunur. Bu bilgiler savcılık için kritiktir.
 
@@ -279,8 +279,8 @@ Gazeteciler için en kritik yasal konulardan biri kaynaklarının gizliliğidir.
 
 ## İlgili Bölümler
 
-- [Hesap Çalındığında Acil Protokol](/hesap-calma/) hesap kurtarma adımları için
-- [Tehdit ve Şantaj](/tehdit-santaj/) şantaj tepki protokolü için
-- [Dijital Miras](/dijital-miras/) dijital varlıkların ölüm sonrası yönetimi için
-- [Çalıntı veya Kayıp Telefon](/calinti-kayip/) cihaz kaybında yasal adımlar için
-- [Mesajlaşma Güvenliği](/mesajlasma/) kaynak iletişimi için güvenli mesajlaşma araçları
+- [Hesap Çalındığında Acil Protokol](/tr/hesap-calma/) hesap kurtarma adımları için
+- [Tehdit ve Şantaj](/tr/tehdit-santaj/) şantaj tepki protokolü için
+- [Dijital Miras](/tr/dijital-miras/) dijital varlıkların ölüm sonrası yönetimi için
+- [Çalıntı veya Kayıp Telefon](/tr/calinti-kayip/) cihaz kaybında yasal adımlar için
+- [Mesajlaşma Güvenliği](/tr/mesajlasma/) kaynak iletişimi için güvenli mesajlaşma araçları

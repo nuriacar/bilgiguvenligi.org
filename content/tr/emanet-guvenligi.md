@@ -50,12 +50,12 @@ Telefonu tamamen başka birine vereceksen sıfırlama öncesi bu adımları izle
 
 Telefonu geri aldığında ilk kontrol noktaları:
 
-Geri aldığın telefonun güvenilir olduğundan emin olana kadar hassas uygulamalara (banka, e-posta, sosyal medya) girmeyi ertele. Önce tüm kontrolleri tamamla, sonra normal kullanıma dön. Sıradan bir şüphen varsa şüpheli uygulamanın ekran görüntüsünü al, kaldır ve tara; düzelmezse sıfırla. Hedef alındığını düşünüyorsan hiçbir şeyi silme, sıfırlama; [Casus Yazılım Teşhis ve Temizlik](/casus-yazilim-teshisi/) bölümündeki protokolü uygula.
+Geri aldığın telefonun güvenilir olduğundan emin olana kadar hassas uygulamalara (banka, e-posta, sosyal medya) girmeyi ertele. Önce tüm kontrolleri tamamla, sonra normal kullanıma dön. Sıradan bir şüphen varsa şüpheli uygulamanın ekran görüntüsünü al, kaldır ve tara; düzelmezse sıfırla. Hedef alındığını düşünüyorsan hiçbir şeyi silme, sıfırlama; [Casus Yazılım Teşhis ve Temizlik](/tr/casus-yazilim-teshisi/) bölümündeki protokolü uygula.
 
 1. Yeni uygulama kurulmuş mu diye bak: Ayarlar > Uygulamalar listesini tara
 2. Pil kullanımında şüpheli artış var mı: Ayarlar > Pil > Pil kullanımı
 3. Veri kullanımında anomali var mı: Ayarlar > Ağ ve İnternet > Veri kullanımı
-4. Şüpheli bir şey görürsen [Casus Yazılım](/casus-yazilim/) bölümüne git
+4. Şüpheli bir şey görürsen [Casus Yazılım](/tr/casus-yazilim/) bölümüne git
 
 {{< dodont >}}
 + Ekran sabitleme aç, sonra telefonu ver
@@ -67,7 +67,7 @@ Geri aldığın telefonun güvenilir olduğundan emin olana kadar hassas uygulam
 {{< /dodont >}}
 
 {{< scenario label="Senaryo: Tamirciye Veriyorsun" >}}
-Telefonun ekranı bozuldu, tamirciye vereceksin. Önce tüm fotoğraflarını buluta yedekle. Google ve Apple ID'den çıkış yap. SIM kartı çıkar. Fabrika ayarlarına döndür. Tamirciye ver. Geri aldığında ayarlardan yeni uygulama kurulup kurulmadığını kontrol et. Şüpheli bir şey görürsen [Casus Yazılım](/casus-yazilim/)’a bak.
+Telefonun ekranı bozuldu, tamirciye vereceksin. Önce tüm fotoğraflarını buluta yedekle. Google ve Apple ID'den çıkış yap. SIM kartı çıkar. Fabrika ayarlarına döndür. Tamirciye ver. Geri aldığında ayarlardan yeni uygulama kurulup kurulmadığını kontrol et. Şüpheli bir şey görürsen [Casus Yazılım](/tr/casus-yazilim/)’a bak.
 {{< /scenario >}}
 
 ## 18.4 Telefon Tamircisine Verirken
@@ -111,7 +111,7 @@ Telefonun bir süre başkasının elinde kaldıysa (tamir, kargo, devir) şu bel
 
 ## İlgili Bölümler
 
-- [Casus Yazılım](/casus-yazilim/)
-- [Çalıntı veya Kayıp Telefon](/calinti-kayip/)
-- [Cihaz Güvenliği](/cihaz-guvenligi/)
-- [Güvenli Silme ve Cihaz Devri](/guvenli-silme/)
+- [Casus Yazılım](/tr/casus-yazilim/)
+- [Çalıntı veya Kayıp Telefon](/tr/calinti-kayip/)
+- [Cihaz Güvenliği](/tr/cihaz-guvenligi/)
+- [Güvenli Silme ve Cihaz Devri](/tr/guvenli-silme/)

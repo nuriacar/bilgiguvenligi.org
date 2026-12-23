@@ -108,6 +108,6 @@ Seçim dönemine bir hafta kala Twitter/X'te bir hashtag aniden trend topic oluy
 
 ## İlgili Bölümler
 
-- [Dezenformasyon](/dezenformasyon/)
-- [Bilgi Savaşı, Algı Operasyonları ve Toplumsal Savunma](/bilgi-savasi/)
-- [Sosyal Medya Güvenliği](/sosyal-medya/)
+- [Dezenformasyon](/tr/dezenformasyon/)
+- [Bilgi Savaşı, Algı Operasyonları ve Toplumsal Savunma](/tr/bilgi-savasi/)
+- [Sosyal Medya Güvenliği](/tr/sosyal-medya/)

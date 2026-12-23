@@ -123,8 +123,8 @@ Envanter, hangi kişisel verinin nerede, nasıl, ne amaçla işlendiğini göste
 
 ## İlgili Bölümler
 
-- [KVKK: Teknik Tedbirler](/kvkk-teknik-tedbirler/)
-- [Risk Temelleri](/risk-temelleri/)
-- [Yasal Haklar ve Başvuru Yolları](/yasal-haklar/)
-- [Shadow IT](/shadow-it/)
-- [Kurumsal Kontrol Kartları](/kurumsal-kontrol-kartlari/)
+- [KVKK: Teknik Tedbirler](/tr/kvkk-teknik-tedbirler/)
+- [Risk Temelleri](/tr/risk-temelleri/)
+- [Yasal Haklar ve Başvuru Yolları](/tr/yasal-haklar/)
+- [Shadow IT](/tr/shadow-it/)
+- [Kurumsal Kontrol Kartları](/tr/kurumsal-kontrol-kartlari/)

@@ -122,8 +122,8 @@ Sabah uyandın, telefonuna "Instagram'dan çıkış yapıldı" bildirimi geldi. 
 
 ## İlgili Bölümler
 
-- [Yasal Haklar](/yasal-haklar/)
-- [Hesap ve Parola](/hesap-parola/)
-- [Kriz Karar Ağacı](/kriz/)
-- [Sosyal Mühendislik](/sosyal-muhendislik/)
-- [Virüs ve Kötü Amaçlı Yazılımlar](/virus-ve-kotu-amacli-yazilimlar/)
+- [Yasal Haklar](/tr/yasal-haklar/)
+- [Hesap ve Parola](/tr/hesap-parola/)
+- [Kriz Karar Ağacı](/tr/kriz/)
+- [Sosyal Mühendislik](/tr/sosyal-muhendislik/)
+- [Virüs ve Kötü Amaçlı Yazılımlar](/tr/virus-ve-kotu-amacli-yazilimlar/)

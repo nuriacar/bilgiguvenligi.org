@@ -4,9 +4,9 @@ description: "SSRF, mass assignment, insecure deserialization, security misconfi
 hero: '/img/hero/internet-tarayici-guvenligi.webp'
 ---
 
-SQL injection, XSS, CSRF — [Enjeksiyon Saldırıları →](/enjeksiyon-saldirilari/) bölümünde işledik. Ama OWASP Top 10 bununla bitmiyor. SSRF ile bulut sunucudan IMDS metadata çalmak, mass assignment ile admin yetkisi kazanmak, insecure deserialization ile uzaktan kod çalıştırmak, frontend framework'lerin "bypass security" tuzağına düşmek... Bunlar gerçek production açıklarıdır. Capital One'ın 2019'da 100 milyondan fazla kişiyi etkileyen ihlali SSRF ile başladı.
+SQL injection, XSS, CSRF — [Enjeksiyon Saldırıları →](/tr/enjeksiyon-saldirilari/) bölümünde işledik. Ama OWASP Top 10 bununla bitmiyor. SSRF ile bulut sunucudan IMDS metadata çalmak, mass assignment ile admin yetkisi kazanmak, insecure deserialization ile uzaktan kod çalıştırmak, frontend framework'lerin "bypass security" tuzağına düşmek... Bunlar gerçek production açıklarıdır. Capital One'ın 2019'da 100 milyondan fazla kişiyi etkileyen ihlali SSRF ile başladı.
 
-Bu bölüm, [Enjeksiyon Saldırıları →](/enjeksiyon-saldirilari/) ve [Kimlik Doğrulama →](/kimlik-dogrulama-ve-yetkilendirme/) bölümlerinin kapsamadığı kritik web zafiyetlerini toplar: SSRF, Mass Assignment, Insecure Deserialization, Security Misconfiguration, Frontend framework güvenliği. Her biri için Python örneğiyle yanlış/doğru karşılaştırması.
+Bu bölüm, [Enjeksiyon Saldırıları →](/tr/enjeksiyon-saldirilari/) ve [Kimlik Doğrulama →](/tr/kimlik-dogrulama-ve-yetkilendirme/) bölümlerinin kapsamadığı kritik web zafiyetlerini toplar: SSRF, Mass Assignment, Insecure Deserialization, Security Misconfiguration, Frontend framework güvenliği. Her biri için Python örneğiyle yanlış/doğru karşılaştırması.
 
 ## 59.1 SSRF (Sunucu Taraflı İstek Sahteciliği, İng. Server-Side Request Forgery)
 
@@ -330,18 +330,18 @@ Aşağıdaki numaralar **OWASP Top 10:2025** sürümüne göredir. 2021 sürüm�
 
 Bu bölümün kapsadığı OWASP (Open Worldwide Application Security Project) kategorileri:
 
-- **A01:2025 - Broken Access Control** → Bu bölüm (SSRF) ve [Erişim Kontrolü ve API Güvenliği →](/erisim-kontrolu-ve-api-guvenligi/) (IDOR, yetkilendirme)
+- **A01:2025 - Broken Access Control** → Bu bölüm (SSRF) ve [Erişim Kontrolü ve API Güvenliği →](/tr/erisim-kontrolu-ve-api-guvenligi/) (IDOR, yetkilendirme)
 - **A02:2025 - Security Misconfiguration** → Bu bölüm
 - **A08:2025 - Software or Data Integrity Failures** → Bu bölüm (insecure deserialization, mass assignment)
 
 Diğer OWASP maddeleri için:
-- A03:2025 - Software Supply Chain Failures → [Tedarik Zinciri Güvenliği →](/tedarik-zinciri-guvenligi/)
-- A04:2025 - Cryptographic Failures → [Kriptografi ve Secret Yönetimi →](/kriptografi-ve-secret-yonetimi/)
-- A05:2025 - Injection → [Enjeksiyon Saldırıları →](/enjeksiyon-saldirilari/)
-- A06:2025 - Insecure Design → [Güvenli Kodlama Temelleri →](/guvenli-kodlama-temelleri/)
-- A07:2025 - Authentication Failures → [Kimlik Doğrulama →](/kimlik-dogrulama-ve-yetkilendirme/)
-- A09:2025 - Security Logging and Alerting Failures → [Olay Müdahalesi →](/olay-mudahalesi/)
-- A10:2025 - Mishandling of Exceptional Conditions → [Güvenli Kodlama Temelleri →](/guvenli-kodlama-temelleri/) (hata durumunda güvenli varsayılan)
+- A03:2025 - Software Supply Chain Failures → [Tedarik Zinciri Güvenliği →](/tr/tedarik-zinciri-guvenligi/)
+- A04:2025 - Cryptographic Failures → [Kriptografi ve Secret Yönetimi →](/tr/kriptografi-ve-secret-yonetimi/)
+- A05:2025 - Injection → [Enjeksiyon Saldırıları →](/tr/enjeksiyon-saldirilari/)
+- A06:2025 - Insecure Design → [Güvenli Kodlama Temelleri →](/tr/guvenli-kodlama-temelleri/)
+- A07:2025 - Authentication Failures → [Kimlik Doğrulama →](/tr/kimlik-dogrulama-ve-yetkilendirme/)
+- A09:2025 - Security Logging and Alerting Failures → [Olay Müdahalesi →](/tr/olay-mudahalesi/)
+- A10:2025 - Mishandling of Exceptional Conditions → [Güvenli Kodlama Temelleri →](/tr/guvenli-kodlama-temelleri/) (hata durumunda güvenli varsayılan)
 
 {{< checklist title="Diğer Web Zafiyetleri Kontrol Listesi" >}}
 - SSRF: URL girdilerinde scheme + domain + IP kontrolü var, bağlantı kontrol edilen IP'ye yapılıyor
@@ -370,13 +370,13 @@ Her açığın çözümü aynı prensibe dayanır: varsayılan olarak güvenme, 
 
 ## İlgili Bölümler
 
-- [Enjeksiyon Saldırıları →](/enjeksiyon-saldirilari/) — SQL, command, XSS, CSRF
-- [Kimlik Doğrulama ve Oturum Yönetimi →](/kimlik-dogrulama-ve-yetkilendirme/) — Login, session, JWT
-- [Erişim Kontrolü ve API Güvenliği →](/erisim-kontrolu-ve-api-guvenligi/) — RBAC, IDOR, rate limiting
-- [Bulut Güvenliği →](/bulut-guvenligi/) — IAM, S3, IMDS, misconfig
-- [Kriptografi ve Secret Yönetimi →](/kriptografi-ve-secret-yonetimi/) — Şifreleme, anahtar
-- [Tedarik Zinciri Güvenliği →](/tedarik-zinciri-guvenligi/) — Dependency, SBOM
-- [Güvenlik Testi ve DevSecOps →](/guvenlik-testi-ve-devsecops/) — SAST, DAST, fuzzing
+- [Enjeksiyon Saldırıları →](/tr/enjeksiyon-saldirilari/) — SQL, command, XSS, CSRF
+- [Kimlik Doğrulama ve Oturum Yönetimi →](/tr/kimlik-dogrulama-ve-yetkilendirme/) — Login, session, JWT
+- [Erişim Kontrolü ve API Güvenliği →](/tr/erisim-kontrolu-ve-api-guvenligi/) — RBAC, IDOR, rate limiting
+- [Bulut Güvenliği →](/tr/bulut-guvenligi/) — IAM, S3, IMDS, misconfig
+- [Kriptografi ve Secret Yönetimi →](/tr/kriptografi-ve-secret-yonetimi/) — Şifreleme, anahtar
+- [Tedarik Zinciri Güvenliği →](/tr/tedarik-zinciri-guvenligi/) — Dependency, SBOM
+- [Güvenlik Testi ve DevSecOps →](/tr/guvenlik-testi-ve-devsecops/) — SAST, DAST, fuzzing
 
 {{< accordion question="SSRF açığını tam kapatmak mümkün mü?" id="ssrf-tam" >}}
 Zor ama yüksek oranda azaltılabilir. (1) URL allowlist (sadece ihtiyaç duyulan domainler). (2) IP kontrolü (RFC 1918, link-local, localhost reddet). (3) DNS (Alan Adı Sistemi, İng. Domain Name System) pinning — DNS lookup bir kez, sonra IP'ye bağlan (DNS rebinding önlemi). (4) AWS IMDSv2 (token gerektiren metadata servisi). (5) Network policy: uygulama sunucusunun outbound trafiği kısıtlı. (6) Proxy katmanı: uygulama direkt dışarı çıkmasın, proxy üzerinden. Hiçbir tek çözüm %100 değil, derinlemesine savunma gerek.

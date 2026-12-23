@@ -345,12 +345,12 @@ LLM'i "akıllı veritabanı" gibi düşünmeyin. Sosyal mühendisliğe (social e
 
 ## İlgili Bölümler
 
-- [Yapay Zeka Tehditleri →](/yapay-zeka-tehditleri/) — Kullanıcı tarafı AI tehditleri
-- [Diğer Kritik Web Zafiyetleri →](/diger-web-zafiyetleri/) — Injection, misconfig
-- [Kimlik Doğrulama ve Oturum Yönetimi →](/kimlik-dogrulama-ve-yetkilendirme/) — API key, OAuth
-- [Erişim Kontrolü ve API Güvenliği →](/erisim-kontrolu-ve-api-guvenligi/) — Rate limit, scope
-- [Kriptografi ve Secret Yönetimi →](/kriptografi-ve-secret-yonetimi/) — API key yönetimi
-- [Olay Müdahalesi →](/olay-mudahalesi/) — AI ihlali sonrası
+- [Yapay Zeka Tehditleri →](/tr/yapay-zeka-tehditleri/) — Kullanıcı tarafı AI tehditleri
+- [Diğer Kritik Web Zafiyetleri →](/tr/diger-web-zafiyetleri/) — Injection, misconfig
+- [Kimlik Doğrulama ve Oturum Yönetimi →](/tr/kimlik-dogrulama-ve-yetkilendirme/) — API key, OAuth
+- [Erişim Kontrolü ve API Güvenliği →](/tr/erisim-kontrolu-ve-api-guvenligi/) — Rate limit, scope
+- [Kriptografi ve Secret Yönetimi →](/tr/kriptografi-ve-secret-yonetimi/) — API key yönetimi
+- [Olay Müdahalesi →](/tr/olay-mudahalesi/) — AI ihlali sonrası
 
 {{< accordion question="Prompt injection'ı tamamen engellemek mümkün mü?" id="llm-prompt-full" >}}
 Hayır, açık bir araştırma problemi. Neden: LLM'ler doğal dili anlar; "gizli talimat" ile "kullanıcıdan gelen normal metin" ayrımı kesin çizilemiyor. Mevcut en iyi strateji "derinlemesine savunma": (1) Structured prompting. (2) Input sanitization (zararlı pattern'leri tara). (3) Guardrail (NeMo, Lakera). (4) Output validation. (5) En az ayrıcalıklı tool'lar. (6) Human-in-the-loop. (7) Anomali tespiti log'larda. Bunlar riski azaltır ama sıfırlamaz. Kritik bir sistemi asla tek başına LLM'e bırakma.

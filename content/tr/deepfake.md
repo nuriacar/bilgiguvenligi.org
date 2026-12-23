@@ -151,10 +151,10 @@ Deepfake'in en korkutucu yanı, tamamen masum birinin bile saniyeler içinde sah
 
 ## İlgili Bölümler
 
-- [Bilgi Savaşı, Algı Operasyonları ve Toplumsal Savunma](/bilgi-savasi/)
-- [Sosyal Mühendislik](/sosyal-muhendislik/)
-- [Sosyal Medya](/sosyal-medya/)
-- [Tehdit ve Şantaj](/tehdit-santaj/)
-- [Dezenformasyon](/dezenformasyon/)
-- [Çevrimiçi Dolandırıcılık](/cevrimici-dolandiricilik/)
-- [Dijital Ayak İzi ve Mahremiyet](/dijital-ayak-izi-ve-mahremiyet/)
+- [Bilgi Savaşı, Algı Operasyonları ve Toplumsal Savunma](/tr/bilgi-savasi/)
+- [Sosyal Mühendislik](/tr/sosyal-muhendislik/)
+- [Sosyal Medya](/tr/sosyal-medya/)
+- [Tehdit ve Şantaj](/tr/tehdit-santaj/)
+- [Dezenformasyon](/tr/dezenformasyon/)
+- [Çevrimiçi Dolandırıcılık](/tr/cevrimici-dolandiricilik/)
+- [Dijital Ayak İzi ve Mahremiyet](/tr/dijital-ayak-izi-ve-mahremiyet/)

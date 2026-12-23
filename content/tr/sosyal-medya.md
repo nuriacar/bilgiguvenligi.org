@@ -26,7 +26,7 @@ Bu sadece siyasetçiler için değil. Kritik bir kurumda çalışıyorsan, yani 
 - **Tetikleyici kelimelere dikkat:** "acil", "skandal", "ücretsiz", "ifşa", "en iyiler" gibi kelimeler tıklama dürtüsü yaratmak için özel seçilir. Bu kelimelerle gelen mesaj ve linklere karşı ekstra dikkatli ol.
 - **Otomatik çevrilmiş mesajlar:** Tanımadığın birinden dil bilgisi bozuk, otomatik çevrilmiş gibi görünen "Filana sayfa bıraktı, görmek için tıkla" tarzı mesajlar gelirse bunlar bot hesaplardan gönderilen oltalamadır. Tıklama.
 - **Kural:** Giriş yapmadan önce adres çubuğunu harf harf oku. Mobilde ekran küçük olduğunda sahte adresleri fark etmek zordur. Mümkünse masaüstü bilgisayarda kontrol et.
-- **Daha fazla örnek ve detay için [İnternet Tarayıcı Güvenliği →](/internet-tarayici-guvenligi/).**
+- **Daha fazla örnek ve detay için [İnternet Tarayıcı Güvenliği →](/tr/internet-tarayici-guvenligi/).**
 
 {{< alert level="warning" >}}
 Sosyal medya hesabın için tarayıcıdan giriş yapmaya zorlayan sayfalara asla inanma. URL'yi harf harf kontrol et. facebook.com yerine faceb00k.com, faceboook.com gibi sahte adresler kullanılır.
@@ -74,7 +74,7 @@ Birisi senin adına, fotoğrafınla sahte hesap açar. Arkadaşlarına "Benim, e
 - **Kural:** Sosyal medyadan anlık konumunu paylaşma. "Şu an buradayım" paylaşımı senin evde olmadığını, nerede olduğunu ifşa eder.
 - **Yap:** Konum etiketlemeyi kapat. Fotoğraf paylaşırken konum ekleme.
 - **Yapma:** Google Maps, WhatsApp gibi uygulamalarda "Canlı Konum" paylaşımını unutup açık bırakma.
-- **Siyasetçi için detaylı konum güvenliği: [Tehdit ve Şantaj](/tehdit-santaj/).**
+- **Siyasetçi için detaylı konum güvenliği: [Tehdit ve Şantaj](/tr/tehdit-santaj/).**
 
 ## 12.6 Fotoğraf ve Video Meta Verisi
 
@@ -117,10 +117,10 @@ Güzel bir fotoğraf paylaşmadan önce şunu sor: "Bu fotoğraf bir yabancını
 
 ## İlgili Bölümler
 
-- [Sosyal Mühendislik](/sosyal-muhendislik/)
-- [Derin Sahte (Deepfake)](/deepfake/)
-- [Bot Hesaplar](/bot-hesaplar/)
-- [Dezenformasyon](/dezenformasyon/)
-- [Hesap ve Parola Güvenliği](/hesap-parola/)
-- [Dijital Ayak İzi ve Mahremiyet](/dijital-ayak-izi-ve-mahremiyet/)
-- [Siber Zorbalık ve Dijital Şiddet](/siber-zorbalik-ve-dijital-siddet/)
+- [Sosyal Mühendislik](/tr/sosyal-muhendislik/)
+- [Derin Sahte (Deepfake)](/tr/deepfake/)
+- [Bot Hesaplar](/tr/bot-hesaplar/)
+- [Dezenformasyon](/tr/dezenformasyon/)
+- [Hesap ve Parola Güvenliği](/tr/hesap-parola/)
+- [Dijital Ayak İzi ve Mahremiyet](/tr/dijital-ayak-izi-ve-mahremiyet/)
+- [Siber Zorbalık ve Dijital Şiddet](/tr/siber-zorbalik-ve-dijital-siddet/)

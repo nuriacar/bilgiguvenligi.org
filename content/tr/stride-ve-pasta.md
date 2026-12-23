@@ -143,7 +143,7 @@ d. **PASTA ✓**
 
 ## İlgili Bölümler
 
-- [Tehdit Modelleme Çerçeveleri](/tehdit-modelleme-cerceveleri/)
-- [Tehdit Modelleme Pratiği](/tehdit-modelleme-pratigi/)
-- [Tehdit Modelleme](/tehdit-modelleme/)
-- [Shadow IT](/shadow-it/)
+- [Tehdit Modelleme Çerçeveleri](/tr/tehdit-modelleme-cerceveleri/)
+- [Tehdit Modelleme Pratiği](/tr/tehdit-modelleme-pratigi/)
+- [Tehdit Modelleme](/tr/tehdit-modelleme/)
+- [Shadow IT](/tr/shadow-it/)
