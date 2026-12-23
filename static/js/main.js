@@ -423,3 +423,15 @@ document.querySelectorAll('[data-action="leave"]').forEach(function (el) {
   });
   document.fonts.ready.then(function () { document.querySelectorAll('.table-wrap').forEach(fit); });
 })();
+
+// Hareketli favicon: tarayıcılar hareketli GIF simgeyi oynatmadığı için üç kareyi sırayla gösterir
+(function () {
+  var link = document.querySelector('link[rel="icon"]');
+  if (!link || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  var frame = 0;
+  setInterval(function () {
+    if (document.hidden) return; // arka plandaki sekmede durur
+    frame = (frame + 1) % 3;
+    link.href = '/img/favicon-' + frame + '.png';
+  }, 400);
+})();
