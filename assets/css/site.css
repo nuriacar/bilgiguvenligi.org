@@ -1937,5 +1937,3 @@ a.lang-link:hover {
   .page-body:has(.fridge) > :not(.fridge) { display: none; }
   .fridge { border: 0; padding: 0; }
 }
-
-.i-disc-list a { color: var(--c-accent-bright); text-decoration: underline; }

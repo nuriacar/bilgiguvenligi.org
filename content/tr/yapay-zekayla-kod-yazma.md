@@ -132,3 +132,4 @@ Para veya sağlık bilgisi işin içindeyse yayından önce bir yazılımcıya b
 - [Tedarik Zinciri Güvenliği](/tr/tedarik-zinciri-guvenligi/)
 - [Güvenlik Testi ve DevSecOps](/tr/guvenlik-testi-ve-devsecops/)
 - [Erişim Kontrolü ve API Güvenliği](/tr/erisim-kontrolu-ve-api-guvenligi/)
+- [DevSecOps Araçları](/tr/devsecops-araclari/)

@@ -118,3 +118,4 @@ The SDL covers the new development. PASTA gives an experienced team a deep, risk
 - [Personal Threat Modeling](/en/personal-threat-modeling/)
 - [Risk Categories and Assessment](/en/risk-categories-and-assessment/)
 - [Secure Coding Fundamentals](/en/secure-coding-fundamentals/)
+- [DevSecOps Tools](/en/devsecops-tools/)

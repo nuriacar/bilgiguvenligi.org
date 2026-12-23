@@ -113,3 +113,4 @@ d. **SDL - PASTA ✓**
 - [Tehdit Modelleme](/tr/tehdit-modelleme/)
 - [Risk Kategorileri ve Değerlendirme](/tr/risk-kategorileri-ve-degerlendirme/)
 - [Güvenli Kodlama Temelleri](/tr/guvenli-kodlama-temelleri/)
+- [DevSecOps Araçları](/tr/devsecops-araclari/)

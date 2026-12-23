@@ -364,3 +364,4 @@ Bir geliştirici, AWS access key'i kod içinde bırakıp GitHub public reposuna 
 - [Erişim Kontrolü ve API Güvenliği](/tr/erisim-kontrolu-ve-api-guvenligi/)
 - [Shadow IT](/tr/shadow-it/)
 - [Güvenli Kodlama Temelleri](/tr/guvenli-kodlama-temelleri/)
+- [DevSecOps Araçları](/tr/devsecops-araclari/)

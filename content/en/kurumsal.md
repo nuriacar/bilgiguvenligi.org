@@ -205,3 +205,4 @@ The personal security chapters (1-40 and 43) are for everyone who works with you
 - [Glossary →](/en/glossary/): Digital security terms
 - [Security Training →](/en/training/): More resources for organizations
 - [Security for Small Businesses and Shops →](/en/small-business/): for workplaces without an IT team
+- [DevSecOps Tools →](/en/devsecops-tools/): tools that bring the scans into one pipeline

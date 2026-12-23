@@ -369,3 +369,4 @@ A developer leaves an AWS access key in the code and pushes it to a public GitHu
 - [Access Control and API Security](/en/access-control-and-api-security/)
 - [Shadow IT](/en/shadow-it/)
 - [Secure Coding Fundamentals](/en/secure-coding-fundamentals/)
+- [DevSecOps Tools](/en/devsecops-tools/)

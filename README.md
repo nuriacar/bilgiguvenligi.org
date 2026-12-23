@@ -32,7 +32,9 @@ Bağımsız kılavuzlar ve referans sayfaları:
 - Vatandaş İçin Güvenlik
 - Gazeteciler İçin Güvenlik
 - Kamu Görevlileri İçin Güvenlik
+- Esnaf ve Küçük İşletme İçin Güvenlik
 - Kurumsal Güvenlik
+- DevSecOps Araçları
 
 ## Geliştirme
 

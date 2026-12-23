@@ -374,3 +374,4 @@ Bir geliştirici, yeni bir özellik için bir görüntü işleme kütüphanesini
 - [Kriptografi ve Secret Yönetimi](/tr/kriptografi-ve-secret-yonetimi/)
 - [Tehdit Modelleme Çerçeveleri](/tr/tehdit-modelleme-cerceveleri/)
 - [Yapay Zekâyla Kod Yazarken Güvenlik](/tr/yapay-zekayla-kod-yazma/)
+- [DevSecOps Araçları](/tr/devsecops-araclari/)

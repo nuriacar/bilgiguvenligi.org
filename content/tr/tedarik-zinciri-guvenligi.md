@@ -274,6 +274,7 @@ SolarWinds olayı, restoran'ın mutfak temizliğine güvenerek yiyen müşterile
 - [Bulut Güvenliği →](/tr/bulut-guvenligi/) — Container registry, image scan
 - [Olay Müdahalesi →](/tr/olay-mudahalesi/) — Tedarik zinciri ihlali sonrası
 - [Yapay Zekâyla Kod Yazarken Güvenlik →](/tr/yapay-zekayla-kod-yazma/) — AI ile yazılan kodu denetleme
+- [DevSecOps Araçları →](/tr/devsecops-araclari/) — Taramaları tek hatta toplayan araçlar
 
 {{< accordion question="Yüzlerce dependency'miz var, hepsini nasıl denetleyelim?" id="supply-audit" >}}
 Pratik yaklaşım: (1) **SBOM üret** (Syft ile). (2) **Vulnerability tara** (Grype, Trivy, Snyk). (3) **Popülerlik/bakım kontrolü:** 10+ yıldır güncellenmeyen veya 100 indirme/hafta'nın altındaki paketler riskli. (4) **Critical path analizi:** Ana fonksiyonu etkileyen dependency'leri derin denetle. (5) **License kontrolü:** GPL gibi lisansların yükümlülükleri vardır; ticari ürününüze uygunluğunu kontrol edin. (6) **Renovate/Dependabot:** Otomatik PR'lar ile güncel tut. (7) **Yıllık dış denetim:** Tüm dependency'lerin statik analizi. Hepsini manuel denetlemek imkansız — araçlar + önceliklendirme.

@@ -133,3 +133,4 @@ If money or health data is involved, pay a developer for a few hours before you 
 - [Supply Chain Security](/en/supply-chain-security/)
 - [Security Testing and DevSecOps](/en/security-testing-and-devsecops/)
 - [Access Control and API Security](/en/access-control-and-api-security/)
+- [DevSecOps Tools](/en/devsecops-tools/)

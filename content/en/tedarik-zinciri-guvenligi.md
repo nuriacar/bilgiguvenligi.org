@@ -282,6 +282,7 @@ The SolarWinds incident is like diners getting food poisoning at a restaurant th
 - [Cloud Security](/en/cloud-security/): container registry, image scanning
 - [Incident Response](/en/incident-response/): after a supply chain breach
 - [Coding Safely with AI](/en/coding-safely-with-ai/): checking code written with AI
+- [DevSecOps Tools](/en/devsecops-tools/): tools that bring the scans into one pipeline
 
 {{< accordion question="We have hundreds of dependencies. How can we audit them all?" id="supply-audit" >}}
 A practical approach: (1) **Generate an SBOM** (with Syft). (2) **Scan for vulnerabilities** (Grype, Trivy, Snyk). (3) **Check popularity and maintenance:** Look harder at packages that haven't been updated for years or have very few downloads. (4) **Analyze the critical path:** Audit the dependencies behind your core functions in depth. (5) **Check licenses:** Licenses such as the GPL come with obligations, so make sure they fit your commercial product. (6) **Renovate or Dependabot:** Stay up to date with automatic PRs. (7) **Yearly external audit:** Focus it on your most critical dependencies. Auditing everything by hand is impossible, so rely on tools and set priorities.
