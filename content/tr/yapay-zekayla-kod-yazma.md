@@ -126,6 +126,12 @@ Para veya sağlık bilgisi işin içindeyse yayından önce bir yazılımcıya b
 
 **Benzetme:** Yapay zekâ çok hızlı bir araba. Hız kötü değil, ama hızlandıkça freni de iyileştirirsin. Direksiyonda hâlâ sensin, kazada tutanağa da senin adın yazılır.
 
+{{< own-tool >}}
+**[Zülüflü](https://timurg.org/tr/products/zuluflu):** Yapay zekânın yazdığı kodu da senin yazdığın kod gibi baştan sona tarar: koda yazılmış anahtar, zafiyet, sorunlu paket ve lisans. CI'ına tek satırla bağlanır, kodun kendi sunucunda kalır. Zararlı model dosyalarını da daha girişte ayırır.
+
+<a href="https://timurg.org/tr/products/zuluflu" class="i-btn-link">Zülüflü’yü incele</a>
+{{< /own-tool >}}
+
 ## İlgili Bölümler
 
 - [LLM ve AI Güvenliği](/tr/llm-ve-ai-guvenligi/)

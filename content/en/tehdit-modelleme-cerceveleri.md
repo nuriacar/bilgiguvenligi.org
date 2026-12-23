@@ -89,7 +89,15 @@ You're developing an online store. You take payments and hold customer data. The
 {{< /checklist >}}
 
 {{< own-tool >}}
-**[5GraphiTe](https://timurg.org/en/products/5graphite):** A PASTA-based threat modeling tool for organizations that use 5G networks. It shows the threats specific to your type of deployment and works out which gap to close first.
+**[5GraphiTe](https://timurg.org/en/products/5graphite): threat modeling for 5G networks**
+
+If your bank, factory, hospital or carrier runs on a 5G network, a generic threat model isn't enough. 5GraphiTe adapts the PASTA method to 5G:
+
+- **Threats for your setup:** It filters threats by whether your network is NSA or SA. Every threat refers to the relevant 3GPP security specification.
+- **What to fix first:** When you try out a safeguard, it recalculates the attack probabilities and shows you how far the risk drops.
+- **An audit checklist:** It maps threats to DORA, NIS2, GDPR, NIST CSF and ISO controls.
+
+<a href="https://timurg.org/en/products/5graphite" class="i-btn-link">See 5GraphiTe</a>
 {{< /own-tool >}}
 
 ## 50.5 Knowledge Check

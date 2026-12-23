@@ -338,7 +338,16 @@ repos:
 With this configuration, a secret scan runs automatically before every `git commit`. For detect-secrets, first run `detect-secrets scan > .secrets.baseline` once. If a secret is found, the commit is blocked. But the hook runs on the developer's machine and can be skipped (`--no-verify`), so run the same scan in CI and turn on GitHub push protection too.
 
 {{< own-tool >}}
-**[Keyik](https://timurg.org/en/products/keyik):** Looks for secrets in your code and Git history, and its editor extension warns you while you type. If you want, it also finds personal data such as card numbers and IBANs, and masks them in the report.
+**[Keyik](https://timurg.org/en/products/keyik): a scanner for secrets and personal data**
+
+- **More real secrets, fewer false alarms:** On a public test set of 11,000 files with real leaks, it found 21% more real secrets than a popular free tool and raised 29% fewer false alarms. (The author's own measurement, 23 November 2026, with AI switched off. The method is shared on request.)
+- **It decodes hidden secrets:** It finds keys tucked away in Base64, hex or URL encoding, and searches Git history for files that were deleted later.
+- **It finds personal data too:** It verifies card numbers, IBANs and Turkish ID numbers by their check digits and masks them in the report.
+- **It warns you while you type:** The VS Code extension underlines the line, and a Git hook stops a commit that contains a secret.
+
+You can use it on its own, and it also comes inside the [Zülüflü](https://timurg.org/en/products/zuluflu) pipeline.
+
+<a href="https://timurg.org/en/products/keyik" class="i-btn-link">See Keyik</a>
 {{< /own-tool >}}
 
 {{< accordion question="How do I remove a secret from Git history?" id="git-secret-remove" >}}

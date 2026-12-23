@@ -86,7 +86,15 @@ Bir e-ticaret sitesi geliştiriyorsun. Ödeme alıyorsun, kullanıcı bilgileri 
 {{< /checklist >}}
 
 {{< own-tool >}}
-**[5GraphiTe](https://timurg.org/tr/products/5graphite):** 5G ağı kullanan kurumlar için PASTA tabanlı tehdit modelleme aracı. Ağının kurulum türüne özgü tehditleri gösterir ve hangi açığı önce kapatman gerektiğini hesaplar.
+**[5GraphiTe](https://timurg.org/tr/products/5graphite): 5G ağları için tehdit modelleme**
+
+Bankan, fabrikan, hastanen veya operatörün 5G ağı kullanıyorsa genel bir tehdit modeli yetmez. 5GraphiTe, PASTA yöntemini 5G'ye uyarlar:
+
+- **Kurulumuna göre tehdit:** Ağın NSA mı SA mı, ona göre tehditleri süzer. Her tehdit ilgili 3GPP güvenlik belgesine dayanır.
+- **Önce neyi kapatmalı:** Bir önlemi denediğinde saldırı olasılıklarını yeniden hesaplar, riskin ne kadar düştüğünü görürsün.
+- **Denetim listesi:** Tehditleri DORA, NIS2, GDPR, NIST CSF ve ISO denetimleriyle eşler.
+
+<a href="https://timurg.org/tr/products/5graphite" class="i-btn-link">5GraphiTe’yi incele</a>
 {{< /own-tool >}}
 
 ## 50.5 Bilgi Kontrolü

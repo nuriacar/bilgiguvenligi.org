@@ -93,7 +93,14 @@ cosign verify \
 Sigstore'un avantajı: her imza, kısa ömürlü bir sertifika kullanır. Uzun süre saklaman gereken bir anahtar yoktur. Kubernetes projesi de kendi sürümlerini Sigstore ile imzalar. Dikkat: keyless imzada kimliğin (e-posta veya workflow adresi) herkese açık Rekor kaydına yazılır.
 
 {{< own-tool >}}
-**[Mühür](https://timurg.org/tr/products/muhur):** Tedarikçiden gelen yazılımın imzasını, kökenini (provenance) ve değiştirilip değiştirilmediğini tek bir politikayla denetler, gerekçesiyle kabul veya ret kararı verir.
+**[Mühür](https://timurg.org/tr/products/muhur): imza ve köken doğrulayıcı**
+
+- **İmzayla yetinmez, kaynağa da bakar:** Dosyanın gerçekten iddia edilen kod deposundan gelip gelmediğini denetler. Başka depodan gelen 12 sahte kanıtın 12'sini reddetti, yaygın ücretsiz doğrulayıcı 12'sini de geçirdi. (Yazarın kendi ölçümü, 22 Kasım 2026.)
+- **Tedarikçi teslimine karar verir:** Gelen her dosyayı tek politikadan geçirir, gerekçesiyle kabul veya ret yazar.
+
+Tek başına kullanılır, [Zülüflü](https://timurg.org/tr/products/zuluflu) hattının tedarik zinciri fazında da çalışır.
+
+<a href="https://timurg.org/tr/products/muhur" class="i-btn-link">Mühür’ü incele</a>
 {{< /own-tool >}}
 
 ## 68.4 SBOM (Yazılım Bileşen Listesi, İng. Software Bill of Materials)
@@ -137,9 +144,15 @@ npm ve PyPI, paketin hangi depodan ve hangi workflow'dan çıktığını Sigstor
 - Dependency taramasını her build'de çalıştır, yılda bir de elle gözden geçir
 
 {{< own-tool >}}
-- **[Dr. Repo](https://timurg.org/tr/products/drrepo):** Bağımlılığının deposu arşive alınmış mı, terk edilmiş mi, tek kişiye mi kalmış diye bakar.
-- **[Lefteris](https://timurg.org/tr/products/lefteris):** Bağımlılıkların lisansını tanır ve projenin lisansıyla çakışanı gösterir.
-- **[Enfiye](https://timurg.org/tr/products/enfiye):** Depoya veya teslimata karışmış zararlı ve kılık değiştirmiş dosyaları içeriğinden tanır.
+**Bağımlılıkların için üç araç**
+
+- **[Dr. Repo](https://timurg.org/tr/products/drrepo):** Paketin deposu arşive alınmış mı, terk edilmiş mi, tek kişiye mi kalmış diye bakar. Etiketli 20 pakette terk edilmiş olanı yaşayandan 20'de 20 ayırdı.
+- **[Lefteris](https://timurg.org/tr/products/lefteris):** Bağımlılığın lisansını söylemekle kalmaz, senin lisansınla çakışıp çakışmadığını da söyler. Lisansı bilinen 52 açık projede %98 doğru sonuç verdi, yaygın ücretsiz araç %92'de kaldı.
+- **[Enfiye](https://timurg.org/tr/products/enfiye):** Dosyayı adından değil içeriğinden tanır. Metin gibi saklanan programı ve yapay zekâ modeline gömülü zararlı kodu yakalar.
+
+Ölçümler yazarın kendi ölçümü, 22 Kasım 2026. Üçü de tek başına kullanılır, [Zülüflü](https://timurg.org/tr/products/zuluflu) hattının içinde de gelir.
+
+<a href="https://timurg.org/tr/products/zuluflu" class="i-btn-link">Hepsini içeren Zülüflü’yü incele</a>
 {{< /own-tool >}}
 
 ## 68.6 Lockfile ve Reproducible Builds

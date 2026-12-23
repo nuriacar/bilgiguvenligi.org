@@ -259,7 +259,26 @@ Roll the pipeline out in stages. For the first week, run it in "report" mode: it
 {{< /alert >}}
 
 {{< own-tool >}}
-**[Zülüflü](https://timurg.org/en/products/zuluflu):** Connects the checks in this chapter to your CI as one ready-made pipeline, so you don't have to set them up one by one. Code analysis, secret, dependency, container and infrastructure scans run in order on your own server, and the results end up in one report.
+**[Zülüflü](https://timurg.org/en/products/zuluflu): the pipeline from this chapter, already built**
+
+Instead of setting up the steps above one by one and wiring them together, you add a single line to your CI. 17 checks run in order across 8 phases, and the findings end up in one dashboard and one report. If a finding crosses your threshold, the pipeline stops.
+
+| Phase | What it finds |
+|-------|---------------|
+| 1. Input gate ([Enfiye](https://timurg.org/en/products/enfiye)) | Malicious or disguised files, and files and AI models that run code |
+| 2. Secrets ([Keyik](https://timurg.org/en/products/keyik)) | Passwords, keys and personal data left in code and Git history |
+| 3. Code analysis | Vulnerabilities and quality problems in source code |
+| 4. Component list | The ingredients list of your software (SBOM) |
+| 5. Dependencies ([Dr. Repo](https://timurg.org/en/products/drrepo), [Lefteris](https://timurg.org/en/products/lefteris)) | Packages with known vulnerabilities, abandoned packages, license conflicts |
+| 6. Build and image | Mistakes in Dockerfiles, container images and infrastructure definitions |
+| 7. Supply chain ([Mühür](https://timurg.org/en/products/muhur)) | Software whose signature or origin can't be verified |
+| 8. DAST | Open ports, forgotten files and panels in a running app |
+
+- **Your code stays with you:** Scans run on your own server or computer, and it also installs on networks with no internet access. Data leaves only if you turn on a cloud AI model or an outside notification channel.
+- **An incomplete scan never looks clean:** The report lists files that weren't scanned, tools that didn't run and findings that were silenced.
+- **It gives you audit evidence:** Findings and reports are mapped to CRA, NIS2, DORA and PCI DSS.
+
+<a href="https://timurg.org/en/products/zuluflu" class="i-btn-link">See Zülüflü</a> <a href="https://timurg.org/en/products" class="i-btn-link">All products</a>
 {{< /own-tool >}}
 
 ## 67.6 Container and IaC Security

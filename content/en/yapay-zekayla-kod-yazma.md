@@ -127,6 +127,12 @@ If money or health data is involved, pay a developer for a few hours before you 
 
 **Analogy:** AI is a very fast car. Speed isn't bad, but the faster you go, the better your brakes need to be. You're still the one at the wheel, and it's your name that goes on the accident report.
 
+{{< own-tool >}}
+**[Zülüflü](https://timurg.org/en/products/zuluflu):** Scans code written by AI from end to end, just like code you wrote yourself: hard-coded keys, vulnerabilities, problem packages and licenses. It connects to your CI with one line, and your code stays on your own server. It also stops malicious model files at the door.
+
+<a href="https://timurg.org/en/products/zuluflu" class="i-btn-link">See Zülüflü</a>
+{{< /own-tool >}}
+
 ## Related Chapters
 
 - [LLM and AI Security](/en/llm-and-ai-security/)

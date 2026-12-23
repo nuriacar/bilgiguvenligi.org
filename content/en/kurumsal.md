@@ -196,6 +196,12 @@ Every chapter in this guide is useful for everyone. For IT and organizational se
 
 The personal security chapters (1-40 and 43) are for everyone who works with you too. If you want to protect your business, start with yourself and your team.
 
+{{< own-tool >}}
+**If your organization develops software:** [Zülüflü](https://timurg.org/en/products/zuluflu) scans code, dependencies, containers and supplier deliveries on your own server, and produces reports for NIS2, CRA and DORA audits. If you run on a 5G network, [5GraphiTe](https://timurg.org/en/products/5graphite) covers the threat model.
+
+<a href="https://timurg.org/en/products/zuluflu" class="i-btn-link">See Zülüflü</a> <a href="https://timurg.org/en/products" class="i-btn-link">All products</a>
+{{< /own-tool >}}
+
 ## Related Resources
 
 - [Enterprise Control Cards →](/en/enterprise-control-cards/): Printable control cards

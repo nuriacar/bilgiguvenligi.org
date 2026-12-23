@@ -333,7 +333,16 @@ repos:
 Bu yapılandırma ile her `git commit` öncesinde otomatik olarak secret taraması yapılır. detect-secrets için önce bir kez `detect-secrets scan > .secrets.baseline` çalıştır. Secret bulunursa commit engellenir. Ama hook geliştiricinin bilgisayarında çalışır ve atlanabilir (`--no-verify`); bu yüzden aynı taramayı CI'da ve GitHub push protection ile de yap.
 
 {{< own-tool >}}
-**[Keyik](https://timurg.org/tr/products/keyik):** Kodda ve Git geçmişinde gizli anahtar arar, editör eklentisi sen yazarken uyarır. İstersen kart numarası, IBAN ve T.C. kimlik numarası gibi kişisel verileri de bulur ve raporda maskeler.
+**[Keyik](https://timurg.org/tr/products/keyik): gizli anahtar ve kişisel veri tarayıcısı**
+
+- **Daha çok gerçek sır, daha az boş alarm:** Gerçek sızıntılar içeren 11 bin dosyalık açık test setinde yaygın ücretsiz araçtan %21 daha çok gerçek sır buldu, %29 daha az boş alarm verdi. (Yazarın kendi ölçümü, 23 Kasım 2026, yapay zekâ kapalı. Yöntem istek üzerine paylaşılır.)
+- **Gizlenmiş sırrı çözer:** Base64, onaltılık veya URL kodlamasıyla saklanmış anahtarı da bulur. Sonradan silinen dosyalar için Git geçmişine bakar.
+- **Kişisel veriyi de bulur:** Kart numarası, IBAN ve T.C. kimlik numarasını kontrol hanesiyle doğrular, raporda maskeler.
+- **Yazarken uyarır:** VS Code eklentisi satırın altını çizer, Git kancası sır taşıyan commit'i durdurur.
+
+Tek başına kullanılır, [Zülüflü](https://timurg.org/tr/products/zuluflu) hattının içinde de gelir.
+
+<a href="https://timurg.org/tr/products/keyik" class="i-btn-link">Keyik’i incele</a>
 {{< /own-tool >}}
 
 {{< accordion question="Secret'ı git history'sinden nasıl silerim?" id="git-secret-sil" >}}

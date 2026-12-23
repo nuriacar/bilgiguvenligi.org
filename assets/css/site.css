@@ -1911,6 +1911,7 @@ a.lang-link:hover {
 /* Site yazarının araçları */
 .own-tool { margin: var(--sp-5) 0; padding: var(--sp-4) var(--sp-5); border: 1px dashed var(--c-accent); }
 .own-tool-label { font-size: var(--fs-label); font-weight: var(--fw-bold); color: var(--c-accent); }
+.own-tool .i-btn-link { margin: var(--sp-2) var(--sp-3) var(--sp-2) 0; }
 .prose .own-tool-note { margin-bottom: 0; font-size: var(--fs-label); color: var(--text-dim); }
 
 /* Metin içi sözlük terimleri */
@@ -1944,3 +1945,5 @@ a.lang-link:hover {
   .page-body:has(.fridge) > :not(.fridge) { display: none; }
   .fridge { border: 0; padding: 0; }
 }
+
+.i-disc-list a { color: var(--c-accent-bright); text-decoration: underline; }
