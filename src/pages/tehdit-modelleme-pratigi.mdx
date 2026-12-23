@@ -29,13 +29,13 @@ Tehdit modellemek için özel yazılım şart değildir. Ama dijital araçlar ka
 </Checklist>
 
 <Checklist title="Profesyonel Seviye">
-<li>OWASP Threat Dragon - Görsel, ekipçe işbirliği, STRIDE ve PASTA uygun</li>
-<li>Cairis - Akademik düzeyde risk analizi, %100 PASTA uyumu</li>
+<li>OWASP Threat Dragon - Görsel, açık kaynak; STRIDE, LINDDUN ve CIA gibi yöntemleri destekler</li>
+<li>Cairis - Akademik kökenli, açık kaynak; risk, gereksinim ve veri akışı modelleme</li>
 <li>PyTM - Threat-Model-as-Code, CI/CD pipeline entegrasyonu</li>
 </Checklist>
 
 <Alert level="tip">
-Öneri: Başlangıç için IriusRisk (otomatik, kolay). Profesyonel kullanım için OWASP Threat Dragon (esnek, ekip işbirliği destekli).
+Öneri: Başlangıç için IriusRisk (otomatik, kolay). Profesyonel kullanım için OWASP Threat Dragon (esnek, açık kaynak).
 </Alert>
 
 ## <span class="heading-num">50.2</span> 2 Saatlik Pratik Oturum
@@ -71,7 +71,7 @@ Dört kural, oturumun başarısını belirler:
 - **Eleştiri yok, fikir var:** Beyin fırtınası eleştiri meydanı değildir. Aptalca görünen sorular, ciddi sorunları ortaya çıkarabilir. Hiç kimse öyle düşünmemiş olabilir.
 - **Teknik değil, insan dili:** "SQL injection" yerine "kötü niyetli kodla veritabanı çalınabilir" de. Herkes anlasın.
 - **Stressiz ortam:** Her aşamayı 5 dakika erken bitir. Kalan vakitte çay iç. Beyin fırtınası stresle olmaz.
-- **Araçları aktif kullan:** Threat Dragon'da canlı işbirliği yap. Herkes aynı ekranda yazsın.
+- **Araçları aktif kullan:** Threat Dragon'u ortak ekrana yansıt. Biri çizsin, herkes katkı versin.
 
 <DoDont items={[
   { text: '5 kişilik ekiple 2 saatlik oturumlarla başla', type: 'do' },
@@ -80,8 +80,8 @@ Dört kural, oturumun başarısını belirler:
   { text: 'Eleştiri yok kuralını uygula; tüm fikirleri yaz', type: 'do' },
   { text: 'Tehdit modellemeyi tek başına yapma', type: 'dont' },
   { text: 'Oturumda eleştiri kültürü yaratma, fikirleri engelleme', type: 'dont' },
-  { text: 'Çözümlere sorumlu atamadan oturumu bitir', type: 'dont' },
-  { text: 'Teknik jargonla iş analistini ve karar vericileri dışarıda bırak', type: 'dont' },
+  { text: 'Çözümlere sorumlu atamadan oturumu bitirme', type: 'dont' },
+  { text: 'Teknik jargonla iş analistini ve karar vericileri dışarıda bırakma', type: 'dont' },
 ]} />
 
 <Scenario label="Senaryo: İlk Oturum">
@@ -89,7 +89,7 @@ Beş kişilik ekip toplantı odasında toplandı. Hedef: müşteri kimlik doğru
 </Scenario>
 
 <Accordion question="Tehdit modellemesini ne sıklıkla tekrarlamalıyım?" id="tm-siklik">
-Önemli bir sistem değişikliği olduğunda mutlaka. Yeni bir özellik eklendiğinde, dış dünya bağımlılığı (üçüncü parti API, kütüphane) devreye girdiğinde, mimari değiştiğinde veya büyük bir güvenlik olayı yaşandığında. Statik bir doküman olarak bir kenarda durmasın. Çeyreklikte gözden geçirme rutini oluşturman iyi bir başlangıçtır.
+Önemli bir sistem değişikliği olduğunda mutlaka. Yeni bir özellik eklendiğinde, dış dünya bağımlılığı (üçüncü parti API, kütüphane) devreye girdiğinde, mimari değiştiğinde veya büyük bir güvenlik olayı yaşandığında. Statik bir doküman olarak bir kenarda durmasın. Üç ayda bir gözden geçirme rutini oluşturman iyi bir başlangıçtır.
 </Accordion>
 
 <Accordion question="Tehdit modelleme oturumunda kimlerin olması şart?" id="tm-katilimci">

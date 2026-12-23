@@ -1,6 +1,6 @@
 # Dijital Güvenlik Kılavuzu
 
-> Her yaş ve eğitim düzeyi için genel bilgi güvenliği farkındalığı rehberi.
+> Her yaş ve eğitim düzeyi için genel bilgi güvenliği farkındalığı; kurumlar için risk yönetimi ve güvenli kodlama eğitimi.
 
 **bilgiguvenligi.org**
 
@@ -21,6 +21,7 @@ Temel kavramlardan yapay zeka tehditlerine, sosyal mühendislikten casus yazıl�
 - Kriz Karar Ağacı (acil durum protokolü)
 - Kontrol Kartları (yap/yapma kartları — farkındalık, kurumsal ve güvenli kodlama için ayrı sayfalar)
 - Sözlük (dijital güvenlik terimleri)
+- Acil Durum Kartı (yazdırılabilir)
 - SSS
 - Eğitim (3 eğitim grubu ve 66 bölümün tamamı)
 
@@ -32,6 +33,18 @@ Bağımsız kılavuzlar ve referans sayfaları:
 - Gazeteciler İçin Güvenlik
 - Kamu Görevlileri İçin Güvenlik
 - Kurumsal Güvenlik
+
+## Geliştirme
+
+Node.js 22.23.4 veya üstü gerekir.
+
+```bash
+npm ci          # bağımlılıkları kur
+npm run dev     # yerel geliştirme (arama yalnızca derlenmiş sitede çalışır)
+npm run build   # siteyi derle ve denetle
+```
+
+`npm run build`, derlemeden sonra `scripts/check-site.mjs` ile kırık bağlantı, eksik görsel, boş başlık ve bozuk metin arar; sorun bulursa durur. `main` dalına gönderilen her değişiklik Cloudflare Pages tarafından otomatik derlenir.
 
 ## Kullanım Koşulları
 

@@ -17,20 +17,20 @@
 }
 
 :root {
-  --c-accent: #047878;
-  --c-accent-bright: #8DDCDC;
-  --c-accent-dark: #096C6C;
+  --c-accent: #036A6A;
+  --c-accent-bright: #035F5F;
+  --c-accent-dark: #065F5F;
   --c-accent-border: rgba(4, 120, 120, 0.15);
 
   --c-do: #0A6E3C;
   --c-do-bg: rgba(10, 110, 60, 0.1);
   --c-dont: #B71C1C;
   --c-dont-bg: rgba(183, 28, 28, 0.1);
-  --c-warning: #E65100;
+  --c-warning: #A84300;
   --c-warning-bg: rgba(230, 81, 0, 0.1);
   --c-critical: #B71C1C;
   --c-critical-bg: rgba(183, 28, 28, 0.1);
-  --c-info: #047878;
+  --c-info: #036A6A;
   --c-info-bg: rgba(6, 148, 148, 0.1);
   --c-tip: #0A6E3C;
   --c-tip-bg: rgba(10, 110, 60, 0.1);
@@ -72,12 +72,6 @@
   --max-width: 75rem;
   --nav-h: 3.5rem;
 
-  /* Solarized palette (kod blokları icin) */
-  --sol-base3: #FDF6E3;
-  --sol-base00: #657B83;
-  --sol-base03: #002B36;
-  --sol-base0: #839496;
-
   /* Gorsel kenarliklari */
   --c-img-border: #2C3E50;
 
@@ -110,10 +104,6 @@
   --text-light: #09637E;
   --text-dim: #1f5a6e;
   --dot-color: rgba(6, 148, 148, 0.08);
-
-  /* Solarized kod bloğu renkleri (Tailwind Typography override) */
-  --tw-prose-pre-bg: var(--sol-base3);
-  --tw-prose-pre-code: var(--sol-base00);
 }
 
 [data-font-size="small"] {
@@ -136,7 +126,7 @@
   --c-accent-bright: #003380;
   --c-do: #006600;
   --c-dont: #CC0000;
-  --c-warning: #CC4400;
+  --c-warning: #A63600;
   --c-critical: #CC0000;
 }
 [data-high-contrast] a {
@@ -188,9 +178,14 @@
   font-size: var(--fs-label);
 }
 
-.prose code {
-  background: var(--print-text) !important;
-  color: var(--print-bg) !important;
+.prose :not(pre) > code {
+  background: var(--print-text);
+  color: var(--print-bg);
+  overflow-wrap: anywhere;
+}
+.prose code::before,
+.prose code::after {
+  content: none !important;
 }
 [data-high-contrast][data-mode="light"] {
   --text-bright: var(--hc-on);
@@ -228,11 +223,51 @@
   --bg-mid: #0a4a5c;
   --nav-bg: rgba(0, 43, 54, 0.92);
   --text-bright: #e0f2f1;
-  --text-light: #93a1a1;
-  --text-dim: #93a1a1;
+  --text-light: #a3b1b1;
+  --text-dim: #9fadad;
   --dot-color: rgba(6, 148, 148, 0.25);
-  --tw-prose-pre-bg: var(--sol-base03);
-  --tw-prose-pre-code: var(--sol-base0);
+  --c-accent: #4FC3C3;
+  --c-accent-bright: #8DDCDC;
+  --c-accent-dark: #6FD3D3;
+  --c-accent-border: rgba(79, 195, 195, 0.25);
+  --c-do: #5FD39A;
+  --c-tip: #5FD39A;
+  --c-dont: #FF9A91;
+  --c-critical: #FF9A91;
+  --c-warning: #FFB074;
+  --c-info: #4FC3C3;
+}
+
+[data-high-contrast][data-mode="dark"] {
+  --c-accent: #7FE5FF;
+  --c-accent-bright: #FFFFFF;
+  --c-accent-dark: #7FE5FF;
+  --c-do: #7CFFB2;
+  --c-dont: #FFB3AD;
+  --c-critical: #FFB3AD;
+  --c-warning: #FFD08A;
+}
+
+@media print {
+  :root,
+  [data-mode="dark"],
+  [data-mode="light"] {
+    --bg-deep: #fff;
+    --bg-dark: #fff;
+    --bg-mid: #ccc;
+    --text-bright: #000;
+    --text-light: #111;
+    --text-dim: #222;
+    --c-accent: #047878;
+    --c-accent-bright: #035F5F;
+    --c-accent-dark: #096C6C;
+    --c-do: #0A6E3C;
+    --c-tip: #0A6E3C;
+    --c-dont: #B71C1C;
+    --c-critical: #B71C1C;
+    --c-warning: #A33A00;
+    --c-info: #047878;
+  }
 }
 
 html {
@@ -438,7 +473,6 @@ table a:hover {
 }
 
 .prose code {
-  background: var(--bg-dark);
   padding: 0.125rem 0.375rem;
   border-radius: 0;
   font-size: 1em;
@@ -469,40 +503,34 @@ table a:hover {
   color: var(--shiki-dark) !important;
 }
 
-[data-mode="dark"] .prose code {
-  background: var(--bg-mid);
-}
-
 [data-mode="dark"] .prose pre code {
   background: transparent;
 }
 
-[data-easy-read] .prose p:not(.easy-read-keep),
-[data-easy-read] .prose blockquote:not(.easy-read-keep),
-[data-easy-read] .prose ul:not(.easy-read-keep, .contains-task-list),
-[data-easy-read] .prose ol:not(.easy-read-keep),
-[data-easy-read] .prose table:not(.easy-read-keep) {
-  display: none !important;
-}
-[data-easy-read] .prose h1,
-[data-easy-read] .prose h2,
-[data-easy-read] .prose h3,
-[data-easy-read] .prose h4 {
-  margin-bottom: 0.5rem !important;
+/* Kolay Okuma: hiçbir içerik gizlenmez; yalnız süs öğeleri kalkar, metin büyür ve ferahlar */
+[data-easy-read] {
+  --fs-body: 1.375rem;
+  --fs-h3: 1.5rem;
+  --fs-h2: 1.75rem;
+  --fs-label: 1.125rem;
 }
 [data-easy-read] .hero-img,
 [data-easy-read] .section-marker,
-[data-easy-read] .section-title,
-[data-easy-read] .prev-next,
-[data-easy-read] [style*="background: var(--bg-deep)"]:not(main) {
+[data-easy-read] .section-title {
   display: none !important;
 }
 [data-easy-read] main > div {
   max-width: 48rem !important;
 }
+[data-easy-read] .prose {
+  line-height: 1.9;
+}
+[data-easy-read] .prose h2,
+[data-easy-read] .prose h3 {
+  letter-spacing: normal;
+}
 [data-easy-read] .prose li {
-  margin: 0.5rem 0 !important;
-  padding: 0.25rem 0 !important;
+  margin: 0.5rem 0;
 }
 #easy-read-toggle {
   font-size: var(--fs-label);
@@ -838,6 +866,10 @@ table a:hover {
   display: flex;
   flex-direction: column;
   gap: var(--sp-1);
+}
+
+ol.i-card-list {
+  list-style: decimal;
 }
 
 .i-checklist {
@@ -1347,7 +1379,6 @@ a.i-btn-link:hover {
 }
 .search-result-excerpt {
   color: var(--text-dim);
-  font-size: 0.75rem;
   line-height: 1.4;
   padding-left: var(--sp-2);
   border-left: 2px solid var(--bg-mid);
@@ -1361,6 +1392,7 @@ a.i-btn-link:hover {
   flex: 1;
 }
 .main-inner {
+  overflow-wrap: break-word;
   max-width: 80rem;
   margin: 0 auto;
   padding: var(--sp-8) var(--sp-4);
@@ -1445,6 +1477,11 @@ a.i-btn-link:hover {
 }
 
 /* eski mobil panel kaldırıldı — hamburger her ekranda */
+@media (max-width: 767px) {
+  .i-grid-2col {
+    grid-template-columns: 1fr;
+  }
+}
 @media (max-width: 480px) {
   .nav-brand {
     font-size: var(--fs-label);

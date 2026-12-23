@@ -55,7 +55,7 @@ E-Devlet parolanı kimseye verme. Sekreter, yardımcı, aile fark etmez. Vermek 
 
 - **Ne demek:** Parolandan sonra telefonuna bir onay kodu gelir. O kodu girmeden kimse hesabına giremez.
 - **Yap:** Google, Facebook, X (Twitter), Instagram, WhatsApp, e-Devlet üzerinde iki adımlı doğrulamayı hemen aç.
-- **Yöntem:** SMS yerine mümkünse "doğrulayıcı uygulaması" (authenticator app) tercih et (Google Authenticator, Authy vb.). SMS kopyalanabilir, doğrulayıcı uygulaması daha güvenli.
+- **Yöntem:** SMS yerine mümkünse "doğrulayıcı uygulaması" (authenticator app) tercih et (Google Authenticator, Authy vb.). Numaran başka bir SIM karta taşınırsa SMS kodları saldırgana gider; doğrulayıcı uygulaması daha güvenlidir.
 
 ### Nasıl Yapılır: İki Aşamalı Doğrulama Açma
 
@@ -66,9 +66,9 @@ E-Devlet parolanı kimseye verme. Sekreter, yardımcı, aile fark etmez. Vermek 
 4. (Tercihen) "Doğrulayıcı uygulaması" ekle: Google Authenticator ile tara
 
 **Instagram:**
-1. Profil > Menü (üç çizgi) > Ayarlar ve gizlilik
-2. Hesap güvenliği > İki adımlı doğrulama
-3. "Doğrulayıcı uygulaması" seç (WhatsApp doğrulayıcı değil)
+1. Profil > Menü (üç çizgi) > Hesaplar Merkezi
+2. Parola ve güvenlik > İki faktörlü kimlik doğrulama > hesabını seç
+3. "Kimlik doğrulama uygulaması" seç (SMS veya WhatsApp yerine)
 4. Google Authenticator ile QR kodu tara
 
 **WhatsApp:**
@@ -94,7 +94,8 @@ E-Devlet parolanı kimseye verme. Sekreter, yardımcı, aile fark etmez. Vermek 
 ## <span class="heading-num">7.5</span> Kurtarma Seçenekleri
 
 - **Yap:** Hesaplarına kurtarma telefon numarası ve yedek e-posta ekle.
-- **Yapma:** Kurtarma kodlarını telefonda not tutma. Kağıda yaz, kasa veya güvenli bir yere koy.
+- **Yapma:** Kurtarma kodlarını telefonda not olarak tutma.
+- **Yap:** Kurtarma kodlarını kağıda yaz, kasa gibi güvenli bir yere koy.
 
 <Scenario label="Senaryo: Parolamı Unuttum Dolandırıcılığı">
 Birisi seni arar: "Ben Google destek ekibinden arıyorum, hesabında şüpheli giriş tespit ettik, parolanı sıfırlamak için sana bir kod gönderiyoruz, lütfen kodu söyle." Aslında saldırgan senin hesabına giriş yapmaya çalışıyor, Google sana doğrulama kodu gönderiyor. Saldırgan bu kodu istiyor. SMS ile gelen kodu asla kimseye söyleme.
@@ -105,7 +106,7 @@ Birisi seni arar: "Ben Google destek ekibinden arıyorum, hesabında şüpheli g
 - **Kural:** E-posta hesabın tüm dijital hayatının anahtarıdır. E-postanı ele geçiren, tüm hesaplarını sıfırlayıp ele geçirir (parola sıfırlama linkleri e-postana gelir).
 - **Yap:** E-posta parolan en güçlü parolan olsun. Diğer hiçbir hesapta aynı parolayı kullanma.
 - **Yap:** E-postada iki adımlı doğrulama mutlaka açık olsun.
-- **Yapma:** E-postana gelen "Hesabın askıya alındı, tıklayın" gibi maillerdeki linklere tıklama. Resmi hizmet sağlayıcılar böyle mail atmaz.
+- **Yapma:** E-postana gelen "Hesabın askıya alındı, tıklayın" gibi maillerdeki linklere tıklama. Doğru olabileceğini düşünüyorsan siteye adresini kendin yazarak gir ve oradan kontrol et.
 - **Yap:** Gelen kutunu düzenli kontrol et. Tanımadığın göndericilerden gelen ekleri (özellikle .exe, .zip, .pdf) indirme.
 
 ## <span class="heading-num">7.7</span> Tarayıcı ve Otomatik Giriş Güvenliği
@@ -116,19 +117,21 @@ Birisi seni arar: "Ben Google destek ekibinden arıyorum, hesabında şüpheli g
 
 <Accordion question="Parola yöneticisi karşılaştırma" id="pwd-mgr">
 **Ücretsiz seçenekler:**
-- **Bitwarden:** Açık kaynak, ücretsiz plan yeterli, tüm cihazlarda senkronize. Topluluk tarafından denetleniyor.
+- **Bitwarden:** Açık kaynak, ücretsiz plan yeterli, tüm cihazlarda senkronize. Bağımsız denetimlerden geçiyor.
 - **KeePassXC:** Yerel depolama, bulut kullanmaz. Tam kontrol isteyenler için. USB bellekte taşınabilir.
 
 **Ücretli seçenekler:**
 - **1Password:** Kullanıcı dostu arayüz, aile planı var, seyahat modu (hassas verileri geçici olarak gizler).
 - **Dashlane:** VPN ve karanlık web izleme dahil.
 
-**Tavsiye:** Ücretsiz başlamak için Bitwarden, bütçe varsa 1Password tercih edilebilir. Hiçbir durumda parola yöneticisi kullanmamak en büyük risk.
+**Tavsiye:** Ücretsiz başlamak için Bitwarden, bütçe varsa 1Password tercih edilebilir. En büyük risk, hiç parola yöneticisi kullanmamaktır.
 </Accordion>
 
-**Gerçek olay:** 2020'de bir gazetecinin Twitter hesabı ele geçirildi. Gazeteci, 2019'daki Facebook veri sızıntısında parolası sızan bir hesabını başka sitelerde de kullanıyordu. Saldırgan önce bu sızdırılmış parolayı bir listeye ekledi (saldırganın elindeki parola listesi). Ardından otomatik bir araçla bu parolayı farklı platformlarda denedi (credential stuffing). Twitter'da denediğinde hesap açıldı çünkü gazeteci aynı parolayı kullanıyordu. Saldırgan hemen parolayı değiştirdi, iki adımlı doğrulama ekledi ve gazeteciyi hesabından tamamen kilitledi. Gazeteci tüm takipçilerini, yılların birikimini ve güvenilir bir haber kaynağını bir anda kaybetti. Hesabı geri almak haftalar sürdü. Bu olayın sebebi basit: aynı parolayı birden fazla yerde kullanmak.
+**Örnek senaryo:** Bir gazetecinin Twitter hesabı ele geçirilir. Gazeteci, bir alışveriş sitesinden sızan parolasını başka sitelerde de kullanıyordur. Saldırgan bu parolayı elindeki listeye ekler. Ardından otomatik bir araçla farklı platformlarda dener (credential stuffing). Twitter'da denediğinde hesap açılır, çünkü parola aynıdır. Saldırgan hemen parolayı değiştirir, iki adımlı doğrulama ekler ve gazeteciyi hesabından tamamen kilitler. Gazeteci takipçilerini ve yılların birikimini bir anda kaybeder. Hesabı geri almak haftalar sürer. Sebep basit: aynı parolayı birden fazla yerde kullanmak.
 
-**Gerçek olay:** Saldırgan önce parolanı tahmin eder veya İnternette sızdırılmış parola listelerinden bulur. Parolanı ele geçirdikten sonra hesabına normal bir kullanıcı gibi girer. Giriş yaptıktan sonra oturum çerezlerini (session cookies) çalarak başka bir cihazdan hesabında kalıcı olur. Parolanı sonradan değiştirsen bile çerez geçerliliğini koruduğu için saldırgan hesapta kalabilir. 2019 yılında 540 milyon Facebook parolası sızdırıldı ve bu parolalar bu zincirle binlerce hesapta kullanıldı. İki adımlı doğrulama açıksa bu zincirin ikinci adımında saldırgan durdurulur.
+**Saldırı zinciri:** Saldırgan önce parolanı tahmin eder veya İnternette sızdırılmış parola listelerinden bulur. Parolanı ele geçirdikten sonra hesabına normal bir kullanıcı gibi girer. Giriş yaptıktan sonra oturum çerezlerini (session cookies) çalarak başka bir cihazdan hesabında kalıcı olur. Parolanı sonradan değiştirsen bile bazı oturumlar açık kalabilir. Bu yüzden parolayı değiştirince "Tüm cihazlardan çıkış yap" de. İki adımlı doğrulama açıksa saldırgan parolayı bilse bile çoğu zaman ikinci adımda takılır.
+
+**Gerçek olay:** 2019'da güvenlik şirketi UpGuard, üçüncü taraf uygulamalardan kalma 540 milyondan fazla Facebook kaydını açıkta buldu. Bunlar parola değil; yorum, beğeni ve hesap adı gibi kayıtlardı. Ama aynı anda bulunan daha küçük bir dosyada, eski bir uygulamanın yaklaşık 22.000 parolası düz metin olarak duruyordu. Uyarı şuydu: o parolayı başka yerde de kullananlar risk altındaydı.
 
 **Benzetme:** Parola yöneticisi kullanmak, üzerinde her kapının ayrı anahtarı olan bir anahtarlığa benzer. Tek bir anahtarla o anahtarlığı açarsın, içinden her kapıya uygun anahtarı alırsın. Anahtarlık kullanmazsan her kapıya aynı anahtarı takarsın; biri kırıldı mı tüm kapılar açılır.
 

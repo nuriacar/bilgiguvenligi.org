@@ -60,10 +60,10 @@ Hepsinin ortak noktası: hassas veriye dokunuyorsun ama yeterince korunmuyorsun.
 Her ekip üyesi sadece işini yapabilecek kadar yetkiye sahip olmalıdır. Strateji belgelerine herkesin erişimi olmamalıdır.
 
 <Checklist title="Yetki Denetim Listesi">
-<li>Hangi ekip üyesinin hangi belgelere erişimi olduğunu biliyor muyum?</li>
-<li>Ayrılan veya görevi değişen kişinin yetkilerini geri aldım mı?</li>
-<li>Kampanya içi hesaplar (sosyal medya, e-posta) için rol bazlı yetkilendirme var mı?</li>
-<li>Acil durumda devralma protokolü tanımlı mı?</li>
+<li>Hangi ekip üyesinin hangi belgelere erişimi olduğunu biliyorum</li>
+<li>Ayrılan veya görevi değişen kişinin yetkilerini geri aldım</li>
+<li>Kampanya içi hesaplar (sosyal medya, e-posta) için rol bazlı yetkilendirme var</li>
+<li>Acil durumda devralma protokolü tanımlı</li>
 </Checklist>
 
 ### Parola Devretme Yasağı
@@ -74,11 +74,11 @@ Her ekip üyesi sadece işini yapabilecek kadar yetkiye sahip olmalıdır. Strat
 
 <DoDont items={[
   { text: 'Her ekip üyesine sadece işi için gerekli yetkiyi ver', type: 'do' },
-  { text: 'Kamu görevlisinin parolalarını devral veya aynı hesabı kullan', type: 'dont' },
+  { text: 'Kamu görevlisinin parolalarını devralma, aynı hesabı kullanma', type: 'dont' },
   { text: 'Ayrılan kişinin tüm yetkilerini derhal geri al', type: 'do' },
-  { text: 'Kampanya hesaplarında iki adımlı doğrulamayı kapat', type: 'dont' },
+  { text: 'Kampanya hesaplarında iki adımlı doğrulamayı kapatma', type: 'dont' },
   { text: 'Saha ekibine acil durumda kullanacağı yedek iletişim kanalı ver', type: 'do' },
-  { text: 'Kampanya içi haberleşmede SMS veya WhatsApp kullan', type: 'dont' },
+  { text: 'Kampanya içi hassas haberleşmede SMS veya WhatsApp kullanma', type: 'dont' },
 ]} />
 
 <Accordion question="Neden parola devretmek tehlikelidir?" id="password-sharing">
@@ -93,7 +93,7 @@ Her ekip üyesi sadece işini yapabilecek kadar yetkiye sahip olmalıdır. Strat
 
 Ekip üyesi olarak görevin sadece kendini değil, kamu görevlisini de korumaktır:
 
-1. **Adına konuşma:** Ses kaydını, fotoğrafını veya yazışmasını kişisel cihazlarında saklama. Bu veriler senin cihazından sızarsa kamu görevlisi zarar görür.
+1. **Verisini cihazında tutma:** Ses kaydını, fotoğrafını veya yazışmasını kişisel cihazlarında saklama. Bu veriler senin cihazından sızarsa kamu görevlisi zarar görür.
 2. **Kozmik oda kuralına uy:** Hassas toplantıya telefonsuz gir. Senin telefonun dinleniyor olabilir.
 3. **Şüpheli durumu hemen bildir:** Oltalama mesajı aldıysan, telefonunda anormal davranış fark ettiysen, güvenlik danışmanına derhal haber ver.
 4. **Görevin bitince bağlantıyı kes:** İşten ayrıldığında, kampanya bittiğinde veya görevin sona erdiğinde tüm erişimlerini kapat. Hesapların açık kalırsa senden sonra sızdırılabilir.
@@ -127,20 +127,20 @@ Ekibin güçlü ama aynı zamanda savunmasız. Bir danışmanın telefonu ele ge
   { text: 'Ekip üyelerine düzenli güvenlik eğitimi ver', type: 'do' },
   { text: 'Kampanya stratejisini kişisel bulut depolamada (Drive, iCloud) saklama', type: 'dont' },
   { text: 'Aynı telefonu hem iş hem kişisel işler için kullanma', type: 'dont' },
-  { text: 'Ekipten ayrılanların hesaplarını kapatmadan unutma', type: 'dont' },
+  { text: 'Ekipten ayrılanların hesaplarını açık bırakma', type: 'dont' },
 ]} />
 
 ## Deepfake ve İtibar Saldırılarına Karşı Savunma
 
 Deepfake teknolojisi, bir kamu görevlisinin ağzından hiç söylemediği sözler söyletebilir, hiç bulunmadığı ortamlarda gösterebilir. Savunma stratejisi:
 
-**Önleyici:** Tüm konuşmalarını kaydet. Kameralı ortamlarda bulunduğunda ne giydiğini, hangi arka planda olduğunu not et. Bu, sahte bir görüntüyü çürütmek için delil olur.
+**Önleyici:** Herkese açık konuşmalarının (miting, basın toplantısı, röportaj) kendi kaydını sakla. Özel görüşmeleri karşındakinin rızası olmadan kaydetme: bu suçtur (TCK 133). Kameralı ortamlarda bulunduğunda ne giydiğini, hangi arka planda olduğunu not et. Bu, sahte bir görüntüyü çürütmek için delil olur.
 
 **Tepkisel:** Bir deepfake ile karşılaştığında:
-1. Hemen yalanlama: önce orijinal kaynağı bul.
-2. Teknik analiz iste (gölge, göz kırpma, ses frekansı analizi).
-3. Hukuki süreç başlat.
-4. Kendi kayıtlarınla karşılaştırma yap.
+1. Orijinal kaynağı bul, kendi kayıtlarınla hızla karşılaştır.
+2. Sahte olduğu netleşince gecikmeden yalanla ve platformlardan kaldırılmasını iste.
+3. Teknik analiz iste (gölge, göz kırpma, ses frekansı analizi).
+4. Hukuki süreç başlat.
 
 Detaylı bilgi: [Derin Sahte (Deepfake) →](/deepfake/) ve [Yalan Haber ve Dezenformasyon →](/dezenformasyon/)
 
@@ -162,12 +162,13 @@ Detaylı bilgi: [Kriz Karar Ağacı →](/kriz/), [Hesap Çalındığında →](
 </Alert>
 
 Şantaj anında yapılacaklar:
-1. Kanıtları sakla (mesajlar, kayıtlar).
-2. Hukuki destek al.
-3. Dijital güvenlik uzmanına danış.
-4. Asla para gönderme veya talep edileni yapma.
+1. Asla para gönderme, talep edileni yapma.
+2. Kanıtları kaydet: profil adresi, tüm yazışma, ekran görüntüsü, tarih. Mesajları silme.
+3. İletişimi kes ve engelle.
+4. Platforma ve savcılığa bildir, hukuki destek al. Mahrem görüntü varsa ve 18 yaşından büyüksen StopNCII.org'u kullan.
+5. Dijital güvenlik uzmanına danış.
 
-Detaylı bilgi: [Şantaj ve Kaset Kumpası →](/tehdit-santaj/) ve [Şantaj Alındığında →](/tehdit-santaj/)
+Detaylı bilgi: [Tehdit ve Şantaj →](/tehdit-santaj/) ve [Şantaj ve Kriz Yönetimi →](/santaj-ve-kriz/)
 
 ## Saha Ekibi İçin Kurallar
 
@@ -180,7 +181,7 @@ Saha ekibi (miting organizatörü, stant görevlisi, seçim günü koordinatör�
 
 **Fiziksel güvenlik:**
 - Saha ekipmanlarını (tablet, telefon, şarj aleti) gözünden ayırma.
-- Seçim günü sandık sonuçlarını iletirken şifreli kanal kullan. SMS ile sonuç gönderme.
+- Seçim günü sandık sonuçlarını iletirken şifreli kanal kullan. SMS'i ancak diğer kanallar çalışmıyorsa yedek olarak kullan.
 - Kalabalık ortamlarda telefonunu kilitli tut, biyometrik kilit açık olsun.
 
 Detaylı bilgi: [Seçim Günü Sahra Güvenliği →](/secim-gunu/) ve [Cihaz Güvenliği →](/cihaz-guvenligi/)

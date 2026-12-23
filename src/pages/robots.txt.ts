@@ -2,14 +2,15 @@ import type { APIRoute } from 'astro';
 
 const blockedBots = [
   'GPTBot',
-  'GPTBot-Trusted',
   'ChatGPT-User',
-  'Claude-Web',
-  'anthropic-ai',
+  'ClaudeBot',
   'Google-Extended',
   'CCBot',
   'PerplexityBot',
   'Meta-ExternalAgent',
+  'Applebot-Extended',
+  'Amazonbot',
+  'Bytespider',
 ];
 
 export const GET: APIRoute = ({ site }) => {

@@ -1,11 +1,6 @@
 (function () {
   var html = document.documentElement;
-  var stored = localStorage.getItem('mode');
-  var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
-  var mode = stored === 'dark' || stored === 'light' ? stored : (prefersDark ? 'dark' : 'light');
-  html.setAttribute('data-mode', mode);
-  updateIcon(mode);
-
+  // İlk tema ataması /js/theme.js içinde (sayfa çizilmeden önce) yapılır
   var btn = document.getElementById('mode-toggle');
   if (btn) {
     btn.addEventListener('click', function () {
@@ -16,6 +11,8 @@
       updateIcon(next);
     });
   }
+
+  updateIcon(html.getAttribute('data-mode'));
 
   function updateIcon(m) {
     if (!btn) return;
@@ -36,6 +33,10 @@
     try {
       var res = await fetch('/search-index.json');
       var pages = await res.json();
+      pages.forEach(function (p) {
+        p.nt = normalize(p.title);
+        p.nc = normalize(p.title + ' ' + p.content);
+      });
       index = pages;
       return true;
     } catch (e) {
@@ -81,12 +82,12 @@
     var scored = [];
     for (var i = 0; i < index.length; i++) {
       var p = index[i];
-      var nt = normalize(p.title + ' ' + p.content);
+      var nt = p.nc;
       var score = 0;
       var matchCount = 0;
       for (var t = 0; t < terms.length; t++) {
         var found = false;
-        if (normalize(p.title).indexOf(terms[t]) !== -1) { score += 10; found = true; }
+        if (p.nt.indexOf(terms[t]) !== -1) { score += 10; found = true; }
         var ci = nt.indexOf(terms[t]);
         if (ci !== -1) {
           score += 3;
@@ -103,10 +104,10 @@
     if (scored.length === 0 && terms.length > 1) {
       for (var i = 0; i < index.length; i++) {
         var p = index[i];
-        var nt = normalize(p.title + ' ' + p.content);
+        var nt = p.nc;
         var score = 0;
         for (var t = 0; t < terms.length; t++) {
-          if (normalize(p.title).indexOf(terms[t]) !== -1) { score += 10; }
+          if (p.nt.indexOf(terms[t]) !== -1) { score += 10; }
           var ci = nt.indexOf(terms[t]);
           if (ci !== -1) {
             score += 3;

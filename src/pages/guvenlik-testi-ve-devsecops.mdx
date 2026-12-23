@@ -14,7 +14,7 @@ import Scenario from '../components/Scenario.astro';
 import Accordion from '../components/Accordion.astro';
 
 
-2021'de Codecov adlı bir CI/CD aracı tedarik zinciri saldırısına uğradı. Saldırgan, Codecov'un betiğini değiştirdi ve binlerce şirketin pipeline'ından gizli anahtarları çaldı. Saldırı 2 ay fark edilmedi. O şirketlerin CI/CD pipeline'larında güvenlik testi vardı ama pipeline'ın kendisi test edilmiyordu.
+2021'de Codecov adlı bir CI/CD aracı tedarik zinciri saldırısına uğradı. Saldırgan, Codecov'un betiğini değiştirdi ve onu kullanan şirketlerin pipeline'larından gizli anahtarları çaldı. Saldırı yaklaşık 2 ay fark edilmedi. Ders: pipeline'ında güvenlik testi olabilir ama pipeline'ın kendisi de korunmalı.
 
 Güvenli kod yazmak yetmez. Yazılan kodun güvenli olduğunu otomatik olarak kanıtlamak da şarttır. DevSecOps, güvenliği geliştirme sürecinin doğal bir parçası yapar: geliştirici kod yazarken, CI/CD hattı çalışırken, üretime dağıtırken güvenlik testleri otomatik çalışır.
 
@@ -24,7 +24,7 @@ Güvenli kod yazmak yetmez. Yazılan kodun güvenli olduğunu otomatik olarak ka
 
 ## <span class="heading-num">63.1</span> SAST (Statik Uygulama Güvenlik Testi, İng. Static Application Security Testing)
 
-SAST, kaynak kodu çalıştırmadan analiz eder. Kodu tarar ve bilmiş güvenlik açığı kalıpları arar. "Bu `os.system()` çağrısı kullanıcı girdisi içeriyor, bu bir command injection riski" der.
+SAST, kaynak kodu çalıştırmadan analiz eder. Kodu tarar ve bilinen güvenlik açığı kalıplarını arar. "Bu `os.system()` çağrısı kullanıcı girdisi içeriyor, bu bir command injection riski" der.
 
 ### Python SAST Aracı: Bandit
 
@@ -45,7 +45,7 @@ bandit -r src/ -f json -o bandit-report.json
 Bandit çıktısı örneği:
 
 ```
-Issue: [B602:user-input-call-subprocess] subprocess call with shell=True
+Issue: [B602:subprocess_popen_with_shell_equals_true] subprocess call with shell=True
    Severity: HIGH   Confidence: HIGH
    Location: app/utils.py:45
    More Info: https://bandit.readthedocs.io/en/latest/plugins/b602_subprocess_popen_shell_true.html
@@ -73,16 +73,17 @@ SAST araçları false positive (yanlış alarm) üretir. Bandit'in her bulgusu g
 
 DAST, çalışan uygulamayı dışarıdan tarar. Kaynak koda ihtiyacı yoktur. Uygulamaya HTTP istekleri gönderir, SQL injection, XSS, CSRF gibi açıkları canlı test eder. "Kara kutu" testidir: saldırganın bakış açısıyla.
 
-### OWASP ZAP (Açık Web Uygulamaları Güvenlik Projesi - Zed Attack Proxy)
+### ZAP (Zed Attack Proxy, eski adıyla OWASP ZAP)
 
 ```bash
-# OWASP ZAP kurulumu (Docker)
-docker run -t owasp/zap2docker-stable zap-baseline.py \
+# ZAP temel tarama (Docker). Rapor bulundugun klasore yazilir.
+# SADECE kendi sistemini veya yazili izin aldigin sistemi tara
+docker run -v "$(pwd)":/zap/wrk/:rw -t zaproxy/zap-stable zap-baseline.py \
     -t https://staging.example.com \
     -r zap-report.html
 
 # Tam tarama (daha yavas, daha detayli)
-docker run -t owasp/zap2docker-stable zap-full-scan.py \
+docker run -v "$(pwd)":/zap/wrk/:rw -t zaproxy/zap-stable zap-full-scan.py \
     -t https://staging.example.com \
     -r zap-report.html
 ```
@@ -109,7 +110,7 @@ ZAP raporu şunları bulur:
 
 ## <span class="heading-num">63.3</span> SCA (Yazılım Bileşen Analizi, İng. Software Composition Analysis)
 
-SCA, projenin kullandığı üçüncü parti kütüphanelerdeki bilinen açıkları tarar. Modern uygulamanın %80'i açık kaynak kütüphanelerden oluşur. Senin yazdığın kod güvenli olabilir ama bağımlılıklarında bilinen bir açık varsa, tüm sistemin tehlikededir.
+SCA, projenin kullandığı üçüncü parti kütüphanelerdeki bilinen açıkları tarar. Modern bir uygulamadaki kodun büyük bölümü açık kaynak kütüphanelerden gelir. Senin yazdığın kod güvenli olabilir ama bağımlılıklarında bilinen bir açık varsa, tüm sistemin tehlikededir.
 
 ### Python Bağımlılık Tarama
 
@@ -118,15 +119,14 @@ SCA, projenin kullandığı üçüncü parti kütüphanelerdeki bilinen açıkla
 pip install pip-audit
 pip-audit
 
-# Cikti ornegi:
-# Found 2 known vulnerabilities in 1 package:
-#   flask  == 1.1.0
-#     * CVE-2023-30861  HIGH  Flask versions prior to 2.2.5 contain...
-#     CVE-2023-36801    MEDIUM  Flask versions prior to 3.0.0 contain...
+# Cikti ornegi (kisaltilmis):
+# Name   Version  ID             Fix Versions
+# flask  1.1.0    PYSEC-2023-62  2.2.5, 2.3.2
+#                 (diger adi: CVE-2023-30861)
 
 # safety: Alternatif tarama aracı
 pip install safety
-safety check --requirements requirements.txt
+safety scan  # hesap acmani ister; eski 'safety check' komutunun yerini aldi
 ```
 
 **requirements.txt Analiz:**
@@ -140,13 +140,13 @@ pip-audit --requirement requirements.txt
 
 # SBOM (Software Bill of Materials) uret
 pip install cyclonedx-bom
-cyclonedx-py -r -o sbom.json
+cyclonedx-py requirements requirements.txt -o sbom.json
 # SBOM, projenin tum bağımlılık agacini cikarır
 # Yeni bir CVE yayinlandiginda "bu kutuphane bizde var mi?" diye SBOM'a bakarsin
 ```
 
 <Alert level="info">
-Log4Shell (CVE-2021-44228) krizinde SBOM'u olan şirketler 30 dakika içinde etkilenip etkilenmediklerini belirledi. SBOM'u olmayan şirketler günlerce manuel olarak tüm projeleri taradı. SBOM, bağımlılık kriz anında hayati önem taşır. Bu bölümün SCA kısmında SBOM üretimini ve kullanımını detaylıca işledik.
+Log4Shell (CVE-2021-44228) krizinde asıl soru "bu kütüphane bizde nerede var?" idi. SBOM'un varsa bu soruyu dakikalar içinde yanıtlarsın. Yoksa bütün projeleri tek tek taraman gerekir. SBOM, bağımlılık kriz anında hayati önem taşır. Ayrıntısı [Tedarik Zinciri Güvenliği](/tedarik-zinciri-guvenligi/) bölümünde.
 </Alert>
 
 ## <span class="heading-num">63.4</span> Fuzzing
@@ -168,7 +168,8 @@ def test_parser(data: bytes):
         pass  # Beklenen hatalar
     # Beklenmeyen crash'ler yakalanir ve raporlanir
 
-# Fuzzing baslat
+# Kapsam (coverage) takibini ac ve fuzzing'i baslat
+atheris.instrument_all()
 atheris.Setup(sys.argv, test_parser)
 atheris.Fuzz()
 ```
@@ -179,7 +180,7 @@ atheris.Fuzz()
 |-----|--------------|-------|
 | Dumb fuzz | Tamamen rastgele byte'lar | `/dev/urandom` |
 | Smart fuzz | Formatı bilir, kurallı üretir | JSON grammar ile |
-| Coverage-guided | Hangi girdi yeni kod yol açar, onu takip eder | AFL, libFuzzer |
+| Coverage-guided | Hangi girdi yeni kod yolu açar, onu takip eder | AFL, libFuzzer |
 | Grammar-based | Dilbilgisi kurallarına göre üretir | SQL ifadeleri |
 
 AFL (American Fuzzy Lop) ve libFuzzer, en bilinen coverage-guided fuzzing araçlarıdır. Güvenlik açığı araştırmacıları, fuzzing ile sıfırıncı gün (zero-day) açıklar bulur.
@@ -190,7 +191,7 @@ Asla production'da. Fuzzing, programa kasıtlı olarak geçersiz/bozuk veri gön
 
 ## <span class="heading-num">63.5</span> CI/CD Güvenlik Pipeline'ı
 
-DevSecOps'un kalbi CI/CD pipeline'ıdır. Her commit, her pull request otomatik olarak güvenlik testinden geçer. Manuel denetime gerek yoktur.
+DevSecOps'un kalbi CI/CD pipeline'ıdır. Her commit, her pull request otomatik olarak güvenlik testinden geçer. Tekrarlayan kontroller otomatikleşir; insan incelemesi mimari ve iş mantığına odaklanır.
 
 ### GitHub Actions Örneği
 
@@ -208,7 +209,7 @@ jobs:
   bandit:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4  # SHA ile sabitlemek daha guvenli
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1, SHA ile sabit
       - name: Bandit ile Python kod tara
         run: |
           pip install bandit
@@ -224,31 +225,31 @@ jobs:
   dependency-check:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
       - name: pip-audit calistir
         run: |
           pip install pip-audit
           pip-audit --requirement requirements.txt
 
-  # 3. Secret tarama (commit hash ile pinle, @main ASLA)
+  # 3. Secret tarama (commit SHA ile pinle: @main de, surum tag'i de degistirilebilir)
   secret-scan:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
         with:
           fetch-depth: 0  # Tam git history
       - name: TruffleHog ile secret tara
-        uses: trufflesecurity/trufflehog@v3.81.2  # @main DEGIL, spesifik surum
+        uses: trufflesecurity/trufflehog@3dc82c45120c916f3c5bbc5d56f4a75bbb70cb47  # v3.101.0
 
   # 4. Container tarama (Docker image)
   container-scan:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
       - name: Docker image olustur
         run: docker build -t app:${{ github.sha }} .
       - name: Trivy ile image tara
-        uses: aquasecurity/trivy-action@0.20.0  # @master DEGIL, spesifik surum
+        uses: aquasecurity/trivy-action@ed142fd0673e97e23eac54620cfb913e5ce36c25  # v0.36.0
         with:
           image-ref: app:${{ github.sha }}
           severity: CRITICAL,HIGH
@@ -261,7 +262,9 @@ Bu pipeline'da:
 3. `trufflehog` secret sızıntısı arar
 4. `trivy` Docker image'ı tarar
 
-Herhangi bir adımda HIGH/CRITICAL bulunursa pipeline durur. Kod üretime ulaşamaz.
+Herhangi bir adımda HIGH/CRITICAL bulunursa pipeline durur. Kod üretime ulaşamaz. (Bunun için GitHub'da branch protection ile bu job'ları zorunlu yap.)
+
+**Neden tag değil SHA?** Mart 2026'da saldırganlar `trivy-action` deposunu ele geçirdi ve 0.35.0'dan eski sürüm tag'lerinin neredeyse tamamını, CI secret'larını çalan bir koda yönlendirdi (CVE-2026-33634). `@0.20.0` gibi bir tag kullanan pipeline'lar, tek satır değiştirmeden zararlı kodu çalıştırdı. Commit SHA'sı ise başka bir koda yönlendirilemez. SHA'ları güncel tutmak için Dependabot veya Renovate kullan.
 
 <Alert level="tip">
 Pipeline'ı kademeli kur. İlk hafta sadece "report" modunda çalıştır (uyarı ver ama pipeline'ı durdurma). Ekip tooling alıştığında "enforced" moda geç (pipeline'ı durdur). Bu, "security team broke my build" kültürel direncini azaltır.
@@ -275,22 +278,32 @@ Modern altyapı, Docker container ve Terraform/CloudFormation gibi Infrastructur
 
 ```dockerfile
 # KÖTÜ Dockerfile
-FROM python:3.11          # full image, cok buyuk, fazla saldiri yuzeyi
-RUN apt-get update        # build sirasinda root olarak calisir
-COPY . /app               # .env dosyasi da kopyalanir!
-CMD ["python", "app.py"]  # root user olarak calisir
+# full image: cok buyuk, fazla saldiri yuzeyi; tag sabit degil
+FROM python:3.12
+# .env dosyasi da kopyalanir!
+COPY . /app
+# USER yok: root olarak calisir
+CMD ["python", "/app/app.py"]
 ```
 
 ```dockerfile
-# İYİ Dockerfile
-FROM python:3.11-slim@sha256:<digest>  # Digest ile sabitle (tag degil)
-RUN useradd -m appuser    # root olmayan kullanici olustur
-COPY --chown=appuser:appuser . /app
+# İYİ Dockerfile (<digest> yerine imajin gercek SHA-256 ozetini yaz)
+# Tag degil digest ile sabitle
+FROM python:3.12-slim@sha256:<digest>
+WORKDIR /app
+COPY requirements.txt .
+RUN pip install --no-cache-dir -r requirements.txt
+# root olmayan kullanici olustur
+RUN useradd -m appuser
 # .dockerignore ile .env, .git, __pycache__ dislanmali
-USER appuser              # root'tan cik, appuser olarak calis
-HEALTHCHECK --interval=30s CMD python -c "import urllib.request; urllib.request.urlopen('http://localhost:8000/health')" || exit 1
+COPY . .
+# root'tan cik, appuser olarak calis (kod dosyalari root'un, appuser degistiremez)
+USER appuser
+HEALTHCHECK --interval=30s CMD ["python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8000/health', timeout=3)"]
 CMD ["python", "app.py"]
 ```
+
+Dockerfile'da yorumu kendi satırına yaz. `FROM` veya `USER` satırının sonuna eklenen `# ...` yorum sayılmaz, build hata verir.
 
 **Trivy ile container tarama:**
 
@@ -302,25 +315,23 @@ trivy image app:latest
 trivy image --severity CRITICAL,HIGH app:latest
 
 # Cikti ornegi:
-# app:latest (debian 11.8)
-# Total: 23 (HIGH: 5, CRITICAL: 1)
+# app:latest (debian)
+# Total: 2 (HIGH: 1, CRITICAL: 1)
 #
-# CRITICAL: openssl (CVE-2023-5363)
-# HIGH:     curl (CVE-2023-48695)
-# HIGH:     git (CVE-2023-45323)
+# CRITICAL: curl    (CVE-2023-38545)
+# HIGH:     openssl (CVE-2023-5363)
 ```
 
 ### IaC Tarama (Terraform)
 
 ```bash
-# tfsec: Terraform kodunu guvenlik acisindan tara
-tfsec src/terraform/
+# Trivy: Terraform kodunu guvenlik acisindan tara
+# (eski tfsec araci Trivy'ye tasindi)
+trivy config src/terraform/
 
-# Cikti ornegi:
-# [AWS018] AWS S3 bucket is not encrypted
-#   src/terraform/storage.tf:12
-#   Impact: S3 bucket verileri sifresiz saklaniyor
-#   Resolution: server_side_encryption_configuration ekle
+# Tipik bulgular:
+#   S3 bucket'ta Block Public Access kapali
+#   Security Group 0.0.0.0/0'a acik
 
 # checkov: Alternatif IaC tarayici
 checkov -d src/terraform/
@@ -335,34 +346,35 @@ CI/CD pipeline'ında her build'de SBOM üret ve artifact olarak sakla. Syft (con
 </Accordion>
 
 <DoDont items={[
-  { text: 'SAST, SCA, secret tarama pipeline\'a entegre', type: 'do' },
+  { text: 'SAST, SCA ve secret taramayı pipeline\'a ekle', type: 'do' },
   { text: 'Docker image\'da root yerine non-root kullanıcı kullan', type: 'do' },
   { text: 'Slim veya distroless base image kullan', type: 'do' },
   { text: 'Her build\'de SBOM üret', type: 'do' },
-  { text: '.env dosyasını Docker COPY ile kopyala', type: 'dont' },
-  { text: 'Latest tag kullan (sürüm sabit değil)', type: 'dont' },
-  { text: 'Pipeline\'ı sadece report modda bırak (enforced\'a geçmezsen anlamı yok)', type: 'dont' },
-  { text: "SAST false positive'lerini görmezden gel", type: 'dont' },
+  { text: '.env dosyasını Docker image\'ına kopyalama', type: 'dont' },
+  { text: 'Latest tag kullanma (sürüm sabit değil)', type: 'dont' },
+  { text: 'Pipeline\'ı sadece report modda bırakma', type: 'dont' },
+  { text: "SAST bulgularını incelemeden false positive sayma", type: 'dont' },
 ]} />
 
 <Scenario label="Senaryo: Pipeline Olmasaydı">
-Bir geliştirici, yeni bir özellik için `requests` kütüphanesinin eski bir sürümünü ekledi. Bu sürümde bilinen bir açık var (CVE-2024-1234, CVSS 9.8). Ekip hızlı shipping için pipeline'ı atladı, kodu direkt main branch'e merge etti. 1 hafta sonra otomatik bir tarayıcı, şirketin public API'sinde bu açığı buldu. Saldırgan, açığı sömürerek sunucuda kod çalıştırdı. SCA pipeline olsaydı, merge anında "requests 2.20.0'da CRITICAL açık, 2.31.0'a yükselt" derdi ve merge'i engellerdi. Pipeline, birkaç saniyelik gecikme kurtarır; ama milyonlarca liralık ihlal masrafını önler.
+Bir geliştirici, yeni bir özellik için bir görüntü işleme kütüphanesinin eski bir sürümünü ekledi. Bu sürümde uzaktan kod çalıştırmaya izin veren, bilinen bir kritik açık var. Ekip hızlı shipping için pipeline'ı atladı, kodu direkt main branch'e merge etti. 1 hafta sonra otomatik bir tarayıcı, şirketin public API'sinde bu açığı buldu. Saldırgan, açığı sömürerek sunucuda kod çalıştırdı. SCA pipeline olsaydı, merge anında "bu sürümde CRITICAL açık var, güncel sürüme yükselt" derdi ve merge'i engellerdi. Pipeline, birkaç dakikalık gecikmeye mal olur ama çok daha pahalı bir ihlali önler.
 </Scenario>
 
 <Checklist title="DevSecOps Pipeline Kontrol Listesi">
 <li>SAST (Bandit/Semgrep) her PR'da otomatik çalışıyor</li>
 <li>SCA (pip-audit) bağımlılıkları CVE veritabanıyla kontrol ediyor</li>
 <li>Secret tarama (TruffleHog) pre-commit hook ve pipeline'da</li>
-<li>DAST (OWASP ZAP) staging ortamında haftalık çalışıyor</li>
+<li>DAST (ZAP) staging ortamında haftalık çalışıyor</li>
 <li>Docker image'lar Trivy ile taranıyor</li>
-<li>IaC (Terraform) tfsec/checkov ile denetleniyor</li>
+<li>IaC (Terraform) Trivy/checkov ile denetleniyor</li>
+<li>GitHub Actions'taki tüm action'lar commit SHA ile sabit</li>
 <li>Container non-root kullanıcı ile çalışıyor</li>
 <li>SBOM her build'de üretiliyor ve saklanıyor</li>
 <li>Pipeline enforced modda (HIGH/CRITICAL = durdur)</li>
 <li>False positive'ler için baseline tanımlı</li>
 </Checklist>
 
-**Gerçek olay:** 2021'de Codecov adlı bir CI/CD aracı tedarik zinciri saldırısına uğradı. Saldırgan, Codecov'un bash uploader betiğini ele geçirdi ve binlerce şirketin CI/CD pipeline'ına sızdı. Sızan veriler arasında API anahtarları, token'lar ve gizli değişkenler vardı. Saldırı 2 ay fark edilmedi. Ders: CI/CD pipeline'ı güvenlik testi yapan bir araç bile olsa, kendisi de saldırı hedefidir. Tedarik zinciri güvenliği şarttır.
+**Gerçek olay:** 2021'de Codecov adlı bir CI/CD aracı tedarik zinciri saldırısına uğradı. Saldırgan, Codecov'un bash uploader betiğini değiştirdi. Betiği çalıştıran müşterilerin CI/CD ortamındaki gizli bilgiler saldırganın sunucusuna gönderildi. Sızan veriler arasında API anahtarları, token'lar ve gizli değişkenler vardı. Saldırı yaklaşık 2 ay fark edilmedi. Ders: CI/CD pipeline'ı güvenlik testi yapan bir araç bile olsa, kendisi de saldırı hedefidir. Tedarik zinciri güvenliği şarttır.
 
 **Benzetme:** DevSecOps, bir otomobil fabrikasının kalite kontrol bandına benzer. Her parça (kod) monte edilirken (commit), kalite kontrol (SAST) kontrol eder. Boya sonrası (test), denetmen (DAST) aracı test eder. Yola çıkmadan (dağıtım), son muayene (secret scan) yapılır. Hiçbir adım atlanamaz. Atlanan adım, yolda kalmanın garantisidir.
 

@@ -10,13 +10,12 @@ hero: '/img/hero/eklenti-ve-uygulama-izinleri.webp'
 import Alert from '../components/Alert.astro';
 import DoDont from '../components/DoDont.astro';
 import Scenario from '../components/Scenario.astro';
-import Checklist from '../components/Checklist.astro';
 import Accordion from '../components/Accordion.astro';
 
 
 Çalışanlar, BT departmanından habersiz kendi çözümlerini kullanıyor. Kendi indirdiği uygulama, kendi bulduğu bulut servisi, kendi taktığı USB Wi-Fi kartı. Buna Shadow IT denir. Çoğu kurumda var ve çoğu kurum farkında değil.
 
-İnterpol parmak izi bilgisayarında USB Wi-Fi kartı! Evet, YouTube'dan müzik dinlemek için İnterpol parmak izi bilgisayarına USB Wi-Fi kartı takmış bir memur. Shadow IT budur işte.
+**Örnek senaryo:** Parmak izi kayıtlarının tutulduğu, internete kapalı bir kurum bilgisayarı. Memur, YouTube'dan müzik dinlemek için bu bilgisayara USB Wi-Fi kartı takmış! Shadow IT budur işte.
 
 **Özlü kural:** Shadow IT'yi tamamen yok edemezsin. Ama görmezden gelmek, Truva atını kapıya davet etmektir.
 
@@ -28,18 +27,18 @@ Shadow IT, çalışanların BT departmanının bilgisi veya izni olmadan satın 
 Şirket hattı verdiğin personele bir de cep telefonu verdin. Akşam çocuklarını eğlendirmek için telefonuna dandik bir oyun indirdi. Oyun, Rusya'daki bir sunucuyla iletişim kuran bir veri sızdırma aracı çıktı. Personel sabah ofise gelip kurum ağına bağlandığında, truva atı içeri girdi.
 </Scenario>
 
-Shadow IT sandığından daha yaygındır. İşte gerçek hayattan birkaç örnek:
+Shadow IT sandığından daha yaygındır. İşte birkaç örnek:
 
-<Checklist title="Shadow IT Gerçek Örnekleri">
-<li>Patronun çocuğu ofise gelir, canı sıkılmasın diye tableti şirket ağına bağlanır</li>
-<li>Siber güvenlik şirketi sahibi patron, World of Tanks için Rus forumlarında aimbot satın alıp iş bilgisayarına kurar ve akşama kadar oynar</li>
-<li>Evden çalışan personel, ekran takip yazılımını atlatmak için tarayıcıya otomatik tıklama eklentisi kurar</li>
-<li>BT departmanının kendine kıyak geçmek için kurduğu kuralsız, limitsiz gizli ağ (IT Darknet'i)</li>
-<li>Finans analisti mali tabloları bir AI sohbet botuna yapıştırıp "bunu yönetim kurulu için özetle" der</li>
-<li>İK uzmanı 50 personelin performans formlarını (isim, maaş, not) AI'ye verip özet çıkartır</li>
-<li>Yazılımcı tescilli kaynak kodu yapıştırıp hata aratır; kod eğitim verisine karışır</li>
-<li>Çalışan tarayıcı eklentisi AI agent'ına şirket e-postalarını okuma izni verir</li>
-</Checklist>
+**Shadow IT Örnekleri**
+
+- Patronun çocuğu ofise gelir, canı sıkılmasın diye tableti şirket ağına bağlanır
+- Siber güvenlik şirketi sahibi patron, World of Tanks için Rus forumlarında aimbot satın alıp iş bilgisayarına kurar ve akşama kadar oynar
+- Evden çalışan personel, ekran takip yazılımını atlatmak için tarayıcıya otomatik tıklama eklentisi kurar
+- BT departmanının kendine kıyak geçmek için kurduğu kuralsız, limitsiz gizli ağ (IT Darknet'i)
+- Finans analisti mali tabloları bir AI sohbet botuna yapıştırıp "bunu yönetim kurulu için özetle" der
+- İK uzmanı 50 personelin performans formlarını (isim, maaş, not) AI'ye verip özet çıkartır
+- Yazılımcı tescilli kaynak kodu yapıştırıp hata aratır; kod eğitim verisine karışabilir
+- Çalışan tarayıcı eklentisi AI agent'ına şirket e-postalarını okuma izni verir
 
 ## <span class="heading-num">51.2</span> Neden Ortaya Çıkar?
 
@@ -74,32 +73,32 @@ Finans analistin, çeyreklik mali tabloları bir AI sohbet botuna yapıştırıp
 </Scenario>
 
 <Scenario label="Senaryo: Sağlık - Hasta Dosyaları">
-Bir özel hastane çalışanı, gün içinde biriken 40 hasta dosyasını (T.C. kimlik no, teşhis, reçete, doktor notları) bir AI aracına yapıştırıp rapor formatlıyor. "Elle yazsam iki saat, AI ile beş dakika" diyor. 40 kişinin sağlık verisi bir sunucuda duruyor. Silinmez, geri çekilmez. Hastane yönetiminin haberi yok. Hastaların haberi hiç yok.
+Bir özel hastane çalışanı, gün içinde biriken 40 hasta dosyasını (T.C. kimlik no, teşhis, reçete, doktor notları) bir AI aracına yapıştırıp rapor formatlıyor. "Elle yazsam iki saat, AI ile beş dakika" diyor. 40 kişinin sağlık verisi artık başkasının sunucusunda. Geri çekmek çok zor. Hastane yönetiminin haberi yok. Hastaların haberi hiç yok.
 </Scenario>
 
-Günlük hayatta yaşananlardan bir seçki:
+Günlük hayatta sık görülen türden örnekler:
 
-<Checklist title="Olmaması Gereken AI Kullanım Desenleri">
-<li>Finans analisti mali tabloları yapıştırıp yönetim özeti istiyor</li>
-<li>İK uzmanı performans formlarını (isim, maaş, disiplin kaydı) AI'ye verip özet çıkartıyor</li>
-<li>Avukat müvekkil gizliliğindeki sözleşmeyi yapıştırıp madde analizi yaptırıyor</li>
-<li>Sağlık çalışanı hasta dosyalarını (kimlik, teşhis, ilaç) AI'ye verip rapor formatlıyor</li>
-<li>Yazılımcı tescilli kaynak kodu yapıştırıp hata aratıyor</li>
-<li>Satış temsilcisi müşteri listesini (telefon, e-posta, satın alma geçmişi) yapıştırıp e-posta şablonu yazdırıyor</li>
-<li>Proje yöneticisi henüz duyurulmamış ürün planını AI'ye verip roadmap çıkartıyor</li>
-<li>Muhasebeci vergi beyannamesini ve şirket kredi bilgilerini AI'ye kontrol ettiriyor</li>
-<li>Çalışan hata log'unu yapıştırıyor; log'un içinde API anahtarı ve token duruyor</li>
-<li>Çevirmen gizli dahili belgeyi "çevir" diye yapıştırıyor, belgede ne var okumadan</li>
-<li>Müdür ayrılmak isteyen kritik personelin dosyasını AI'ye verip "nasıl ikna ederim" diye soruyor</li>
-<li>Stajyer şirket wiki'sinden kopyaladığı sayfayı yapıştırıyor; sayfada gizli proje detayları var</li>
-<li>Pazarlama uzmanı müşteri anket sonuçlarını yapıştırıp trend analizi yaptırıyor</li>
-<li>BT personeli sunucu yapılandırma dosyasını yapıştırıyor; dosyada parola hash (özet)'leri var</li>
-<li>Çalışan ekran görüntüsü alıp vision AI'ye veriyor; görüntüde müşteri bilgileri var</li>
-<li>Çalışan AI agent'ına şirket hesaplarına erişim veriyor; agent ne çekiyor, kime gönderiyor, belli değil</li>
-<li>Şirket bilgisayarında AI araçları yasak; çalışan şahsi telefonuyla ekrandan fotoğraf çekip AI'ye gönderiyor</li>
-<li>Toplantıda biri tarayıcı eklentisi AI'yı sessize açıyor; toplantıyı dinleyip özetliyor. Katılımcılardan izin alınmadı</li>
-<li>Savunma sanayi çalışanının gizli tasarım çizimlerini AI'ye verip optimizasyon istemesi</li>
-</Checklist>
+**Olmaması Gereken AI Kullanım Desenleri**
+
+- Finans analisti mali tabloları yapıştırıp yönetim özeti istiyor
+- İK uzmanı performans formlarını (isim, maaş, disiplin kaydı) AI'ye verip özet çıkartıyor
+- Avukat müvekkil gizliliğindeki sözleşmeyi yapıştırıp madde analizi yaptırıyor
+- Sağlık çalışanı hasta dosyalarını (kimlik, teşhis, ilaç) AI'ye verip rapor formatlıyor
+- Yazılımcı tescilli kaynak kodu yapıştırıp hata aratıyor
+- Satış temsilcisi müşteri listesini (telefon, e-posta, satın alma geçmişi) yapıştırıp e-posta şablonu yazdırıyor
+- Proje yöneticisi henüz duyurulmamış ürün planını AI'ye verip roadmap çıkartıyor
+- Muhasebeci vergi beyannamesini ve şirket kredi bilgilerini AI'ye kontrol ettiriyor
+- Çalışan hata log'unu yapıştırıyor; log'un içinde API anahtarı ve token duruyor
+- Çevirmen gizli dahili belgeyi "çevir" diye yapıştırıyor, belgede ne var okumadan
+- Müdür ayrılmak isteyen kritik personelin dosyasını AI'ye verip "nasıl ikna ederim" diye soruyor
+- Stajyer şirket wiki'sinden kopyaladığı sayfayı yapıştırıyor; sayfada gizli proje detayları var
+- Pazarlama uzmanı müşteri anket sonuçlarını yapıştırıp trend analizi yaptırıyor
+- BT personeli sunucu yapılandırma dosyasını yapıştırıyor; dosyada parola hash (özet)'leri var
+- Çalışan ekran görüntüsü alıp vision AI'ye veriyor; görüntüde müşteri bilgileri var
+- Çalışan AI agent'ına şirket hesaplarına erişim veriyor; agent ne çekiyor, kime gönderiyor, belli değil
+- Şirket bilgisayarında AI araçları yasak; çalışan şahsi telefonuyla ekrandan fotoğraf çekip AI'ye gönderiyor
+- Toplantıda biri tarayıcı eklentisi AI'yı sessize açıyor; toplantıyı dinleyip özetliyor. Katılımcılardan izin alınmadı
+- Savunma sanayi çalışanının gizli tasarım çizimlerini AI'ye verip optimizasyon istemesi
 
 <Scenario label="Senaryo: Çok Gizli Toplantı">
 Kısıtlı seviye toplantı. Katılımcılardan biri "daha iyi not tutayım" diye tarayıcı eklentisi AI'yı açıyor. Eklenti tüm konuşmaları metne döküp özetliyor ve bir sunucuya gönderiyor. Toplantıda ne vardı? NATO seviyesinde istihbarat paylaşımı, stratejik kararlar, gizli müzakereler, devlet sırrı seviyesinde bilgiler. Katılımcılardan hiçbirinden izin alınmadı; kimse eklentiyi fark etmedi bile. Veri şimdi bir AI sağlayıcının sunucusunda. Hangi ülkede? Kim erişebilir? Bilinmiyor.
@@ -127,17 +126,17 @@ Bunları neden yapıyorlar? Niyetleri kötü olduğu için değil:
 **PII (Personally Identifiable Information):** Kişiyi doğrudan tanımlayan bilgiler. İsim, T.C. kimlik no, telefon, adres, e-posta, sağlık kaydı, mali durum, parmak izi. Çalışan bunların ne olduğunu bilemeyebilir; ama veriyi yapıştırdığı an hepsi gider.
 
 <Alert level="critical">
-Çalışan "burada PII yok" diye düşünüp belgeyi yapıştırıyor. Ama belgede isim var, maaş var, not var, hastalık kaydı var. Okumadan yapıştırıyor. Veri bir kez girdi; silinmez, geri çekilmez, kontrolden çıktı.
+Çalışan "burada PII yok" diye düşünüp belgeyi yapıştırıyor. Ama belgede isim var, maaş var, not var, hastalık kaydı var. Okumadan yapıştırıyor. Veri bir kez girdi; artık senin kontrolünde değil.
 </Alert>
 
 **Riskler:**
 
-- **Veri sızıntısı:** Yapıştırılan veri AI sağlayıcının sunucularında kalıcı olarak saklanır. Silinmez.
+- **Veri sızıntısı:** Yapıştırılan veri AI sağlayıcının sunucularına gider. Ne kadar saklanacağını sağlayıcı ve kullandığın plan belirler; sen değil.
 - **PII ifşası:** Müşteri, hasta, çalışan bilgileri korumasız gönderilir. KVKK ihlali.
-- **Eğitim verisi:** Birçok AI aracı girdileri eğitim verisi olarak kullanır. Verin, bir başkasının sorgusunun cevabı olarak geri dönebilir.
+- **Eğitim verisi:** Bazı AI araçları, özellikle bireysel planlarda, girdileri eğitimde kullanabilir. Verin, bir başkasının sorgusunun cevabı olarak geri dönebilir. Ayarı ve sözleşmeyi kontrol et.
 - **IP sızıntısı:** Kaynak kodu, tasarım dosyası, tescilli algoritma yapıştırıldığı an sızar.
-- **Geri alınamaz:** Veri bir kez girdikten sonra geri çekilemez. Yapıştırdın, bitti.
-- **Sınır ötesi veri transferi:** KVKK kapsamındaki veriler yurt dışındaki sunuculara izinsiz gönderilir. Yasa gereği açık rıza şart; ama kimsenin haberi yok.
+- **Geri alınamaz:** Veri bir kez girdikten sonra tamamen geri çektiğinden emin olamazsın.
+- **Sınır ötesi veri transferi:** KVKK kapsamındaki veriler yurt dışındaki sunuculara izinsiz gönderilir. KVKK Madde 9'a göre aktarım için yeterlilik kararı ya da standart sözleşme gibi uygun bir güvence gerekir; açık rıza yalnızca arızi (istisnai) durumlarda dayanak olur. Ama kimsenin haberi yok.
 - **AI ajanları:** Otonom AI agent'ları şirket sistemlerine bağlanır. Hangi veriyi çekiyor, kime gönderiyor, ne yetkiyle ne yapıyor? Kimse bilmiyor. Çalışan "bir deneyeyim" demiş; agent, okumadığı belgeleri okumaya, erişmediği sistemlere erişmeye başlamış.
 
 <Alert level="warning">
@@ -196,9 +195,9 @@ Shadow IT'yi yok edemezsin ama yönetebilirsin:
   { text: 'Varlık envanterini düzenli güncelle, ne kullanıldığını bil', type: 'do' },
   { text: 'Çalışanların ihtiyaçlarına resmi çözümler sun', type: 'do' },
   { text: 'Shadow IT risklerini eğitimlerle anlat', type: 'do' },
-  { text: '"İşi yapsınlar da nasıl yaparlarsa yapsınlar" de', type: 'dont' },
-  { text: 'Shadow IT\'yi tamamen yasakla ama alternatif sunma', type: 'dont' },
-  { text: 'Kişisel cihazları kontrolsüz kurum ağına bağlat', type: 'dont' },
+  { text: '"İşi yapsınlar da nasıl yaparlarsa yapsınlar" deme', type: 'dont' },
+  { text: 'Shadow IT\'yi alternatif sunmadan yasaklama', type: 'dont' },
+  { text: 'Kişisel cihazları kontrolsüz kurum ağına bağlatma', type: 'dont' },
 ]} />
 
 ## <span class="heading-num">51.9</span> Bilgi Kontrolü

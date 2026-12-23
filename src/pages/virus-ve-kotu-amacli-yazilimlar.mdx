@@ -26,11 +26,11 @@ Kötü amaçlı yazılım (malware), bilgisayarına veya telefonuna zarar vermek
 Bilgisayardaki dosyalara bulaşır, onları değiştirir ve kendini kopyalar. Genelde bir dosyayı açınca etkinleşir. Günümüzde eski tip virüsler azaldı ama hâlâ var.
 
 ### Fidye Yazılımı (Ransomware)
-- **Ne yapar:** Dosyalarını parolalar ve "para verirsem açarım" der. Ödeme yapsan bile açılacağı garanti değil.
+- **Ne yapar:** Dosyalarını şifreler ve "para verirsen açarım" der. Ödeme yapsan bile açılacağı garanti değil.
 - **En iyi korunma:** Düzenli yedekleme. Yedeğin varsa fidye yazılımı sadece sinir bozucu bir duruma dönüşür.
 - **Yapma:** Ödeme yapma. Ödeme yapmak saldırganı cesaretlendirir ve dosyalarının açılacağı garanti değildir.
 
-**Gerçek olay:** 2017'de WannaCry adlı fidye yazılımı, 150 ülkede 200.000'den fazla bilgisayarı etkiledi. İngiltere Ulusal Sağlık Sistemi (NHS) çöktü, hastaneler randevu veremedi, ameliyatlar ertelendi. Saldırının sebebi: 2 ay önce yayınlanan bir güvenlik yamasının yüklenmemesiydi. Yani çözüm vardı ama uygulanmamıştı. İngiltere'deki hastanelerin çoğu yedekleme yapmadığı için verilerini kurtaramadı.
+**Gerçek olay:** 2017'de WannaCry adlı fidye yazılımı, 150 ülkede 200.000'den fazla bilgisayarı etkiledi. İngiltere Ulusal Sağlık Sistemi (NHS) çöktü, hastaneler randevu veremedi, ameliyatlar ertelendi. Saldırının sebebi: 2 ay önce yayınlanan bir güvenlik yamasının yüklenmemesiydi. Yani çözüm vardı ama uygulanmamıştı.
 
 ### Trojan (Truva Atı)
 Kendini faydalı bir uygulama gibi gösterir ama içinde zehir taşır. "Ücretsiz oyun", "Hızlı indir", "Video player" gibi şeylere dikkat et.
@@ -60,7 +60,7 @@ Bilinmeyen bir kaynaktan gelen dosyayı asla indirme ve açma. "Ücretsiz", "Bed
 - Telefonun ısınıyor, sebepsiz yere
 - İnternet kotan hızlı eriyor (arka planda veri gönderiyor olabilir)
 - Birden fazla reklam çıkıyor, tarayıcı yönlendiriliyor
-- Bilgisayarın yavaştı, programlar geç açılıyor
+- Bilgisayarın yavaşladı, programlar geç açılıyor
 - Dosyalarına erişemiyorsun, "şifreli" uyarısı alıyorsun
 - Bilmediğin uygulamalar yüklenmiş veya tarayıcı eklentileri eklenmiş
 
@@ -77,7 +77,7 @@ Bilinmeyen bir kaynaktan gelen dosyayı asla indirme ve açma. "Ücretsiz", "Bed
   { text: 'Windows Defender kullan, yeterlidir', type: 'do' },
   { text: 'Düzenli yedekleme al (fidye yazılımına karşı)', type: 'do', level: 'best' },
   { text: 'Şüpheli bağlantılara tıklamadan önce düşün', type: 'do' },
-  { text: 'Ücretsiz antivirüs programları yükleme (şişmeye gerek yok)', type: 'dont' },
+  { text: 'Gereksiz ücretsiz antivirüs programları yükleme', type: 'dont' },
   { text: 'Bilinmeyen kaynaktan uygulama indirme', type: 'dont' },
   { text: 'Masada bulduğun USB belleği bilgisayarına takma', type: 'dont' },
   { text: 'Fidye yazılımında ödeme yapma', type: 'dont' },
@@ -85,11 +85,13 @@ Bilinmeyen bir kaynaktan gelen dosyayı asla indirme ve açma. "Ücretsiz", "Bed
 
 ## <span class="heading-num">25.5</span> Temizlik: Kötü Amaçlı Yazılımdan Kurtulma
 
+Bu adımlar sıradan zararlı yazılımlar içindir. Hedef alındığını düşünüyorsan (gazeteci, siyasetçi, aktivist gibi) hiçbir şeyi silme, önce [Casus Yazılım Teşhis ve Temizlik](/casus-yazilim-teshisi/) bölümündeki protokolü uygula.
+
 - **Adım 1 - İnterneti kes:** Telefonunun veya bilgisayarının İnternet bağlantısını kes. Böylece veri sızıntısı durur.
-- **Adım 2 - Güvenli mod:** Bilgisayarı güvenli modda aç (Windows: F8, Mac: shift tuşuyla aç). Böylece kötü amaçlı yazılım çalışamaz.
+- **Adım 2 - Güvenli mod:** Bilgisayarı güvenli modda aç (Windows: Shift'e basılı tutup "Yeniden başlat"a tıkla. Intel Mac: açılışta Shift'e basılı tut. Apple silikonlu Mac: güç düğmesini basılı tut, diski seç, Shift ile "Güvenli Modda Sürdür"e tıkla). Böylece çoğu kötü amaçlı yazılım çalışmaz.
 - **Adım 3 - Antivirüs tarat:** Windows Defender ile tam tarama yap.
-- **Adım 4 - Şüpheli uygulamaları kaldır:** Bilmediğin, son zamanlarda yüklediğin uygulamaları sil.
-- **Adım 5 - Parolaları değiştir:** Temizlik sonrası tüm parolalarıni değiştir.
+- **Adım 4 - Şüpheli uygulamaları kaldır:** Önce ekran görüntüsünü al. Sonra bilmediğin, son zamanlarda yüklediğin uygulamaları sil.
+- **Adım 5 - Parolaları değiştir:** Tüm parolalarını temiz, başka bir cihazdan değiştir.
 - **Adım 6 - Yedekten geri yükle (son çare):** Temizlik imkansızsa, fabrika ayarlarına dön ve yedekten geri yükle. Ama yedeğin de bulaşık olabileceğini unutma.
 
 <Alert level="warning">
@@ -110,11 +112,11 @@ Salı sabahı ofise geldin. Tüm bilgisayarlar açık ama hiçbiri çalışmıyo
 </Scenario>
 
 <Accordion question="Telefonuma virüs bulaştı, ne yapayım?" id="phone-virus">
-Önce panik yapma. Telefonda gerçek virüs nadirdir (iPhone'da neredeyse yoktur, Android'de Google Play dışından uygulama yüklediysen olası). Adımlar: 1) Şüpheli uygulamayı sil. 2) Google Play Koruması veya App Store güven taraması çalıştır. 3) Tüm parolaları başka bir cihazdan değiştir. 4) Sorun devam ederse fabrika ayarlarına dön (şüpheleniyorsan yedeksiz sıfırla).
+Önce panik yapma. Telefonda gerçek virüs nadirdir (iPhone'da neredeyse yoktur, Android'de Google Play dışından uygulama yüklediysen olası). Adımlar: 1) Şüpheli uygulamanın ekran görüntüsünü al, sonra uygulamayı sil. 2) Android'de Google Play Koruması ile tara, telefonu güncelle. 3) Tüm parolaları başka bir cihazdan değiştir. 4) Sorun devam ederse fabrika ayarlarına dön (eski yedekten yalnızca fotoğraf ve belgeleri al). Hedef alındığını düşünüyorsan hiçbir şeyi silmeden [Casus Yazılım Teşhis ve Temizlik](/casus-yazilim-teshisi/) bölümüne geç.
 </Accordion>
 
 <Accordion question="Antivirüs programları virüs buldu diyor, inanalım mı?" id="fake-antivirus">
-Hayır. Çoğu ücretsiz antivirüs aslında bir reklam yazılımıdır. Bilgisayarında virüs bulduk, satın al uyarıları çıkıyorsa, bu uyarıyı çıkaran şeyin kendisi bir zararlıdır. Windows Defender kullanıyorsan ekstra antivirüse ihtiyacın yok. İndirdiğin antivirüs programını kaldır, Windows Defender'ı aç.
+Uyarı kendi kurduğun antivirüsten veya Windows Defender'dan geliyorsa ciddiye al. Ama tarayıcıda ya da tanımadığın bir programda "Virüs bulduk, satın al" uyarısı çıkıyorsa inanma: bu uyarıyı çıkaran şeyin kendisi zararlı olabilir. Windows Defender kullanıyorsan ekstra antivirüse ihtiyacın yok. Tanımadığın programı kaldır, Windows Defender'ı aç.
 </Accordion>
 
 <Accordion question="Fidye yazılımına ödeme yapmalı mıyım?" id="ransom-pay">

@@ -51,6 +51,7 @@ const websiteSchema = {
     <meta name="twitter:description" content={description} />
     <meta name="twitter:image" content={new URL(image, Astro.site).href} />
     <title>{title} | Dijital Güvenlik Kılavuzu</title>
+    <script is:inline src={`/js/theme.js?v=${version}`}></script>
     <link rel="icon" href="/favicon.ico" sizes="32x32" />
     <script type="application/ld+json" set:html={JSON.stringify(websiteSchema)} />
   </head>

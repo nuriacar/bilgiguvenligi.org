@@ -94,8 +94,8 @@ Başkasının kimliğine bürünerek yetkisiz erişim sağlama girişimidir. Se�
 <Accordion question="Kurcalama (Tampering) nedir?" id="stride-tampering">
 Veri veya sistemin yetkisiz şekilde değiştirilmesidir. Seçim bağlamında yaygın örnekleri:
 
-- Kampanya web sitesine sızdırılarak içerik değiştirilmesi
-- Toplu Listelerdeki seçmen bilgilerinin bozulması veya silinmesi
+- Kampanya web sitesine sızılarak içerik değiştirilmesi
+- Toplu listelerdeki seçmen bilgilerinin bozulması veya silinmesi
 - E-posta yönlendirme kurallarının değiştirilerek mesajların kopyalanması
 - WhatsApp grubundaki sahte anket veya bilgi ekleme
 
@@ -129,7 +129,7 @@ Sistemin kullanılamaz hale getirilmesidir. Seçim bağlamında yaygın örnekle
 
 - Kampanya web sitesine DDoS saldırısı ile erişimin engellenmesi
 - Telefon hattının süreli olarak işgal edilmesi
-- SOS mesajlarının bombalanması ile iletişim kanalının tıkanması
+- SMS bombardımanı ile iletişim kanalının tıkanması
 - Seçim günü sandık sonuçlarını iletmek için kullanılan uygulamanın çökertilmesi
 
 **Önlem:** Yedek iletişim kanalları oluştur, bulut tabanlı DDoS koruması kullan, kritik sistemler için yedekli altyapı kur.
@@ -168,14 +168,14 @@ Saldırı ağacı, bir hedefe ulaşmak için izlenebilecek tüm yolları ağaç 
 
 <Accordion question="Örnek: Seçim güvenliği saldırı ağacı" id="attack-tree-example">
 
-**Kök hedef:** Seçim öncesi siyasetçinin telefonuna sızdır
+**Kök hedef:** Seçim öncesi siyasetçinin telefonuna sızmak
 
 - **Dal 1: Oltalama**
   - Sahte parti e-postası ile zararlı link gönder
   - WhatsApp'ta sahte anket bağlantısı paylaş
 - **Dal 2: Fiziksel erişim**
   - Telefonu nöbetteyken çal
-  - Şarj aleti olarak görünümlü casus USB tak
+  - Şarj aleti görünümlü casus USB tak
 - **Dal 3: Casus yazılım**
   - Sıfır tıklama açığından yararlan
   - Uygulama mağazasındaki sahte uygulamayla bulaştır
@@ -196,7 +196,7 @@ Tehdit modelini oluşturduktan sonra somut bir eylem planı çıkar. Aşağıdak
 - Her hesap için farklı, güçlü parola belirle
 - Telefonunda ekran kilidi ve biyometrik güvenlik aktif et
 - İşletim sistemi güncellemelerini 24 saat içinde yükle
-- Şüpheli linklere ve ekran görüntülerine tıklama
+- Şüpheli linklere ve dosyalara tıklama
 - Düzenli olarak hesap etkinlik loglarını kontrol et
 
 **Orta düzey (parti çalışanı, müşahit, gazeteci):**
@@ -234,11 +234,11 @@ Tehdit modelini oluşturduktan sonra somut bir eylem planı çıkar. Aşağıdak
   { text: 'Eylem planını belirle ve uygulama takvimi koy', type: 'do' },
   { text: 'Ekipteki herkesin tehdit bilincini artır', type: 'do' },
   { text: 'Düzenli olarak tehdit modelini güncelle', type: 'do' },
-  { text: 'Herkes için aynı koruma seviyesini uygula', type: 'dont' },
-  { text: 'Tehdit modeli oluşturduktan sonra unut', type: 'dont' },
-  { text: 'Paranoyak olup tüm iletişimi kes', type: 'dont' },
-  { text: 'Teknik önlemleri alıp insan faktörünü ihmal et', type: 'dont' },
-  { text: 'Yabancı istihbarat peşimde diyerek temel önlemleri atla', type: 'dont' },
+  { text: 'Herkese aynı koruma seviyesini uygulama', type: 'dont' },
+  { text: 'Tehdit modelini oluşturup unutma', type: 'dont' },
+  { text: 'Paranoyaya kapılıp tüm iletişimi kesme', type: 'dont' },
+  { text: 'Teknik önlemleri alıp insan faktörünü ihmal etme', type: 'dont' },
+  { text: 'Yabancı istihbarat peşimde diyerek temel önlemleri atlama', type: 'dont' },
 ]} />
 
 ## <span class="heading-num">2.9</span> Senaryolar
@@ -252,7 +252,7 @@ Sandık müşahidi olarak görev yapıyorsun. Sandık sonuçlarını iletmek iç
 </Scenario>
 
 <Scenario label="Senaryo: Parti Çalışanı">
-Kampanya ofisinde çalışıyorsun. Toplu Listeleri, strateji belgelerini ve iç iletişimi tek telefon üzerinden yürütüyorsun. Bir gün Google hesabın ele geçiriliyor. Saldırgan Drive'daki tüm belgelere, takvim etkinliklerine ve e-posta geçmişine erişiyor. İki adımlı doğrulama kapalıydı ve parolan zayıftı. Çift telefon sistemi kullansaydın ve hassas belgeleri şifreli depolama alanında tutsaydın bu sızıntı engellenirdi.
+Kampanya ofisinde çalışıyorsun. Toplu listeleri, strateji belgelerini ve iç iletişimi tek telefon üzerinden yürütüyorsun. Bir gün Google hesabın ele geçiriliyor. Saldırgan Drive'daki tüm belgelere, takvim etkinliklerine ve e-posta geçmişine erişiyor. İki adımlı doğrulama kapalıydı ve parolan zayıftı. Çift telefon sistemi kullansaydın ve hassas belgeleri şifreli depolama alanında tutsaydın bu sızıntı engellenirdi.
 </Scenario>
 
 <Scenario label="Senaryo: Siyasetçi">
@@ -265,15 +265,15 @@ Seçim haberleri için kaynaklarla görüşüyorsun. Kaynaklarının kimliği gi
 
 Tehdit modelleme, tek seferlik bir işlem değildir. Seçim süreci ilerledikçe tehditler de değişir. Modelini haftada bir gözden geçir, yeni gelişmelere göre güncelle. Hazırlıklı olmak, korkmak demek değildir. Bilinçli olmak, güvenli olmak demektir.
 
-**Gerçek olay:** 2016'da ABD'de Demokratik Ulusal Komite'nin (DNC) e-posta sistemine sızıldı. 19.000'den fazla e-posta kamuoyuna sızdırıldı, kampanya stratejileri açığa çıktı, seçim sonucunu etkiledi. Saldırı sonradan değil, önceden öngörülebilirdi. Dört temel soruya cevap verilseydi: "Neyi korumalıyız? (Strateji e-postaları) Kim hedefleyebilir? (Rakip kampanya ekipleri, yabancı istihbarat) Nasıl saldırabilirler? (Oltalama, zayıf parola) Sonuç ne olur? (Kampanyanın çökmesi, seçim kaybı)". Sorular cevaplansa, gerekli önlemler alınırdı. Kısacası, tehdit modelleme sadece bir teori değil, seçim kaybetmekle kazanmak arasındaki farktır.
+**Gerçek olay:** 2016'da ABD'de Demokratik Ulusal Komite'nin (DNC) e-posta sistemine sızıldı. 19.000'den fazla e-posta kamuoyuna sızdırıldı, iç yazışmalar açığa çıktı ve seçim kampanyasının gündemine oturdu. Bu tür bir saldırı önceden öngörülebilirdi. Dört temel soruya cevap verilseydi: "Neyi korumalıyız? (Strateji e-postaları) Kim hedefleyebilir? (Rakip kampanya ekipleri, yabancı istihbarat) Nasıl saldırabilirler? (Oltalama, zayıf parola) Sonuç ne olur? (Kampanyanın çökmesi, seçim kaybı)". Sorular cevaplansa, gerekli önlemler alınırdı. Kısacası, tehdit modelleme sadece bir teori değil, seçim kaybetmekle kazanmak arasındaki farktır.
 
-**Saldırı zinciri:** DNC saldırısı üç aşamalıydı:
+**Saldırı zinciri:** ABD'nin 2018 tarihli iddianamesine göre saldırı üç aşamalıydı:
 
-1. **Birinci aşama:** Saldırgan, DNC çalışanlarına sahte bir Google giriş sayfasına yönlendiren oltalama e-postaları gönderdi.
-2. **İkinci aşama:** Çalışanın parolası çalındı, saldırgan DNC e-posta sistemine normal bir kullanıcı gibi girdi.
+1. **Birinci aşama:** Saldırganlar, kampanya ve parti çalışanlarına oltalama e-postaları gönderdi. Bazıları Google güvenlik uyarısı gibi görünüyordu.
+2. **İkinci aşama:** Bağlantılı bir parti komitesinin (DCCC) ağına girildi. Orada çalınan giriş bilgileriyle DNC ağına geçildi.
 3. **Üçüncü aşama:** Binlerce e-posta tarandı, seçildi ve sızdırıldı.
 
-İki adımlı doğrulama açık olsaydı ve personele düzenli oltalama tatbikatı yapılsaydı, bu saldırı ikinci aşamada dururdu. Tehdit modelleme, bu korumanın neden gerekli olduğunu önceden gösterir.
+İki adımlı doğrulama açık olsaydı ve personele düzenli oltalama tatbikatı yapılsaydı, bu zinciri kırma şansı çok daha yüksek olurdu. Tehdit modelleme, bu korumanın neden gerekli olduğunu önceden gösterir.
 
 **Benzetme:** Tehdit modelleme, yağmur yağmadan şemsiye almak gibidir. Yağmur başladıktan sonra şemsiye aramaya çıkan, sırılsıklam olur.
 

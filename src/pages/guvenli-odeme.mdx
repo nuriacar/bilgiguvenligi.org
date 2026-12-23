@@ -29,10 +29,10 @@ Hızlı bir online alışverişte kredi kartı bilgilerini giriyorsun. Birkaç s
 
 ## <span class="heading-num">13.2</span> Online Alışveriş Güvenliği
 
-- **Siteyi doğrula:** Adres çubuğunda kilit simgesi var mı? `https://` ile başlıyor mu? Site adını harf harf kontrol et (``faceboook.com`` sahte).
+- **Siteyi doğrula:** Site adını harf harf kontrol et (`faceboook.com` sahte). `https://` ile başlamıyorsa kart bilgisi girme. Ama kilit simgesine güvenme: sahte sitelerin çoğunda da vardır.
 - **Bilmediğin siteden alışveriş yapma:** İndirimli ürünler gördüğünde "acaba sahte mi?" diye sor. Birkaç dakika araştır: şikayet var mı, iletişim bilgisi var mı?
-- **Ödeme sayfasını kontrol et:** Gerçek ödeme sayfası bankanın kendi sayfasıdır. Siteden ayrı bir pencerede açılır. Aynı sitede kart bilgisi isteniyorsa bu sahte bir sayfadır.
-- **Hediye kartı ve kupon dolandırıcılığı:** "100 TL hediye çeki kazandın" mesajları tuzaktır. Hiçbir gerçek firma bilgini vermeni isteyerek hediye göndermez.
+- **Ödeme sayfasını kontrol et:** Birçok gerçek mağaza kart bilgisini kendi sitesinde veya bir ödeme kuruluşunun sayfasında alır; bu tek başına sahtelik işareti değildir. Önemli olan sitenin gerçek olmasıdır. Karttan sonra gelen 3D Secure onayında mağaza adını ve tutarı oku, yanlışsa onaylama. SMS kodunu başka hiçbir yere yazma.
+- **Hediye kartı ve kupon dolandırıcılığı:** "100 TL hediye çeki kazandın" mesajları tuzaktır. Hediye karşılığında kart bilgisi veya parola isteyen mesaj sahtedir.
 
 <Scenario>
 Bir arkadaşının Instagram hesabı çalınır. Hesaptan "Çok özel bir kampanya, 10 dakika bitecek" yazılı bir hikaye paylaşılır. Linke tıklarsın, tanınmış bir markanın birebir kopyası sayfa açılır. %90 indirimli ürünler vardır. Kart bilgilerini girersin. Paran çalınır. Bu kadar basit.
@@ -42,16 +42,16 @@ Bir arkadaşının Instagram hesabı çalınır. Hesaptan "Çok özel bir kampan
   { text: 'Sanal kart kullan, limitini anlık belirle', type: 'do' },
   { text: 'Alışveriş öncesi sitesini ve yorumlarını araştır', type: 'do' },
   { text: '3D Secure doğrulamasını her zaman açık tut', type: 'do' },
-  { text: 'Tanımadığın sitede kart bilgisi gir', type: 'dont' },
-  { text: 'Hediye çeki, kupon vaatlerine tıkla', type: 'dont' },
-  { text: 'Kart bilgilerini telefon veya mesajla paylaş', type: 'dont' },
+  { text: 'Tanımadığın sitede kart bilgisi girme', type: 'dont' },
+  { text: 'Hediye çeki, kupon vaatlerine tıklama', type: 'dont' },
+  { text: 'Kart bilgilerini telefon veya mesajla paylaşma', type: 'dont' },
 ]} />
 
 ## <span class="heading-num">13.3</span> Ödeme Dolandırıcılıkları
 
 Farklı dolandırıcılık türlerini tanı:
 
-- **Kargo dolandırıcılığı:** "Paketin teslim edilemedi, ücret öde" SMS'i. Gerçek kargo firmaları SMS ile ödeme istemez.
+- **Kargo dolandırıcılığı:** "Paketin teslim edilemedi, ücret öde" SMS'i. Linke tıklama; kargonu firmanın resmi sitesinden takip numarasıyla kontrol et.
 - **Fatura dolandırıcılığı:** "Elektrik/Su/Doğalgaz borcun yapılandırıldı, ödemek için tıkla" mesajı. Faturanı sadece resmi uygulama veya bankandan öde.
 - **Sahte ödeme linki:** "Ürünü alana kadar ödemeyi açmayalım, şu linkten öde" diyen satıcı. Kapıda ödeme veya güvenli bir platform kullan.
 - **Kiralık ilan tuzağı:** "Evin anahtarını göndereyim, önce depozitoyu havale et" diyen sahte ev sahibi. Önce gör, sonra öde.
@@ -64,14 +64,14 @@ Farklı dolandırıcılık türlerini tanı:
 - **Temassız limit:** Küçük ödemeler için parolasız ödeme pratiktir. Büyük limitler için bankandan düzenleme yap.
 - **Mobil ödeme uygulamaları:** Telefonuna yüklediğin ödeme uygulamalarına (Apple Pay, Google Pay) parola veya biyometri ekle.
 - **Kaybolan telefona karşı:** Telefonun çalınırsa kart bilgilerin risk altında. Bankanı hemen ara, mobil ödemeleri geçici durdur.
-- **NFC açık kalmasın:** NFC her zaman açık olmasın. Saldırgan yaklaşıp temassız ödeme yapabilir.
+- **NFC'yi gereksiz açık tutma:** Telefonla ödemede kilit veya biyometrik onay gerektiği için risk düşüktür, ama kullanmadığında kapatmak iyi bir alışkanlıktır.
 
 <Checklist title="Güvenli Alışveriş Kontrol Listesi">
 <li>Alışveriş için sanal kart oluştur, limitini tutar kadar belirle</li>
 <li>3D Secure doğrulamasının açık olduğunu kontrol et</li>
-<li>Site adresini harf harf oku, kilit simgesini ara</li>
+<li>Site adresini harf harf oku, tarayıcı uyarısı olmadığından emin ol</li>
 <li>Tanımadığın siteyi araştır, yorum ve şikayetlere bak</li>
-<li>Ödeme sayfasının bankanın kendi sayfası olduğunu doğrula</li>
+<li>3D Secure onayında mağaza adını ve tutarı oku</li>
 <li>Kart bildirimlerini (SMS veya uygulama) aç</li>
 <li>Acil ödeme isteyen mesajlardan uzak dur</li>
 </Checklist>
@@ -81,11 +81,11 @@ Sanal kart, bankanın mobil uygulamasından oluşturduğun tek kullanımlık vey
 </Accordion>
 
 <Accordion question="Sahte ödeme sayfasını nasıl tanırım?" id="faq-sahte-odeme">
-Gerçek ödeme sayfası bankanın kendi alan adında açılır. Adres çubuğunu kontrol et. Eğer kart bilgisi aynı sitede, satıcının kendi sayfasında isteniyorsa dikkat et. Adres tanıdık değilse, sayfa kötü tasarlanmışsa veya SSL sertifikası yoksa işlemi yapma. Aciliyet hissettiren "son 1 dakika", "stok bitecek" baskısı varsa bu sahte sayfa belirtisidir. Gerçek banka sayfası asla böyle baskı yapmaz.
+Önce adres çubuğundaki site adını oku. Kart bilgisi mağazanın kendi sitesinde veya bir ödeme kuruluşunun sayfasında istenebilir; ikisi de normaldir. Adres tanıdık değilse, marka adına benzeyen farklı bir yazımsa veya tarayıcı uyarı veriyorsa işlemi yapma. 3D Secure adımında mağaza adı ve tutar doğru değilse onaylama. Aciliyet hissettiren "son 1 dakika", "stok bitecek" baskısı varsa daha da dikkatli ol, siteyi araştırmadan ödeme yapma.
 </Accordion>
 
 <Accordion question="Apple Pay / Google Pay güvenli mi?" id="mobil-odeme">
-Evet, normal kredi kartından daha güvenlidir. Çünkü ödeme sırasında gerçek kart numaran satıcıya iletilmez; tek kullanımlık bir token gönderilir. Ayrıca işlem için parmak izi veya yüz tanıma gerekir. Telefonunu kaybedersen, "Find My" üzerinden mobil ödemeleri uzaktan durdur.
+Evet, normal kredi kartından daha güvenlidir. Çünkü ödeme sırasında gerçek kart numaran satıcıya iletilmez; tek kullanımlık bir token gönderilir. Ayrıca işlem için parmak izi veya yüz tanıma gerekir. Telefonunu kaybedersen, başka bir cihazdan Apple'da "Bul", Android'de "Cihazımı Bul" ile telefonu kilitle ve bankanı ara.
 </Accordion>
 
 ## İlgili Bölümler

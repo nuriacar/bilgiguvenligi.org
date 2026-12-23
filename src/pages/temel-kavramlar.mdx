@@ -40,7 +40,7 @@ Bilginin değiştirilmediğinden ve orijinal halinde korunduğundan emin olmakt�
 
 Bilgiye ve sistemlere ihtiyaç duyulduğunda erişilebilmesidir. Sunucuların çalışır durumda kalması, yedeklemelerin düzenli yapılması ve felaket kurtarma planlarının olması erişilebilirliği sağlar. Erişilebilirlik bozulduğunda sistemler kullanılamaz hale gelir, hizmet kesintileri yaşanır.
 
-Örnek: Bir web sitesine erişemediğinde bu, erişilebilirlik sorundur. Hizmet reddi saldırıları (DDoS) erişilebilirliği hedef alır.
+Örnek: Bir web sitesine erişemediğinde bu bir erişilebilirlik sorunudur. Hizmet reddi saldırıları (DDoS) erişilebilirliği hedef alır.
 
 <Alert level="tip">
 CIA üçgenini şöyle hatırla: Bilgim gizli kalsın (Gizlilik), bilgim değişmesin (Bütünlük), bilgime her zaman ulaşabileyim (Erişilebilirlik).
@@ -61,7 +61,7 @@ Bilgi güvenliği hakkında yaygın ama yanlış inanışlar seni tehlikeye atar
 </Alert>
 
 <Alert level="tip">
-**Yanlış:** "Güvenlik yazılımı yükledim, artık güvendeyim." **Doğru:** Hiçbir yazılım tam koruma sağlamaz. Yazılım senin dikkatini yerine koymaz. Güvenlik yazılımı bir katmandır, tek başına yeterli değildir.
+**Yanlış:** "Güvenlik yazılımı yükledim, artık güvendeyim." **Doğru:** Hiçbir yazılım tam koruma sağlamaz. Yazılım senin dikkatinin yerini tutmaz. Güvenlik yazılımı bir katmandır, tek başına yeterli değildir.
 </Alert>
 
 <Alert level="tip">
@@ -115,7 +115,7 @@ Casus yazılım, cihazına sızıp senin haberin olmadan faaliyetlerini izleyen,
 Genellikle sahte bir uygulama veya kötü amaçlı bağlantı yoluyla bulaşır. Uygulama izinlerini kontrol etmek ve bilinmeyen kaynaklardan uygulama yüklememek korunma yolları arasındadır.
 </Accordion>
 
-<Accordion question="Parola ile parola aynı şey mi?" id="sifre-parola">
+<Accordion question="Şifre ile parola aynı şey mi?" id="sifre-parola">
 Hayır. Günlük dilde karıştırılsa da bilgi güvenliğinde ikisi farklıdır. **Parola** (password): seni sisteme tanıtan gizli kelime/koddur. E-Devlet'e girerken yazdığın şey paroladır. **Şifreleme** (encryption): veriyi okunamaz hale çevirme işlemidir. Mesajlaşma uygulamasındaki "uçtan uca şifreleme" bu yüzden parola değildir, veriyi koruma yöntemidir. Kısaca: parola **giriş anahtarı**, şifreleme **koruma yöntemidir**. Bu kılavuzda doğru terim kullanılır: parola (giriş için), şifreleme (koruma için).
 </Accordion>
 
@@ -134,7 +134,7 @@ Güvenlik tek seferlik bir işlem değil, günlük bir alışkanlıktır. Her g�
 En sık yapılan ve güvenliği ciddi biçimde tehlikeye atan yaygın hatalar:
 
 1. Aynı parolayı birden fazla hesapta kullanmak. Bir hesap sızdırıldığında tüm hesapların risk altına girer.
-2. İki adımlı doğrulama (2FA) kullanmamak. Parolan çalındığında tek engel bu olur.
+2. İki adımlı doğrulama (2FA) kullanmamak. Parolan çalındığında saldırganın önündeki tek engel iki adımlı doğrulamadır.
 3. Herkese açık Wi-Fi ağlarında bankacılık veya alışveriş yapmak. Trafiğin dinlenebilir.
 4. Gelen e-posta ve mesajlardaki bağlantılara göndereni kontrol etmeden tıklamak. Oltalama saldırılarının bir numaralı yolu budur.
 5. Telefonu kilitsiz bırakmak veya tahmin edilmesi kolay parola kullanmak.
@@ -171,9 +171,9 @@ En sık yapılan ve güvenliği ciddi biçimde tehlikeye atan yaygın hatalar:
 <li>Uygulama güncellemelerini kontrol et</li>
 </Checklist>
 
-**Gerçek olay:** 2017'de dünyayı sarsan WannaCry fidye yazılımı saldırısı, bilgi güvenliğinin üç temel bileşenini (gizlilik, bütünlük, erişilebilirlik) aynı anda ihlal etti. Saldırı, 150'den fazla ülkede 200.000'den fazla bilgisayarı etkiledi. İngiltere'de Ulusal Sağlık Sistemi (NHS) çöktü: hastalar randevu alamadı, ameliyatlar iptal edildi (erişilebilirlik ihlali). Dosyalar şifrelendi ve değiştirildi (bütünlük ihlali). Hastaların tıbbi kayıtları yedekten alınamadı (gizlilik riski). Saldırının kaynağı: bir güvenlik açığı yamasını (patch) 2 ay önce yayınlanmış olmasına rağmen, NHS sistemlerinin güncellenmemesiydi. Yani teknik bir önlem vardı ama insan hatası (güncellemeyi erteleme) yüzünden uygulanmadı. Bu olay, güvenliğin sadece teknoloji değil, alışkanlık ve disiplin olduğunun en büyük kanıtıdır.
+**Gerçek olay:** 2017'de dünyayı sarsan WannaCry fidye yazılımı saldırısı, bilgi güvenliğinin temel bileşenlerinin nasıl çöktüğünü gösterdi. Saldırı, 150'den fazla ülkede 200.000'den fazla bilgisayarı etkiledi. İngiltere'de Ulusal Sağlık Sistemi (NHS) çöktü: hastalar randevu alamadı, ameliyatlar iptal edildi (erişilebilirlik ihlali). Dosyalar şifrelendi ve değiştirildi (bütünlük ihlali). Saldırının yayılma nedeni: açığı kapatan yama (patch) yaklaşık 2 ay önce yayınlandığı halde pek çok sistem güncellenmemişti. Yani teknik bir önlem vardı ama insan hatası (güncellemeyi erteleme) yüzünden uygulanmadı. Bu olay, güvenliğin sadece teknoloji değil, alışkanlık ve disiplin olduğunun en büyük kanıtıdır.
 
-**Saldırı zinciri:** WannaCry üç adımda çalıştı. Birinci adımda saldırganlar NSA tarafından geliştirilmiş EternalBlue adlı bir açıktan yararlandı (Windows'un dosya paylaşım protokolündeki açık). İkinci adımda açık sayesinde sisteme sızan fidye yazılımı tüm dosyaları şifreledi ve erişilemez hale getirdi. Üçüncü adımda şifrelenen dosyaları geri almak için 300 dolar Bitcoin istendi, ödeme yapılmazsa dosyalar kalıcı olarak kayboldu (yedeklerin de silinmesi). Bu saldırının en kritik dersi: güncellemeleri ertelemek, tüm sistemi çökertmekle eşdeğerdir.
+**Saldırı zinciri:** WannaCry üç adımda çalıştı. Birinci adımda saldırganlar NSA tarafından geliştirilmiş EternalBlue adlı bir açıktan yararlandı (Windows'un dosya paylaşım protokolündeki açık). İkinci adımda açık sayesinde sisteme sızan fidye yazılımı tüm dosyaları şifreledi ve erişilemez hale getirdi. Üçüncü adımda şifrelenen dosyaları geri almak için 300 dolar Bitcoin istendi, ödeme yapılmazsa dosyaların silineceği söylendi; yazılım bilgisayardaki yerel yedekleri de siliyordu. Bu saldırının en kritik dersi: güncellemeleri ertelemek, tüm sistemi çökertmekle eşdeğerdir.
 
 <Scenario label="Senaryo: Güvenlik alışkanlığı kazanmak">
 Sabah işe gidiyorsun. Telefonunda bir bildirim var: "Google hesabına yeni bir cihazdan giriş yapıldı." Ne yaparsın? Temel kavramları bilen biri şöyle düşünür: "Bu bir tehdit işareti. Zafiyet: parolam sızmış olabilir. Risk: hesabım ele geçirilebilir. Hemen parolamı değiştirir, iki adımlı doğrulamayı açar, son girişleri kontrol ederim." İşte bilgi güvenliğinin temel kavramları bu şekilde günlük hayatta karşına çıkar. Kavramları bilirsen, ne zaman harekete geçmen gerektiğini anlarsın.

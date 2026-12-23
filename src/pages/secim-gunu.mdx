@@ -14,7 +14,7 @@ import Checklist from '../components/Checklist.astro';
 import Scenario from '../components/Scenario.astro';
 
 
-<Alert level="critical">Oy pusulasının fotoğrafını sosyal medyaya paylaşma. Bu eylem bazı ülkelerde seçim suçu sayılır. Ekran görüntüsü almadan sen de silsen dijital kanıt kalır.</Alert>
+<Alert level="critical">Oy pusulasının fotoğrafını çekme, sosyal medyada paylaşma. Oy verme kabinine telefonla veya fotoğraf makinesiyle girmek yasaktır (298 sayılı Kanun, madde 92). Paylaşımı sonradan silsen bile başkası ekran görüntüsü almış olabilir.</Alert>
 
 Saat sabah altı buçuk. Sandık görevlisi olarak gittiğin okulun kapısında bekliyorsun. Telefonunda aile grubundan mesajlar yağıyor: "Hangi okula gideceğiz?", "Sandık numaramız değişmiş mi?", "Şu haberi gördün mü?" Okulun koridorunda birileri "Wi-Fi var mı?" diye soruyor. Kapıda QR kodlu broşürler dağıtılıyor. Tanımadığın biri sana bir USB bellek uzatıyor: "Sandık listesi burada, bakar mısın?" diyor.
 
@@ -27,14 +27,14 @@ Seçim günü sadece oy vermek değildir. Müşahit olarak görev yapıyorsan, s
 ## <span class="heading-num">17.1</span> Açık Kablosuz Ağ (Wi-Fi) Yasak
 
 - **Kural:** Sandık çevresinde, okullarda, kafelerde parola koruması olmayan kablosuz ağa (Wi-Fi) bağlanma.
-- **Neden:** Ağın sahibi senin tüm trafiğini görebilir. Parolalar, mesajlar, girişler hepsi ele geçirilebilir.
+- **Neden:** Ağın sahibi hangi sitelere girdiğini görebilir, seni sahte sayfalara yönlendirebilir. Şifresiz (http) sayfalara yazdıkların okunabilir.
 
 **Aradaki adam (man-in-the-middle) saldırısı basitçe şöyle çalışır:**
 
 1. Bir saldırgan, "Seçim_Wifi" gibi inandırıcı bir isimle sahte bir kablosuz ağ kurar.
 2. Sen bu ağa bağlanırsın. İnternette geziniyormuşsun gibi gelir. Sayfalar açılır.
-3. Ama aslında tüm trafiğin saldırganın cihazından geçer. Girdiğin her parola, okuduğun her mesaj, tıkladığın her link kaydedilir.
-4. Saldırgan banka hesabına, e-postana, sosyal medyana anında erişir.
+3. Ama aslında tüm trafiğin saldırganın cihazından geçer. Hangi sitelere girdiğini görür, seni gerçeğine benzeyen sahte giriş sayfalarına yönlendirebilir.
+4. Sahte sayfaya parolanı yazarsan ya da tarayıcının güvenlik uyarısını geçersen, saldırgan hesabına girebilir.
 
 Bu saldırıyı yapmak özel bir bilgi gerektirmez. İnternetten indirilebilen ücretsiz araçlarla dakikalar içinde kurulur.
 
@@ -59,7 +59,7 @@ Telefonunu bıraktığın her an bir risk anıdır. Sandık sayımı saatler sü
 
 - **Kural:** Sandık çevresinde çektiğin fotoğraflarda diğer kişilerin yüzleri, oy pusulaları, kimlik bilgileri görünmesin.
 - **Yapma:** Oy pusulasının fotoğrafını sosyal medyaya atma.
-- **Neden:** Oy pusulası fotoğrafı, oyunun kime verildiğini kanıtlar. Bu bilgiyle seni baskı altına alabilirler, seni veya aileni hedef gösterebilirler. Seçim kanunlarına göre de oy gizliliğini ihlal suçtur.
+- **Neden:** Oy pusulası fotoğrafı, oyunun kime verildiğini kanıtlar. Bu bilgiyle seni baskı altına alabilirler, seni veya aileni hedef gösterebilirler. Ayrıca oy verme kabinine telefonla veya fotoğraf makinesiyle girmek yasaktır. Cihazını kabine girmeden önce kapatıp sandık kurulu başkanına teslim edersin, oyunu kullanınca geri alırsın.
 
 Fotoğraf çekmen gerekiyorsa, yalnızca genel ortamı çek. Yüzler, pusulalar, kimlik belgeleri kadrajın dışında kalsın. Çektiğin fotoğrafın arka planında bile hassas bilgi olabileceğini unutma.
 
@@ -94,7 +94,7 @@ Ortak bilgisayarlarda risk sadece klavye kaydedici ile sınırlı değildir. Tar
 ## <span class="heading-num">17.6</span> Seçim Propagandası ve Dijital Kanıt
 
 - **Kural:** WhatsApp gruplarında veya sosyal medyada paylaştığın her mesaj, fotoğraf ve video dijital kanıt niteliğindedir. Seçim kanunlarına aykırı içerik (ifade, hakaret, yalan haber, teşvik) paylaşırsan, silsen bile ekran görüntüsü alınmış olabilir.
-- **Yap:** Paylaşmadan önce düşün: "Bu mesaj bir savcı tarafından okunursa sor olur mu?"
+- **Yap:** Paylaşmadan önce düşün: "Bu mesaj bir savcı tarafından okunursa sorun olur mu?"
 - **Yapma:** "Yönlendir / İlet" düğmesiyle doğrulamadan içerik yayma. Sen de yayıcı (vasıta) olursun.
 
 **Gerçek olay:** 2016 ABD başkanlık seçimlerinde Rusya destekli gruplar, sosyal medyada kapsamlı bir dezenformasyon kampanyası yürüttü. Seçim günü ve öncesinde sahte haberler, kafa karıştıran mesajlar ve kutuplaştırıcı içerikler milyonlarca seçmene ulaştı. Amaç seçmenleri korkutup sandığa gitmemelerini sağlamak veya yanlış bilgilendirerek yanlış karar vermelerine yol açmaktı. Seçim günü WhatsApp gruplarında veya sosyal medyada gördüğün doğrulanmamış bilgiler, benzer bir manipülasyonun parçası olabilir.
@@ -107,14 +107,15 @@ Sandık başında müşahit olarak bulunduğunda dijital güvenlik açısından 
 
 - Sandık kurulunun çalışmasını izleme hakkına sahipsin.
 - Sayım sürecini gözlemleyebilir, tutanakları kontrol edebilirsin.
-- Usulsüzlük görürsen tutanak altına itirazını yazdırma hakkın var.
+- Usulsüzlük görürsen itirazını tutanağa yazdırma hakkın var.
+- Müşahit veya sandık kurulu üyesiysen sayım bitince sonuç tutanağının imzalı bir örneğini iste. Değilsen sandığın bulunduğu binada asılan tutanağa bak.
 
-### Fotoğraf ve Video Yasakları
+### Fotoğraf ve Video Kuralları
 
-- Oy verme işlemi sırasında sandık çevresinde fotoğraf veya video çekmek yasaktır.
-- Oy pusulasının fotoğrafını çekmek suçtur. Seçim kanunlarına göre oy gizliliğini ihlal anlamına gelir.
-- Sayım anında genel ortam fotoğrafı çekebilirsin, ama oy pusulalarının içeriği görünmemeli.
-- Sandık kurulu başkanı fotoğraf çekimini yasaklayabilir. Kararına uymak zorundasın.
+- Telefonla, fotoğraf veya film makinesiyle oy verme kabinine girmek yasaktır (298 sayılı Kanun, madde 92).
+- Sandık çevresinde çekim yaparak oyun gizliliğini veya sandık düzenini bozma. Kanun, haber amacıyla görüntü almayı medya mensuplarına açıkça tanır (madde 82).
+- Sandık çevresinde düzeni sandık kurulu başkanı sağlar. Uyarısına uy. Haksız buluyorsan tartışma, itirazını tutanağa yazdır.
+- Her seçimden önce YSK'nın o seçim için yayımladığı genelgeyi oku. Çekim kuralları orada ayrıntılı olabilir.
 
 ### Canlı Yayın Riskleri
 
@@ -130,7 +131,7 @@ Seçim günü iletişim ağı hayati önem taşır. Önceden bir plan hazırla. 
 
 ### Grup Mesaj Güvenliği
 
-- Seçim günü için özel bir WhatsApp veya Signal grubu kur. Gruba yalnızca güvenilir kişileri ekle.
+- Seçim günü için özel bir Signal grubu kur. Gruba yalnızca güvenilir kişileri ekle.
 - Grubun adında "seçim", "sandık", "müşahit" gibi belirgin kelimeler kullanma. Basit ve genel bir isim seç.
 - Gruba katılımcı eklerken telefon numarasını doğrula. Tanımadığın numarayı gruba alma.
 - Grup ayarlarında "Yalnızca yöneticiler mesaj gönderebilir" seçeneğini değerlendir. Bilgi kirliliğini önler.
@@ -144,21 +145,21 @@ Seçim günü iletişim ağı hayati önem taşır. Önceden bir plan hazırla. 
 
 ### Güvenli İletişim Araçları
 
-- Hassas konuşmalar için Signal kullan. Mesajlar uçtan uca parolalı ve kaybolan mesajlar özelliği var.
-- Telegram'ın normal sohbeti parolasız. Hassas bilgi gönderme. Detaylı karşılaştırma için [Güvenli İletişim Uygulamaları](/mesajlasma/) bölümüne bak.
+- Hassas konuşmalar için Signal kullan. Mesajlar uçtan uca şifreli ve kaybolan mesajlar özelliği var.
+- Telegram'ın normal sohbeti uçtan uca şifreli değil. Hassas bilgi gönderme. Detaylı karşılaştırma için [Mesajlaşma Güvenliği](/mesajlasma/) bölümüne bak.
 - Telefon görüşmesi yaparken yakınında kimse olduğunu kontrol et. Omuz sörfü riskini unutma.
 
 <DoDont items={[
-  { text: 'Kendi mobil verini kullan, açık Wi-Fi bağlanma', type: 'do' },
-  { text: 'Telefonunu her an yanında taşı, kilitli ekran bırak', type: 'do' },
-  { text: 'Paylaşmadan önce üç kere düşün: savcı okursa sor olur mu?', type: 'do' },
+  { text: 'Kendi mobil verini kullan', type: 'do' },
+  { text: 'Telefonunu her an yanında taşı, ekranını kilitli tut', type: 'do' },
+  { text: 'Paylaşmadan önce üç kere düşün: savcı okursa sorun olur mu?', type: 'do' },
   { text: 'Önceden acil iletişim planı hazırla', type: 'do' },
   { text: 'Hassas konuşmalar için Signal kullan', type: 'do' },
-  { text: 'Oy pusulasının fotoğrafını çek veya paylaş', type: 'dont' },
-  { text: 'Kaynağını bilmediğin QR kodu tara', type: 'dont' },
-  { text: 'Ortak bilgisayardan hesaplarına giriş yap', type: 'dont' },
-  { text: 'Sandık başında canlı yayın aç', type: 'dont' },
-  { text: 'Doğrulamadan "İlet" düğmesine bas', type: 'dont' },
+  { text: 'Oy pusulasının fotoğrafını çekme, paylaşma', type: 'dont' },
+  { text: 'Kaynağını bilmediğin QR kodu tarama', type: 'dont' },
+  { text: 'Ortak bilgisayardan hesaplarına giriş yapma', type: 'dont' },
+  { text: 'Sandık başında canlı yayın açma', type: 'dont' },
+  { text: 'Doğrulamadan "İlet" düğmesine basma', type: 'dont' },
 ]} />
 
 **Saldırı zinciri:** Seçim günü dijital saldırılar genellikle üç aşamalıdır. Önce sahte bir SMS veya WhatsApp mesajıyla "Sandığın taşındı" veya "Oy kullanma yerin değişti" gibi yanlış bilgi yayılır. İkinci aşamada bu mesajı alan seçmen doğru sandığı bulamaz, panikler, sosyal medyada paylaşır. Üçüncü aşamada bu yanlış bilgi bot hesaplar tarafından hızla yayılır ve seçim güvenliğine şüphe düşer. Bu zinciri kırmanın tek yolu: gelen her bilgiyi resmi kaynaktan doğrulamak ve doğrulamadan paylaşmamaktır.
@@ -182,7 +183,7 @@ Seçim günü sabahı telefonuna bir WhatsApp mesajı düşer: "Sandık numaran 
 </Scenario>
 
 <Scenario label="Senaryo: Sandık Sonucu İletimi">
-Sandık kapanıyor, oyları saydın. Sonucu parti merkez ofisine iletmen gerekiyor. WhatsApp grubuna yazmaya çalıştın ama uygulama çalışmıyor. Şebeke yüklü. Çözüm: önceden ikinci bir iletişim kanalı belirle (Signal, SMS, telefon). Sonucu önce şifreli kanaldan (Signal) ilet. Sandık çevresindeki fotoğraflarda diğer kişilerin yüzleri görünmesin. Sonuçları ilettikten sonra telefonunu kilitle, ekran kilidi açık olsun.
+Sandık kapanıyor, oyları saydın. Sonucu parti merkez ofisine iletmen gerekiyor. WhatsApp grubuna yazmaya çalıştın ama uygulama çalışmıyor. Şebeke yüklü. Çözüm: önceden ikinci bir iletişim kanalı belirle (Signal, SMS, telefon). Sonucu önce şifreli kanaldan (Signal) ilet. SMS'i ancak diğer kanallar çalışmıyorsa kullan. Sandık çevresindeki fotoğraflarda diğer kişilerin yüzleri görünmesin. Sonuçları ilettikten sonra telefonunun ekranını kilitle.
 </Scenario>
 
 ## İlgili Bölümler

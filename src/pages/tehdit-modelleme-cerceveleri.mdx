@@ -15,7 +15,7 @@ import Scenario from '../components/Scenario.astro';
 import DfdDiagram from '../components/DfdDiagram.astro';
 
 
-Tehdit modelleme, bir sistemi diyagramlarla görselleştirerek riskleri nesnelleştirme sürecidir. Risk yönetimini kağıt üzerinde yapar; tehditleri somut hale getirir. Bu, risk yönetiminden farkı: risk yönetimi soyut sayılarla çalışır, tehdit modelleme görsel diyagramlarla.
+Tehdit modelleme, bir sistemi diyagramlarla görselleştirerek riskleri nesnelleştirme sürecidir. Risk yönetimini kağıt üzerinde yapar; tehditleri somut hale getirir. Risk yönetiminden farkı şudur: risk yönetimi soyut sayılarla çalışır, tehdit modelleme görsel diyagramlarla.
 
 <Alert level="info">
 Tehdit modellemenin temelleri (dört soru, tehdit aktörleri, kişisel tehdit profili) için <a href="/tehdit-modelleme/" class="link">Tehdit Modelleme</a> bölümüne bak. Bu bölüm kurumsal çerçevelere odaklanır.
@@ -38,7 +38,7 @@ Başlıca çerçeveler:
 
 ## <span class="heading-num">48.2</span> Microsoft SDL
 
-SDL (Security Development Lifecycle), geliştirmenin her aşamasında güvenliği savunan bir çerçevedir. Beş adımdan oluşur ve döngüsel olarak tekrar eder:
+SDL (Security Development Lifecycle), geliştirmenin her aşamasında güvenliği savunan bir çerçevedir. Temel parçalarından biri tehdit modellemedir. Microsoft tehdit modellemeyi beş adımda anlatır; adımlar döngüsel olarak tekrar eder:
 
 1. **Tanımla (Define):** Programın güvenlik gereksinimlerini ve kapsamını belirle.
 2. **Diyagramla (Diagram):** Uygulamanın veri akış diyagramını çıkar. Sınırları ve güven seviyelerini netleştir.
@@ -76,13 +76,13 @@ DREAD, 2008'den beri Microsoft tarafından resmi olarak terk edilmiştir. Verdi�
   { text: 'Tasarım aşamasında tehdit modellemeye başla, sonraya bırakma', type: 'do' },
   { text: 'Birden fazla çerçeveyi birlikte kullan (SDL + STRIDE gibi)', type: 'do' },
   { text: 'Ekipten farklı rolleri dahil et; tek başına yapma', type: 'do' },
-  { text: 'DREAD sonuçlarını tek başına karar için kullan', type: 'dont' },
-  { text: 'Pahalı bir araca ihtiyacın olduğunu düşün; kağıt kalem yeter', type: 'dont' },
-  { text: 'Tehdit modelini bir kez yap ve güncelleme', type: 'dont' },
+  { text: 'DREAD sonuçlarını tek başına karar için kullanma', type: 'dont' },
+  { text: 'Pahalı bir araca ihtiyacın olduğunu düşünme', type: 'dont' },
+  { text: 'Tehdit modelini bir kez yapıp rafa kaldırma', type: 'dont' },
 ]} />
 
 <Scenario label="Senaryo: E-Ticaret Sitesi Tehdit Modellemesi">
-Bir e-ticaret sitesi geliştiriyorsun. Ödeme alıyorsun, kullanıcı bilgileri tutuyorsun. SDL adım adım: 1) Tanımla: Korumam gereken veriler ödeme bilgileri ve kişisel bilgiler. 2) Diyagramla: Kullanıcı, Web sunucusu, Veritabanı ve ödeme ağ geçidi. 3) Tespit et: STRIDE ile tehditleri çıkar. Sahtekarlık (kullanıcı taklidi), bilgi açığa çıkma (veritabanı sızması), hizmet dışı bırakma (DDoS). 4) Azalt: İki adımlı doğrulama, şifreli veritabanı, DDoS koruması. 5) Doğrula: Sızma testi ile tüm önlemleri test et. Çerçeveler bu sistematik yaklaşımı sağlar.
+Bir e-ticaret sitesi geliştiriyorsun. Ödeme alıyorsun, kullanıcı bilgileri tutuyorsun. SDL'nin beş tehdit modelleme adımı: 1) Tanımla: Korumam gereken veriler ödeme bilgileri ve kişisel bilgiler. 2) Diyagramla: Kullanıcı, Web sunucusu, Veritabanı ve ödeme ağ geçidi. 3) Tespit et: STRIDE ile tehditleri çıkar. Sahtekarlık (kullanıcı taklidi), bilgi açığa çıkma (veritabanı sızması), hizmet dışı bırakma (DDoS). 4) Azalt: İki adımlı doğrulama, şifreli veritabanı, DDoS koruması. 5) Doğrula: Sızma testi ile tüm önlemleri test et. Çerçeveler bu sistematik yaklaşımı sağlar.
 </Scenario>
 
 <Checklist title="Tehdit Modelleme Çerçeve Kontrol Listesi">

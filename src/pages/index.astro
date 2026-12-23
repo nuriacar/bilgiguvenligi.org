@@ -1,17 +1,11 @@
 ---
 import Base from '../layouts/Base.astro';
-import { chapters } from '../data/chapters';
-
-const groups = [
-  { id: 'farkindalik', title: 'Herkes İçin Temel Bilgi Güvenliği Farkındalık Eğitimi' },
-  { id: 'risk', title: 'İT/BT Risk Yönetimi, Tehdit Modelleme ve Shadow IT' },
-  { id: 'kodlama', title: 'Güvenli Kodlama Eğitimi' },
-];
+import { chapters, groups } from '../data/chapters';
 ---
 
 <Base title="Herkes için Bilgi Güvenliği Rehberi" description="Herkes için adım adım dijital güvenlik rehberi: vatandaş, gazeteci ve kamu görevlileri için pratik kılavuz" image="/img/hero/home.webp">
   <div class="i-mb-8">
-    <img class="hero-img i-img-50" src="/img/hero/home.webp" alt="Dijital Güvenlik Kılavuzu" width="2912" height="1440" />
+    <img class="hero-img i-img-50" src="/img/hero/home.webp" alt="Dijital Güvenlik Kılavuzu" width="1024" height="1024" />
   </div>
 
   <div data-pagefind-body>
@@ -67,6 +61,9 @@ const groups = [
       </a>
       <a href="/kriz/" class="i-resource-link">
         <span class="i-fw-semibold">Kriz Karar Ağacı (Acil Durum)</span>
+      </a>
+      <a href="/acil-durum-karti/" class="i-resource-link">
+        <span class="i-fw-semibold">Acil Durum Kartı (Yazdırılabilir)</span>
       </a>
       <a href="/sozluk/" class="i-resource-link">
         <span class="i-fw-semibold">Sözlük</span>

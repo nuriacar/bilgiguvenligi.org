@@ -7,7 +7,7 @@ const temelTitle = chapters.find(c => c.slug === '/temel-kavramlar')?.title;
 ---
 
 <Base title="Sık Sorulan Sorular" description="Dijital güvenlik kılavuzuyla ilgili sık sorulan sorular ve kısa yanıtları." image="/img/hero/sss.webp">
-  <img class="hero-img i-hero-img" src="/img/hero/sss.webp" alt="Sık Sorulan Sorular" width="2912" height="1440" />
+  <img class="hero-img i-hero-img" src="/img/hero/sss.webp" alt="Sık Sorulan Sorular" width="1024" height="1024" />
   <h1 class="i-page-title">Sık Sorulan Sorular</h1>
   <p class="i-subtitle-dim">Kılavuzla ilgili en çok sorulan sorular ve kısa yanıtları.</p>
 
@@ -17,7 +17,7 @@ const temelTitle = chapters.find(c => c.slug === '/temel-kavramlar')?.title;
       <h2 class="i-h2-section-title">Genel Sorular</h2>
 
       <Accordion question="Bu kılavuz kimin için?" id="genel-1">
-        <p>Herkes için. Özellikle seçim döneminde aktif olan vatandaşlar, müşahitler, siyasetçiler ve onların ekipleri.</p>
+        <p>Herkes için. Kendini ve ailesini korumak isteyenler, çalışanlarına bilgi güvenliği eğitimi vermek isteyen şirketler ve kurumlar, yazılım ekipleri. Seçim güvenliği de konulardan biri: müşahitler, siyasetçiler ve ekipleri için ayrı bölümler var.</p>
       </Accordion>
 
       <Accordion question="Teknik bilgim yok, uygulayabilir miyim?" id="genel-2">
@@ -33,7 +33,7 @@ const temelTitle = chapters.find(c => c.slug === '/temel-kavramlar')?.title;
       <h2 class="i-h2-section-title">Cihaz Güvenliği</h2>
 
       <Accordion question="Ekran kilidi için yüz tanıma mı, parola mı daha güvenli?" id="cihaz-1">
-        <p>İkisini birlikte kullan. Yüz tanıma hızlıdır ama uykuda biri açabilir. 6+ haneli parola daha güvenlidir.</p>
+        <p>İkisini birlikte kullan. Yüz tanıma hızlıdır ama birileri telefonu yüzüne tutup açtırabilir. Güçlü bir parola (en az 6 hane) temel korumandır. Sınır geçişi gibi riskli durumlarda yüz tanımayı kapat.</p>
       </Accordion>
 
       <Accordion question="Halka açık şarj istasyonlarından nasıl şarj olayım?" id="cihaz-2">
@@ -53,7 +53,7 @@ const temelTitle = chapters.find(c => c.slug === '/temel-kavramlar')?.title;
       </Accordion>
 
       <Accordion question="İki adımlı doğrulama (2FA) nedir?" id="parola-2">
-        <p>Parolandan sonra telefonuna bir kod gelir. O kodu girmeden kimse hesabına giremez. SMS yerine authenticator uygulaması daha güvenli.</p>
+        <p>Parolandan sonra telefonuna bir kod gelir. O kodu girmeden kimse hesabına giremez. SMS yerine doğrulama uygulaması (authenticator) daha güvenli.</p>
       </Accordion>
 
       <Accordion question="E-Devlet parolamı sekreterime verebilir miyim?" id="parola-3">
@@ -65,7 +65,7 @@ const temelTitle = chapters.find(c => c.slug === '/temel-kavramlar')?.title;
       <h2 class="i-h2-section-title">Mesajlaşma</h2>
 
       <Accordion question="WhatsApp güvenli mi?" id="mesaj-1">
-        <p>Kısmen. Mesajlar parolalı ama Meta şirketi kiminle ne zaman konuştuğunu kaydediyor. Hassas siyasi içerik için Signal kullan.</p>
+        <p>Kısmen. Mesajlar uçtan uca şifreli ama Meta şirketi kiminle ne zaman konuştuğunu kaydediyor. Hassas siyasi içerik için Signal kullan.</p>
       </Accordion>
 
       <Accordion question='"Bana kod geldi" diyen biri var, ne yapayım?' id="mesaj-2">
@@ -73,7 +73,7 @@ const temelTitle = chapters.find(c => c.slug === '/temel-kavramlar')?.title;
       </Accordion>
 
       <Accordion question="Telegram neden güvenli değil?" id="mesaj-3">
-        <p>Normal sohbetler parolasız! Sunucuda herkes okuyabilir. "Gizli Sohbet" modunu manuel açman gerekir.</p>
+        <p>Normal sohbetler uçtan uca şifreli değildir: mesajların Telegram'ın sunucularında durur ve şirket teknik olarak erişebilir. "Gizli Sohbet" modunu elle açman gerekir.</p>
       </Accordion>
     </section>
 
@@ -81,7 +81,7 @@ const temelTitle = chapters.find(c => c.slug === '/temel-kavramlar')?.title;
       <h2 class="i-h2-section-title">Seçim Günü</h2>
 
       <Accordion question="Sandık çevresinde fotoğraf çekebilir miyim?" id="secim-1">
-        <p>Çekebilirsin ama diğer kişilerin yüzleri, oy pusulaları, kimlik bilgileri görünmemeli. Oy pusulasının fotoğrafını sosyal medyaya atma.</p>
+        <p>Cep telefonu veya kamerayla oy kabinine girmek yasak. Kabin dışında çekim yapacaksan diğer kişilerin yüzleri, oy pusulaları, kimlik bilgileri görünmemeli. Oy pusulasının fotoğrafını sosyal medyaya atma.</p>
       </Accordion>
 
       <Accordion question="Seçim ofisindeki Wi-Fi'ye bağlanayım mı?" id="secim-2">
@@ -110,11 +110,12 @@ const temelTitle = chapters.find(c => c.slug === '/temel-kavramlar')?.title;
 
       <Accordion question="Casus yazılım bulaştığını düşünüyorum, ne yapayım?" id="casus-3">
         <ol>
-          <li>Panik yapma.</li>
-          <li>Önemli dosyalarını başka bir cihaza aktar (kişisel fotoğraf, belge).</li>
-          <li>Cihazı kapat.</li>
-          <li>Güvenilir bir uzmana veya siber güvenlik kuruluna başvur.</li>
+          <li>Panik yapma. O telefonda hassas konuşma ve işlem yapmayı bırak.</li>
+          <li>Uygulama silme, güncelleme yapma, fabrika ayarlarına dönme: kanıt kaybolur.</li>
+          <li>Temiz, başka bir cihazdan güvenilir bir uzmana ulaş. Kapatma ve yedek alma kararını onunla birlikte ver.</li>
+          <li>Parolalarını temiz cihazdan değiştir.</li>
         </ol>
+        <p>Ayrıntı: <a href="/casus-yazilim-teshisi/" class="link">Casus Yazılım Teşhis ve Temizlik</a></p>
       </Accordion>
     </section>
 
@@ -125,8 +126,9 @@ const temelTitle = chapters.find(c => c.slug === '/temel-kavramlar')?.title;
         <ol>
           <li>Panik yapma.</li>
           <li>Hâlâ erişebiliyorsan parolayı değiştir.</li>
-          <li>Erişemiyorsan "parolamı unuttum" dene.</li>
+          <li>Erişemiyorsan platformun resmî kurtarma akışını kullan ("parolamı unuttum").</li>
           <li>Tüm cihazlardan çıkış yap.</li>
+          <li>Kurtarma e-postanı ve telefonunu kontrol et, iki adımlı doğrulamayı aç.</li>
         </ol>
       </Accordion>
     </section>
@@ -135,7 +137,7 @@ const temelTitle = chapters.find(c => c.slug === '/temel-kavramlar')?.title;
       <h2 class="i-h2-section-title">Bilgi Savaşı</h2>
 
       <Accordion question="Deepfake nedir, nasıl anlarım?" id="bilgi-1">
-        <p>Yapay zekâ ile üretilmiş sahte video veya ses. Dudak hareketleri doğal değil, seste metalik ton var, yüzde bulanık alanlar var. Bir haber seni çok öfkelendiriyorsa (bu muhtemelen manipülasyondur).</p>
+        <p>Yapay zekâ ile üretilmiş sahte video veya ses. Doğal olmayan dudak hareketleri, metalik ses ve bulanık yüz hatları ipucu olabilir ama iyi yapılmış sahteler gözle anlaşılmaz. En sağlam yol, içeriği başka bir kanaldan doğrulamaktır.</p>
       </Accordion>
 
       <Accordion question="Yalan haber nasıl doğrulanır?" id="bilgi-2">

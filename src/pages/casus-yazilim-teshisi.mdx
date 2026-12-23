@@ -16,7 +16,7 @@ import Scenario from '../components/Scenario.astro';
 
 Telefonunda öyle bir casus yazılım olabilir ki onu asla fark etmezsin. Belirti göstermez, pil tüketmez, sıcaklık yapmaz. Sessizce oturur, yazdıklarını okur, konuştuklarını dinler, nereye gittiğini izler. Bu yazılımlar sıradan antivirüslerin göremediği açıkları kullanır. Milyonlarca dolarlık bu araçlar, sadece devletlerin ve istihbarat servislerinin kullanımına sunulur. Seni hedef aldılarsa, tespit edemeyebilirsin. Ama korunabilirsin.
 
-**Hızlı ipucu:** Devlet düzeyinde casus yazılımları tespit edemezsin. Ama korunabilirsin: telefonunu arada sırada (şüphelenmesen bile) kapatıp açmak birçok sıfır tıklama açığını etkisiz hale getirir. Şüpheleniyorsan da mutlaka kapatıp aç. Bunu alışkanlık haline getir.
+**Hızlı ipucu:** Devlet düzeyinde casus yazılımları tespit edemezsin. Ama korunabilirsin: telefonunu arada sırada (şüphelenmesen bile) kapatıp açmak birçok sıfır tıklama açığını etkisiz hale getirir. Bunu alışkanlık haline getir. Ama ciddi bir şüphen varsa kapatmadan önce uzmana sor: kanıt kaybolabilir.
 
 ## <span class="heading-num">27.1</span> Nedir?
 
@@ -39,7 +39,7 @@ Devlet düzeyinde ticari casus yazılımlar, özel şirketler tarafından geliş
   <td><strong>Pegasus</strong></td>
   <td>NSO Group (İsrail)</td>
   <td>Sıfır tıklama (zero-click). WhatsApp aramasıyla, kurban açmasa bile sızar. Ardından arama kaydını siler.</td>
-  <td>Tüm fotoğraflar, parolalı mesajlar (Signal, WhatsApp dahil), anlık konum ve ortam dinlemesi doğrudan saldırgan paneline düşer.</td>
+  <td>Tüm fotoğraflar, şifreli mesajlar (Signal, WhatsApp dahil), anlık konum ve ortam dinlemesi doğrudan saldırgan paneline düşer.</td>
 </tr>
 <tr>
   <td><strong>Predator</strong></td>
@@ -50,7 +50,7 @@ Devlet düzeyinde ticari casus yazılımlar, özel şirketler tarafından geliş
 <tr>
   <td><strong>FinFisher (FinSpy)</strong></td>
   <td>FinFisher (Almanya)</td>
-  <td>Sahte uygulama dosyaları (.apk), sahte web siteleri (oltalama). 2017 Türkiye'de Adalet Yürüyüşü sırasında "yürüyüş takvibi.apk" ve sahte CHP giriş sayfalarıyla muhalif isimlerin telefonlarına sızdırıldı.</td>
+  <td>Sahte uygulama dosyaları (.apk), sahte web siteleri (oltalama). 2017 Türkiye'de Adalet Yürüyüşü sırasında yürüyüş için hazırlanmış gibi görünen bir Android uygulaması ve sahte sitelerle muhalif isimlerin telefonları hedef alındı.</td>
   <td>Mikrofonu açar, kamerayı izler, WhatsApp yazışmalarını ekrandan okur. Şirket yasa dışı ihracat soruşturmaları sonucu kapatıldı.</td>
 </tr>
 <tr>
@@ -68,37 +68,37 @@ Devlet düzeyinde ticari casus yazılımlar, özel şirketler tarafından geliş
 </tbody>
 </table>
 
-**Gerçek olay:** NSO Group'un Pegasus casus yazılımı 2016'dan beri dünya genelinde gazeteci, aktivist ve siyasetçileri hedef aldı. 2021'de 50.000'den fazla telefon numarasının sızdırılmasıyla skandal ortaya çıktı. Pegasus, kurban hiçbir yere tıklamadan (sıfır tıklama) telefona bulaşabiliyor. 2018'de Amazon kurucusu Jeff Bezos'un telefonuna, Suudi Arabistan veliaht prensi Mohammed bin Salman'ın WhatsApp üzerinden gönderdiği bir video dosyası aracılığıyla Pegasus yüklendiği iddia edildi. Bu olay, devlet düzeyinde casus yazılımların sadece doğrudan hedefleri değil, onlarla iletişim kuran herkesi de tehlikeye atabileceğini gösterdi.
+**Gerçek olay:** NSO Group'un Pegasus casus yazılımı dünya genelinde gazeteci, aktivist ve siyasetçileri hedef aldı. 2021'de 50.000'den fazla telefon numarasını içeren bir listenin sızdırılmasıyla skandal büyüdü. Listede olmak, telefona casus yazılım bulaştığı anlamına gelmez. Pegasus, kurban hiçbir yere tıklamadan (sıfır tıklama) telefona bulaşabiliyor. 2018'de Amazon kurucusu Jeff Bezos'un telefonuna, Suudi Arabistan veliaht prensi Mohammed bin Salman'ın WhatsApp üzerinden gönderdiği bir video dosyası aracılığıyla casus yazılım bulaştığı iddia edildi. Hangi yazılımın kullanıldığı kesinleşmedi, NSO Group ve Suudi yetkililer iddiayı reddetti. Yine de ders aynı: tanıdığın birinden gelen dosya da risk taşıyabilir.
 
 ## <span class="heading-num">27.3</span> Türkiye'den Bilinen Vakalar
 
-- **2017 - FinFisher / Adalet Yürüyüşü:** Muhalif isimlere sahte Twitter hesapları üzerinden "yürüyüş takvibi" uygulaması (.apk dosyası) gönderildi. Ayrıca sahte CHP giriş sayfalarıyla (oltalama) parolalar çalındı. Telefonlara FinFisher yüklendi; mikrofon, kamera ve mesajlar ele geçirildi.
+- **2017 - FinFisher / Adalet Yürüyüşü:** Muhalif isimlere sahte Twitter hesapları üzerinden sahte bir yürüyüş sitesi tanıtıldı. Site, yürüyüşle ilgiliymiş gibi görünen bir Android uygulaması (.apk dosyası) indirtiyordu. Access Now'ın 2018 raporuna göre uygulama aslında FinFisher'dı: bu yazılım mikrofona, kameraya ve mesajlara erişebilir.
 - **Bu vakadan çıkan ders:** Siyasi gerginlik ve toplumsal olaylar döneminde, "destekleyin", "katılım sağlayın", "takip edin" gibi söylemlerle gelen linklere ve dosyalara karşı özellikle dikkatli olunmalıdır.
 
 <Scenario label="Senaryo: Adalet Yürüyüşü Vakası">
-2017 yılında muhalif isimlere sahte Twitter hesapları üzerinden "yürüyüş takibi" uygulaması gönderildi. Kurbana göre bu destek amaçlı bir uygulamaydı; gerçekte ise FinFisher casus yazılımını yüklüyordu. Aynı dönemde sahte CHP üye giriş sayfalarıyla parolalar da çalındı. Toplumsal olaylar döneminde duygusal söylemlerle gelen tüm link ve dosyalara şüpheyle yaklaş.
+2017 yılında muhalif isimlere sahte Twitter hesapları üzerinden yürüyüşle ilgili görünen bir uygulama indirtilmeye çalışıldı. Kurbana göre bu destek amaçlı bir uygulamaydı; gerçekte ise FinFisher casus yazılımını yüklüyordu. Toplumsal olaylar döneminde duygusal söylemlerle gelen tüm link ve dosyalara şüpheyle yaklaş.
 </Scenario>
 
 ## <span class="heading-num">27.4</span> Korunma Yöntemleri
 
-- **Arada sırada telefonu kapatıp aç (şüphelenmesen bile):** Bu tür yazılımlar telefon hafızasında (RAM) canlı kalır. Kapatıp açmak aktif saldırıyı kırar. Saldırgan tekrar sızmak zorunda kalır. Zaman zaman kapat-aç yapılırsa, saldırgan tekrar tekrar sızmak zorunda kalır ve bu da yakalanma ihtimalini artırır. Bazı vakalarda saldırganlar pes edip bırakmıştır. Şüpheleniyorsan vakit kaybetmeden kapatıp aç.
+- **Arada sırada telefonu kapatıp aç (şüphelenmesen bile):** Bu tür yazılımlar telefon hafızasında (RAM) canlı kalır. Kapatıp açmak aktif saldırıyı kırar. Saldırgan tekrar sızmak zorunda kalır. Zaman zaman kapat-aç yapılırsa, saldırgan tekrar tekrar sızmak zorunda kalır ve bu da yakalanma ihtimalini artırır. Bazı vakalarda saldırganlar pes edip bırakmıştır. Bu bir korunma alışkanlığıdır. Ciddi bir şüphen varsa önce uzmana sor, çünkü yeniden başlatmak kanıtı silebilir.
 - **iPhone Kilit Modu (Lockdown Mode):** Yüksek risk altındaki siyasiler için Ayarlar > Gizlilik ve Güvenlik > Kilit Modu açılır. Bu mod:
-  - Mesajlardaki ek ve bağlantıları engeller
-  - Bilinmeyen aramaları engeller
+  - Mesajlardaki çoğu ek türünü ve bağlantıları engeller
+  - Yakın zamanda iletişim kurmadığın kişilerden gelen FaceTime aramalarını engeller
   - Bilinen sızma yollarını tıkar
 
 <Alert level="critical">
 
-**Kilit Modu (Lockdown Mode) yüksek riskli siyasiler için zorunludur.** Ayarlar > Gizlilik ve Güvenlik > Kilit Modu'nu aç. Bu mod mesajlardaki ekleri, bilinmeyen aramaları ve bilinen sızma yollarını engeller. Kilit Modu aktifken bile arada sırada (şüphelenmesen bile) telefonu kapatıp açmayı ihmal etme.
+**Kilit Modu (Lockdown Mode) yüksek riskli siyasiler için zorunludur.** Ayarlar > Gizlilik ve Güvenlik > Kilit Modu'nu aç. Bu mod mesajlardaki çoğu eki, tanımadığın kişilerden gelen FaceTime aramalarını ve bilinen sızma yollarını engeller. Kilit Modu aktifken bile arada sırada (şüphelenmesen bile) telefonu kapatıp açmayı ihmal etme.
 
 </Alert>
-- **iPhone'da iMessage ve FaceTime'ı kapat:** iMessage, iOS'ta varsayılan olarak açık gelir ve Pegasus gibi yazılımların birincil sızma vektörüdür. Kaspersky GReAT Global Direktörü Costin Raiu'ya göre, iMessage'ı kapatmak Pegasus'a karşı en etkili önlemlerden biridir. Yüksek risk altındaki siyasiler bunu bir ödünleşim olarak kabul etmeli ve kapatmalıdır.
+- **iPhone'da iMessage ve FaceTime'ı kapat:** iMessage, iOS'ta varsayılan olarak açık gelir ve Pegasus gibi yazılımların birincil sızma vektörüdür. Kaspersky GReAT ekibinin eski direktörü Costin Raiu'ya göre, iMessage'ı kapatmak Pegasus'a karşı en etkili önlemlerden biridir. Yüksek risk altındaki siyasiler bunu bir ödünleşim olarak kabul etmeli ve kapatmalıdır.
 - **Alternatif tarayıcı kullan (Firefox Focus):** iOS'taki tüm tarayıcılar aynı WebKit motorunu kullansa da, bazı exploitler Firefox Focus gibi alternatif tarayıcılarda düzgün çalışmaz. Varsayılan tarayıcı yerine Firefox Focus tercih edilmeli.
 - **Android: Google Play Koruması (Play Protect):** Ayarlar > Google > Güvenlik > Play Protect açık olmalı. Düzenli tarama yaptır.
-- **Sıfırıncı gün açıklarına karşı en güçlü önlem:** İşletim sistemini güncel tutmak (Cihaz Güvenliği bölümü) ve iPhone'da Kilit Modu açmaktır. Bu yazılımların kullandığı açıkların çoğu, Apple ve Google'ın yayınladığı güncellemelerle kapatılır. Pek çok iOS exploit kiti zaten yamalanmış açıkları hedefler; güncellemeyi ertelersen hacklenmen kaçınılmaz olur.
+- **Sıfırıncı gün açıklarına karşı en güçlü önlem:** İşletim sistemini güncel tutmak (Cihaz Güvenliği bölümü) ve iPhone'da Kilit Modu açmaktır. Bu yazılımların kullandığı açıkların çoğu, Apple ve Google'ın yayınladığı güncellemelerle kapatılır. Pek çok iOS exploit kiti zaten yamalanmış açıkları hedefler; güncellemeyi ertelersen riskin büyür.
 - **Kaynağı belirsiz hiçbir dosyayı indirme:** Özellikle .apk (Android uygulama dosyası) ve bilinmeyen kaynaklardan gelen kurulum dosyaları. Bu dosyalar FinFisher gibi yazılımların en yaygın bulaşma yoludur.
 - **Android'de "Bilinmeyen Kaynaklar" kapalı olmalı:** Ayarlar > Güvenlik > Bilinmeyen kaynaklardan uygulama yüklemeyi kapat. Sadece Google Play Store veya App Store'dan uygulama indirilmeli.
-- **Oltalama sayfalarına karşı dikkat:** "CHP üye girişi", "Parti içi anket", "Yürüyüş takvibi" gibi sahte web siteleri en çok siyasi dönemlerde kullanılır. Parolanı sadece resmi uygulama veya adreste gir. Adres çubuğunu her zaman kontrol et.
+- **Oltalama sayfalarına karşı dikkat:** "CHP üye girişi", "Parti içi anket", "Yürüyüş takibi" gibi sahte web siteleri en çok siyasi dönemlerde kullanılır. Parolanı sadece resmi uygulama veya adreste gir. Adres çubuğunu her zaman kontrol et.
 - **Sahte İnternet adresi (domain) taktiklerini tanı:** Gelişmiş tehdit grupları (APT), gerçek kurumların İnternet adreslerine çok benzeyen sahte adresler kaydeder. Örnekler:
   - `gov.hu` (Macar Hükümeti) yerine `qov.hu.com`
   - `gov.pl` (Polonya Hükümeti) yerine `q0v.pl`
@@ -123,40 +123,44 @@ Devlet düzeyinde ticari casus yazılımlar, özel şirketler tarafından geliş
   { text: 'İşletim sistemini güncel tut', type: 'do' },
   { text: 'Firefox Focus gibi alternatif tarayıcı kullan', type: 'do' },
   { text: 'Google Play Koruması açık tut (Android)', type: 'do' },
-  { text: 'Kaynağı belirsiz dosya indirmemek', type: 'do' },
+  { text: 'Dosyaları yalnızca kaynağını doğruladıktan sonra indir', type: 'do' },
   { text: 'Ayda bir yedek al ve MVT ile tarat', type: 'do' },
-  { text: 'Sıfırıncı gün açıklarına karşı güncellemeyi erteleme', type: 'do' },
+  { text: 'Güncellemeleri çıkar çıkmaz yükle', type: 'do' },
   { text: 'Bilinmeyen kaynaklardan uygulama yükleme', type: 'dont' },
-  { text: 'iMessage ve FaceTime açık bırak (yüksek riskli)', type: 'dont' },
-  { text: 'Ücretsiz VPN kullan', type: 'dont' },
-  { text: 'Oltalama linklerine tıkla', type: 'dont' },
-  { text: 'Adres çubuğunu kontrol etmeden giriş yap', type: 'dont' },
+  { text: 'Yüksek risk altındaysan iMessage ve FaceTime\'ı açık bırakma', type: 'dont' },
+  { text: 'Ücretsiz VPN kullanma', type: 'dont' },
+  { text: 'Şüpheli linklere tıklama', type: 'dont' },
+  { text: 'Adres çubuğunu kontrol etmeden giriş yapma', type: 'dont' },
 ]} />
 
 ## <span class="heading-num">27.5</span> Sızıldığından Şüpheleniyorsan
 
-1. **Cihazı derhal kapat.**
-2. **Yedek alma girişiminde bulunma** (casus yazılım yedeğe de sızabilir, yedekleme işlemi sırasında veriler saldırgana da aktarılabilir).
-3. **Güvenilir bir uzmana veya siber güvenlik kuruluna başvur.**
+1. **O telefonda hassas konuşma ve işlem yapmayı bırak.** Telefonu hassas ortamlardan uzak tut.
+2. **Kanıtı koru.** Uygulama silme, güncelleme yapma, fabrika ayarlarına dönme.
+3. **Temiz, başka bir cihazdan uzmana ulaş.** Gazeteci veya sivil toplum çalışanıysan [Access Now Dijital Güvenlik Yardım Hattı](https://www.accessnow.org/help/)'na (İngilizce yazabilirsin), değilsen güvenilir bir adli bilişim uzmanına başvur. Suç duyurusu için Cumhuriyet Başsavcılığına git.
+4. **Kapatma, yeniden başlatma ve yedek alma kararını uzmanla birlikte ver.** İnceleme için telefonun yedeği gerekebilir; kapatmak ise kanıt silebilir.
+5. **Parolalarını temiz cihazdan değiştir,** tüm oturumları kapat.
+6. **İnceleme bittikten sonra** uzmanın önerisiyle telefonu sıfırla veya değiştir. Eski yedekten uygulama ve ayar geri yükleme.
 
 <Checklist title="Sızıldığından Şüpheleniyorsan">
-<li>Cihazı derhal kapat</li>
-<li>Yedek alma girişiminde bulunma</li>
-<li>Güvenilir bir siber güvenlik uzmanına başvur</li>
-<li>SIM kartı değiştirmeyi düşün</li>
-<li>Tüm hesap parolalarını değiştir</li>
-<li>MVT taraması yaptır</li>
+<li>O telefonda hassas konuşma ve işlem bırakıldı</li>
+<li>Kanıt korundu: uygulama silinmedi, güncelleme ve sıfırlama yapılmadı</li>
+<li>Temiz bir cihazdan uzmana ulaşıldı</li>
+<li>Kapatma ve yedek alma kararı uzmanla birlikte verildi</li>
+<li>Tüm hesap parolaları temiz cihazdan değiştirildi</li>
+<li>Uzman gözetiminde MVT taraması yapıldı</li>
+<li>SIM kartı değiştirme konusu uzmana soruldu</li>
 </Checklist>
 
 ## <span class="heading-num">27.6</span> Cihaza Casus Yazılım Bulaştığı Kesinleştiyse Ne Yapılır?
 
-Eğer bir siyasetçinin telefonuna Pegasus, Predator veya benzeri üst düzey bir casus yazılım bulaştığı kesinleştiyse, o telefon artık **radyoaktif atıktır.** Sıradan temizlik yöntemleri yetmez:
+Eğer bir siyasetçinin telefonuna Pegasus, Predator veya benzeri üst düzey bir casus yazılım bulaştığı kesinleştiyse, o telefon artık **radyoaktif atıktır.** Sıradan temizlik yöntemleri yetmez. Bu adımlara uzman incelemesi bittikten sonra geç:
 
-1. **Telefonu fiziksel olarak kullanımdan kaldır:** Fabrika ayarlarına döndürmek bile kesin çözüm olmayabilir. Predator gibi yazılımlar telefon kapatılıp açılsa bile cihazda kalıcı olabilir. Telefon imha edilmeli veya güvenilir bir forensik laboratuvara teslim edilmeli.
+1. **Telefonu fiziksel olarak kullanımdan kaldır:** Fabrika ayarlarına döndürmek bile kesin çözüm olmayabilir. Predator gibi yazılımlar telefon kapatılıp açılsa bile cihazda kalıcı olabilir. Telefonu önce güvenilir bir adli bilişim laboratuvarına incelet. Kanıt alındıktan sonra uzmanın önerisiyle sıfırla veya imha et.
 2. **SIM kartı değiştir:** Eski SIM kartı kullanımdan kaldır, operatörden yeni SIM kart çıkar.
 3. **Yeni telefona eski yedekten hiçbir veri aktarma:** Özellikle eski uygulamalar, ayarlar ve sistem dosyaları yeni telefona kesinlikle taşınmamalı. Her şeye sıfırdan başlanmalı.
 4. **Tüm hesap parolalarını değiştir:** Eski parolalar artık güvensiz. Yeni, güçlü ve benzersiz parolalar belirle.
-5. **Mobil Doğrulama Aracı (MVT) taraması:** Uluslararası Af Örgütü'nün geliştirdiği açık kaynaklı Mobil Doğrulama Aracı (MVT - Mobile Verification Toolkit) ile telefonun yedeklemesi alınarak Pegasus, Predator ve benzeri yazılımların izi taranabilir. Bu işlemi güvenilir bir siber güvenlik uzmanına yaptır.
+5. **Mobil Doğrulama Aracı (MVT) taraması:** Uluslararası Af Örgütü'nün geliştirdiği açık kaynaklı Mobil Doğrulama Aracı (MVT - Mobile Verification Toolkit) ile telefonun yedeklemesi alınarak Pegasus, Predator ve benzeri yazılımların izi taranabilir. Bu tarama birinci adımdaki incelemenin parçasıdır. Sıfırlamadan önce güvenilir bir uzmana yaptır.
 
 <Accordion question="Spyware karşılaştırma tablosu" id="spyware-compare">
 
@@ -165,7 +169,7 @@ Eğer bir siyasetçinin telefonuna Pegasus, Predator veya benzeri üst düzey bi
 <tr><th>Yazılım</th><th>Üretici</th><th>Sızma Yöntemi</th><th>Kalıcılık</th><th>Kapsam</th></tr>
 </thead>
 <tbody>
-<tr><td><strong>Pegasus</strong></td><td>NSO Group (İsrail)</td><td>Sıfır tıklama (zero-click)</td><td>RAM tabanlı, kapat-aç ile kırılır</td><td>Fotoğraflar, mesajlar, konum, ortam dinleme</td></tr>
+<tr><td><strong>Pegasus</strong></td><td>NSO Group (İsrail)</td><td>Sıfır tıklama (zero-click)</td><td>Çoğunlukla RAM'de çalışır, kapat-aç ile silinebilir ama yeniden bulaşabilir</td><td>Fotoğraflar, mesajlar, konum, ortam dinleme</td></tr>
 <tr><td><strong>Predator</strong></td><td>Cytrox / Intellexa</td><td>Tek tıklama (one-click)</td><td>Cihazda kalıcı olabilir</td><td>Mikrofon, kamera, mesajlar</td></tr>
 <tr><td><strong>FinFisher</strong></td><td>FinFisher (Almanya)</td><td>Sahte APK, oltalama</td><td>Kalıcı</td><td>Mikrofon, kamera, WhatsApp okuma</td></tr>
 <tr><td><strong>Galileo</strong></td><td>Hacking Team (İtalya)</td><td>Oltalama, sahte güncelleme</td><td>Orta düzey</td><td>Kapsamlı gözetim</td></tr>
@@ -181,7 +185,7 @@ Eğer bir siyasetçinin telefonuna Pegasus, Predator veya benzeri üst düzey bi
 2. **İkinci aşama:** Casus yazılım hedef cihazın tüm sensörlerine erişir: mikrofon, kamera, GPS, mesajlar, arama kayıtları, WhatsApp ve Signal verisi.
 3. **Üçüncü aşama:** Toplanan veriler şifrelenerek saldırganın sunucusuna gönderilir.
 
-Bu saldırı türünü tespit etmek neredeyse imkansızdır çünkü cihazda hiçbir iz bırakmaz. Korunma yolu:
+Bu saldırı türünü kendi başına tespit etmek çok zordur çünkü geride çok az iz bırakır. İzleri ancak MVT gibi araçlarla çalışan bir uzman bulabilir. Korunma yolu:
 
 - Düzenli güvenlik güncellemeleri
 - Gereksiz uygulamaları kaldırma

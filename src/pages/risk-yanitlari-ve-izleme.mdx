@@ -91,16 +91,16 @@ Risk yönetimi iyi kurulmuş bile olsa başarısız olabilir. En yaygın nedenle
 - **Stratejiye dahil etmemek:** Risk yönetimi ayrı bir süreç olarak duruyorsa, iş stratejisiyle bütünleşmez. Yeni riskler oluşmaya devam eder.
 
 <Alert level="info">
-2018 araştırmasına göre Kurumsal Risk Yönetimi sürecini başarıyla tamamlayan organizasyonların oranı %30. Yani sektördeki kurumların çoğu risk yönetimini doğru yapamıyor. Doğru yapanlar ise rakiplerinin önüne geçiyor.
+Birçok kurum risk yönetimini başlatır ama sonuna kadar götüremez. Süreci düzenli işleten kurum ise krizlere daha hazırlıklı girer ve rakiplerinin önüne geçer.
 </Alert>
 
 <DoDont items={[
   { text: 'Risk kütüğünü düzenli güncelle, sorumlu kişileri takip et', type: 'do' },
   { text: 'Kalıntı riskin seviyesini bil ve kabul edilebilir sınırlarda tut', type: 'do' },
   { text: 'Tepe yönetimi risk kültürüne dahil et', type: 'do' },
-  { text: 'Risk kütüğünü bir kez yaz ve unut', type: 'dont' },
-  { text: 'Yalnızca teknik önlemlere güven, süreci ve insanı atla', type: 'dont' },
-  { text: 'Olay olduktan sonra önlem almaya çalış', type: 'dont' },
+  { text: 'Risk kütüğünü bir kez yazıp unutma', type: 'dont' },
+  { text: 'Yalnızca teknik önlemlere güvenme, süreci ve insanı atlama', type: 'dont' },
+  { text: 'Önlem almayı olay sonrasına bırakma', type: 'dont' },
 ]} />
 
 <Scenario label="Senaryo: İç Tehdit ve Eksik İzleme">
@@ -108,7 +108,7 @@ Bir çalışan ayrılma sürecinde, müşteri veritabanını kişisel bulut depo
 </Scenario>
 
 <Scenario label="Senaryo: Risk Kabul mu, Azaltma mı?">
-Kurumda eski bir HR sistemi var. Destek süresi doldu, güncelleme almıyor. Zafiyet değerlendirmesinde kritik açıklar çıktı. Niceliksel hesap: sistemde 5.000 çalışan verisi var, tek seferlik kayıp riski 200.000 TL. Yıllık olasılık %30. YKB = 60.000 TL. Çözüm: yama desteği olan yeni sisteme geçiş 150.000 TL (tek seferlik). Riski kabul etmek mi daha ucuz? Kısa vadede evet. Ama KVKK ihlali durumunda idari para cezası bu rakamın katbekat üstünde. Risk kabul etme kararı sadece maliyete değil, yasal ve itibari etkiye de bakmalı.
+Kurumda eski bir HR sistemi var. Destek süresi doldu, güncelleme almıyor. Zafiyet değerlendirmesinde kritik açıklar çıktı. Niceliksel hesap: sistemde 5.000 çalışan verisi var, tek seferlik kayıp riski 200.000 TL. Yıllık olasılık %30. YKB = 60.000 TL. Çözüm: yama desteği olan yeni sisteme geçiş 150.000 TL (tek seferlik). Riski kabul etmek mi daha ucuz? Kısa vadede evet. Ama KVKK ihlali durumunda idari para cezası bu rakamın çok üstüne çıkabilir. Risk kabul etme kararı sadece maliyete değil, yasal ve itibari etkiye de bakmalı.
 </Scenario>
 
 ## <span class="heading-num">46.6</span> Bilgi Kontrolü
@@ -133,7 +133,7 @@ d. Halt yedikten sonra kutsal mekanlarda poz verip medyaya servis etme
 
 ## <span class="heading-num">46.7</span> Siber Sigorta ve Risk Transferi
 
-Risk "transferi" yanıtı, financial yükü üçüncü tarafa kaydırmaktır. En yaygın araç: **siber sigorta**. 2020'lerden itibaren siber sigorta pazarı hızla büyüyor; Türkiye'de de tüm büyük sigorta şirketleri ürün sunuyor.
+Risk "transferi" yanıtı, mali yükü üçüncü tarafa kaydırmaktır. En yaygın araç: **siber sigorta**. 2020'lerden itibaren siber sigorta pazarı hızla büyüyor; Türkiye'de de siber sigorta ürünü sunan şirketler var.
 
 **Siber sigorta neyi kapsar?**
 
@@ -145,7 +145,7 @@ Risk "transferi" yanıtı, financial yükü üçüncü tarafa kaydırmaktır. En
 
 **Third-party (başkasının zararı):**
 - Müşteri davaları
-- Regülatör cezaları (KVKK, GDPR)
+- Regülatör cezaları (KVKK, GDPR): kapsamı poliçeye ve ülke hukukuna göre değişir, mutlaka sor
 - Sözleşmesel tazminat
 
 **Neleri kapsamıyor (genelde)?**
@@ -170,8 +170,8 @@ Sigorta, aynı zamanda bir "güvenlik denetimi" görevi görür. İyi not almak 
 
 Poliçede belirlenen IR firmasıyla çalışmak zorunda kalabilirsiniz. Sigorta şirketine hemen haber verin — onaysız masraflar karşılanmayabilir. Tüm iletişim yazılı (e-posta), gecikme kayıt altında.
 
-<Alert type="info">
-Siber sigorta bir "güvenlik" değildir; "mali risk azaltma"dır. Tek başına yeterli değil — IR planı, yedekleme, eğitimle birlikte kullanılır. Sigorta şirketinin "siz zaten koruyamadınız" diyerek ödemeyi reddetmesi (argued negligence) sık görülür; bu yüzden iyi dokümantasyon şart.
+<Alert level="info">
+Siber sigorta bir "güvenlik" değildir; "mali risk azaltma"dır. Tek başına yeterli değil — IR planı, yedekleme, eğitimle birlikte kullanılır. Sigorta şirketinin "siz zaten koruyamadınız" diyerek ödemeyi reddetmesi (ihmal iddiası) görülebilir; bu yüzden iyi dokümantasyon şart.
 </Alert>
 
 ## İlgili Bölümler

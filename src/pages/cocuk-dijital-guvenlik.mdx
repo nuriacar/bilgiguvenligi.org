@@ -33,11 +33,11 @@ import Accordion from '../components/Accordion.astro';
 - Çocuğun oynadığı oyunlarda (Roblox, Minecraft, Fortnite) yabancılarla mesajlaşma özelliğini kapat.
 - Çocuğun kullandığı cihazlarda ebeveyn kontrolü yazılımı (Qustodio, Family Link) kur.
 - Okul çıkışı, etüt saati gibi rutin bilgileri sosyal medyada paylaşma. Bu bilgiler çocuğun takip edilmesini kolaylaştırır.
-- Çocuğun sosyal medya hesabı varsa mutlaka gizli profil ve sadece tanıdıkları ekleme kuralı koy.
+- Sosyal medya hesabı açma. 1 Kasım 2026'dan beri sosyal ağların 15 yaşını doldurmamış çocuklara hizmet vermesi yasak (5651 sayılı Kanun, ek madde 4). Çocuğun yaşını büyük göstererek hesap açma.
 
 **Ergen (13-17 yaş):**
 - Mahremiyet eğitimi ver: "İnternete koyduğun her şey kalıcıdır. Bir fotoğrafı silsen bile başkası tarafından kaydedilmiş olabilir."
-- Sosyal medya gizlilik ayarlarını birlikte gözden geçir. Profili gizli yap, konum paylaşımını kapat.
+- 15 yaşını doldurana kadar sosyal medya hesabı açtırma. Doldurduysa gizlilik ayarlarını birlikte gözden geçir, profili gizli yap, konum paylaşımını kapat. Platformlar ebeveyn kontrol araçları sunmak zorunda, bunları kullan.
 - Siber zorbalık belirtilerini tanı: okuldan soğuma, içe kapanma, uyku düzeninde bozulma, okul başarısında ani düşüş.
 - Cinsel içerikli şantaj (sextortion) riskini anlat. "Tanımadığın biriyle özel fotoğraf paylaşma, karşındaki kişi göründüğü gibi olmayabilir."
 - Çocuğun arkadaş listelerini düzenli kontrol et. Tanımadığın profil varsa sor.
@@ -64,10 +64,10 @@ import Accordion from '../components/Accordion.astro';
 
 **Yapılacaklar:**
 1. Çocuğu sakinleştir, suçlamadan dinle.
-2. Şüpheli uygulamaları tespit et, ekran görüntüsü al.
-3. Cihazı güvenilir bir Wi-Fi ağına bağlama, uçak moduna al.
-4. Çocuğun hesaplarının parolalarını güvenli bir cihazdan değiştir.
-5. Gerekirse cihazı fabrika ayarlarına döndür (öncesinde yedek al).
+2. Şüpheli uygulamaları tespit et, ekran görüntüsü al. Henüz silme.
+3. Çocuğun hesaplarının parolalarını başka, güvenli bir cihazdan değiştir ve açık oturumları kapat.
+4. Sıradan bir reklam veya oyun uygulamasıysa kaldır, cihazı tara ve güncelle. Düzelmezse sıfırla.
+5. Birinin çocuğu bilerek izlediğinden şüpheleniyorsan hiçbir şeyi silme, cihazı sıfırlama: kanıt kaybolur. O telefonun yanında hassas konuşma yapma. Başka bir cihazdan bir adli bilişim uzmanına ve savcılığa ulaş.
 6. Durumu aile güvenlik planı kapsamında değerlendir.
 
 <DoDont items={[
@@ -75,9 +75,9 @@ import Accordion from '../components/Accordion.astro';
   { text: 'Çocukla düzenli olarak İnternette neler yaptığını konuş', type: 'do' },
   { text: 'Oyunlarda yabancılarla mesajlaşmayı kapat', type: 'do' },
   { text: 'Tuhaf bir durumda çocuğun sana güvenle gelebileceği bir ilişki kur', type: 'do' },
-  { text: 'Sosyal medyada çocuğun fotoğrafını yüzü görünür şekilde paylaş', type: 'dont' },
-  { text: 'Çocuğun tabletine kendi hesabınla giriş yap', type: 'dont' },
-  { text: 'Tüm engelleri kaldırıp "güveniyorum" deyip tek başına bırakma', type: 'dont' },
+  { text: 'Sosyal medyada çocuğun fotoğrafını yüzü görünür şekilde paylaşma', type: 'dont' },
+  { text: 'Çocuğun tabletine kendi hesabınla giriş yapma', type: 'dont' },
+  { text: 'Tüm kontrolleri kaldırıp çocuğu İnternette tek başına bırakma', type: 'dont' },
 ]} />
 
 <Scenario label="Senaryo: Oyun İçi Dolandırıcılık">
@@ -85,7 +85,7 @@ import Accordion from '../components/Accordion.astro';
 </Scenario>
 
 <Accordion question="Çocuğuma hangi yaşta telefon almalıyım?" id="yas-telefon">
-Bu karar çocuğun olgunluğuna ve aile dinamiklerine bağlı. Genel bir kural yok ama şunu unutma: telefon bir araç değil, bir dünyadır. Çocuk İnternetin risklerini anlayabilecek olgunluğa ulaşmadan telefon vermek, onu korumasız bir alanla baş başa bırakmaktır. Pediatri uzmanları 12-13 yaş öncesi akıllı telefon önermiyor. Telefon verdiğinde de aile kurallarını birlikte belirle: ekran süresi, yatakta telefon yok, ebeveyn kontrolü açık.
+Bu karar çocuğun olgunluğuna ve aile dinamiklerine bağlı. Genel bir kural yok ama şunu unutma: telefon bir araç değil, bir dünyadır. Çocuk İnternetin risklerini anlayabilecek olgunluğa ulaşmadan telefon vermek, onu korumasız bir alanla baş başa bırakmaktır. Acele etme. Yalnızca aranabilmesi için önce tuşlu bir telefon düşünebilirsin. Akıllı telefon verdiğinde de aile kurallarını birlikte belirle: ekran süresi, yatakta telefon yok, ebeveyn kontrolü açık.
 </Accordion>
 
 <Accordion question="Ebeveyn kontrolü yazılımı çocuğun mahremiyetini ihlal etmez mi?" id="mahremiyet-kontrol">
@@ -103,7 +103,7 @@ Oyunlarda "arkadaş" dediği kişinin bir yetişkin dolandırıcı olabileceğin
 <Checklist title="Çocuklar İçin Dijital Güvenlik Kontrol Listesi">
 <li>Çocuğun cihazında ebeveyn kontrolü aktif</li>
 <li>Oyunlarda yabancılarla mesajlaşma kapalı</li>
-<li>Sosyal medya hesapları gizli profil ve tanıdıklarla sınırlı</li>
+<li>15 yaşından küçükse sosyal medya hesabı yok, büyükse profili gizli ve tanıdıklarla sınırlı</li>
 <li>Çocuğun tüm hesaplarında iki adımlı doğrulama açık</li>
 <li>Okul, kurs, tatil bilgileri sosyal medyada paylaşılmıyor</li>
 <li>Çocuğun yaşına uygun dijital güvenlik eğitimi verildi</li>

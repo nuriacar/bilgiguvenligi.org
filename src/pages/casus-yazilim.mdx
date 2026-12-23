@@ -15,7 +15,7 @@ import Scenario from '../components/Scenario.astro';
 
 
 
-Telefonun geçeleri ısınıyor. Şarjı su gibi bitiyor. Ekran kendi kendine açılıp kapanıyor. Tanımadığın mesaj izleri görüyorsun. İlk akla gelen: "Yazılım güncellemesi kötü çıktı" veya "Pil eskidi." Ama bazen cevap daha rahatsız edicidir: birisi telefonunun içinde. O sessizce oturuyor, yaptıklarını kaydediyor, duyduklarını dinliyor. Casus yazılımların belirtileri çoğu zaman masum sorunlara benzer. Ama birkaç işaret bir araya geldiğinde, şüphe etmek için yeterli sebebin var demektir.
+Telefonun geceleri ısınıyor. Şarjı su gibi bitiyor. Ekran kendi kendine açılıp kapanıyor. Tanımadığın mesaj izleri görüyorsun. İlk akla gelen: "Yazılım güncellemesi kötü çıktı" veya "Pil eskidi." Ama bazen cevap daha rahatsız edicidir: birisi telefonunun içinde. O sessizce oturuyor, yaptıklarını kaydediyor, duyduklarını dinliyor. Casus yazılımların belirtileri çoğu zaman masum sorunlara benzer. Ama birkaç işaret bir araya geldiğinde, şüphe etmek için yeterli sebebin var demektir.
 
 <Scenario label="Senaryo: Telefonum garip davranıyor">
 <strong>"Telefonum garip davranıyor."</strong> Geceleri sıcak, şarjın su gibi bitiyor, ekran kendi kendine açılıyor ve bazen tanımadığın mesaj izleri görüyorsun. Birisi telefonuna sızdı mı, yoksa sadece eski bir pil mi? Bu bölümde farkı nasıl anlayacağını öğreneceksin.
@@ -66,7 +66,7 @@ Telefonda casus yazılım olduğunu gösteren tek bir kesin kanıt yoktur. Ama b
 </tr>
 <tr>
   <td><strong>Kapat aç sonrası da tuhaf davranıyor</strong></td>
-  <td>Pegasus, Predator gibi gelişmiş yazılımlar telefon kapatılıp açılsa bile cihazda kalıcı (persistent) olabilir. Sorun tekrar ediyorsa üst düzey casus yazılım şüphesi var.</td>
+  <td>Bazı casus yazılımlar telefon kapatılıp açılsa bile cihazda kalıcı (persistent) olabilir. Bazıları ise kapatınca silinir ama telefona yeniden bulaştırılabilir. Sorun tekrar ediyorsa üst düzey casus yazılım şüphesi var.</td>
 </tr>
 <tr>
   <td><strong>Bilinmeyen mesajlar ve aramalar</strong></td>
@@ -75,7 +75,7 @@ Telefonda casus yazılım olduğunu gösteren tek bir kesin kanıt yoktur. Ama b
 </tbody>
 </table>
 
-**Bu belirtilerin üç veya daha fazlası bir arada görülüyorsa** casus yazılım ihtimali yüksektir. Hemen aşağıdaki kendi kendine kontrol adımlarını uygula.
+**Bu belirtilerin üç veya daha fazlası bir arada görülüyorsa** casus yazılım ihtimalini ciddiye al. Ama bu belirtiler eski pil veya hatalı bir güncellemeden de kaynaklanabilir. Aşağıdaki kontroller sana fikir verir. Hedefli bir saldırıdan şüpheleniyorsan hiçbir şeyi silmeden önce 26.3 bölümüne geç.
 
 ## <span class="heading-num">26.2</span> Kendi Kendine Kontrol
 
@@ -85,49 +85,50 @@ Belirtileri fark ettikten sonra telefonunu detaylıca incele. Hem Android hem iP
 
 1. **Ayarlar > Uygulamalar** listesini aç. Tanımadığın, isimsiz veya garip ikonlu uygulamalar var mı bak.
 2. **Ayarlar > Güvenlik > Cihaz yöneticileri** (veya Cihaz yönetimi) bölümüne gir. Burada tanımadığın bir yönetici uygulaması listeleniyorsa casus yazılım kendine özel yetki almış olabilir.
-3. **Ayarlar > Uygulamalar > Özel erişim > Diğer tüm dosyalara eriş** kısmını kontrol et. Şüpheli bir uygulama varsa erişimi iptal et.
+3. **Ayarlar > Uygulamalar > Özel erişim > Diğer tüm dosyalara eriş** kısmını kontrol et. Şüpheli bir uygulama varsa ekran görüntüsünü al ve not et.
 4. **Veri kullanımı** ayarlarını aç. Hangi uygulama ne kadar veri tüketiyor listele. Beklenmeyen yüksek veri tüketimi olan uygulamaları not al.
 5. **Google Play Protect** ayarlarının açık olduğundan emin ol. Ayarlar > Güvenlik > Google Play Protect menüsünden cihazı tara.
 6. **Bildirim geçmişi**ni kontrol et. Silinmiş veya gizlenmiş bildirimler var mı bak.
 
 ### iPhone
 
-1. **Ayarlar > Gizlilik ve Güvenlik > Uygulama İzinleme Raporu** nu aç. Hangi uygulama ne zaman sensörlere, kameraya veya mikrofona erişmiş detaylıca gör.
+1. **Ayarlar > Gizlilik ve Güvenlik > Uygulama Gizlilik Raporu**'nu aç. Hangi uygulama ne zaman sensörlere, kameraya veya mikrofona erişmiş detaylıca gör.
 2. **Ayarlar > Genel > VPN ve Cihaz Yönetimi** kısmına gir. Tanımadığın bir yapılandırma profili varsa casus yazılım göstergesi olabilir.
 3. **Ayarlar > Pil** bölümünde son 24 saat ve 10 günlük pil kullanımını incele. Beklenmeyen yüksek tüketim kaynağını ara.
 4. **Analitik ve İyileştirmeler** verilerini kontrol et. Ayarlar > Gizlilik ve Güvenlik > Analitik ve İyileştirmeler yolunu izle. Şüpheli işlem adları ara.
-5. iOS güncellemesinin en son sürümde olduğundan emin ol. Apple güvenlik yamalarını düzenli olarak yayımlar.
+5. iOS güncellemesinin en son sürümde olduğundan emin ol. Apple güvenlik yamalarını düzenli olarak yayımlar. Ama ciddi bir casus yazılım şüphen varsa güncellemeden önce uzmana danış: kanıt kaybolabilir.
 
 <Accordion question="Telefonda casus yazılım taraması yapan bir uygulama kullanabilir miyim?" id="tarama-uygulamasi">
-Evet ama dikkatli ol. Malwarebytes, Certo ve benzeri uygulamalar temel bir tarama yapabilir. Ancak Pegasus ve Predator gibi üst düzey casus yazılımlar bu taramalardan gizlenmek için tasarlanır. Güvenilir bir tarama sonucu "temiz" çıktığında bile %100 güvende olduğun anlamına gelmez. Ciddi bir şüphen varsa Casus Yazılım Teşhis bölümündeki gelişmiş kontrol protokolüne geç.
+Evet ama dikkatli ol. Malwarebytes, Certo ve benzeri uygulamalar temel bir tarama yapabilir. Ancak Pegasus ve Predator gibi üst düzey casus yazılımlar bu taramalardan gizlenmek için tasarlanır. Güvenilir bir tarama sonucu "temiz" çıktığında bile %100 güvende olduğun anlamına gelmez. Ciddi bir şüphen varsa [Casus Yazılım Teşhis ve Temizlik](/casus-yazilim-teshisi/) bölümündeki protokole geç.
 </Accordion>
 
 <Accordion question="Eşim veya partnerim casus yazılım yükleyebilir mi?" id="yakin-cevresi">
-Maalesef evet. "Partnerware" adı verilen casus yazılımlar, yakın çevreden birinin fiziksel erişimle telefonuna yüklediği yazılımlardır. İlişki kontrolü veya şüphe amacıyla kullanılır. Bu tür yazılımlar genellikle ayarlar > güvenlik bölümünde "sistem servisi" gibi masum isimlerle gizlenir. Eğer telefonuna fiziksel erişimi olan biri varsa ve yukarıdaki belirtileri görüyorsan, partnerware ihtimalini de göz önünde bulundur.
+Maalesef evet. "Partnerware" adı verilen casus yazılımlar, yakın çevreden birinin fiziksel erişimle telefonuna yüklediği yazılımlardır. İlişki kontrolü veya şüphe amacıyla kullanılır. Bu tür yazılımlar genellikle ayarlar > güvenlik bölümünde "sistem servisi" gibi masum isimlerle gizlenir. Eğer telefonuna fiziksel erişimi olan biri varsa ve yukarıdaki belirtileri görüyorsan, partnerware ihtimalini de göz önünde bulundur. Uygulamayı hemen kaldırma: takip eden kişi bunu fark edip sana zarar verebilir. Önce kendi güvenliğini planla, güvendiğin birinden başka bir telefonla destek iste. Tehlikedeysen 112'yi ara.
 </Accordion>
 
 ## <span class="heading-num">26.3</span> Şüphelendiğinde Ne Yapma
 
-<Alert level="warning">Fabrika ayarlarına dönme düğmesine hemen basma. Fabrika ayarlarına dönmek bazı basit casus yazılımları temizleyebilir ama üst düzey yazılımlar (Pegasus, Predator, Paragon) bu şekilde temizlenmez. Ayrıca fabrika ayarlarına dönmek kanıtları yok eder. Önce kanıtları koru, sonra harekete geç.</Alert>
+<Alert level="warning">Fabrika ayarlarına dönme düğmesine hemen basma. Fabrika ayarlarına dönmek birçok casus yazılımı temizleyebilir ama üst düzey yazılımlarda (Pegasus, Predator, Paragon) tek başına güvence vermez. Ayrıca kanıtları yok eder. Aynı nedenle uygulama silme ve güncelleme de yapma. Önce kanıtları koru, sonra harekete geç.</Alert>
 
-Casus yazılım şüphelendiğinde izlemen gereken adımlar:
+Casus yazılımdan şüphelendiğinde izlemen gereken adımlar:
 
 1. **Panik yapma, sakin davran.** Casus yazılım senin panik yapmanı bekler. Acele kararlar verirsen yanlış adım atarsın.
-2. **Kanıtları koru.** Şüpheli ekran görüntülerini al. Pil kullanım grafiklerini, veri kullanım kayıtlarını, şüpheli uygulama listelerini başka bir cihaza yedekle. Bu kanıtlar sonra teknik analiz için gerekli olacak.
-3. **Telefonu normal kullanmaya devam et.** Casus yazılım senin onu fark ettiğini bilirse davranış değiştirebilir, kendini gizleyebilir veya verileri acil olarak silip kaçabilir.
-4. **Güvenilir bir cihazdan parolalarını değiştir.** Şüphelendiğin telefondan giriş yapma. Başka bir cihaz kullan. Öncelikle e-posta ve banka hesaplarının parolalarını değiştir, iki adımlı doğrulamayı aç.
-5. **Casus Yazılım Teşhis bölümüne geç.** Üst düzey casus yazılım (Pegasus, Predator) şüphesi varsa Casus Yazılım Teşhis bölümündeki "Sızıldığından Şüpheleniyorsan" protokolünü uygula. Casus Yazılım Teşhis bölümündeki gelişmiş kontrol akışı seni adım adım yönlendirecek.
+2. **O telefonda hassas iş yapmayı bırak.** Hassas konuşma, yazışma ve bankacılık işlemi yapma. Telefonu toplantı odasından ve hassas ortamlardan uzak tut.
+3. **Kanıtları koru.** Uygulama silme, güncelleme yapma, fabrika ayarlarına dönme. Pil ve veri kullanım ekranlarını, şüpheli uygulama listesini başka bir cihazla fotoğrafla.
+4. **Temiz, başka bir cihazdan uzmana ulaş.** Gazeteci veya sivil toplum çalışanıysan [Access Now Dijital Güvenlik Yardım Hattı](https://www.accessnow.org/help/)'na, değilsen güvenilir bir adli bilişim uzmanına başvur. Telefonu kapatma, yeniden başlatma ve yedek alma kararını uzmanla birlikte ver.
+5. **Parolalarını temiz cihazdan değiştir.** Şüphelendiğin telefondan giriş yapma. Önce e-posta ve banka hesaplarını hallet, tüm oturumları kapat, iki adımlı doğrulamayı aç.
+6. **Casus Yazılım Teşhis bölümüne geç.** Üst düzey casus yazılım (Pegasus, Predator) şüphesi varsa [Casus Yazılım Teşhis ve Temizlik](/casus-yazilim-teshisi/) bölümündeki "Sızıldığından Şüpheleniyorsan" protokolünü uygula.
 
 <DoDont items={[
-  { text: 'Şüpheli uygulamaların ekran görüntüsünü al ve yedekle', type: 'do' },
-  { text: 'Pil ve veri kullanım kayıtlarını başka cihaza aktar', type: 'do' },
+  { text: 'Şüpheli uygulama listesini başka bir cihazla fotoğrafla', type: 'do' },
+  { text: 'Pil ve veri kullanım ekranlarını da aynı şekilde kaydet', type: 'do' },
   { text: 'E-posta ve banka parolalarını güvenilir başka cihazdan değiştir', type: 'do' },
-  { text: 'İki adımlı doğrulamayı açık olduğundan emin ol', type: 'do' },
-  { text: 'Casus Yazılım Teşhis bölümündeki gelişmiş kontrol protokolünü uygula', type: 'do' },
-  { text: 'Fabrika ayarlarına hemen dön, kanıtları yok et', type: 'dont' },
-  { text: 'Telefondan şüpheli bir şey fark ettiğinde hemen parola değiştir', type: 'dont' },
-  { text: 'Casus yazılım temizleyici uygulama güvenerek yükle', type: 'dont' },
-  { text: 'Şüphelendiğini telefonda yazışarak veya konuşarak ifade et', type: 'dont' },
+  { text: 'İki adımlı doğrulamanın açık olduğundan emin ol', type: 'do' },
+  { text: 'Temiz bir cihazdan uzmana ulaş, sonraki adımlara onunla karar ver', type: 'do' },
+  { text: 'Uygulama silme, güncelleme yapma, fabrika ayarlarına dönme: kanıt kaybolur', type: 'dont' },
+  { text: 'Parolalarını şüpheli telefondan değiştirme', type: 'dont' },
+  { text: '"Casus yazılım temizleyici" uygulamalara güvenip yükleme', type: 'dont' },
+  { text: 'Şüpheni o telefondan yazma, o telefonun yanında konuşma', type: 'dont' },
 ]} />
 
 <Checklist title="Casus Yazılım Şüphesi Kontrol Listesi">
@@ -139,9 +140,9 @@ Casus yazılım şüphelendiğinde izlemen gereken adımlar:
 <li>Profil yönetimi kontrol edildi (iPhone: Ayarlar > Genel > VPN ve Cihaz Yönetimi)</li>
 </Checklist>
 
-**Gerçek olay:** 2016'da Birleşik Arap Emirlikleri'nde yaşayan insan hakları aktivisti Ahmed Mansoor, telefonunda garip davranışlar fark etti: pil çok hızlı bitiyor, telefon sürekli ısınıyor, veri kullanımı aniden artıyordu. Bu belirtiler tam olarak bu bölümün başındaki tablodaki işaretlerdi. Mansoor, Citizen Lab'e başvurdu. Yapılan incelemede, telefonunda daha önce hiç görülmemiş bir casus yazılım bulundu: Pegasus. Mansoor'un telefonuna sadece bir SMS mesajıyla bulaştırılmıştı, mesajı açmasına bile gerek yoktu, sıfır tıklama saldırısıydı (zero-click). Bu olay, Pegasus casus yazılımının dünya çapında tanınmasını sağladı ve 50.000'den fazla aktivistin, gazetecinin ve siyasetçinin telefonunda kullanıldığı ortaya çıktı. Mansoor'un fark ettiği belirtiler sayesinde, binlerce kişi daha telefonlarını kontrol etti.
+**Gerçek olay:** 2016'da Birleşik Arap Emirlikleri'nde yaşayan insan hakları aktivisti Ahmed Mansoor, iPhone'una bağlantı içeren iki SMS aldı. Mesajlar, hapishanelerdeki işkenceyle ilgili "yeni sırlar" vaat ediyordu. Mansoor bağlantıya tıklamadı, mesajları Citizen Lab araştırmacılarına iletti. İncelemede, bağlantının telefona Pegasus casus yazılımını kuracak bir açık zincirine gittiği ortaya çıktı. Apple bu açıkları kapatan bir güncelleme yayımladı. Ders açık: şüpheli bağlantıya tıklama, bir uzmana ilet.
 
-**Gerçek olay:** Casus yazılım önce hedefin telefonuna bir şekilde yüklenir: sahte bir uygulama, oltalama linki veya sıfır tıklama açığı ile. Yüklendikten sonra ekran görüntüleri, mesajlar, arama kayıtları, konum verisi ve mikrofon kayıtları sürekli toplanır. Toplanan veriler sıkıştırılarak arka planda saldırganın sunucusuna gönderilir, kurban hiçbir şey fark etmez. Pegasus casus yazılımının veri toplama ve sızdırma süreci tam olarak bu şekilde çalışır: kurban telefonu normal kullanırken tüm veriler sessizce dışarı sızar. Şüphelendiğin anda veri kullanımını kontrol et (Casus Yazılım bölümündeki tablodaki "İnternet kotası hızlı eriyor" belirtisi).
+**Nasıl çalışır:** Casus yazılım önce hedefin telefonuna bir şekilde yüklenir: sahte bir uygulama, oltalama linki veya sıfır tıklama açığı ile. Yüklendikten sonra ekran görüntüleri, mesajlar, arama kayıtları, konum verisi ve mikrofon kayıtları sürekli toplanır. Toplanan veriler sıkıştırılarak arka planda saldırganın sunucusuna gönderilir, kurban hiçbir şey fark etmez. Pegasus casus yazılımının veri toplama ve sızdırma süreci tam olarak bu şekilde çalışır: kurban telefonu normal kullanırken tüm veriler sessizce dışarı sızar. Şüphelendiğin anda veri kullanımını kontrol et (bu bölümün başındaki tablodaki "İnternet kotası hızlı eriyor" belirtisi).
 
 **Benzetme:** Casus yazılım, evine gizlice giren bir misafir gibidir. Sen evde olduğunu sanırsın ama o, sen yokken gelip gitmiştir. Tek farkı: o misafir hâlâ içeride.
 

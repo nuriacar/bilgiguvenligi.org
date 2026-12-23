@@ -14,7 +14,7 @@ import Scenario from '../components/Scenario.astro';
 import Accordion from '../components/Accordion.astro';
 
 
-Telefonun yeni. Kutuyu açarken içinde bir heyecan. Ekranın o ilk parıltısı, sıfırın kokusu... Sonra karşına "Ayarlar" çıkıyor. Dil, saat, Wi-Fi, bildirimler, gizlilik, izinler... Bir sürü madde. Çoğumuz o ekrana bakar, "Sonra hallederim" der geçeriz. O "sonra" bazen hiç gelmez. Oysa telefonunu eline aldığın ilk an, onu korumaya başlaman gereken andır. Tıpkı yeni bir ev tuttuğunda kapının kilidini kontrol etmen gibi.
+Telefonun yeni. Kutuyu açarken içinde bir heyecan. Ekranın o ilk parıltısı, yeniliğin kokusu... Sonra karşına "Ayarlar" çıkıyor. Dil, saat, Wi-Fi, bildirimler, gizlilik, izinler... Bir sürü madde. Çoğumuz o ekrana bakar, "Sonra hallederim" der geçeriz. O "sonra" bazen hiç gelmez. Oysa telefonunu eline aldığın ilk an, onu korumaya başlaman gereken andır. Tıpkı yeni bir ev tuttuğunda kapının kilidini kontrol etmen gibi.
 
 Belki bir kamu görevlisisin, belki bir hakim, bir polis memuru, bir diplomat veya bir hastane çalışanı. "Ben siyasetçi değilim, beni kim hedeflesin?" diye düşünebilirsin. Oysa kritik kurumlarda çalışan herkes (elindeki veri, sahip olduğu yetki veya üstlendiği rol nedeniyle) bir seçim döneminde hedef olabilir. Bir zabıt katibinin elindeki seçim tutanakları, bir polisin mobil cihazındaki istihbarat notları, bir hastane çalışanının eriştiği kimlik bilgileri... Bunların hepsi bir saldırgan için değerlidir. Bu rehber sadece siyasetçiler için değil, seçim sürecine dokunan herkes için.
 
@@ -64,9 +64,9 @@ Cihaz güvenliği teknik bir konu gibi görünür ama aslında en önemli adım 
 - **Neden:** USB kablosu hem enerji hem veri taşır. Kötü niyetli bir şarj noktası telefonuna sızabilir.
 - **Yap:** Kendi şarj adaptörünü ve kablonu kullan. Ya da "USB veri koruyucu" adı verilen ucuz bir adaptör tak. Bu adaptör sadece enerji geçirir, veri geçmez.
 - **Yapma:** Bilinmeyen bir bilgisayara USB kablosuyla telefonunu bağlama. "Güven" veya "Dosya Aktarımı" seçeneğine asla basma.
-- **Kötü Niyetli USB Aygıtı (BadUSB) Tehditi:** Sıradan bir USB bellek gibi görünen bir cihaz, içine gizlenmiş kod sayesinde bilgisayara bağlandığı an klavye gibi davranabilir. Saniyede yüzlerce tuş vuruşu yaparak arka planda zararlı yazılım yükleyebilir, dosya çalabilir veya sistemi ele geçirebilir. Masada bulduğun, sana hediye edilen veya kaynağını bilmediğin hiçbir USB cihazını bilgisayarına veya telefonuna bağlama.
+- **Kötü Niyetli USB Aygıtı (BadUSB) Tehdidi:** Sıradan bir USB bellek gibi görünen bir cihaz, içine gizlenmiş kod sayesinde bilgisayara bağlandığı an klavye gibi davranabilir. Saniyede yüzlerce tuş vuruşu yaparak arka planda zararlı yazılım yükleyebilir, dosya çalabilir veya sistemi ele geçirebilir. Masada bulduğun, sana hediye edilen veya kaynağını bilmediğin hiçbir USB cihazını bilgisayarına veya telefonuna bağlama.
 
-**Gerçek olay:** 2010'da ABD ve İsrail'in ortak operasyonuyla İran'ın Natanz nükleer tesisine sızan Stuxnet solucanı, USB bellek aracılığıyla fiziksel ortamdan yayıldı. İnternet bağlantısı olmayan, tamamen izole bir tesisteki bilgisayarlara bulaşmak için enfekte USB bellekler bilerek ortama bırakıldı. Bu olay, USB cihazlarının ne kadar tehlikeli olabileceğinin bilinen en büyük örneğidir. Masada bulduğun bir USB bellek bile küresel bir operasyonun parçası olabilir.
+**Gerçek olay:** 2010'da ortaya çıkan Stuxnet solucanı, İran'ın Natanz nükleer tesisindeki santrifüjleri hedef aldı. Saldırının arkasında ABD ve İsrail'in olduğu yaygın olarak kabul edilir, ama iki ülke de bunu resmen üstlenmedi. Solucan USB belleklerle de yayılabiliyordu; İnternete kapalı tesise bu yolla ulaştığı düşünülüyor. Bu olay, USB cihazlarının ne kadar tehlikeli olabileceğinin en bilinen örneğidir.
 
 <Alert level="warning">
 Halka açık şarj istasyonlarında USB kablosuyla telefonunu şarja takma. USB hem enerji hem veri taşır. Kendi adaptörünü veya "USB veri koruyucu" kullan.
@@ -74,11 +74,11 @@ Halka açık şarj istasyonlarında USB kablosuyla telefonunu şarja takma. USB 
 
 ## <span class="heading-num">5.7</span> VPN Kullanımı
 
-- **Kural:** Kamuya açık Wi-Fi ağlarında (kafe, havalimanı, otel, AVM) İnternete çıkarken mutlaka VPN kullan.
-- **Neden:** Saldırgan, aynı ağdaki cihazlar arasında dinleme yapabilir. VPN tüm trafiğini şifreler.
+- **Kural:** Kamuya açık Wi-Fi ağlarında (kafe, havalimanı, otel, AVM) İnternete çıkarken VPN kullan veya mobil verine geç.
+- **Neden:** Saldırgan, aynı ağdaki cihazlar arasında dinleme yapabilir veya seni sahte sayfalara yönlendirebilir. VPN, cihazınla VPN sunucusu arasındaki trafiği şifreler.
 - **Yap:** Güvenilir bir VPN sağlayıcısı seç. Açık kaynak protokol kullananları tercih et.
 - **Yap:** Güvenmediğin her ağda VPN kullan. Sadece kafe Wi-Fi'sı değil, komşununki, apartman ortak ağı, bir arkadaşının paylaştığı ağ: hepsi aynı riski taşır. VPN yoksa mobil verini kullan.
-- **Yapma:** Çoğu ücretsiz VPN verini satar veya kendisi casusluk yapar. ProtonVPN'in ücretsiz sürümü gibi sayılı istisna vardır ama genel kural: ücretsiz VPN kullanma.
+- **Yapma:** Çoğu ücretsiz VPN verini satar veya kendisi casusluk yapar. ProtonVPN'in ücretsiz sürümü gibi sayılı istisna vardır ama genel kural: tanımadığın ücretsiz VPN'i kullanma.
 - **Yapma:** Tanınmamış VPN uygulamaları yerine, sektörde bilinen sağlayıcıları tercih et.
 - **Kural:** VPN seçerken gizlilik politikasını oku, kayıt tutmayanları tercih et.
 
@@ -88,7 +88,7 @@ Bu rehber ağırlıklı olarak mobil cihazlara odaklansa da, bilgisayarlar da en
 
 ### İşletim Sistemi Güncellemeleri
 
-- **Windows:** Ayarlar > Windows Update > Güncellemeleri denetle. Otomatik güncellemeleri açık tut.
+- **Windows:** Ayarlar > Windows Update > Güncellemeleri denetle. Otomatik güncellemeleri açık tut. Windows 10'un standart desteği Ekim 2025'te bitti; mümkünse Windows 11'e geç.
 - **macOS:** Sistem Ayarları > Genel > Yazılım Güncelleme. Otomatik güncellemeleri etkinleştir.
 - **Linux:** Dağıtımına bağlı olarak `sudo apt update && sudo apt upgrade` veya grafik arayüzden güncelle.
 - **Kural:** Güncelleme geldiğinde 24 saat içinde yükle. Telefonlarda olduğu gibi bilgisayarlarda da güncellemeler güvenlik açıklarını kapatır.
@@ -103,7 +103,7 @@ Bu rehber ağırlıklı olarak mobil cihazlara odaklansa da, bilgisayarlar da en
 
 - Bilgisayar başından kalktığında ekranı kilitle (Windows: Win+L, Mac: Ctrl+Cmd+Q).
 - 5 dakika hareketsizlikte otomatik ekran kilidi ayarla.
-- Kullanmadığın zaman bilgisayarı uykuya alma veya kapat.
+- Kullanmadığın zaman bilgisayarı uykuya al veya kapat.
 
 ### Güvenli E-posta ve Dosya Paylaşımı
 
@@ -126,7 +126,7 @@ Bu rehber ağırlıklı olarak mobil cihazlara odaklansa da, bilgisayarlar da en
 
 ### Yedekleme Stratejisi
 
-- **Windows:** Ayarlar > Güncelleştirme ve Güvenlik > Yedekleme > Dosya Geçmişi.
+- **Windows:** Denetim Masası > Dosya Geçmişi ile harici diske düzenli yedekleme.
 - **macOS:** Time Machine ile harici diske düzenli yedekleme.
 - **Kural:** 3-2-1 kuralı: 3 kopya, 2 farklı ortam, 1 kopya farklı konumda.
 
@@ -134,15 +134,15 @@ Bu rehber ağırlıklı olarak mobil cihazlara odaklansa da, bilgisayarlar da en
 
 İnternetteki her site için aynı parolayı kullanmak en büyük hatalardan biridir. Bir siteye sızıldığında tüm hesapların çalınır. Oysa her site için farklı, güçlü parolalar kullanman gerekir. Bunları aklında tutman imkansızdır. İşte burada parola yöneticisi devreye girer.
 
-- **Ne işe yarar:** Tüm parolalarıni tek bir ana parolayla korunan bir kasada tutar. Sen sadece bu tek ana parolayı hatırlarsın. Geri kalan her şeyi uygulama senin yerine halleder: güçlü parolalar üretir, sitelere otomatik doldurur, hangi parolanın ele geçirildiğini bildirir.
+- **Ne işe yarar:** Tüm parolalarını tek bir ana parolayla korunan bir kasada tutar. Sen sadece bu tek ana parolayı hatırlarsın. Geri kalan her şeyi uygulama senin yerine halleder: güçlü parolalar üretir, sitelere otomatik doldurur, hangi parolanın ele geçirildiğini bildirir.
 - **Önerilen uygulama:** Bitwarden. Açık kaynak kodludur (bağımsız denetçiler kodunu inceler), ücretsizdir, telefon ve bilgisayar arasında senkronize olur.
 - **Nasıl kurulur:**
   1. Bitwarden.com adresine git veya telefonuna Bitwarden uygulamasını indir.
   2. Bir hesap oluştur. Güçlü bir ana parola belirle (en az 12 karakter, harf+rakam+sembol).
   3. Tarayıcına Bitwarden eklentisini kur (Chrome, Firefox, Safari, Edge).
-  4. Mevcut parolalarıni tek tek kasa ekle veya tarayıcıdan içe aktar.
+  4. Mevcut parolalarını tek tek kasaya ekle veya tarayıcıdan içe aktar.
   5. Tarayıcının kendi parola kaydetme özelliğini kapat, Bitwarden kullan.
-- **Güvenlik:** Ana parolanı asla unutma. Bitwarden ana parolanı bilmez, sıfırlama seçeneği yoktur. Ana parolanı kağıda yazıp güvenli bir yerde (cüzdan, kasa) saklayabilirsin.
+- **Güvenlik:** Ana parolanı asla unutma. Bitwarden ana parolanı bilmez, sıfırlama seçeneği yoktur. Ana parolanı kağıda yazıp güvenli bir yerde (kasa, kilitli çekmece) saklayabilirsin.
 - **Dikkat:** Ana parolanı kimseyle paylaşma. "Parolamı unuttum" diyen birine bile asla ana parolanı söyleme. Bitwarden hesabına iki adımlı doğrulama (2FA) ekle.
 
 <Alert level="tip">
@@ -157,7 +157,7 @@ Parola yöneticisi kullanmak "tüm yumurtaları tek sepete koymak" gibi görüne
 - **SIM Kart Değiştirme (SIM Swap) Saldırısı:** Birisi kimliğinle operatöre gidip senin numaranı kendi SIM kartına aktarabilir. Sonra tüm hesaplarını ele geçirir. Bunu önlemek için operatör hesabına ek güvenlik (parola, SMS onay) eklet.
 
 <Scenario label="Senaryo: Yeni Telefon Aldın">
-Yeni telefonunu aldın. İlk yapman gerekenler: ekran kilidi belirle (6+ haneli), biyometrik güvenliği aç, SIM kartına PIN koy, Bluetooth'u kapat, uygulamaların izinlerini kontrol et, işletim sistemi güncellemesini kontrol et, AirDrop/Hızlı Paylaşım ayarlarını kapat.
+Yeni telefonunu aldın. İlk yapman gerekenler: ekran kilidi belirle (6+ haneli), biyometrik güvenliği aç, SIM kartına PIN koy, Bluetooth'u kapat, uygulamaların izinlerini kontrol et, işletim sistemi güncellemesini kontrol et, AirDrop/Hızlı Paylaşım ayarını "Kapalı" veya "Yalnızca Kişiler" yap.
 </Scenario>
 
 <Checklist title="İlk Kurulum Kontrol Listesi">
@@ -171,7 +171,7 @@ Yeni telefonunu aldın. İlk yapman gerekenler: ekran kilidi belirle (6+ haneli)
 </Checklist>
 
 <Accordion question="Güvenlik alışkanlığı neden teknik bilgiden daha önemli?" id="social-vs-tech">
-En gelişmiş telefon kilidi bile, onu sana "acil bir şey" diyerek aldıran bir dolandırıcıya karşı işe yaramaz. 2023'te yapılan bir araştırma, siber saldırıların yüzde 74'ünde insan hatası olduğunu gösterdi. Yani en zayıf halka işletim sistemi değil, insanın kendisidir. Bunun çözümü teknik bilgi değil, güvenlik alışkanlığıdır: birine telefonunu verirken durup düşünmek, "neden istiyor?" sorusunu sormak, panik yapmamak. Bu alışkanlıklar, herhangi bir uygulama veya ayardan daha güçlü bir korumadır.
+En gelişmiş telefon kilidi bile, telefonu elinden "acil bir şey" diyerek alan bir dolandırıcıya karşı işe yaramaz. Verizon'un 2026 veri ihlali raporuna göre ihlallerin yaklaşık yüzde 62'sinde insan faktörü var. Yani zayıf halka çoğu zaman işletim sistemi değil, insanın kendisidir. Bunun çözümü teknik bilgi değil, güvenlik alışkanlığıdır: birine telefonunu verirken durup düşünmek, "neden istiyor?" sorusunu sormak, panik yapmamak. Bu alışkanlıklar, herhangi bir uygulama veya ayardan daha güçlü bir korumadır.
 </Accordion>
 
 **Benzetme:** Telefon güvenliği, evini kilitlemek gibidir. Kapını ne kadar sağlam yaparsan yap, anahtarı paspasın altına bırakırsan bir anlamı yoktur. O kapıya koyduğun her kilitle kendine şunu hatırlat: kapıyı kapatan da sensin, açık bırakan da.

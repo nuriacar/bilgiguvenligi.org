@@ -14,9 +14,9 @@ import Checklist from '../components/Checklist.astro';
 import Scenario from '../components/Scenario.astro';
 
 
-<Alert level="critical">Ücretsiz VPN kullanma. Ücretsiz VPN uygulamaları, tarama geçmişini ve kişisel verilerini üçüncü taraflara satabilir. Bazıları trafiğini izleyerek hangi sitelere girdiğini kaydeder. "Ücretsiz" olan bir hizmette sen ürün değilsin, sen verisin.</Alert>
+<Alert level="critical">Tanımadığın ücretsiz VPN'i kullanma. Ücretsiz VPN uygulamalarının çoğu, tarama geçmişini ve kişisel verilerini üçüncü taraflara satabilir. Bazıları trafiğini izleyerek hangi sitelere girdiğini kaydeder. ProtonVPN'in ücretsiz sürümü gibi sayılı istisna vardır.</Alert>
 
-Bir seçim stratejisi belgesi hazırladığını düşün. Anket sonuçları, aday listeleri, bütçe planlaması... Bu belgeyi ekibine göndermen gerekiyor. Dosyayı e-postaya ekliyor, "Acildir" notuyla yolluyorsun. Basit, hızlı, pratik. Ama o e-posta, parolasız bir kartpostal gibidir. Gönderdiğin andan itibaren kaç el değiştirdiğini, kaç sunucuda kopyalandığını, kimlerin okuduğunu bilmezsin.
+Bir seçim stratejisi belgesi hazırladığını düşün. Anket sonuçları, aday listeleri, bütçe planlaması... Bu belgeyi ekibine göndermen gerekiyor. Dosyayı e-postaya ekliyor, "Acildir" notuyla yolluyorsun. Basit, hızlı, pratik. Ama o e-posta, herkesin okuyabileceği bir kartpostal gibidir. Gönderdiğin andan itibaren kaç el değiştirdiğini, kaç sunucuda kopyalandığını, kimlerin okuduğunu bilmezsin.
 
 Mesajlaşma ve dosya paylaşımı, siyasetçinin günlük işleyişinin merkezindedir. Strateji belgeleri, anket sonuçları, aday belirleme listeleri ve iç yazışmalar sürekli el değiştirir. Bu bölümde, mesajlarını ve dosyalarını nasıl koruyacağını adım adım göreceksin.
 
@@ -26,7 +26,7 @@ Mesajlaşma ve dosya paylaşımı, siyasetçinin günlük işleyişinin merkezin
 
 ## <span class="heading-num">11.1</span> Kaybolan Mesajlar
 
-Hassas siyasi karar, strateji veya kişisel veri içeren tüm mesajlaşmalarda "kaybolan mesaj" özelliği zorunludur. Telefon çalınsa, ele geçirilse veya yasal olarak incelense bile geriye dönük bir arşiv bulunmamalıdır.
+Hassas siyasi karar, strateji veya kişisel veri içeren tüm mesajlaşmalarda "kaybolan mesaj" özelliğini aç. Böylece telefon çalınsa veya ele geçirilse bile saldırgan geriye dönük bir arşiv bulamaz. Yasal olarak saklaman gereken kayıtları ve bir soruşturmaya konu olabilecek mesajları silme; bunları ayrı ve güvenli bir yerde tut.
 
 ### Signal'de kaybolan mesaj ayarı
 
@@ -39,26 +39,26 @@ Hassas siyasi karar, strateji veya kişisel veri içeren tüm mesajlaşmalarda "
 
 1. Sohbet ekranına gir, üstteki kişi veya grup adına dokun
 2. "Kaybolan mesajlar" seçeneğine dokun ve aç
-3. Varsayılan süre 90 gündür; daha kısa süre için "Zamanlayıcı"yı 24 saat veya 7 gün olarak ayarla
-4. Grup sohbetlerinde bu ayarı yalnızca grup yöneticisi değiştirebilir
+3. Süreyi seç: 24 saat, 7 gün veya 90 gün. Hassas sohbetlerde 24 saati tercih et
+4. Grup sohbetlerinde bu ayarı varsayılan olarak herkes değiştirebilir; yönetici, grup ayarlarından bunu yalnızca yöneticilere bırakabilir
 
 <Alert level="tip">Kaybolan mesajlar, ekran görüntüsü almayı engellemez. Karşı taraf ekran görüntüsü alabilir. Bu nedenle mesaj içeriğinde bile en az bilgi paylaş; kritik detayları yüz yüze veya şifreli sesli aramayla aktar.</Alert>
 
 <Accordion question={'Kaybolan mesajlar yedeklemelerde görünür mü?'} id="faq-kaybolan-yedek">
-Signal'de yedekleme varsayılan olarak kapalıdır; açık olsa bile kaybolan mesajlar yedek dosyasına dahil edilmez. WhatsApp'ta durum daha karmaşıktır: yerel yedekleme zamanlamasına göre kaybolan mesajlar kısa süreliğine yedekte yer alabilir. Uçtan uca şifrelenmiş bulut yedeklemesi kullanmıyorsan, yedek dosyasındaki mesajlar açık metin olarak durabilir. Güvenlik açısından WhatsApp bulut yedeklemesini uçtan uca şifreli hale getir.
+Signal'de yedekleme varsayılan olarak kapalıdır; Signal'in güvenli yedeklemesini açarsan yalnızca bir kez görüntülenen medya ve 24 saat içinde kaybolacak mesajlar dışarıda kalır. Daha uzun süreli kaybolan mesajlar yedeğe girebilir. WhatsApp'ta durum daha karmaşıktır: yerel yedekleme zamanlamasına göre kaybolan mesajlar kısa süreliğine yedekte yer alabilir. Uçtan uca şifrelenmiş bulut yedeklemesi kullanmıyorsan, yedek dosyasındaki mesajlar açık metin olarak durabilir. Güvenlik açısından WhatsApp bulut yedeklemesini uçtan uca şifreli hale getir.
 </Accordion>
 
 ## <span class="heading-num">11.2</span> Ekran Görüntüsü Koruması
 
 Mesajların güvenliğini sağlasan bile, karşı tarafın ekran görüntüsü alması tüm önlemleri etkisiz kılar. Ekran görüntüsü koruması, dijital mesajlaşmanın temel zayıflığıdır ve tamamen çözülemez. Ancak riski azaltmak mümkündür.
 
-**Signal "Görünmez Mürekkep" (View Once) modu:**
+**Signal "bir kez görüntüle" (View Once) modu:**
 
 1. Sohbette fotoğraf veya video paylaşırken, mesaj kutusunun yanındaki "1" simgesine dokun
 2. İçerik karşı tarafta bir kez görüntülenir ve sonra silinir
-3. Karşı taraf ekran görüntüsü almaya çalışırsa, Signal bunu engelleyemez ama sana bildirim gönderir
+3. Karşı taraf yine de ekranın görüntüsünü alabilir ve Signal sana bildirim göndermez
 
-**Telegram "Gizli Sohbet" modu:**
+**Telegram "Gizli Sohbet" modu:** Telegram'ı hassas iletişim için önermiyoruz. Kullanmak zorundaysan yalnızca bu modu kullan.
 
 1. Kişinin profiline gir, "Gizli Sohbet Başlat" seçeneğini seç
 2. Gizli sohbetler cihazdan cihaza taşınmaz, yalnızca o telefonda kalır
@@ -97,11 +97,11 @@ Strateji belgeleri, anket sonuçları, aday belirleme listeleri gibi hassas dosy
 
 **Bulut depolama paylaşım kuralları:**
 
-Google Drive veya Dropbox paylaşım linklerinde "yalnızca belirli kişiler" seçeneği kullan. "Linki bilen herkes" seçeneği asla tercih edilme. Paylaşım yapıldıktan sonra, dosya erişim günlüklerini düzenli olarak kontrol et.
+Google Drive veya Dropbox paylaşım linklerinde "yalnızca belirli kişiler" seçeneğini kullan. "Linki bilen herkes" seçeneğini kullanma. Paylaşım yapıldıktan sonra, dosya erişim günlüklerini düzenli olarak kontrol et.
 
 ## <span class="heading-num">11.4</span> VPN ve İnternet Trafiği Güvenliği
 
-Siyasetçi ve ekip, ofis dışından İnternete bağlanırken sanal özel ağ (VPN) kullanır. VPN, İnternet trafiğini şifreler ve İnternet servis sağlayıcısı dahil hiç kimse hangi sitelere girildiğini göremez. Güvenmediğin her ağda VPN kullan: otel, kafe, havalimanı, komşu Wi-Fi'si, apartman ortak ağı. VPN yoksa mobil verini kullan.
+Siyasetçi ve ekip, ofis dışından İnternete bağlanırken sanal özel ağ (VPN) kullanır. VPN, İnternet trafiğini şifreler; İnternet servis sağlayıcısı ve ağdaki diğer kişiler hangi sitelere girildiğini göremez. VPN sağlayıcısı ise görebilir, bu yüzden güvenilir birini seç. Güvenmediğin her ağda VPN kullan: otel, kafe, havalimanı, komşu Wi-Fi'si, apartman ortak ağı. VPN yoksa mobil verini kullan.
 
 ### Adım adım VPN kurulumu
 
@@ -145,29 +145,29 @@ Bitwarden, parola yöneticisi olmasının yanı sıra "Send" özelliğiyle şifr
 
 1. Bitwarden uygulamasını veya web arayüzünü aç
 2. "Send" bölümüne gir, yeni bir paylaşım oluştur
-3. Dosyayı yükle (ücretsiz plan 1 GB'a kadar destekler)
+3. Dosyayı yükle. Ücretsiz planla yalnızca metin gönderebilirsin; dosya için ücretli plan gerekir (dosya başına en fazla 500 MB, mobilde 100 MB)
 4. Paylaşım süresi belirle: 1 gün, 7 gün veya özel tarih
 5. Erişim parolası ekle
 6. Oluşturulan linki alıcıya ilet; parolayı ayrı bir kanaldan gönder
 7. Süre dolduğunda veya istersen elinle sildiğinde dosya erişilemez olur
 
 <Scenario label="Senaryo: Strateji belgesini ekibe gönderiyorsun">
-Seçim stratejisi belgesini hazırladın ve beş danışmanına göndermen gerekiyor. Belgeyi önce PDF olarak dışa aktar ve parola ile koru. Parolayı Signal üzerinden tek tek herkese gönder. Parolalı PDF dosyasını ise Bitwarden Send ile 24 saatlik süreyle paylaş. Linki WhatsApp grubundan gönderme; bunun yerine Signal grubundan veya bireysel Signal mesajı olarak ilet. Her danışman belgeyi indirdikten sonra Bitwarden Send linkini süresi dolmadan önce sil. Böylece hem dosya hem iletim kanalı korunmuş olur.
+Seçim stratejisi belgesini hazırladın ve beş danışmanına göndermen gerekiyor. Belgeyi önce PDF olarak dışa aktar ve parola ile koru. Parolayı Signal üzerinden tek tek herkese gönder. Parolalı PDF dosyasını ise Bitwarden Send ile (ücretli plan gerekir) 24 saatlik süreyle paylaş. Linki parolayla aynı kanaldan gönderme; e-postayla ilet. Her danışman belgeyi indirdikten sonra Bitwarden Send linkini süresi dolmadan önce sil. Böylece hem dosya hem iletim kanalı korunmuş olur.
 </Scenario>
 
 <DoDont items={[
   { text: 'Kaybolan mesajları tüm hassas sohbetlerde etkinleştir', type: 'do' },
-  { text: 'Signal veya Telegram gizli sohbet kullan', type: 'do' },
+  { text: 'Hassas yazışmalar için Signal kullan', type: 'do' },
   { text: 'PDF ve Office belgelerine parola koy', type: 'do' },
   { text: 'Parolayı dosyayı gönderdiğin kanaldan ayrı bir kanal ile ilet', type: 'do' },
   { text: 'VPN kullanarak İnternete bağlan, bağlantı kesiciyi etkinleştir', type: 'do' },
   { text: 'Bitwarden Send gibi şifreli paylaşım araçları tercih et', type: 'do' },
-  { text: 'Hassas dosyaları WhatsApp grubunda korumasız paylaş', type: 'dont' },
-  { text: 'Google Drive linkini "linki bilen herkes" olarak ayarla', type: 'dont' },
-  { text: 'Ücretsiz VPN kullan', type: 'dont' },
-  { text: "Otel veya kafe kablosuz ağında VPN'siz gezin", type: 'dont' },
-  { text: 'Hassas bilgileri normal mesajla, kaybolan mesaj olmadan gönder', type: 'dont' },
-  { text: 'Parolayı dosyanın ekinde veya aynı mesajda ilet', type: 'dont' },
+  { text: 'Hassas dosyaları WhatsApp grubunda korumasız paylaşma', type: 'dont' },
+  { text: 'Google Drive linkini "linki bilen herkes" olarak ayarlama', type: 'dont' },
+  { text: 'Tanımadığın ücretsiz VPN uygulamalarını kullanma', type: 'dont' },
+  { text: "Otel veya kafe kablosuz ağında VPN'siz gezinme", type: 'dont' },
+  { text: 'Hassas bilgileri normal mesajla, kaybolan mesajı açmadan gönderme', type: 'dont' },
+  { text: 'Parolayı dosyayla aynı mesajda iletme', type: 'dont' },
 ]} />
 
 <Checklist title="Güvenli Veri ve Dosya Paylaşımı Kontrol Listesi">
@@ -179,7 +179,7 @@ Seçim stratejisi belgesini hazırladın ve beş danışmanına göndermen gerek
 <li>İki adımlı doğrulama tüm hesaplarda açık</li>
 </Checklist>
 
-**Gerçek olay:** 2016'da Meksikalı bir gazeteci, uyuşturucu kartelleri hakkında haber yapıyordu. Telefonundaki tüm mesajlaşmaları parolasız olarak SMS üzerinden yapıyordu. Kartel üyeleri, telefon operatöründeki bir güvenlik açığı sayesinde SMS trafiğine erişti. Gazetecinin kaynakları, konumları ve haber planları eksiksiz olarak ele geçirildi. Gazeteci, kaynaklarının isimleri açığa çıkmasın diye haber yapmayı bırakmak zorunda kaldı. Signal gibi uçtan uca şifreli bir mesajlaşma uygulaması kullanılmış olsaydı, operatör düzeyindeki bu müdahale işe yaramazdı çünkü mesaj içerikleri yalnızca gönderen ve alıcıda çözülebilir.
+**Örnek senaryo:** Bir gazeteci, suç örgütleri hakkında haber yapar. Kaynaklarıyla tüm yazışmasını şifresiz SMS üzerinden yürütür. Örgüt, telefon operatöründeki bir açıktan yararlanıp SMS trafiğine erişir. Gazetecinin kaynakları, konumları ve haber planları ele geçer. Signal gibi uçtan uca şifreli bir mesajlaşma uygulaması kullansaydı, operatör düzeyindeki bu müdahale işe yaramazdı çünkü mesaj içerikleri yalnızca gönderen ve alıcıda çözülebilir.
 
 **Benzetme:** Şifreli mesajlaşma, kapalı bir zarf içinde mektup göndermeye benzer. Şifresiz mesajlaşma ise açık bir kartpostala yazı yazmak gibidir. Gönderdiğine pişman olacağın bir şey varsa, kartpostal kullanma.
 

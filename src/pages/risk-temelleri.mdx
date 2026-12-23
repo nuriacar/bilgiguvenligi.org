@@ -50,15 +50,15 @@ Riski anlamak için dört kavram gerekir:
 - **Zafiyet:** Bir varlığın sömürülmeye açık yanı. Güncellenmemiş yazılım, zayıf parola, eğitimsiz personel.
 - **Sömürü:** Zafiyetten faydalanma eylemi. Tehdit, zafiyeti kullanır.
 
-Bir tehditin bir zafiyeti sömürmesi durumunda oluşabilecek potansiyel kayba risk denir:
+Bir tehdidin bir zafiyeti sömürmesi durumunda oluşabilecek potansiyel kayba risk denir:
 
 **Risk = Tehdit × Zafiyet**
 
 Bir hırsız (tehdit), açık kapıyı (zafiyet) sömürür ve evdeki değerli eşyaları (varlık) çalar. Ancak her tehdit zafiyet gerektirmez; deprem veya sel gibi doğal tehditler varlığı doğrudan etkiler.
 
-Riskin büyüklüğünü ölçmek için olasılık ve etki devreye girer:
+Riskin büyüklüğünü ölçmek için olasılık ve etki devreye girer. Tehdit ve zafiyet, olasılığı belirlerken zaten hesaba katılır:
 
-**Risk Skoru = Tehdit × Zafiyet × Olasılık × Etki**
+**Risk Skoru = Olasılık × Etki**
 
 ## <span class="heading-num">44.4</span> Risk İştahı ve Toleransı
 
@@ -108,9 +108,9 @@ Tehditler üç ana kategoriye ayrılır:
 
 Genel BT zafiyetleri altı kategoriye ayrılır:
 
-- **Ağ zafiyetleri:** Yanlış yapılandırılmış güvenlik duvarı, açık portlar, parolasız protokoller.
+- **Ağ zafiyetleri:** Yanlış yapılandırılmış güvenlik duvarı, açık portlar, şifresiz protokoller.
 - **İşletim sistemi zafiyetleri:** Güncellenmemiş sistemler, varsayılan ayarlar, gereksiz hizmetler.
-- **Protokol zafiyetleri:** Güvenlik tasarımında eksiklikler (eski protokoller, parolasız iletişim).
+- **Protokol zafiyetleri:** Güvenlik tasarımında eksiklikler (eski protokoller, şifresiz iletişim).
 - **Uygulama zafiyetleri:** Kod hataları, enjeksiyon açıkları, zayıf kimlik doğrulama.
 - **Şifreleme zafiyetleri:** Zayıf algoritmalar, kısa anahtarlar, hatalı uygulama.
 - **Süreç zafiyetleri:** Erişim politikası eksikliği, denetim kayıtlarının tutulmaması, personel eğitimsizliği.
@@ -119,16 +119,16 @@ Genel BT zafiyetleri altı kategoriye ayrılır:
   { text: 'Varlık envanterini çıkar: neyin değerli, nerede, kimin sorumluluğunda', type: 'do' },
   { text: 'Her varlık için olası tehdit ve zafiyetleri düşün', type: 'do' },
   { text: 'İç tehdidi dış tehditle aynı ciddiyetle ele al', type: 'do' },
-  { text: 'Teknik araçların yeterli olduğunu düşün, insan faktörünü atla', type: 'dont' },
-  { text: 'Fiziki olmayan varlıkları envanter dışı bırak', type: 'dont' },
-  { text: 'Riski yalnızca BT departmanının sorunu olarak gör', type: 'dont' },
+  { text: 'Teknik araçların yeterli olduğunu düşünme, insan faktörünü atlama', type: 'dont' },
+  { text: 'Fiziki olmayan varlıkları envanter dışı bırakma', type: 'dont' },
+  { text: 'Riski yalnızca BT departmanının sorunu olarak görme', type: 'dont' },
 ]} />
 
 <Checklist title="Risk Yönetimi Temel Kontrol Listesi">
 <li>Varlık envanterini çıkar: fiziki ve fiziki olmayan tüm varlıkları listele</li>
 <li>Her varlık için olası tehditleri ve zafiyetleri belirle</li>
 <li>Risk iştahını ve toleransını net tanımla, yönetimle paylaş</li>
-<li>Risk skorunu (tehdit × zafiyet × olasılık × etki) hesapla</li>
+<li>Risk skorunu (olasılık × etki) hesapla</li>
 <li>İç tehditleri dış tehditlerle aynı ciddiyetle değerlendir</li>
 <li>Fiziki olmayan varlıkları (veri, itibar, ticari sır) envantere dahil et</li>
 <li>Riskleri tek bir kütükte topla, sorumluları ata</li>
@@ -145,7 +145,7 @@ d. Meseleleri mesele etmemek
 
 </Accordion>
 
-<Accordion question="S2. Bir tehditin bir zafiyeti sömürmesi durumunda oluşabilecek potansiyel kayıp, zarar veya yıkıma ne denir?" id="test-43-s2">
+<Accordion question="S2. Bir tehdidin bir zafiyeti sömürmesi durumunda oluşabilecek potansiyel kayıp, zarar veya yıkıma ne denir?" id="test-43-s2">
 
 a. Geçmiş olsun  
 b. Allah korusun  
@@ -160,7 +160,7 @@ d. Sorun
 <li>Tehdit kategorilerini değerlendirdim</li>
 <li>Zafiyet taraması yaptırdım</li>
 <li>Risk iştahı ve tolerans seviyelerini tanımladım</li>
-<li>Risk önceliklendirme yaptım (olasılık x etki)</li>
+<li>Risk önceliklendirme yaptım (olasılık × etki)</li>
 <li>Sonuçları yönetime sundum</li>
 </Checklist>
 

@@ -6,6 +6,12 @@ export interface Chapter {
   group: 'farkindalik' | 'risk' | 'kodlama';
 }
 
+export const groups: { id: Chapter['group']; title: string }[] = [
+  { id: 'farkindalik', title: 'Herkes İçin Temel Bilgi Güvenliği Farkındalık Eğitimi' },
+  { id: 'risk', title: 'İT/BT Risk Yönetimi, Tehdit Modelleme ve Shadow IT' },
+  { id: 'kodlama', title: 'Güvenli Kodlama Eğitimi' },
+];
+
 export const chapters: Chapter[] = [
   // FARKINDALIK (1-43)
   { title: 'Temel Kavramlar', slug: '/temel-kavramlar', audience: 'V', order: 1, group: 'farkindalik' },

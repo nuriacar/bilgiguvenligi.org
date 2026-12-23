@@ -10,12 +10,12 @@ import Checklist from '../components/Checklist.astro';
 import Accordion from '../components/Accordion.astro';
 
 
-Kurumunda binlerce kişisel veri işleniyor. Müşteri kimlikleri, çalışan kayıtları, sözleşmeler, finansal veriler. Bir gün bir çalışan, "kargonuzu takip edin" başlıklı bir e-postadaki linke tıklıyor. Tek tıklama. O tıklama, tüm ağı yazılımınıza sızdıran bir kapı açıyor. Veriler karaborsada satılıyor. KVKK Kurumu kapınızda. Gazetelerde kurumunuzun adı. Müşteriler güvenini kaybediyor. Bu senaryo kurgu değil: her gün bir kurumda yaşanıyor.
+Kurumunda binlerce kişisel veri işleniyor. Müşteri kimlikleri, çalışan kayıtları, sözleşmeler, finansal veriler. Bir gün bir çalışan, "kargonuzu takip edin" başlıklı bir e-postadaki linke tıklıyor. Tek tıklama. O tıklama, tüm ağa zararlı yazılım sızdıran bir kapı açıyor. Veriler karaborsada satılıyor. KVKK Kurumu kapınızda. Gazetelerde kurumunuzun adı. Müşteriler güvenini kaybediyor. Bu senaryo kurgu değil: her gün bir kurumda yaşanıyor.
 
 **Özlü kural:** Kurumsal güvenlik bir BT projesi değil, yönetişim meselesidir. Yazılım ve donanım, insan ve süreç olmadan hiçbir şey ifade etmez.
 
 <Alert level="info">
-Bu sayfa, BT ve kurumsal güvenlik sorumluluğu taşıyan herkes için role özgü rehberdir. Risk yönetimi, tehdit modelleme ve KVKK'nin ayrıntılı teknik anlatımı ana kılavuz bölümlerinde (41-50) bulunur.
+Bu sayfa, BT ve kurumsal güvenlik sorumluluğu taşıyan herkes için role özgü rehberdir. Risk yönetimi, tehdit modelleme ve KVKK'nın ayrıntılı anlatımı ana kılavuz bölümlerinde bulunur (KVKK: 41-42, risk ve tehdit modelleme: 44-54).
 </Alert>
 
 ## Tehdit Profilin
@@ -40,7 +40,7 @@ Bir kurumun tehdit yüzeyi, bireysel tehdit yüzünden çok daha geniştir. Sade
 <tbody>
 <tr><td><strong>BT Yöneticisi</strong></td><td>Altyapı güvenliği, erişim yönetimi, yedekleme</td><td>Yüksek</td></tr>
 <tr><td><strong>Sistem/Network Uzmanı</strong></td><td>Güvenlik duvarı, izleme, yama yönetimi</td><td>Yüksek</td></tr>
-<tr><td><strong>KVKK Sorumlusu / Veri Sorumlusu</strong></td><td>Uyum süreci, VERBİS kaydı, ihlal bildirimi</td><td>Kritik (yasal)</td></tr>
+<tr><td><strong>KVKK Uyum Sorumlusu / İrtibat Kişisi</strong></td><td>Uyum süreci, VERBİS kaydı, ihlal bildirimi</td><td>Kritik (yasal)</td></tr>
 <tr><td><strong>Karar Verici (Yönetim Kurulu, GM)</strong></td><td>Bütçe, politika onayı, risk kabulü</td><td>Stratejik</td></tr>
 <tr><td><strong>Departman Yöneticisi</strong></td><td>Ekibin güvenlik bilinci, erişim talepleri</td><td>Orta</td></tr>
 </tbody>
@@ -50,7 +50,7 @@ Bir kurumun tehdit yüzeyi, bireysel tehdit yüzünden çok daha geniştir. Sade
 
 ### Güvenlik Bir BT Departmanı İşidir Yanılgısı
 
-En yaygın hata: güvenliği sadece BT departmanının sorunu olarak görmek. Oysa güvenlik üç ayağı vardır:
+En yaygın hata: güvenliği sadece BT departmanının sorunu olarak görmek. Oysa güvenliğin üç ayağı vardır:
 
 1. **İnsan:** Çalışan eğitimi, güvenlik bilinci, rol bazlı yetkilendirme
 2. **Süreç:** Politika, olay müdahale planı, denetim, iyileştirme döngüsü
@@ -59,7 +59,7 @@ En yaygın hata: güvenliği sadece BT departmanının sorunu olarak görmek. Oy
 Üçünden biri eksikse, diğer ikisi ne kadar güçlü olursa olsun güvenlik çöker.
 
 <Alert level="warning">
-KVKK Madde 12(5): Kişisel veri ihlallerini Kişisel Verileri Koruma Kurumu'na ve ilgili kişilere en kısa sürede bildirmek zorunludur. İhlal bildirimi sürecini önceden tanımlamamış bir kurum, kriz anında gecikir ve ek ceza alır.
+KVKK Madde 12(5): Kişisel veri ihlalini en kısa sürede Kurula ve ilgili kişilere bildirmek zorunludur. Kurul kararına göre Kurula bildirim için süre, ihlali öğrendiğin andan itibaren en geç 72 saattir. Bildirim sürecini önceden tanımlamamış bir kurum kriz anında gecikir ve cezayla karşılaşabilir.
 </Alert>
 
 ### Olay Müdahale Planı
@@ -69,7 +69,7 @@ Bir güvenlik olayı olduğunda panik yapmamak için önceden bir planın olsun:
 1. **Tespit:** İzleme sistemleri (SIEM, EDR) sayesinde anormal aktiviteyi fark et
 2. **Kontrol:** Sızıntıyı durdur, etkilenen sistemleri izole et
 3. **İyileştirme:** Sistemleri güvenli duruma geri yükle, yedekten dön
-4. **Bildirim:** KVKK ihlal bildirimi (en kısa sürede), gerekirse ilgili kişilere ve kamuya
+4. **Bildirim:** İhlali en geç 72 saat içinde Kurula, makul olan en kısa sürede ilgili kişilere bildir. Gerekirse kamuyu bilgilendir
 5. **Sonuç Çıkarma:** Olay sonrası analiz, kök neden tespiti, iyileştirme
 
 Detaylı bilgi: [KVKK: İdari Tedbirler](/kvkk-idari-tedbirler/) ve [KVKK: Teknik Tedbirler](/kvkk-teknik-tedbirler/)
@@ -79,15 +79,15 @@ Detaylı bilgi: [KVKK: İdari Tedbirler](/kvkk-idari-tedbirler/) ve [KVKK: Tekni
 KVKK uyumu tek seferlik bir proje değil, sürekli bir süreçtir. İşte kritik başlıklar:
 
 <Accordion question="VERBİS kaydı ne zaman yapılmalı?" id="verbis-kayit">
-Kişisel veri işleyen her veri sorumlusu, VERBİS'e (Veri Sorumluları Sicili) kayıt yaptırmak zorundadır. Kayıt süresi dolmadan önce mutlaka tamamlanmalıdır. Kayıt yaptırmamanın idari para cezası vardır. Detaylı bilgi: [KVKK: İdari Tedbirler](/kvkk-idari-tedbirler/)
+Kural olarak veri işlemeye başlamadan önce VERBİS'e (Veri Sorumluları Sicil Bilgi Sistemi) kaydolmak gerekir. Kurul bazı veri sorumlularını kayıttan istisna tutar. Kapsamda olup olmadığını kvkk.gov.tr'deki güncel ölçütlerden kontrol et. Yükümlüysen kaydolmamanın idari para cezası vardır. Detaylı bilgi: [KVKK: İdari Tedbirler](/kvkk-idari-tedbirler/)
 </Accordion>
 
 <Accordion question="Özel nitelikli kişisel veri nedir ve nasıl korunur?" id="ozel-nitelikli">
-Sağlık, biyometrik, ırk, etnik köken, siyasi düşünce, felsefi inanç, din, mezhep veya diğer cüzdan bilgileri özel nitelikli veridir. Bu veriler KVKK Madde 6 kapsamında ek koruma gerektirir. Yetersiz önlem alarak işlenmesi yasaktır. Detaylı bilgi: [KVKK: Teknik Tedbirler](/kvkk-teknik-tedbirler/)
+Irk, etnik köken, siyasi düşünce, felsefi inanç, din, mezhep veya diğer inançlar, kılık ve kıyafet, dernek, vakıf veya sendika üyeliği, sağlık, cinsel hayat, ceza mahkûmiyeti ve güvenlik tedbirleri ile biyometrik ve genetik veriler özel nitelikli veridir. Bu veriler KVKK Madde 6 kapsamında ek koruma gerektirir. Kural olarak işlenmesi yasaktır. Ancak kanunda sayılan şartlardan biri varsa ve Kurulun belirlediği yeterli önlemler alınmışsa işlenebilir. Detaylı bilgi: [KVKK: Teknik Tedbirler](/kvkk-teknik-tedbirler/)
 </Accordion>
 
 <Accordion question="İdari para cezaları ne kadar?" id="cezalar">
-KVKK ihlallerine uygulanan idari para cezaları her yıl yeniden değerlendirilir. Güncel tutarları Kişisel Verileri Koruma Kurumu'nun resmi sitesinden takip et. Ceza miktarı, ihlalin niteliğine ve kurumun kusuruna göre değişir.
+KVKK ihlallerine uygulanan idari para cezaları her yıl 1 Ocak'ta yeniden belirlenir. 2026'da ihlalin türüne göre 85.437 TL ile 17.092.242 TL arasındadır. Güncel tutarları Kişisel Verileri Koruma Kurumu'nun resmi sitesinden takip et. Ceza miktarı, ihlalin niteliğine ve kurumun kusuruna göre değişir.
 </Accordion>
 
 ## Risk Yönetimi Yaklaşımı
@@ -114,24 +114,24 @@ Temel tehdit modelleme kavramları için: [Tehdit Modelleme](/tehdit-modelleme/)
   { text: 'Risk değerlendirmesini yılda en az bir kez güncelle', type: 'do' },
   { text: 'Çalışanlara düzenli güvenlik farkındalık eğitimi ver', type: 'do' },
   { text: 'Erişim yetkilerini rol bazlı ve en az yetki ilkesiyle yapılandır', type: 'do' },
-  { text: 'Olay müdahale planını kağıt üzerinde bırak, tatbikatla', type: 'do' },
-  { text: 'Güvenliği sadece BT departmanının sorunu olarak gör', type: 'dont' },
-  { text: 'KVKK uyumunu tek seferlik proje olarak ele al', type: 'dont' },
-  { text: 'Çalışanların kullandığı gölge BT servislerini görmezden gel', type: 'dont' },
-  { text: 'Yedeklemeyi yap ama geri yükleme testi yapma', type: 'dont' },
+  { text: 'Olay müdahale planını düzenli tatbikatla sına', type: 'do' },
+  { text: 'Güvenliği sadece BT departmanının sorunu olarak görme', type: 'dont' },
+  { text: 'KVKK uyumunu tek seferlik proje olarak ele alma', type: 'dont' },
+  { text: 'Çalışanların kullandığı gölge BT servislerini görmezden gelme', type: 'dont' },
+  { text: 'Geri yükleme testini atlama', type: 'dont' },
 ]} />
 
 <Checklist title="Kurumsal Güvenlik Temel Kontrol Listesi">
-<li>Varlık envanteri güncel mi?</li>
-<li>Risk değerlendirmesi yapıldı mı, ne zaman güncellendi?</li>
-<li>VERBİS kaydı tamam mı?</li>
-<li>Açık veri ihlali nedir, bildirim süreci tanımlı mı?</li>
-<li>Erişim yetkileri rol bazlı mı, ayrılan çalışanların yetkileri geri alınıyor mu?</li>
-<li>Yedekleme çalışıyor mu, geri yükleme testi yapıldı mı?</li>
-<li>Çalışan güvenlik eğitimi ne zaman yapıldı?</li>
-<li>Shadow IT taraması yapıldı mı?</li>
-<li>Tehdit modelleme çalışması yapıldı mı?</li>
-<li>Güvenlik duvarı, EDR, log toplama aktif mi?</li>
+<li>Varlık envanteri güncel</li>
+<li>Risk değerlendirmesi son bir yıl içinde güncellendi</li>
+<li>VERBİS kaydı tamam veya istisna kapsamında olduğumuz doğrulandı</li>
+<li>Veri ihlali bildirim süreci tanımlı, 72 saat kuralı biliniyor</li>
+<li>Erişim yetkileri rol bazlı, ayrılan çalışanların yetkileri hemen geri alınıyor</li>
+<li>Yedekleme çalışıyor, geri yükleme testi yapıldı</li>
+<li>Çalışan güvenlik eğitimi son bir yıl içinde yapıldı</li>
+<li>Shadow IT taraması yapıldı</li>
+<li>Tehdit modelleme çalışması yapıldı</li>
+<li>Güvenlik duvarı, EDR ve log toplama aktif</li>
 </Checklist>
 
 ## Başlaman Gereken Bölümler
@@ -155,7 +155,7 @@ Tüm bölümler bu kılavuzda herkes için geçerlidir. BT ve kurumsal güvenlik
 15. **[Kriptografi ve Secret Yönetimi →](/kriptografi-ve-secret-yonetimi/)**: AES, Fernet, Vault, anahtar rotasyonu
 16. **[Güvenlik Testi ve DevSecOps →](/guvenlik-testi-ve-devsecops/)**: SAST, DAST, SCA, CI/CD pipeline
 
-Ayrıca bireysel güvenlik bölümleri (1-40) tüm çalışanlar için geçerlidir. Kurumunuzu korumak için önce kendinizi ve ekibinizi koruyun.
+Ayrıca bireysel güvenlik bölümleri (1-40 ve 43) tüm çalışanlar için geçerlidir. Kurumunuzu korumak için önce kendinizi ve ekibinizi koruyun.
 
 ## İlgili Kaynaklar
 

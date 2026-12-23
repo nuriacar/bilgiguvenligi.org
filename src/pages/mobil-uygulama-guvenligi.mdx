@@ -13,60 +13,68 @@ import Checklist from '../components/Checklist.astro';
 import Scenario from '../components/Scenario.astro';
 import Accordion from '../components/Accordion.astro';
 
-Banka uygulamanız App Store'da. Bir saldırgan, müşterinizin telefonunu çaldı veya cihaza casus yazılım yükledi. Müşteri banka uygulamasını açar, parolasını girer. Eğer uygulama SSL pinning yapmıyorsa, saldırgan proxy ile trafiği dinler ve parolayı çalar. Eğer uygulama ekran kaydına karşı korumasızsa, müşterinin ekran görüntüsü alınır. Eğer jailbreak detection yoksa, saldırgan root ile tüm veriyi çeker. Mobil, web'ten farklı bir tehdit yüzeyi; desktop mantığı burada çalışmaz.
+Banka uygulamanız App Store'da. Bir saldırgan, müşterinizin telefonunu çaldı veya cihaza kötü amaçlı bir kök sertifika yükletti. Müşteri banka uygulamasını açar, parolasını girer. Eğer uygulama SSL pinning yapmıyorsa, saldırgan proxy ile trafiği dinleyip parolayı çalabilir. Eğer uygulama ekran kaydına karşı korumasızsa, müşterinin ekran görüntüsü alınır. Eğer jailbreak detection yoksa, saldırgan root ile tüm veriyi çeker. Mobil, web'den farklı bir tehdit yüzeyi; desktop mantığı burada çalışmaz.
 
 Mobil uygulama güvenliği iki boyutlu: (1) Network — SSL pinning ile MITM (ortadaki adam)'i engelle. (2) Device — secure storage ile veriyi koru, jailbreak/root tespiti ile riskli cihazları engelle. OWASP MASVS (Mobile Application Security Verification Standard) endüstri standardıdır.
 
 ## <span class="heading-num">61.1</span> OWASP MASVS
 
-OWASP'ın mobil uygulamalar için versiyon标准u. 8 kategori:
+OWASP'ın mobil uygulamalar için güvenlik standardı. Güncel sürümde (MASVS v2) 8 kategori var:
 
 1. **MASVS-STORAGE:** Secure storage (Keychain, Keystore)
 2. **MASVS-CRYPTO:** Kriptografi kullanımı
-3. **MASVS-NETWORK:** Network iletişim güvenliği (TLS, pinning)
-4. **MASVS-PLATFORM:** Platform interaction (deep link, IPC)
-5. **MASVS-CODE:** Code quality (anti-tampering)
-6. **MASVS-RESILIENCE:** Anti-tampering, obfuscation
-7. **MASVS-PRIVACY:** Privacy
-8. **MASVS-CONFIG:** Configuration
+3. **MASVS-AUTH:** Kimlik doğrulama ve yetkilendirme
+4. **MASVS-NETWORK:** Network iletişim güvenliği (TLS, pinning)
+5. **MASVS-PLATFORM:** Platform interaction (deep link, IPC, WebView)
+6. **MASVS-CODE:** Code quality (güncel platform, güvenli bağımlılıklar, girdi doğrulama)
+7. **MASVS-RESILIENCE:** Anti-tampering, obfuscation
+8. **MASVS-PRIVACY:** Privacy
 
-İki seviye: L1 (temel), L2 (yüksek riskli uygulamalar — banka, sağlık). Bankacılık apps için L2 zorunlu.
+Eski sürümdeki L1 ve L2 seviyeleri artık ayrı test profilleri olarak tanımlanıyor: MAS-L1 (temel güvenlik), MAS-L2 (ileri güvenlik), MAS-R (tersine mühendisliğe dayanıklılık) ve MAS-P (mahremiyet). Banka ve sağlık gibi yüksek riskli uygulamalarda L2 ve R profillerini hedefle.
 
 ## <span class="heading-num">61.2</span> Certificate Pinning
 
-Mobil uygulama, sunucuyla TLS konuşur. Ama TLS bile MITM (man-in-the-middle) saldırısına açıktır — saldırgan, cihaza kendi root certificate'ini yükleyip trafiği araya girebilir. Certificate pinning, uygulamanın sadece belirli sertifikaları kabul etmesini sağlar.
+Mobil uygulama, sunucuyla TLS konuşur. Ama saldırgan cihaza kendi root certificate'ini yükletebilirse trafiğin arasına girebilir (MITM, man-in-the-middle). Certificate pinning, uygulamanın sadece belirli public key'lere sahip sunucuları kabul etmesini sağlar.
 
 **Neden pinning?**
 - Kullanıcıya kötü niyetli root sertifikası yüklenmiş olabilir
 - Kurumsal MDM ile proxy kurulabilir
 - Ağdaki firewall (güvenlik duvarı) SSL inspection yapıyor olabilir
-- Telefondaki casus yazılım trafiği dinliyor olabilir
 
-```swift
-// iOS (Swift) - URLSession delegate ile pinning
-import CryptoKit
+Pinning, cihazı tamamen ele geçirmiş bir casus yazılıma karşı korumaz: o durumda uygulamanın kendisi izlenebilir.
 
-func urlSession(_ session: URLSession, didReceive challenge: URLAuthenticationChallenge,
-                completionHandler: @escaping (URLSession.AuthChallengeDisposition, URLCredential?) -> Void) {
-    guard let serverTrust = challenge.protectionSpace.serverTrust,
-          let certificate = SecTrustGetCertificateAtIndex(serverTrust, 0) else {
-        completionHandler(.cancelAuthenticationChallenge, nil)
-        return
-    }
+iOS 14 ve sonrasında pinning için kod yazman gerekmez. Pin'leri `Info.plist` dosyasına ekle; sistem, normal sertifika kontrolünün (süre, alan adı, zincir) üstüne pin kontrolünü de yapar:
 
-    // Server certificate'ın hash'i
-    let serverCertData = SecCertificateCopyData(certificate) as Data
-    let serverHash = SHA256.hash(data: serverCertData)
+```xml
+<!-- iOS - Info.plist ile public key pinning -->
+<key>NSAppTransportSecurity</key>
+<dict>
+    <key>NSPinnedDomains</key>
+    <dict>
+        <key>api.bank.com</key>
+        <dict>
+            <key>NSPinnedLeafIdentities</key>
+            <array>
+                <dict>
+                    <key>SPKI-SHA256-BASE64</key>
+                    <string>AKTIF_ANAHTARIN_OZETI=</string>
+                </dict>
+                <dict>
+                    <key>SPKI-SHA256-BASE64</key>
+                    <string>YEDEK_ANAHTARIN_OZETI=</string>
+                </dict>
+            </array>
+        </dict>
+    </dict>
+</dict>
+```
 
-    // Pinned hash (uygulama içine gömülü)
-    let pinnedHash: [UInt8] = [/* beklenen SHA256 */]
+Özeti sertifikadan şöyle üretirsin:
 
-    if Array(serverHash) == pinnedHash {
-        completionHandler(.useCredential, URLCredential(trust: serverTrust))
-    } else {
-        completionHandler(.cancelAuthenticationChallenge, nil)
-    }
-}
+```bash
+openssl x509 -in sunucu.pem -noout -pubkey \
+  | openssl pkey -pubin -outform der \
+  | openssl dgst -sha256 -binary | openssl enc -base64
 ```
 
 ```kotlin
@@ -82,7 +90,7 @@ val client = OkHttpClient.Builder()
 ```
 
 <Alert level="warning">
-Pinning'de mutlaka backup pin kullanın. Sertifika yenilenirse, ana pin geçersen olur. Backup pin olmadan uygulama çöker ve güncelleme yayınlamak zorunda kalırsınız.
+Pinning'de mutlaka backup pin kullan. Sunucunun anahtarı değişirse ana pin geçersiz olur. Backup pin yoksa uygulama sunucuya bağlanamaz ve acil güncelleme yayınlaman gerekir. Yedek anahtarı önceden üret ve sunucudan ayrı, güvenli bir yerde sakla.
 </Alert>
 
 ## <span class="heading-num">61.3</span> Secure Storage
@@ -102,38 +110,63 @@ let query: [String: Any] = [
     kSecValueData as String: "token123".data(using: .utf8)!,
     kSecAttrAccessible as String: kSecAttrAccessibleWhenUnlockedThisDeviceOnly
 ]
-SecItemAdd(query as CFDictionary, nil)
+let status = SecItemAdd(query as CFDictionary, nil)
+// errSecDuplicateItem dönerse kayıt var demektir: SecItemUpdate kullan
+guard status == errSecSuccess else { /* hatayı ele al */ return }
 ```
 
 `kSecAttrAccessibleWhenUnlockedThisDeviceOnly` — cihaz kilitli değilse okunabilir, iCloud'a yedeklenmez.
 
-### Android — Keystore + EncryptedSharedPreferences
+### Android — Android Keystore
 
 ```kotlin
 // KÖTÜ: SharedPreferences (plain text)
 val prefs = getSharedPreferences("auth", MODE_PRIVATE)
 prefs.edit().putString("token", "token123").apply()
 
-// İYİ: EncryptedSharedPreferences (Jetpack Security)
-val masterKey = MasterKey.Builder(context)
-    .setKeyScheme(MasterKey.KeyScheme.AES256_GCM)
-    .build()
+// İYİ: Anahtar Android Keystore'da, veri AES-GCM ile şifreli
+private const val KEY_ALIAS = "auth_key"
 
-val prefs = EncryptedSharedPreferences.create(
-    context,
-    "auth",
-    masterKey,
-    EncryptedSharedPreferences.PrefKeyEncryptionScheme.AES256_SIV,
-    EncryptedSharedPreferences.PrefValueEncryptionScheme.AES256_GCM
-)
-prefs.edit().putString("token", "token123").apply()
+fun getOrCreateKey(): SecretKey {
+    val keyStore = KeyStore.getInstance("AndroidKeyStore").apply { load(null) }
+    (keyStore.getKey(KEY_ALIAS, null) as? SecretKey)?.let { return it }
+
+    val spec = KeyGenParameterSpec.Builder(
+        KEY_ALIAS,
+        KeyProperties.PURPOSE_ENCRYPT or KeyProperties.PURPOSE_DECRYPT
+    )
+        .setBlockModes(KeyProperties.BLOCK_MODE_GCM)
+        .setEncryptionPaddings(KeyProperties.ENCRYPTION_PADDING_NONE)
+        .setKeySize(256)
+        .build()
+
+    return KeyGenerator.getInstance(KeyProperties.KEY_ALGORITHM_AES, "AndroidKeyStore")
+        .apply { init(spec) }
+        .generateKey()
+}
+
+fun encrypt(plain: String): Pair<ByteArray, ByteArray> {
+    val cipher = Cipher.getInstance("AES/GCM/NoPadding")
+    cipher.init(Cipher.ENCRYPT_MODE, getOrCreateKey())
+    // IV'yi Keystore her seferinde rastgele üretir; şifreli metinle birlikte sakla
+    return cipher.iv to cipher.doFinal(plain.toByteArray())
+}
+
+fun decrypt(iv: ByteArray, data: ByteArray): String {
+    val cipher = Cipher.getInstance("AES/GCM/NoPadding")
+    cipher.init(Cipher.DECRYPT_MODE, getOrCreateKey(), GCMParameterSpec(128, iv))
+    return String(cipher.doFinal(data))
+}
+// IV ve şifreli metni Base64 olarak SharedPreferences veya DataStore'a yaz
 ```
 
-Modern Android (API 23+), Keystore'da donanım destekli anahtar saklar.
+Eski rehberlerde önerilen `EncryptedSharedPreferences` (Jetpack Security) 2025'te kullanımdan kaldırıldı. Google, bunun yerine Android Keystore'u doğrudan kullanmanı öneriyor.
+
+Keystore, API 23 ve üzerinde AES anahtarı saklar. Çoğu modern cihazda bu anahtar donanım desteklidir ve uygulama dışına çıkarılamaz.
 
 ## <span class="heading-num">61.4</span> Jailbreak / Root Detection
 
-Jailbreak'li iOS veya root'lu Android cihazlarda, uygulama güvenliği ciddi şekilde azalır: sandbox atlanır, bellek okunabilir, kod enjekte edilebilir. Banka uygulamaları bu cihazları reddetmelidir.
+Jailbreak'li iOS veya root'lu Android cihazlarda, uygulama güvenliği ciddi şekilde azalır: sandbox atlanır, bellek okunabilir, kod enjekte edilebilir. Banka uygulamaları bu cihazları tespit edip riske göre davranmalıdır: uyarmalı, hassas işlemleri kısıtlamalı veya reddetmeli.
 
 ```kotlin
 // Android - basit root detection
@@ -159,7 +192,7 @@ func isJailbroken() -> Bool {
 }
 ```
 
-Production'da bu basit check'ler atlatılabilir. Ticari çözümler (Guardsquare DexGuard, Promon SHIELD, OneSpan) güçlü koruma sağlar.
+Bu basit check'ler production'da kolayca atlatılır. Ticari çözümler (Guardsquare DexGuard, Promon SHIELD, OneSpan) saldırıyı zorlaştırır ama hiçbiri kesin değildir. Asıl güvenlik kararını sunucuda ver.
 
 ## <span class="heading-num">61.5</span> Ekran Kaydı ve Screenshot Koruması
 
@@ -168,7 +201,7 @@ Banka uygulamalarında kritik: ekran görüntüsü alındığında veya ekran ka
 ```swift
 // iOS - ekran kaydı koruması
 let field = UITextField()
-field.isSecureTextEntry = true  // screenshot'ı engeller
+field.isSecureTextEntry = true  // sadece bu alanın içeriğini gizler, ekranı değil
 
 // Ekran kaydı tespiti (iOS 11+)
 NotificationCenter.default.addObserver(self, selector: #selector(screenCaptured),
@@ -197,7 +230,7 @@ Uygulamalar, `myapp://` şemaları veya Universal Links / App Links ile açılı
 ```
 
 **Savunma:**
-- Deep link'leri verify et (Android App Links = assetlinks.json)
+- Deep link'leri verify et: `https` + `android:autoVerify="true"` + `assetlinks.json` (Android App Links)
 - Universal Links (iOS) için `apple-app-site-association`
 - Gelen URL'yi validate et, sadece beklenen parametreler
 - Hassas aksiyon (para transferi) için tekrar kimlik doğrulama iste
@@ -237,59 +270,57 @@ apktool d bankapp.apk
 **Savunma:**
 - **ProGuard / R8** (Android) — code shrinking + obfuscation (built-in)
 - **Guardsquare DexGuard** — R8'den daha güçlü, anti-tampering
-- **iOS:** Code obfuscation + anti-debug (ulinstruments检测)
-- **String encryption:** Hassas string'ler runtime'da decrypt edilir
+- **iOS:** Code obfuscation + debugger ve Frida gibi araçların tespiti
+- **String encryption:** Tersine mühendisliği yavaşlatır ama secret saklamak için yeterli değildir. Uygulamanın içindeki her değer eninde sonunda çıkarılabilir
 - **Root/jailbreak detection** (yukarıda)
-- **SafetyNet / Play Integrity API** (Android) — cihaz güvenilir mi
+- **Play Integrity API** (Android) — cihaz ve uygulama güvenilir mi (eski SafetyNet Attestation'ın yerini aldı)
 
-<Scenario label="Bankacılık App'inde Reverse Engineering">
-Sızma testçisi banka app'ini Google Play'den indirir. `apktool d` ile decompile. Smali kod'u okur. Bir hardcoded API key bulur: `a1b2c3d4...`. Bu key, bankanın backend'ine erişim sağlıyor. Sızmacı, kendi uygulamasını yazıp, bu key ile backend'e "kullanıcı adı/parola sıfırlama" isteği yapar — normal app'in hızı limit'ine takılmadan, milyonlarca kombinasyon dener (credential stuffing). Banka'nın yarısı bu denemelerden habersen. Çözüm: hardcoded secret yok, her yükleme için unique token, code obfuscation, RASP (Runtime App Self-Protection).
+<Scenario label="Örnek Senaryo: Bankacılık App'inde Reverse Engineering">
+Sızma testçisi banka app'ini Google Play'den indirir. `apktool d` ile decompile. Smali kod'u okur. Bir hardcoded API key bulur: `a1b2c3d4...`. Bu key, bankanın backend'ine erişim sağlıyor. Sızmacı, kendi uygulamasını yazıp, bu key ile backend'e "kullanıcı adı/parola sıfırlama" isteği yapar — normal app'in hız limitine takılmadan milyonlarca kombinasyon dener (credential stuffing). Banka bu denemelerden habersiz. Çözüm: hardcoded secret yok, sunucu tarafında kullanıcı bazlı yetki ve hız limiti, App Attest / Play Integrity ile uygulama doğrulaması. Code obfuscation ve RASP (Runtime App Self-Protection) ek katmandır.
 </Scenario>
 
 <DoDont items={[
   { text: `**Certificate pinning:** Backup pin ile birlikte (iOS, Android)`, type: 'do' },
-  { text: `**Secure storage:** Keychain / Keystore / EncryptedSharedPreferences`, type: 'do' },
-  { text: `**Jailbreak/root detection:** Banka, sağlık, finans app'lerinde zorunlu`, type: 'do' },
+  { text: `**Secure storage:** iOS'ta Keychain, Android'de Keystore kullan`, type: 'do' },
+  { text: `**Jailbreak/root detection:** Banka, sağlık, finans app'lerine ekle`, type: 'do' },
   { text: `**FLAG_SECURE / isSecureTextEntry:** Hassas ekranlarda screenshot koruması`, type: 'do' },
   { text: `**App Attest / Play Integrity:** Cihaz ve uygulama bütünlüğü doğrulama`, type: 'do' },
   { text: `**RASP:** Runtime'da uygulama kendini korur (Promon, Guardsquare)`, type: 'do' },
   { text: `**OWASP MASVS L2:** Banka, sağlık, kritik altyapı için`, type: 'do' },
   { text: `**Hardened WebView:** JavaScript Native Bridge'i kısıtla`, type: 'do' },
-  { text: `**Hardcoded secret:** Anahtar, parola, token koda gömülü`, type: 'dont' },
-  { text: `**Plain SharedPreferences / UserDefaults:** Token, PII saklamak için`, type: 'dont' },
-  { text: `**TLS verification off:** "Sertifika hatası var, kapatayım" = ölümcül`, type: 'dont' },
-  { text: `**Exported component'ler:** Gerek olmadıkça dışa açık`, type: 'dont' },
-  { text: `**Trust all certificates:** TrustManager neu write'den kaçının`, type: 'dont' },
-  { text: `**Log'da hassas veri:** Production'da token, parola loglama`, type: 'dont' },
-  { text: `**HTTP destekle:** Sadece HTTPS, plain HTTP kapat`, type: 'dont' }
+  { text: `**Secret'ı koda gömme:** Anahtar, parola ve token decompile ile çıkarılır`, type: 'dont' },
+  { text: `**Token ve PII'yi düz SharedPreferences / UserDefaults'ta saklama:** İçerik şifresizdir`, type: 'dont' },
+  { text: `**TLS doğrulamasını kapatma:** Sertifika hatası, gerçek bir saldırının işareti olabilir`, type: 'dont' },
+  { text: `**Component'leri gereksiz yere dışa açma:** exported="true" her uygulamaya kapı açar`, type: 'dont' },
+  { text: `**Tüm sertifikalara güvenen TrustManager yazma:** TLS'i tamamen etkisiz kılar`, type: 'dont' },
+  { text: `**Hassas veriyi loglama:** Token ve parola production log'una düşmemeli`, type: 'dont' },
+  { text: `**Düz HTTP'ye izin verme:** Trafik ağdaki herkese açık olur`, type: 'dont' }
 ]} />
 
 <Checklist title="Mobil Uygulama Güvenliği Kontrol Listesi">
 <li>Certificate pinning (iOS + Android) aktif, backup pin ile</li>
-<li>Tüm secret</li>
-<li>Jailbreak / root detection (finansal apps)</li>
+<li>Tüm token'lar Keychain / Keystore'da, kodda hardcoded secret yok</li>
+<li>Jailbreak / root detection var (finansal app'ler)</li>
 <li>FLAG_SECURE / isSecureTextEntry hassas ekranlarda</li>
 <li>ProGuard / R8 obfuscation aktif</li>
-<li>OWASP MASVS L1 audit yapıldı (L2 finansal için)</li>
+<li>OWASP MAS-L1 profiline göre test yapıldı (finansal app'lerde L2 ve R)</li>
 <li>App Attest (iOS) / Play Integrity (Android) entegre</li>
-<li>Deep link</li>
-<li>Exported component</li>
+<li>Deep link'ler doğrulanıyor (App Links / Universal Links), parametreler kontrol ediliyor</li>
+<li>Exported component'ler sadece gerekenlerle sınırlı</li>
 <li>Sadece HTTPS, plain HTTP kapatılmış (Android: usesCleartextTraffic=false)</li>
-<li>Hardcoded API key / parola koda gömülü</li>
-<li>TrustManager tüm sertifikaları kabul ediyor</li>
-<li>Production</li>
-<li>MASVS audit yapılmamış, </li>
+<li>Sertifika doğrulaması hiçbir build'de kapatılmıyor</li>
+<li>Production log'larında token ve parola yok</li>
 </Checklist>
 
-**Gerçek olay:** 2020'de bir sızma testçisi, büyük bir bankacılık uygulamasında hardcoded AWS credentials buldu. App'in Android APK'sını decompile etti, kaynak kod içinde access_key gömülüydü. Bu credentials ile bankanın S3 bucket'ına erişti, müşteri KYC belgelerini (kimlik, fatura) görebildi. Sadece decompile yetti — jailbreak/root gerekmedi. Banka 24 saat içinde credentials rotate etti, ama çevrimdışı kopya bilinmiyor. Mobil app = sunucudaki kod değil; reverse engineering'e açık.
+**Örnek senaryo:** Bir sızma testçisi, bir bankacılık uygulamasında hardcoded AWS credentials buluyor. App'in Android APK'sını decompile ediyor, kaynak kod içinde access_key gömülü. Bu credentials ile bankanın S3 bucket'ına erişiyor, müşteri KYC belgelerini (kimlik, fatura) görebiliyor. Sadece decompile yetiyor; jailbreak/root gerekmiyor. Banka credentials'ı hemen değiştiriyor ama daha önce kimin indirdiğini bilemiyor. Mobil app = sunucudaki kod değil; reverse engineering'e açık.
 
 **Benzetme:** Mobil uygulama, bir banka şubesinin "müşteriye açılan kapısı" gibidir. Web sitesi şube binası; mobil app ise ATM'ye benzer — son kullanıcının elinde, kontrolünüz dışında bir cihazda çalışır. ATM'nin:
 
 - **Certificate pinning:** ATM ile banka arasındaki kablodan başka kimse veriyi okuyamaz.
-- **Secure storage:** ATM'nin iç kasası — paralar orada, çalan çalamaz.
-- **Jailbreak detection:** ATM'nin kasasına zorla girmeye çalışan alarmı tetikler.
-- **Code obfuscation:** ATM'nin iç mekanizması kilitli kapı arkasında; çalan açsa da kolay anlayamaz.
-- **MASVS:** ATMsleşmiş standard — tüm bankalar aynı güvenlik seviyesinde.
+- **Secure storage:** ATM'nin iç kasası — paralar orada, hırsız açamaz.
+- **Jailbreak detection:** ATM'nin kasasını zorlayan kişi alarmı tetikler.
+- **Code obfuscation:** ATM'nin iç mekanizması kilitli kapı arkasında; hırsız açsa da kolay anlayamaz.
+- **MASVS:** Bütün ATM'lerin uyduğu ortak güvenlik standardı.
 
 Her güvenlik katmanı tek başına yeterli değil. Bir banka ATM'sinin fiziksel kasası, network şifrelemesi, alarm sistemi, gözetim kamerası, ekipman denetimi bir arada çalışır. Mobil app'de de derinlemesine savunma şart.
 
@@ -305,8 +336,8 @@ Her güvenlik katmanı tek başına yeterli değil. Bir banka ATM'sinin fiziksel
 3 aşama: (1) **Statik analiz** — MobSF (Mobile Security Framework), NowSecure, Fortify ile APK/IPA'yı decompile edip kod analizi. Hardcoded secret, zafiyet, misconfig aranır. (2) **Dinamik analiz** — Çalışan app'i Frida, Objection ile hook'layıp runtime'da test. SSL pinning bypass, jailbreak detection bypass denenir. (3) **Penetration test** — Backend API ile birlikte, mobil app + server'ı uçtan uca test. OWASP MASVS checklist'i kullan. Yıllık olarak dış denetim.
 </Accordion>
 
-<Accordion question="SSL pinning yapıyorum ama sertifika yenilendi, app çöktü." id="mobile-pin-rotate">
-İki çözüm: (1) **Backup pin:** Her zaman 2 pin set et — aktif ve yedek. Yeni sertifika yedek pin ile uyumlu olsun. (2) **Public key pin, certificate pin değil:** Sertifika yenilense de public key aynı kalır (Let's Encrypt gibi). Public key'in hash (özet)'ini pin'le. (3) **Remote pin update:** App'in config'i sunucudan güncellenir, yeni pin remote eklenir. (4) **Kill switch:** Hata oranını izle, pinning geçersizse acil güncelleme.
+<Accordion question="SSL pinning yapıyorum ama sertifika yenilendi, app bağlanamıyor." id="mobile-pin-rotate">
+Dört önlem: (1) **Backup pin:** Her zaman en az 2 pin tanımla: aktif ve yedek. Yeni sertifikayı yedek anahtarla çıkar. (2) **Public key pin, certificate pin değil:** Public key'in hash (özet)'ini pin'le. Sertifikayı aynı anahtarla yenilersen pin geçerli kalır. Dikkat: bazı otomatik yenileme araçları her seferinde yeni anahtar üretir; aracında anahtarı koruma ayarını aç (certbot'ta `--reuse-key`). (3) **CA pin:** Sunucu anahtarı yerine kullandığın ara CA'nın anahtarını pin'lemek daha az kırılgandır. (4) **İzleme:** Pin hatası oranını takip et, yükselirse acil güncelleme çıkar.
 </Accordion>
 
 <Accordion question="Bankacılık app'imizde biometric authentication kullanıyoruz, yeterli mi?" id="mobile-biometric">

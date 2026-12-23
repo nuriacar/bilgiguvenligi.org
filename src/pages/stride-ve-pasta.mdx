@@ -38,7 +38,7 @@ STRIDE, her harfi bir tehdit kategorisini temsil eder. Temelinde CIA üçlüsü 
 
 **Repudiation:** Eylemin izlerinin temizlenmesi, sonradan inkar edilebilmesi. Log kayıtlarının silinmesi, shared account kullanımı.
 
-**Information Disclosure:** Bilginin yetkisiz kişilere sızdırılması. API yanıtında fazla veri dönme, loglarda parolasız kart bilgisi.
+**Information Disclosure:** Bilginin yetkisiz kişilere sızdırılması. API yanıtında fazla veri dönme, loglarda şifresiz kart bilgisi.
 
 **Denial of Service:** Bir kaynağın tükenmesi sonucu hizmete erişilememesi. DDoS saldırıları, kaynak tüketimi.
 
@@ -100,8 +100,8 @@ Tehdit ağacı ile saldırı ağacı farklı şeylerdir. Tehdit ağacı strateji
   { text: 'STRIDE ile tehditleri kategorize et, sonra PASTA ile derinleş', type: 'do' },
   { text: 'Tehdit ağacı ve saldırı ağacını birlikte kullan', type: 'do' },
   { text: 'Her STRIDE kategorisini senin sistemine uyarla', type: 'do' },
-  { text: 'STRIDE ve PASTA\'yı rakip olarak gör, sadece birini seç', type: 'dont' },
-  { text: 'Tehdit ağacını saldırı ağacıyla karıştır', type: 'dont' },
+  { text: 'STRIDE ve PASTA\'yı rakip olarak görme', type: 'dont' },
+  { text: 'Tehdit ağacını saldırı ağacıyla karıştırma', type: 'dont' },
 ]} />
 
 <Checklist title="STRIDE ve PASTA Uygulama Listesi">
@@ -115,9 +115,9 @@ Tehdit ağacı ile saldırı ağacı farklı şeylerdir. Tehdit ağacı strateji
 
 <Checklist title="STRIDE/PASTA Tehdit Modelleme Kontrol Listesi">
 <li>Sistemin veri akış diyagramını çıkardım</li>
-<li>STRIDE'in 6 kategorisinde tehditleri listeledim</li>
+<li>STRIDE'ın 6 kategorisinde tehditleri listeledim</li>
 <li>PASTA'nın 7 aşamasını sisteme uyguladım</li>
-<li>Tehdit ağacı/ saldırı ağacı oluşturdum</li>
+<li>Tehdit ağacı / saldırı ağacı oluşturdum</li>
 <li>Her tehdit için azaltma tedbiri belirledim</li>
 <li>Tehditleri önceliklendirdim (olasılık ve etki)</li>
 <li>Sonuçları geliştirme/operasyon ekibiyle paylaştım</li>

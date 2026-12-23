@@ -14,7 +14,7 @@ import Scenario from '../components/Scenario.astro';
 import Accordion from '../components/Accordion.astro';
 
 
-2017'de Equifax, dünyanın en büyük kredi derecelendirme şirketlerinden biri, 147 milyon kişinin verisini sızdırdı. Sebep? Apache Struts kütüphanesinde bilinen bir açık (CVE-2017-5638) iki ay önce yaması çıkmıştı ama kimse uygulamamıştı. Kod yazıldı, test edildi, üretildi. Güvenlik hiçbir aşamada sorulmadı. Sonuç: 1.4 milyar dolar ceza, CEO istifası, 147 milyon kişinin T.C. kimlik numarası, adresi ve kredi kartı bilgisi sızdırıldı.
+2017'de dünyanın en büyük kredi derecelendirme şirketlerinden biri olan Equifax, yaklaşık 147 milyon kişinin verisini sızdırdı. Sebep? Apache Struts kütüphanesindeki bilinen bir açığın (CVE-2017-5638) yaması iki ay önce çıkmıştı ama uygulanmamıştı. Sonuç: en az 575 milyon dolarlık uzlaşma ve CEO istifası. Sızan veriler arasında adlar, doğum tarihleri, 145 milyondan fazla ABD sosyal güvenlik numarası ve yaklaşık 209.000 ödeme kartı vardı.
 
 **Özlü kural:** Güvenlik bir özellik değil, bir süreçtir. Kodun sonuna eklenen bir güvenlik modülü değil, her satırın yazılış şeklidir.
 
@@ -45,7 +45,7 @@ Güvenli SDLC, güvenliği sürecin her aşamasına gömer:
 Güvenli SDLC'nin en bilinen çerçevesi Microsoft SDL'dir. [Tehdit Modelleme Çerçeveleri](/tehdit-modelleme-cerceveleri/) bölümünde SDL'nin detaylarını bulabilirsin.
 </Alert>
 
-**Maliyet farkı:** Bir güvenlik hatasını gereksinim aşamasında düzeltmenin maliyeti 1 birimse, test aşamasında 30 birim, üretime çıktıktan sonra 300 birim. Tasarım aşamasında yapılan bir hata, üretime kadar fark edilmezse maliyeti 300 katına çıkar.
+**Maliyet farkı:** Bir güvenlik hatasını gereksinim aşamasında düzeltmek için planı değiştirmen yeter. Aynı hata üretime çıktıktan sonra bulunursa kodu, testleri ve dağıtımı yeniden yaparsın; üstüne ihlalin bedelini de ödersin.
 
 **Saldırgan gözüyle:** Saldırgan, kodundaki açığı aramaz. Senin "daha sonra düzeltiriz" diye ertelediğin teknik borcu arar. Bir TODO yorumu, bir `// FIXME`, bir kapalı Jira bileti: hepsi saldırgana "burada bir açık var" der.
 
@@ -63,10 +63,10 @@ Sola kaydırma (shift-left), güvenliği sürecin soluna, yani en başına çekm
 <tr><th scope="col">Ne zaman bulundu?</th><th scope="col">Maliyet</th><th scope="col">Neden</th></tr>
 </thead>
 <tbody>
-<tr><td>Gereksinim/Tasarım</td><td><strong>1x</strong></td><td>Kod yazılmadı, sadece plan değişti</td></tr>
-<tr><td>Geliştirme</td><td><strong>5x</strong></td><td>Kod yeniden yazılacak</td></tr>
-<tr><td>Test</td><td><strong>30x</strong></td><td>Kod yazıldı, test edildi, belgelendi; hepsi değişecek</td></tr>
-<tr><td>Üretim</td><td><strong>300x</strong></td><td>Müşteri etkilenir, veri sızar, ceza gelir, itibar çöker</td></tr>
+<tr><td>Gereksinim/Tasarım</td><td><strong>En düşük</strong></td><td>Kod yazılmadı, sadece plan değişti</td></tr>
+<tr><td>Geliştirme</td><td><strong>Düşük</strong></td><td>Kod yeniden yazılacak</td></tr>
+<tr><td>Test</td><td><strong>Yüksek</strong></td><td>Kod yazıldı, test edildi, belgelendi; hepsi değişecek</td></tr>
+<tr><td>Üretim</td><td><strong>En yüksek</strong></td><td>Müşteri etkilenir, veri sızar, ceza gelir, itibar çöker</td></tr>
 </tbody>
 </table>
 
@@ -78,7 +78,7 @@ Sola kaydırmanın başarısız olduğu en yaygın senaryo: geliştiriciye "güv
 
 ## <span class="heading-num">55.3</span> Güvenli Tasarım Prensipleri
 
-Güvenlik tasarımının sekiz klasik ilkesi (Saltzer-Schroeder, 1975) bugün hâlâ geçerli:
+Saltzer ve Schroeder'in 1975'te yazdığı sekiz tasarım ilkesi bugün hâlâ geçerli. Aşağıda bunların yedisi ve sonradan yaygınlaşan Derinlemesine Savunma ilkesi var. Listede olmayan sekizinci ilke, en az ortak mekanizmadır (least common mechanism): kullanıcıların ortaklaşa bağımlı olduğu bileşenleri en aza indir.
 
 **1. En Az Yetki (Least Privilege):** Bir kullanıcı, işlem veya program, görevini yerine getirmek için yalnızca gereken en düşük yetkiye sahip olmalıdır. Bir raporlama servisinin veritabanına yazma yetkisi olmamalıdır. Sadece okuma yeterlidir.
 
@@ -88,7 +88,7 @@ Güvenlik tasarımının sekiz klasik ilkesi (Saltzer-Schroeder, 1975) bugün h�
 
 **4. Tam Arabuluculuk (Complete Mediation):** Her erişim isteği, her seferinde yetki kontrolünden geçmelidir. Kullanıcı bir kez giriş yaptığında, "giriş yaptı" diye bir bayrak saklanıp sonraki tüm isteklerde bu bayrağa güvenilmemelidir. Her istekte yetki yeniden kontrol edilmelidir.
 
-**5. Mekanizma Ekonomisi (Economy of Mechanism):** Tasarım ne kadar basitse, açıklar o kadar az olur. Karmaşık sistemlerde açık bulunmaz, sadece açık patlar. Güvenlik tasarımında basitlik, karmaşıklıktan her zaman üstündür.
+**5. Mekanizma Ekonomisi (Economy of Mechanism):** Tasarım ne kadar basitse, açıklar o kadar az olur. Karmaşık sistemde açığı sen bulamazsın, saldırgan bulur. Güvenlik tasarımında basitlik, karmaşıklıktan her zaman üstündür.
 
 **6. Açık Tasarım (Open Design):** Güvenlik, sistemin gizli olmasına değil, doğru tasarlanmasına dayanmalıdır. "Güvenlik belirsizliğe dayanır" (security by obscurity) yaklaşımı çürümüştür. Açık kaynaklı şifreleme algoritmaları (AES, RSA) herkes tarafından bilinir ama yine de kırılamaz.
 
@@ -98,13 +98,13 @@ Güvenlik tasarımının sekiz klasik ilkesi (Saltzer-Schroeder, 1975) bugün h�
 
 <DoDont items={[
   { text: 'Her servise sadece gereken en düşük yetkiyi ver', type: 'do' },
-  { text: 'Güvenliği tasarım aşamasında planla, sonraya bırakma', type: 'do' },
+  { text: 'Güvenliği tasarım aşamasında planla', type: 'do' },
   { text: 'Hata durumunda sistemi en güvenli duruma düşür', type: 'do' },
   { text: 'Savunmayı birden fazla katmana yay', type: 'do' },
-  { text: 'Güvenlik belirsizliğine (obscurity) güven', type: 'dont' },
-  { text: 'Karmaşık mimariyi "daha güvenli" san', type: 'dont' },
-  { text: 'Güvenliği sadece test aşamasına bırak', type: 'dont' },
-  { text: 'Geliştiriciye güvenli kod eğitimi vermeden "güvenli yaz" de', type: 'dont' },
+  { text: 'Güvenlik belirsizliğine (obscurity) güvenme', type: 'dont' },
+  { text: 'Karmaşık mimariyi "daha güvenli" sanma', type: 'dont' },
+  { text: 'Güvenliği sadece test aşamasına bırakma', type: 'dont' },
+  { text: 'Geliştiriciye güvenli kod eğitimi vermeden "güvenli yaz" deme', type: 'dont' },
 ]} />
 
 ## <span class="heading-num">55.4</span> Kod İnceleme (Code Review) Kültürü
@@ -134,7 +134,7 @@ Güvenlik dünyasında ortak bir dil oluşturmak için standartlar geliştirilmi
 
 **CVE (Ortak Güvenlik Açığı Kaydı):** Bilinen, somut güvenlik açıklarının kaydıdır. Her açığa bir CVE-ID verilir (örneğin CVE-2021-44228 Log4Shell). "Hangi kütüphane, hangi sürümde hangi açığa sahip?" sorusunu cevaplar. NVD (Ulusal Güvenlik Açığı Veritabanı) üzerinden erişilir.
 
-**CVSS (Ortak Güvenlik Açığı Puanlama Sistemi):** Bir CVE'nin kritikliğini 0-10 arası puanlar. CVSS 9-10 kritik, 7-8.9 yüksek, 4-6.9 orta, 0-3.9 düşüktür. Önceliklendirme için kullanılır: "Önce hangi açığı kapatmalıyım?" sorusunu cevaplar.
+**CVSS (Ortak Güvenlik Açığı Puanlama Sistemi):** Bir CVE'nin kritikliğini 0-10 arası puanlar. CVSS 9-10 kritik, 7-8.9 yüksek, 4-6.9 orta, 0.1-3.9 düşüktür. Önceliklendirme için kullanılır: "Önce hangi açığı kapatmalıyım?" sorusunu cevaplar.
 
 **OWASP (Açık Dünya Geneli Uygulama Güvenliği Projesi):** Web uygulama güvenliği için en bilinen sivil topluluk kuruluşu. OWASP Top 10 (en kritik 10 web uygulama riski), OWASP ASVS (Uygulama Güvenliği Doğrulama Standardı) gibi kaynaklar yayınlar.
 
@@ -143,11 +143,11 @@ Güvenlik dünyasında ortak bir dil oluşturmak için standartlar geliştirilmi
 **CERT (Bilgisayar Acil Müdahale Ekibi):** Güvenlik olaylarına müdahale eden ve güvenlik duyuruları yayınlayan ekiplerdir. CERT/CC (Carnegie Mellon), US-CERT, TR-CERT gibi ulusal ve uluslararası CERT'ler vardır. Yeni açıkların duyurusu ve acil müdahale süreçlerini yönetirler.
 
 <Accordion question="CWE, CVE ve CVSS arasındaki ilişki nedir?" id="std-iliski">
-CWE zafiyet türünü tanımlar (örneğin CWE-89 SQL Injection). CVE, o türün somut bir örneğidir (örneğin CVE-2023-1234, Acme CMS 2.1'de SQL injection açığı). CVSS ise o CVE'nin kritikliğini puanlar (örneğin CVSS 9.8 kritik). Yani: CWE "ne tür hata?", CVE "hangi ürün, hangi sürümde?", CVSS "ne kadar acil?" sorularını cevaplar.
+CWE zafiyet türünü tanımlar (örneğin CWE-89 SQL Injection). CVE, o türün somut bir örneğidir (örneğin CVE-2023-34362, MOVEit Transfer'daki SQL injection açığı). CVSS ise o CVE'nin kritikliğini puanlar (örneğin CVSS 9.8 kritik). Yani: CWE "ne tür hata?", CVE "hangi ürün, hangi sürümde?", CVSS "ne kadar acil?" sorularını cevaplar.
 </Accordion>
 
 <Accordion question="SBOM nedir, neden önemli?" id="sbom">
-SBOM (Yazılım Bileşen Listesi), bir yazılımın kullandığı tüm bileşenlerin (kütüphaneler, sürümler, lisanslar) listesidir. Tıpkı bir yemek tarifindeki malzeme listesi gibi. Yeni bir CVE yayınlandığında SBOM'un varsa, "bu kütüphaneyi kullanıyor muyum?" sorusunu saniyeler içinde cevaplarsın. SBOM yoksa, tüm projeyi tarayıp manuel arama yapmak gerekir. 2024'ten beri ABD federal alımlarında SBOM zorunludur. [Güvenlik Testi ve DevSecOps](/guvenlik-testi-ve-devsecops/) bölümünde detaylıca inceleyeceğiz.
+SBOM (Yazılım Bileşen Listesi), bir yazılımın kullandığı tüm bileşenlerin (kütüphaneler, sürümler, lisanslar) listesidir. Tıpkı bir yemek tarifindeki malzeme listesi gibi. Yeni bir CVE yayınlandığında SBOM'un varsa, "bu kütüphaneyi kullanıyor muyum?" sorusunu saniyeler içinde cevaplarsın. SBOM yoksa, tüm projeyi tarayıp manuel arama yapmak gerekir. ABD'de federal kurumlar yazılım tedarikçisinden SBOM isteyebilir; Ocak 2026'dan beri bu karar kurumlara bırakılmıştır. [Güvenlik Testi ve DevSecOps](/guvenlik-testi-ve-devsecops/) bölümünde detaylıca inceleyeceğiz.
 </Accordion>
 
 <Accordion question="STRIDE ile OWASP Top 10 farkı nedir?" id="stride-owasp">
@@ -158,7 +158,7 @@ STRIDE bir tehdit modelleme çerçevesidir: "sisteme kim, nasıl saldırabilir?"
 Pazartesi sabahı bir e-posta geldi: "Log4j 2.14.1 sürümünde kritik açık (CVE-2021-44228, CVSS 10.0)." Ekipten biri panikle "tüm sistemleri kapatmalı mıyız?" diyor. Doğru yaklaşım: önce SBOM'a bak, hangi sistemlerin Log4j kullandığını tespit et. Sonra etkilenen sistemleri önceliklendir: İnternete açık olanlar önce. Yama uygula, test et, dağıt. Panik değil, süreç. CVSS 10.0 "kritik" demektir ama panik demek değildir. Sistematik önceliklendirme her zaman panikten hızlıdır.
 </Scenario>
 
-**Gerçek olay:** 2017'de Equifax, 147 milyon kişinin adını, adresini, sosyal güvenlik numarasını ve kredi kartı bilgisini sızdırdı. Sebep: Apache Struts çatısındaki (framework) CVE-2017-5638 açığı. Yama iki ay önce yayınlanmıştı ama uygulanmamıştı. Güvenli SDLC süreci olmayan bir ekip, "yama çıktı, uygulayalım" diye kimse sormadı. Sonuç: 1.4 milyar dolar ceza, CEO istifası, 147 milyon kişinin mahremiyeti çöptü. Tek bir yamanın uygulanmaması, şirketin sonu oldu.
+**Gerçek olay:** 2017'de Equifax, yaklaşık 147 milyon kişinin kişisel verisini sızdırdı. Sebep: Apache Struts çatısındaki (framework) CVE-2017-5638 açığı. Yama iki ay önce yayınlanmıştı ama uygulanmamıştı. Yamanın gerçekten uygulandığını kimse doğrulamadı. Sonuç: ABD kurumlarıyla en az 575 milyon dolarlık uzlaşma, CEO istifası ve milyonlarca kişinin mahremiyet kaybı. Hepsi, uygulanmayan tek bir yamayla başladı.
 
 <Checklist title="Güvenli Kodlama Temelleri Kontrol Listesi">
 <li>Güvenlik gereksinimleri proje başında toplandı</li>

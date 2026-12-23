@@ -44,7 +44,7 @@ Kullanılmayan yazılım ve servisleri güncellemek yerine silmek tercih edilmel
 - **Hareket halindeki veri (data in transit):** Ağ üzerinden iletilen veri (TLS/SSL)
 
 <Alert level="warning">
-Özel nitelikli kişisel veriler (sağlık, biyometrik vb.) şifrelenmeden saklanamaz. Bu bir tercih değil, yasal zorunluluktur.
+Özel nitelikli kişisel verileri (sağlık, biyometrik vb.) elektronik ortamda şifreleyerek sakla, anahtarları ayrı ve güvenli bir yerde tut. Bu bir tercih değil: Kurul'un 2018/10 sayılı kararı bunu yeterli önlemler arasında sayar.
 </Alert>
 
 ## <span class="heading-num">42.2</span> Erişim Kontrolü
@@ -119,18 +119,18 @@ Yedekleme, veri kaybına karşı son savunma hattıdır.
 - Yedekleri **ağ dışında tut** (sadece sistem yöneticisi erişebilmeli)
 - **Fidye yazılımına karşı:** Ransomware (fidye yazılımı) hem canlı veriyi hem ağda duran yedekleri şifreleyebilir. Yedeklerin ağ dışında (offline) olması, son savunma hattıdır
 - **Olay müdahale planı:** İhlal durumunda kim, ne yapacak? Zaman çizelgesi net olmalı
-- **İhlal bildirimi:** KVKK gereği ihlali en kısa sürede ilgilisine ve Kurula bildir
+- **İhlal bildirimi:** İhlali öğrendiğin andan itibaren en geç 72 saat içinde Kurula bildir. Etkilenen kişilere de makul olan en kısa sürede haber ver
 
 <DoDont items={[
   { text: 'Kişisel verileri hem bekleyen hem hareket halinde şifrele', type: 'do' },
   { text: 'Erişim loglarını merkezi topla ve düzenli incele', type: 'do' },
-  { text: 'Yedekleri düzenli test et, sadece alma', type: 'do' },
+  { text: 'Yedekleri düzenli test et, geri yüklemeyi dene', type: 'do' },
   { text: 'Servise gönderilen cihazdan diski sök ve kurumda tut', type: 'do' },
-  { text: 'Kullanılmayan yazılımı sil, sadece güncelleme yapma', type: 'do' },
-  { text: 'Antivirüs kurduysan güncellemeyi unut', type: 'dont' },
-  { text: 'Tüm personelle aynı admin parolasını paylaş', type: 'dont' },
-  { text: 'İhlal durumunda "belki geçer" diye bekleyip bildir', type: 'dont' },
-  { text: 'Yedekleri canlı ağda bırak, fidye yazılımı gelince yedeğin de gider', type: 'dont' },
+  { text: 'Kullanılmayan yazılımı sil', type: 'do' },
+  { text: 'Antivirüs güncellemelerini ihmal etme', type: 'dont' },
+  { text: 'Tüm personelle aynı admin parolasını paylaşma', type: 'dont' },
+  { text: 'İhlal bildirimini "belki geçer" diye geciktirme', type: 'dont' },
+  { text: 'Yedekleri canlı ağa bağlı bırakma', type: 'dont' },
 ]} />
 
 <Accordion question="DLP (Veri Kaybı Önleme) çözümü neden yeterli olmaz?" id="dlp-tek-basina">
@@ -138,7 +138,7 @@ DLP, kişisel verinin kurum dışına izinsiz çıkmasını engellemeye yarar am
 </Accordion>
 
 <Accordion question="Yama yönetimi (patch management) KVKK açısından neden kritik?" id="yama-yonetimi">
-Bilinen bir zafiyetin yaması çıktıktan sonra kapatılmaması, Kurul gözünde "gerekli teknik tedbirin alınmaması" sayılır. Equifax tarzı büyük ihlallerin çoğu aylar önce yaması çıkmış zafiyetlerin kapatılmamasından kaynaklandı. Kritiklik sırasına göre yama SLA'sı tanımla, uygulanmayı test et, doğrula. Yama yapılmadığı belgelendirilemezse, ihlal anında "elimizden gelmiyordu" savunması geçersizdir.
+Bilinen bir zafiyetin yaması çıktıktan sonra kapatılmaması, "gerekli teknik tedbirin alınmaması" olarak değerlendirilebilir. Equifax tarzı büyük ihlallerin çoğu aylar önce yaması çıkmış zafiyetlerin kapatılmamasından kaynaklandı. Kritiklik sırasına göre yama SLA'sı tanımla, uygulanmayı test et, doğrula. Yama yapılmadığı belgelendirilemezse, ihlal anında "elimizden gelmiyordu" savunması geçersizdir.
 </Accordion>
 
 ## İlgili Bölümler

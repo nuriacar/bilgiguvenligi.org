@@ -23,7 +23,7 @@ Klasik güvenlik: "Kapıdan giren artık aileden sayılır." İçeride dilediği
 
 Zero Trust: "Kapıdan giren bile her oda için tekrar kimliğini ispatlar. Ve sadece girmesi gereken odaya girer."
 
-Bu felsefe şu varsayımlara dayanır (NIST SP 800-800):
+Bu felsefe şu varsayımlara dayanır (NIST SP 800-207):
 
 1. **Ağ, güvenilir değildir:** İç ağ da dış ağ da tehlikeli olabilir. "Corporate network" kavramı silinir.
 2. **Her cihaz doğrulanır:** Şirket cihazı mı, kişisel cihaz mı? Güncel mi, enfekte mi? Her erişimde kontrol.
@@ -83,7 +83,7 @@ ABD Ulusal Standartlar ve Teknoloji Enstitüsü'nün Zero Trust standardı, 7 te
 
 Zero Trust bir proje değil, bir dönüşümdür. Aşamalı yapılır.
 
-**Aşama 1: Görünürlük** — Ne var? Kim hangi kaynağa erişiyor? Shadow IT, yetkisen erişimler, kullanılmayan hesaplar. En basit adım: log toplama ve analiz.
+**Aşama 1: Görünürlük** — Ne var? Kim hangi kaynağa erişiyor? Shadow IT, yetkisiz erişimler, kullanılmayan hesaplar. En basit adım: log toplama ve analiz.
 
 **Aşama 2: Kimlik merkezli** — SSO + MFA tüm uygulamalara. Parola yöneticisi. Hesap hayat döngüsü (joiner/mover/leaver).
 
@@ -120,21 +120,21 @@ ZTNA'nın VPN'e göre avantajları:
   { text: `**Mikro-segmentasyon ile ağ böl:** Saldırgan yayılamaz`, type: 'do' },
   { text: `**Policy'leri rol + bağlam bazlı yaz:** "Finans ekibi + şirket cihazı + mesai içinde + Türkiye IP"`, type: 'do' },
   { text: `**Log ve telemetri topla:** Her erişim, her cihaz kontrolü, her anomali`, type: 'do' },
-  { text: `**VPN'i tek seferde kaldırma:** Aşamalı geçiş yap, bazı uygulamaları önce ZTNA'ya al`, type: 'dont' },
-  { text: `**Sadece parolaya güven:** Zero Trust + parola-only çelişkidir`, type: 'dont' },
-  { text: `**"Şirket cihazı güvenli" varsayımı:** Enfekte şirketçi cihazı da izole et`, type: 'dont' },
+  { text: `**VPN'i tek seferde kaldırma:** Hazır olmayan uygulamalar ve ekipler erişimsiz kalır`, type: 'dont' },
+  { text: `**Sadece parolaya güvenme:** Zero Trust + parola-only çelişkidir`, type: 'dont' },
+  { text: `**"Şirket cihazı güvenli" diye varsayma:** Şirket cihazı da enfekte olabilir`, type: 'dont' },
   { text: `**Policy'leri karmaşıklaştırma:** Yönetilemez policy yığını, denetlenemez`, type: 'dont' },
   { text: `**Eski cihazları unutma:** ICS/IoT/medikal cihazlar da Zero Trust kapsamında`, type: 'dont' }
 ]} />
 
 ## <span class="heading-num">52.6</span> Zero Trust ve KVKK / ISO 27001
 
-Zero Trust, KVKK Madde 12 "teknik tedbirler" ve ISO 27001 Annex A erişim kontrolü için doğrudan faydalı:
+Zero Trust, KVKK Madde 12 "teknik tedbirler" ve ISO 27001:2022 Ek A (Annex A) kontrolleri için doğrudan faydalı:
 
-- **En az ayrıcalık** (Annex A.9) — Zero Trust temel ilkesi
-- **Erişim kayıtları** (Annex A.12.4) — ZTNA zengin log sağlar
-- **Şifreleme** (Annex A.10) — Zero Trust mTLS ile iç trafiği şifreler
-- **Ağ segmentasyonu** (Annex A.13.1) — Mikro-segmentasyon ile sağlanır
+- **En az ayrıcalık** (A.5.15, A.5.18, A.8.2) — Zero Trust temel ilkesi
+- **Erişim kayıtları** (A.8.15) — ZTNA zengin log sağlar
+- **Şifreleme** (A.8.24) — Zero Trust mTLS ile iç trafiği şifreler
+- **Ağ segmentasyonu** (A.8.22) — Mikro-segmentasyon ile sağlanır
 
 KVKK ihlal bildirimlerinde "Zero Trust mimarisi nedeniyle ihlalin etki alanı sınırlı kaldı" argümanı, hem regülatör hem müşteri gözünde güçlü bir savunma.
 
@@ -143,19 +143,19 @@ KVKK ihlal bildirimlerinde "Zero Trust mimarisi nedeniyle ihlalin etki alanı s�
 <li>Cihaz health check olmadan erişim yok (MDM/EDR)</li>
 <li>Mikro-segmentasyon en az kritik 3 segmentte uygulandı</li>
 <li>ZTNA ile en az 1 uygulama VPN dışına çıkarıldı</li>
-<li>Erişim logları SIEM</li>
+<li>Erişim logları SIEM'de toplanıyor, anomali uyarıları açık</li>
 <li>Servisler arası mTLS/SPIRE pilotu var</li>
-<li>Policy</li>
+<li>Policy'ler rol + cihaz + lokasyon + zaman bazlı</li>
 <li>Aylık erişim review süreci var</li>
-<li>Hâlâ </li>
-<li>Tüm çalışanlara VPN ile tam ağ erişimi</li>
+<li>"İç ağ güvenli" varsayımına dayanan politika kalmadı</li>
+<li>VPN ile tam ağ erişimi kaldırıldı veya küçük, segmente bir alanla sınırlandı</li>
 </Checklist>
 
-**Gerçek olay:** Google, 2009 Operation Aurora saldırısından sonra "BeyondCorp" projesini başlattı. Aurora, Çinli saldırganların Google ağına sızmış, kaynak kodu ve e-postalarına erişmişti. Klasik "iç ağ güvenli" yaklaşımı çöktü. Google, 7 yıllık bir dönüşümle tüm şirket ağında Zero Trust uyguladı: VPN'i kaldırdı, her erişimi kimlik + cihaz bazlı doğruladı. Sonuç: 2017'de bile benzer Aurora seviyesinde saldırılar denendi, hepsi engellendi. BeyondCorp, sektördeki en başarılı Zero Trust referansı oldu.
+**Gerçek olay:** Google, 2009'daki Operation Aurora saldırısından sonra "BeyondCorp" girişimini başlattı. Aurora'da Çin bağlantılı olduğu değerlendirilen saldırganlar Google'ın ve en az 20 başka kuruluşun ağını hedef aldı, fikri mülkiyet çaldı. Klasik "iç ağ güvenli" yaklaşımı çöktü. Google, çalışanların ve cihazların iç uygulamalara erişimini baştan tasarladı. Hedef şuydu: her çalışan, güvenilmeyen bir ağdan bile VPN istemcisi kullanmadan çalışabilsin; erişimi ağın yeri değil, kimlik ve cihaz belirlesin. BeyondCorp, Zero Trust'ın en bilinen örneklerinden biri oldu.
 
 **Benzetme:** Klasik güvenlik bir "kale" gibidir: yüksek duvarlar (firewall), kalın kapı (VPN). İçeri giren artık güvenli. Ama bir casus kaleye girerse, mutfakta, hazinede, kralın odasında serbest dolaşır.
 
-Zero Trust bir "otel" gibidir: lobi herkese açık ama oda anahtarı herkese farklı. Misafir sadece kendi odasına girer. Temizlikçi sadece temizlik saatlerinde, sadece ortak alanlara. Otel müdürü kasaya girer ama misafir odalarına değil. Her kapıda kart okutursun, her erişim loglanır. Casus bir odayı girse, sadece o odaya erişir; diğer odalara geçemez.
+Zero Trust bir "otel" gibidir: lobi herkese açık ama oda anahtarı herkese farklı. Misafir sadece kendi odasına girer. Temizlikçi sadece temizlik saatlerinde, sadece ortak alanlara. Otel müdürü kasaya girer ama misafir odalarına değil. Her kapıda kart okutursun, her erişim loglanır. Casus bir odaya girse, sadece o odaya erişir; diğer odalara geçemez.
 
 ## İlgili Bölümler
 
@@ -171,7 +171,7 @@ Tam Zero Trust olgunluğu tipik olarak 3-5 yıl alır. Genelde yol haritası: Y�
 </Accordion>
 
 <Accordion question="Zero Trust bütçesi çok yüksek, nereden başlayalım?" id="zt-budget">
-En yüksek etki/düşük maliyet adımları: (1) SSO+MFA tüm admin hesaplarına (ücretsiz/ucuz — Okta, Azure AD free tier). (2) Lokasyon bazlı policy (IP allowlist). (3) Erişim logu toplama (SIEM açık kaynak: Wazuh). (4) Cihaz envanteri + MDM (Microsoft Intune düşük maliyetli). (5) Bulut ZTNA: Cloudflare Access ilk 50 kullanıcı ücretsen. İlk yıl bu temel atılır; sonraki yıllarda investment derinleşir.
+En yüksek etki/düşük maliyet adımları: (1) SSO+MFA tüm admin hesaplarına (birçok kimlik sağlayıcının ücretsiz veya düşük maliyetli başlangıç planı var). (2) Lokasyon bazlı policy (IP allowlist). (3) Erişim logu toplama (SIEM açık kaynak: Wazuh). (4) Cihaz envanteri + MDM (Microsoft Intune düşük maliyetli). (5) Bulut ZTNA: Cloudflare Access küçük ekipler için ücretsiz plan sunuyor (güncel sınırı kontrol et). İlk yıl bu temel atılır; sonraki yıllarda yatırım derinleşir.
 </Accordion>
 
 <Accordion question="VPN'i tamamen kaldırmalı mıyız?" id="zt-vpn">

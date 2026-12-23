@@ -1,5 +1,6 @@
 ---
 import Base from '../layouts/Base.astro';
+import ChapterNav from '../components/ChapterNav.astro';
 import { chapters } from '../data/chapters';
 
 const cards = [
@@ -46,8 +47,8 @@ const cards = [
       'Aciliyet baskısı yaratan mesajlara şüpheyle yaklaş',
       'İki adımlı doğrulama (2FA) aktif et',
       'Hassas belgeleri çöpe atmadan önce yok et',
-      'Parolanı kimseyle paylaşma, teknik destek bile istememeli',
-      'USB bellek bulunca bilgisayarına takma',
+      'Parolanı yalnızca kendin bil, teknik destek bile isteyemez',
+      'Bulduğun USB belleği bilgi işlem sorumlusuna teslim et',
     ],
     dont: [
       'Mesajla gelen linke doğrudan tıklama',
@@ -70,7 +71,7 @@ const cards = [
     dont: [
       'Yüz yüze görüşmediğin kişiye para gönderme',
       'Kişisel bilgilerini (adres, TC kimlik) tanımadığın kişiyle paylaşma',
-      'Kargo/fatura SMS\'lerindeki linklere tıklama, önce resmi siteyi kontrol et',
+      'Kargo/fatura SMS\'lerindeki linklere tıklama',
       'İş tekliflerinde eğitim ücreti veya depozito isteyenlere güvenme',
     ],
   },
@@ -84,7 +85,7 @@ const cards = [
       'SIM kartına PIN koy',
     ],
     dont: [
-      '1234, doğum tarihi, telefon numarası parola olmaz',
+      '1234, doğum tarihi veya telefon numarasını parola yapma',
       'Halka açık USB ile şarj olma',
       "Bilinmeyen USB'yi bilgisayara bağlama",
       'Bluetooth "Herkes" modunda bırakma',
@@ -120,10 +121,10 @@ const cards = [
     ],
   },
   {
-    slug: '/İnternet-tarayici-guvenligi',
+    slug: '/internet-tarayici-guvenligi',
     do: [
       'Güncel bir tarayıcı kullan (Firefox, Brave)',
-      'Adres çubuğunda kilit simgesini kontrol et',
+      'Adres çubuğundaki site adını harf harf kontrol et',
       'Eklenti sayısını 5 ile sınırla, güvenilir kaynaklardan yükle',
       'Reklam engelleyici kullan (uBlock Origin)',
       'Üçüncü taraf çerezlerini engelle',
@@ -132,13 +133,13 @@ const cards = [
       'Bilinmeyen eklentiler yükleme',
       'Tüm çerezlere izin verme',
       '"Güvenli değil" uyarısı alınca devam etme',
-      'Tarayıcıda parola kaydetme (parola yöneticisi kullan)',
+      'Tarayıcıda parola kaydetme',
     ],
   },
   {
     slug: '/mesajlasma',
     do: [
-      "WhatsApp Web'i açık bırakıp kalkma",
+      'Bilgisayardan kalkarken WhatsApp Web oturumunu kapat',
       'Grup davetlerini "Yalnızca rehberimdekiler" yap',
       'Signal kullan (en güvenli)',
       'Ekran gizlilik filmi tak',
@@ -225,6 +226,22 @@ const cards = [
     ],
   },
   {
+    slug: '/yapay-zeka-tehditleri',
+    do: [
+      'Ailenle bir "güvenli kelime" belirle, acil para talebinde sor',
+      'Telefonla para talebinde farklı numaradan geri ara',
+      'Kişiselleştirilmiş e-postalarda göndereni farklı kanaldan doğrula',
+      'Kurumda hangi verilerin yapay zekaya verilebileceğini yazılı kurala bağla',
+    ],
+    dont: [
+      'Sesini tanıdın diye telefondaki para talebine hemen uyma',
+      'ChatGPT, Claude, Gemini gibi araçlara şirket kodu, parola veya müşteri verisi yapıştırma',
+      'İyi yazılmış diye bir mesajı gerçek sayma',
+      'Ses veya video "kanıtını" doğrulamadan gerçek kabul etme',
+      'Sana özel iş teklifi görünümlü spam\'leri doğrulamadan yanıtlama',
+    ],
+  },
+  {
     slug: '/haftalik-kontrol',
     do: [
       'Hedef haftada bir kontrol, en az ayda bir',
@@ -235,7 +252,7 @@ const cards = [
     ],
     dont: [
       'Kontrolü bir hafta atlayıp sonraya bırakma',
-      'Sadece bir şeyden şüphelendiğinde kontrol yapma',
+      'Kontrol için bir şeyden şüphelenmeyi bekleme',
       'Kontrol listesini hızlıca göz atıp detayları atlama',
       'Şüpheli bir uygulama veya giriş bulunca görmezden gelme',
     ],
@@ -276,19 +293,19 @@ const cards = [
       'Yedekleri şifreli tut (parola veya şifreleme ile)',
     ],
     dont: [
-      'Sadece telefonda tutma - her an kaybolabilir',
-      'Yedeklemeyi "bir gün" erteleme',
+      'Verilerini yalnızca telefonda tutma',
+      'Yedeklemeyi "bir gün yaparım" diye erteleme',
     ],
   },
   {
     slug: '/guvenli-silme',
     do: [
-      'Hesaptan çıkış yap, sonra fabrika ayarlarına döndür',
+      'Yedekle, hesaptan çıkış yap, sonra fabrika ayarlarına döndür',
       'İkinci ele satmadan önce mutlaka sıfırla',
     ],
     dont: [
-      'Hesaptan çıkmadan sadece dosyaları silme',
-      'Find My iPhone / Google hesabını açık bırakma',
+      'Yalnızca dosyaları silmekle yetinme',
+      'iPhone\'umu Bul özelliğini veya Google hesabını açık bırakma',
     ],
   },
   {
@@ -297,13 +314,13 @@ const cards = [
       'Seyahate temiz cihazla çık',
       'Sanal özel ağ (VPN) kullan',
       'Büyükelçilik numaralarını önceden kaydet',
-      'Sınırda biyometrikle açılan cihaz verme',
+      'Yanındaki cihazı parola ile açılacak şekilde ayarla',
     ],
     dont: [
       'Otel kasasında değerli cihaz bırakma',
       'Kablosuz ağa VPN olmadan bağlanma',
       'Asıl telefonu seyahate götürme',
-      'Sınırda cihaza el konulduğunda itiraz etme',
+      'Cihazına el konulursa tutanak veya makbuz istemeden ayrılma',
     ],
   },
   {
@@ -311,13 +328,14 @@ const cards = [
     do: [
       'Cihazı uzaktan kilitle ("Cihazımı Bul")',
       'SIM kartı derhal askıya aldır',
+      'Bankanı ara, mobil bankacılığı geçici olarak kapattır',
       'Tüm hesaplardan çıkış yap',
       'E-posta ve banka parolalarını değiştir',
-      'Polise kayıp/çalıntı tutanağı bildir',
+      'Polise bildir, IMEI numarasını e-Devlet üzerinden kapattır',
     ],
     dont: [
-      'Panik yaparak telefonu aramaya devam etme',
-      'Yedekleme yapmaya çalışma (veriler sızdırılıyor olabilir)',
+      'Telefonu aramakla vakit kaybetme',
+      'Çalınan iPhone\'u hesabından kaldırma',
       'SIM kartı askıya aldırmayı geciktirme',
     ],
   },
@@ -325,9 +343,11 @@ const cards = [
     slug: '/tehdit-santaj',
     do: [
       'Şüpheli mesajı ekran görüntüsü ile güvenlik sorumlusuna ilet',
-      'Link tıklamadan önce kaynağı doğrulat',
+      'Linke tıklamadan önce kaynağı doğrulat',
+      'Tehdit alırsan önce kanıtı kaydet, sonra engelle ve bildir',
     ],
     dont: [
+      'Şantajcıya ödeme yapma, boyun eğme',
       'Güvenlik sorumlusundan onay almadan linke dokunma',
       '"Sayın Başkan" diye başlayan mesajlardaki linklere güvenme',
       'Parti genel merkezinden geldiğini iddia eden mesajlardaki linklere tıklama',
@@ -337,6 +357,7 @@ const cards = [
     slug: '/santaj-ve-kriz',
     do: [
       'Kanıtları derhal kaydet: ekran görüntüsü, mesaj kayıtları, IP bilgileri',
+      'Kanıtı kaydettikten sonra iletişimi kes, bildir ve engelle',
       'Avukata ve savcılığa başvur',
       'Materyalin gerçek olup olmadığını uzmana doğrulat',
       'Hesap güvenliğini gözden geçir, kök nedeni bul ve kapat',
@@ -346,8 +367,8 @@ const cards = [
       'Paniğe kapılıp ödeme yapma',
       'Şantajcıyla pazarlık yapma veya tehdit etme',
       'Kanıt olan mesajları silme',
-      'Tek başına açıklama yapma (avukat onayı olmadan)',
-      'Olayı görmezden gelip hiçbir adım atmama',
+      'Avukatına danışmadan açıklama yapma',
+      'Olayı görmezden gelme',
     ],
   },
   {
@@ -359,7 +380,7 @@ const cards = [
       'Şüpheli bağlantılara tıklamadan önce düşün',
     ],
     dont: [
-      'Ücretsiz antivirüs programları yükleme (şişmeye gerek yok)',
+      'Gereksiz ücretsiz antivirüs programları yükleme',
       'Bilinmeyen kaynaktan uygulama indirme',
       'Masada bulduğun USB belleği bilgisayarına takma',
       'Fidye yazılımında ödeme yapma',
@@ -368,16 +389,16 @@ const cards = [
   {
     slug: '/casus-yazilim',
     do: [
-      'Şüpheli uygulamaların ekran görüntüsünü al ve yedekle',
-      'Pil ve veri kullanım kayıtlarını başka cihaza aktar',
+      'Şüpheli uygulama listesini başka bir cihazla fotoğrafla',
+      'Temiz bir cihazdan uzmana ulaş, kapatma ve yedek kararını onunla ver',
       'E-posta ve banka parolalarını güvenilir başka cihazdan değiştir',
-      'İki adımlı doğrulamayı açık olduğundan emin ol',
+      'İki adımlı doğrulamanın açık olduğundan emin ol',
     ],
     dont: [
-      'Fabrika ayarlarına hemen dönüp kanıtları yok etme',
-      'Telefondan şüpheli bir şey fark ettiğinde hemen parola değiştirme',
-      'Casus yazılım temizleyici uygulamalara güvenerek yükleme',
-      'Şüphelendiğini telefonda yazışarak veya konuşarak ifade etme',
+      'Uygulama silme, güncelleme yapma, fabrika ayarlarına dönme: kanıt kaybolur',
+      'Parolalarını şüpheli telefondan değiştirme',
+      '"Casus yazılım temizleyici" uygulamalara güvenip yükleme',
+      'Şüpheni o telefondan yazma, o telefonun yanında konuşma',
     ],
   },
   {
@@ -386,6 +407,7 @@ const cards = [
       'Telefonu arada sırada kapat-aç (şüphelenmesen bile)',
       'iPhone Kilit Modu aç (yüksek risk)',
       'Haftalık kontrol yap',
+      'Ciddi bir şüphen varsa kapatmadan önce uzmana sor',
     ],
     dont: [
       "Bilinmeyen .apk dosyası indirme",
@@ -396,22 +418,22 @@ const cards = [
   {
     slug: '/hesap-calma',
     do: [
-      'Panik yapma, hızlı hareket et',
+      'Sakin kal, hızlı hareket et',
       'Hesaba girmeyi dene, parola değiştir',
-      'Erişemiyorsan: parolamı unuttum',
-      'Tüm cihazlardan çıkış yap',
+      'Erişemiyorsan platformun resmî kurtarma akışını kullan',
+      'Tüm cihazlardan çıkış yap, iki adımlı doğrulamayı aç',
     ],
     dont: [
-      'Vakit kaybetme - her saniye önemli',
+      'Harekete geçmeyi erteleme',
       'Aynı parolayı tekrar kullanma',
-      'Kurtarma seçeneklerini kontrol etmeden bırakma',
+      'Saldırganın paylaşımlarını ekran görüntüsü almadan silme',
     ],
   },
   {
     slug: '/cift-telefon',
     do: [
       'İş ve özel hayat için iki ayrı telefon kullan',
-      'Özel telefonu her zaman yanında tut',
+      'Özel telefonu her zaman kendi kontrolünde tut',
       'İş telefonunu danışmanlarla paylaş',
     ],
     dont: [
@@ -428,9 +450,9 @@ const cards = [
       'Personel ayrılınca yetkileri tek tıkla geri al',
     ],
     dont: [
-      'Yakın çalışma ekibi parolasını siyasetçinin hesabına verme',
-      'Danışmanlara sosyal medya parolasını paylaşma',
-      'Ayrılan personelin yetkilerini kaldırmayı unutma',
+      'Siyasetçinin hesap parolasını yakın çalışma ekibine verme',
+      'Sosyal medya parolasını danışmanlarla paylaşma',
+      'Ayrılan personelin yetkilerini açık bırakma',
     ],
   },
   {
@@ -438,11 +460,11 @@ const cards = [
     do: [
       'Delilleri derhal kaydet: ekran görüntüsü, mesaj kayıtları, IP bilgileri',
       'Savcılığa suç duyurusunda bulun, geciktirme',
-      'KVKK başvuru hakkını kullan: verilerini taşı, sil veya düzelt talep et',
+      'KVKK başvuru hakkını kullan: verilerinin silinmesini veya düzeltilmesini iste',
       'Dijital kanıtları yedekle: bulut ve fiziksel kopya',
     ],
     dont: [
-      'Olayı görmezden gelip hiçbir adım atmama',
+      'Olayı görmezden gelme',
       'Kanıt olan mesajları, e-postaları veya dosyaları silme',
       'Sosyal medyadan açıkça suçlama yapma (hukuki süreç zarar görebilir)',
       'Şüpheliyle doğrudan iletişime geçme veya tehdit etme',
@@ -453,13 +475,13 @@ const cards = [
     do: [
       'Google Etkin Olmayan Hesap Yöneticisi\'ni şimdi ayarla',
       'Apple Legacy Contact (Miras Bağlantısı) ekle',
-      'Şifre yöneticisinde acil durum erişimi kur',
+      'Parola yöneticisinde acil durum erişimi kur',
       'Dijital varlık envanteri çıkar, yılda bir güncelle',
       'Güvendiğin birine envanterin yerini söyle (içeriğini değil)',
     ],
     dont: [
-      'Şifrelerini kâğıda yazıp çekmeceye koyma',
-      'Hiçbir şey yapmayıp ailen halleder sanma',
+      'Parolalarını kâğıda yazıp çekmeceye koyma',
+      'Hazırlığı "ailem halleder" diyerek erteleme',
       'Kripto para cüzdan anahtarlarını yalnızca kafanda taşıma',
     ],
   },
@@ -498,13 +520,13 @@ const cards = [
     slug: '/siber-zorbalik-ve-dijital-siddet',
     do: [
       'Ekran görüntüsü al, kanıt topla',
-      'Saldırganı engelle ve platforma bildir',
+      'Kanıtı kaydettikten sonra saldırganı engelle ve platforma bildir',
       'Güvenilir birine anlat, yalnız kalma',
       'Hukuki yardım al (savcılığa başvur)',
     ],
     dont: [
       'Saldırgana cevap verme, bu onu güçlendirir',
-      'Kanıtları silme, sakla',
+      'Kanıtları silme',
       'Utandığın için sessiz kalma',
     ],
   },
@@ -531,7 +553,7 @@ const cards = [
       'Sadece başlığı değil haberin tamamını oku',
     ],
     dont: [
-      'Duygusal tepki veren haberi hemen paylaşma',
+      'Duygusal tepki uyandıran haberi hemen paylaşma',
       '"Herkes paylaşıyor" diyerek düşünmeden katılma',
       'Sahte gazete logosu taşıyan habere güvenme',
       'Doğrulanmamış "son dakika" iddialarını iletme',
@@ -542,8 +564,7 @@ const cards = [
     do: [
       'Şüpheli hesapları not et ve ekran görüntüsü al',
       'Koordineli sahte hesap ağı olarak toplu bildirim yap',
-      'YSK ve BTK\'ya resmi şikayette bulun',
-      'Botların içeriğini retweet veya beğeni ile amplifiye etme',
+      'Seçim kuruluna itiraz et, suç varsa savcılığa başvur',
     ],
     dont: [
       'Botların paylaştığı içeriği "retweet" veya "beğeni" ile yayma',
@@ -579,7 +600,7 @@ const cards = [
       '"Acil" diye telaşlandıran aramaya hemen inanma',
       'Tek kanaldan gelen bilgiye güvenme',
       'Ses veya video kalitesi iyi diye hemen gerçek sayma',
-      'Kritik videoyu yalanlamadan sessiz kalma',
+      'Hakkında sahte video yayılırken sessiz kalma',
     ],
   },
   {
@@ -592,10 +613,10 @@ const cards = [
       'Gereksiz veriyi güvenli şekilde imha et (veri minimizasyonu)',
     ],
     dont: [
-      'Gereksiz veriyi "bir gün lazım olur" diye saklamaya devam et',
-      '"İzin verilmedikçe her şey yasak" yerine serbest bırak',
-      'VERBİS bildirimini unut veya ertele',
-      'İşten ayrılan personelin veri erişimini kapatmayı unut',
+      'Gereksiz veriyi "bir gün lazım olur" diye saklama',
+      'Verilere erişimi herkese açık bırakma',
+      'VERBİS bildirimini erteleme',
+      'İşten ayrılan personelin veri erişimini açık bırakma',
     ],
   },
   {
@@ -603,32 +624,15 @@ const cards = [
     do: [
       'Kişisel verileri hem bekleyen hem hareket halinde şifrele',
       'Erişim loglarını merkezi topla (SIEM) ve düzenli incele',
-      'Yedekleri düzenli test et, sadece alma',
+      'Yedekleri düzenli al ve düzenli test et',
       'Çok faktörlü doğrulama (MFA) tüm kritik hesaplarda açık olsun',
-      'İhlal durumunda en kısa sürede KVKK Kurulu\'na ve ilgilisine bildir',
+      'İhlali en geç 72 saatte KVKK Kurulu\'na, en kısa sürede ilgili kişilere bildir',
     ],
     dont: [
-      'Antivirüs kurduysan güncellemeyi unut',
-      'Tüm personelle aynı admin parolasını paylaş',
-      'Özel nitelikli verileri şifrelemeden sakla',
-      'İhlal durumunda "belki geçer" diye bekleyip bildir',
-    ],
-  },
-  {
-    slug: '/yapay-zeka-tehditleri',
-    do: [
-      'Ailenle bir "güvenli kelime" belirle, acil para talebinde sor',
-      'Telefonla para talebinde farklı numaradan geri ara',
-      'ChatGPT/Claude/Gemini\'a şirket kodu, parola, müşteri verisi gönderme',
-      'Kişiselleştirilmiş e-postalarda göndereni farklı kanaldan doğrula',
-      'AI ile üretilmiş ses/video "kanıtlarını" yüzeye aldatıcı olarak gerçek kabul etme',
-      'Kurumsal: hangi verilerin AI\'a verilebileceği yazılı poliçe',
-    ],
-    dont: [
-      'Sesinden tanıdığını düşünerek telefonda para talebine hemen uy',
-      'Şirket kodunu AI özet araçlarına yapıştır',
-      '"Bu çok iyi yazılmış, gerçek olmalı" diye düşün (AI mükemmel yazıyor)',
-      'Sana özel iş teklifi görünümlü spam\'leri doğrulamadan yanıtlama',
+      'Antivirüs kurdum diye güncellemeleri aksatma',
+      'Aynı yönetici parolasını tüm personelle paylaşma',
+      'Özel nitelikli verileri şifrelemeden saklama',
+      'İhlal bildirimini "belki geçer" diye geciktirme',
     ],
   },
 ];
@@ -637,7 +641,7 @@ const chapterMap = new Map(chapters.map(c => [c.slug, c.title]));
 ---
 
 <Base title="Kontrol Kartları" description="Yazdırılabilir kontrol kartları - her bölümün kritik yap/yapma kuralları" image="/img/hero/kontrol-kartlari.webp">
-  <img class="hero-img i-hero-img" src="/img/hero/kontrol-kartlari.webp" alt="Kontrol Kartları" width="2912" height="1440" />
+  <img class="hero-img i-hero-img" src="/img/hero/kontrol-kartlari.webp" alt="Kontrol Kartları" width="1024" height="1024" />
   <h1 class="i-page-title-alt2">Kontrol Kartları</h1>
   <p class="i-subtitle-dim">Her bölümün en kritik yap / yapma kurallarını tek kart boyutunda özetleyen yazdırılabilir şablonlar.</p>
 
@@ -676,10 +680,10 @@ const chapterMap = new Map(chapters.map(c => [c.slug, c.title]));
     <div class="i-callout">
       <h2 class="i-h2-bright">Baskı ve Kullanım</h2>
       <ul class="i-info-list">
-        <li>Her kart A4 boyutunda (210 x 297 mm) yazdırılabilir</li>
+        <li>A4 kağıda, sayfa başına iki kart basılır</li>
         <li>Çift yüzlü renkli baskı önerilir (yeşil: yap, kırmızı: yapma)</li>
         <li>Seçim ofislerinde ve eğitimlerde dağıtmak için idealdir</li>
-        <li>Laminate ederek dayanıklı hale getirebilirsin</li>
+        <li>Laminasyonla dayanıklı hale getirebilirsin</li>
         <li>Duvar panosunda görünür yerde asılı tut</li>
       </ul>
     </div>
@@ -693,4 +697,5 @@ const chapterMap = new Map(chapters.map(c => [c.slug, c.title]));
     </div>
 
   </div>
+  <ChapterNav />
 </Base>

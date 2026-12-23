@@ -14,7 +14,7 @@ import Scenario from '../components/Scenario.astro';
 import Accordion from '../components/Accordion.astro';
 
 
-2019'da USPS (ABD Posta Servisi), 60 milyon kullanıcının adresini sızdırdı. Sebep: bir API uç noktası, kimlik doğrulama gerektirmiyordu ve "user_id" parametresi değiştirilerek başka kullanıcıların verisi okunabiliyordu. Klasik IDOR (Güvenli Olmayan Doğrudan Nesne Referansı) açığı. Saldırgan, 1'den 60 milyona kadar ID'leri sırayla taradı.
+2018'de USPS'nin (ABD Posta Servisi) bir API'sinde yaklaşık 60 milyon kullanıcının hesap bilgilerini açıkta bırakan bir hata ortaya çıktı. Sebep: siteye giriş yapmış herhangi bir kullanıcı, başka kullanıcıların hesap bilgilerini sorgulayabiliyordu. API "giriş yapmış mı?" diye soruyor, "bu veriye yetkisi var mı?" diye sormuyordu. Bu, IDOR (Güvenli Olmayan Doğrudan Nesne Referansı) ailesinden klasik bir yetkilendirme hatasıdır.
 
 Kimlik doğrulama (authentication) "kimsin?" sorusunu sorar. Erişim kontrolü (authorization) "bunu yapmana izin var mı?" sorusunu sorar. Bir kullanıcı giriş yapmış olabilir ama her şeye erişemez. Sıradan bir kullanıcı admin panelini göremez. Bir departman çalışanı başka departmanın verisini okuyamaz. Bu sınırı çizen, erişim kontrolüdür.
 
@@ -169,7 +169,7 @@ from pathlib import Path
 @app.route('/download/<filename>')
 def download_file(filename):
     # 1. Guvenli dosya adi kontrolu: sadece harf, rakam, nokta, tire
-    if not re.match(r'^[a-zA-Z0-9._-]+$', filename):
+    if not re.fullmatch(r'[a-zA-Z0-9._-]+', filename):
         return {"error": "Gecersiz dosya adi"}, 400
     
     # 2. Mutlak yolu coz ve sinirlar icinde oldugundan emin ol
@@ -177,23 +177,24 @@ def download_file(filename):
     filepath = (base_dir / filename).resolve()
     
     # 3. Cozulmus yol, taban dizin icinde mi?
-    if not str(filepath).startswith(str(base_dir)):
+    # startswith KULLANMA: "/app/uploads_private" de "/app/uploads" ile baslar
+    if not filepath.is_relative_to(base_dir):
         return {"error": "Yetkisiz erisim"}, 403
     
-    if not filepath.exists():
+    if not filepath.is_file():
         return {"error": "Dosya bulunamadi"}, 404
     
-    return filepath.read_text()
+    return send_file(filepath, as_attachment=True)  # from flask import send_file
 ```
 
 **Üç katmanlı savunma:**
 1. Whitelist input validation (sadece güvenli karakterler)
 2. `Path.resolve()` ile `..` simgelerini çöz
-3. Çözülmüş yol taban dizin içinde mi, kontrol et
+3. Çözülmüş yol taban dizin içinde mi, `is_relative_to()` ile kontrol et (Python 3.9+)
 
 ## <span class="heading-num">58.4</span> CORS Güvenliği
 
-CORS (Cross-Origin Resource Sharing), bir tarayıcının başka bir alan adından API'ye istek göndermesine izin veren mekanizmadır. Varsayılan olarak tarayıcı, "same-origin policy" uygular: `app.com` sitesi sadece `app.com` API'sine istek gönderebilir. `evil.com` sitesi `app.com` API'sine istek gönderemez.
+CORS (Cross-Origin Resource Sharing), bir tarayıcının başka bir alan adından API'ye istek göndermesine izin veren mekanizmadır. Varsayılan olarak tarayıcı, "same-origin policy" uygular: `app.com` sitesi sadece `app.com` API'sinin yanıtlarını okuyabilir. `evil.com` sitesindeki JavaScript, `app.com` API'sinin yanıtını okuyamaz. Dikkat: basit istekler (örneğin form POST) yine de sunucuya ulaşır, bu yüzden CORS CSRF koruması değildir.
 
 CORS bu kuralı gevşetir. Ama yanlış yapılandırılırsa, her site API'ye erişebilir.
 
@@ -296,12 +297,12 @@ def get_data():
 <DoDont items={[
   { text: 'Her kaynağa erişimde yetki kontrolü yap', type: 'do' },
   { text: 'ID yerine UUID kullan', type: 'do' },
-  { text: 'Path traversal için resolve() + startswith kontrolü yap', type: 'do' },
+  { text: 'Path traversal için resolve() + is_relative_to() kontrolü yap', type: 'do' },
   { text: "CORS'ta sadece güvenilir origin'lere izin ver", type: 'do' },
   { text: 'Hassas endpointlerde sıkı rate limiting uygula', type: 'do' },
-  { text: "Authentication'ı yaptım diye authorization'ı atla", type: 'dont' },
-  { text: 'Access-Control-Allow-Origin: * + credentials: true kullan', type: 'dont' },
-  { text: 'Kullanıcı girdisini doğrudan dosya yolunda kullan', type: 'dont' },
+  { text: "Authentication'ı yaptım diye authorization'ı atlama", type: 'dont' },
+  { text: 'Access-Control-Allow-Origin: * ile credentials: true birlikte kullanma', type: 'dont' },
+  { text: 'Kullanıcı girdisini doğrudan dosya yolunda kullanma', type: 'dont' },
 ]} />
 
 <Accordion question="RBAC ve ABAC'ı birlikte kullanabilir miyim?" id="rbac-abac-mix">
@@ -323,11 +324,11 @@ Bir fintech uygulamasında kullanıcılar kendi hesap hareketlerini görebiliyor
 <li>Dosya yollarında path traversal koruması var</li>
 <li>CORS sadece güvenilir origin'lere açık</li>
 <li>Rate limiting: global + kullanıcı + hassas endpoint</li>
-<li>Login endpoint'ında brute force (deneme yanılma) koruması var (5 deneme/kilitleme)</li>
+<li>Login endpoint'inde brute force (deneme yanılma) koruması var (5 deneme/kilitleme)</li>
 <li>API key'ler düz metin değil, hash (özet)'lenerek saklanıyor</li>
 </Checklist>
 
-**Gerçek olay:** 2019'da Facebook, 533 milyon kullanıcının telefon numarasını ve profil bilgisini sızdırdı. Sebep: bir API uç noktası, kimlik doğrulama yapılmadan sınırsız veri çekmeye izin veriyordu (IDOR + rate limiting yok). Saldırgan, 1'den 533 milyona kadar kullanıcı ID'lerini otomatik taradı. Facebook, açığı kapattı ama veri çoktan yayınlanmıştı. Ders: her API uç noktasında yetki kontrolü ve rate limiting şarttır.
+**Gerçek olay:** 2019'da saldırganlar, Facebook'un "kişi rehberini yükle, arkadaşlarını bul" özelliğini kötüye kullandı. Üretilmiş telefon numaralarını topluca yüklediler ve hangi numaranın hangi profile ait olduğunu öğrendiler. Facebook özelliği Ağustos 2019'da düzeltti ama toplanan veri Nisan 2021'de yayınlandı: 533 milyon kullanıcının telefon numarası ve profil bilgisi. Ders: "normal" görünen bir özellik bile toplu sorguya izin veriyorsa veri sızdırır. Yetki kontrolünün yanında rate limiting ve toplu kullanım tespiti şarttır.
 
 **Benzetme:** Erişim kontrolü, bir otelin kat görevlisi sistemine benzer. Herkes otel lobisinden geçebilir (kimlik doğrulama). Ama herkesin her odaya anahtarı yoktur (yetkilendirme). Senin anahtarın sadece senin odanı açar. IDOR, anahtarın üzerinde oda numarası yazıyorsa ve görevli numarayı kontrol etmeden her anahtarı kabul ediyorsa oluşur.
 
