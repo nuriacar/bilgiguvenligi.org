@@ -2,7 +2,7 @@
 
 > Her yaş ve eğitim düzeyi için genel bilgi güvenliği farkındalığı; kurumlar için risk yönetimi ve güvenli kodlama eğitimi.
 
-**bilgiguvenligi.org**
+**[bilgiguvenligi.org](https://bilgiguvenligi.org)**
 
 ## Ne Yapıyor?
 
