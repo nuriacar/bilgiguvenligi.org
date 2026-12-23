@@ -107,7 +107,8 @@ SCA scans the third-party libraries in your project for known vulnerabilities. M
 ### Scanning Python Dependencies
 
 ```bash
-# pip-audit: compares Python dependencies with a database of known vulnerabilities
+# pip-audit: compares Python dependencies with a
+# database of known vulnerabilities
 pip install pip-audit
 pip-audit
 
@@ -118,7 +119,8 @@ pip-audit
 
 # safety: An alternative scanner
 pip install safety
-safety scan  # asks you to create an account; replaced the old 'safety check' command
+# asks you to create an account; replaced the old 'safety check' command
+safety scan
 ```
 
 **Analyzing requirements.txt:**
@@ -134,7 +136,8 @@ pip-audit --requirement requirements.txt
 pip install cyclonedx-bom
 cyclonedx-py requirements requirements.txt -o sbom.json
 # This command lists only what is written in requirements.txt.
-# To include the dependencies of your dependencies, run this in the project's virtual environment:
+# To include the dependencies of your dependencies, run this in
+# the project's virtual environment:
 #   cyclonedx-py environment -o sbom.json
 # When a new CVE comes out, you check the SBOM: "do we have this library?"
 ```
@@ -219,7 +222,8 @@ jobs:
           pip install pip-audit
           pip-audit --requirement requirements.txt
 
-  # 3. Secret scan (pin by commit SHA: both @main and version tags can be changed)
+  # 3. Secret scan (pin by commit SHA: both @main and
+  #    version tags can be changed)
   secret-scan:
     runs-on: ubuntu-latest
     steps:
@@ -287,9 +291,12 @@ RUN pip install --no-cache-dir -r requirements.txt
 RUN useradd -m appuser
 # exclude .env, .git and __pycache__ with .dockerignore
 COPY . .
-# drop root and run as appuser (the code files belong to root, appuser can't change them)
+# drop root and run as appuser (the code files belong to
+# root, appuser can't change them)
 USER appuser
-HEALTHCHECK --interval=30s CMD ["python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8000/health', timeout=3)"]
+HEALTHCHECK --interval=30s CMD ["python", "-c", \
+  "import urllib.request; \
+  urllib.request.urlopen('http://localhost:8000/health', timeout=3)"]
 CMD ["python", "app.py"]
 ```
 

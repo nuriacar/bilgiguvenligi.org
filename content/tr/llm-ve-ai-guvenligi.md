@@ -107,7 +107,8 @@ from pydantic import BaseModel, Field
 class CustomerResponse(BaseModel):
     answer: str
     action: Literal["info_only", "transfer", "none"]
-    amount: Optional[Decimal] = Field(default=None, gt=0)  # negatif tutar reddedilir
+    # negatif tutar reddedilir
+    amount: Optional[Decimal] = Field(default=None, gt=0)
 
 # llm_generate: kendi sarmalayıcın; çıktıyı şemaya göre doğrular
 response = llm_generate(structured=True, schema=CustomerResponse)
@@ -120,7 +121,8 @@ if response.action == "transfer":
         raise PermissionError("Limit aşımı")
     if not customer.can_transfer():
         raise PermissionError("Yetki yok")
-    # Tutarı ve alıcıyı müşteriye göster, MFA ile onaylat; onay gelmeden işlem yapma
+    # Tutarı ve alıcıyı müşteriye göster, MFA ile
+    # onaylat; onay gelmeden işlem yapma
     require_mfa(customer)
 ```
 
@@ -222,7 +224,8 @@ agent = Agent(
 
 # İYİ: Ajan sadece okuma + belirli eylemler
 agent = Agent(
-    tools=[get_own_balance, draft_email]  # serbest SQL yok; draft, göndermiyor; insan onaylar
+    # serbest SQL yok; draft, göndermiyor; insan onaylar
+    tools=[get_own_balance, draft_email]
 )
 # İnsan-in-the-loop: kritik aksiyonda insan onayı
 ```

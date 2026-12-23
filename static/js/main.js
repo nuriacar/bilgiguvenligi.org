@@ -493,6 +493,31 @@ document.querySelectorAll('[data-action="leave"]').forEach(function (el) {
   openTarget();
 })();
 
+// Kod örnekleri: dar ekranda alta inen satır kendi girintisinden devam eder; uzun ifade
+// kelime ortasından değil, parantez, nokta ve eğik çizgiden bölünür
+(function () {
+  document.querySelectorAll('.prose pre .line').forEach(function (line) {
+    var indent = Math.min(line.textContent.match(/^ */)[0].length, 16) + 2;
+    line.style.paddingLeft = indent + 'ch';
+    line.style.textIndent = -indent + 'ch';
+    if (line.textContent.length < 30) return;
+    var walker = document.createTreeWalker(line, NodeFilter.SHOW_TEXT);
+    var nodes = [];
+    while (walker.nextNode()) nodes.push(walker.currentNode);
+    nodes.forEach(function (node) {
+      var parts = node.data.split(/(?<=[(\[/,])(?=\S)|(?=\.[A-Za-z])/);
+      if (parts.length < 2 && !/^[.]/.test(node.data) && !/[(\[/,]$/.test(node.data)) return;
+      var out = document.createDocumentFragment();
+      parts.forEach(function (part, i) {
+        if (i || /^[.]/.test(part)) out.append(document.createElement('wbr'));
+        out.append(part);
+      });
+      if (/[(\[/,]$/.test(node.data)) out.append(document.createElement('wbr'));
+      node.replaceWith(out);
+    });
+  });
+})();
+
 // Hareketli favicon: tarayıcılar hareketli GIF simgeyi oynatmadığı için üç kareyi sırayla gösterir
 (function () {
   var link = document.querySelector('link[rel="icon"]');

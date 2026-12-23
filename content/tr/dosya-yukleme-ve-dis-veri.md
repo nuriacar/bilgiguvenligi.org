@@ -48,10 +48,12 @@ def upload_photo():
     if file is None:
         abort(400)
     try:
-        image = Image.open(file.stream, formats=list(ALLOWED))  # İçeriğe bakar, ada değil
+        # İçeriğe bakar, ada değil
+        image = Image.open(file.stream, formats=list(ALLOWED))
         extension = ALLOWED[image.format]
         image = image.convert('RGB')
-        image.info = {}  # JPEG yorum alanı kayıtta korunur; sil ki yalnızca piksel kalsın
+        # JPEG yorum alanı kayıtta korunur; sil ki yalnızca piksel kalsın
+        image.info = {}
     except (OSError, ValueError, SyntaxError, Image.DecompressionBombError):
         abort(400)
     name = secrets.token_hex(16) + extension  # Adı biz veririz
@@ -87,7 +89,8 @@ def safe_extract(archive_path, target):
     target = Path(target).resolve()
     with zipfile.ZipFile(archive_path) as archive:
         members = archive.infolist()
-        if len(members) > MAX_FILES or sum(m.file_size for m in members) > MAX_TOTAL:
+        if (len(members) > MAX_FILES
+                or sum(m.file_size for m in members) > MAX_TOTAL):
             raise ValueError('archive too large')
         for member in members:
             if not (target / member.filename).resolve().is_relative_to(target):
@@ -115,7 +118,8 @@ Ayrıştırıcın bunu dinlerse siparişin not alanında sunucunun kullanıcı l
 # pip install defusedxml
 from defusedxml.ElementTree import fromstring
 
-root = fromstring(xml_text, forbid_dtd=True)  # DTD veya varlık görürse hata verir
+# DTD veya varlık görürse hata verir
+root = fromstring(xml_text, forbid_dtd=True)
 ```
 
 - **Python:** Yerleşik `xml.etree` dış varlıkları yüklemez, ama iç içe varlıklarla belleği şişiren saldırılara karşı `defusedxml` kullan.
@@ -144,8 +148,13 @@ def payment_webhook():
     signature = request.headers.get('X-Signature', '')
     if not timestamp.isdecimal() or abs(time.time() - int(timestamp)) > 300:
         abort(400)  # Eski isteğin tekrar gönderilmesini engeller
-    expected = hmac.new(WEBHOOK_SECRET, timestamp.encode() + b'.' + body, hashlib.sha256).hexdigest()
-    if not hmac.compare_digest(expected.encode(), signature.encode()):  # Süresi sabit karşılaştırma
+    expected = hmac.new(
+        WEBHOOK_SECRET,
+        timestamp.encode() + b'.' + body,
+        hashlib.sha256
+    ).hexdigest()
+    # Süresi sabit karşılaştırma
+    if not hmac.compare_digest(expected.encode(), signature.encode()):
         abort(401)
     event = request.get_json()
     if already_processed(event['id']):  # Aynı olay iki kez gelebilir

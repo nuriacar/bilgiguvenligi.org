@@ -62,7 +62,8 @@ import sqlite3
 def get_user(email):
     # SECURE: We use a parameterized query
     # The question mark (?) is a placeholder
-    # The database handles the query and the parameter separately, so nothing can be injected
+    # The database handles the query and the parameter
+    # separately, so nothing can be injected
     query = "SELECT * FROM users WHERE email = ?"
     conn = sqlite3.connect('app.db')
     # We pass the email as the second argument, inside a TUPLE
@@ -181,7 +182,8 @@ With `shell=False`, each argument reaches the operating system as a separate lis
 import re
 
 def validate_host(host):
-    # Starts with a letter or digit; then letters, digits, dots and hyphens are allowed
+    # Starts with a letter or digit; then letters,
+    # digits, dots and hyphens are allowed
     # Characters such as ; | & $ ( ) and options such as "-f" are rejected
     # Use fullmatch: re.match + $ accepts a trailing newline
     if not re.fullmatch(r'[a-zA-Z0-9][a-zA-Z0-9.-]{0,252}', host):
@@ -190,7 +192,10 @@ def validate_host(host):
 
 def ping_host(host):
     safe_host = validate_host(host)
-    subprocess.run(["ping", "-c", "1", safe_host], capture_output=True, timeout=5)
+    subprocess.run(
+        ["ping", "-c", "1", safe_host],
+        capture_output=True, timeout=5
+    )
 ```
 
 ## 58.3 XSS (Cross-Site Scripting)
@@ -316,7 +321,8 @@ import hmac
 import secrets
 
 app = Flask(__name__)
-app.secret_key = os.environ['FLASK_SECRET_KEY']  # In an environment variable, NOT in the code
+# In an environment variable, NOT in the code
+app.secret_key = os.environ['FLASK_SECRET_KEY']
 
 @app.route('/transfer', methods=['GET'])
 def transfer_form():
@@ -327,12 +333,15 @@ def transfer_form():
 
 @app.route('/transfer', methods=['POST'])
 def transfer():
-    # 1. Check the CSRF token (constant-time comparison, prevents timing attacks)
+    # 1. Check the CSRF token (constant-time
+    #    comparison, prevents timing attacks)
     token = session.get('csrf_token')
     form_token = request.form.get('csrf_token', '')
 
-    # REJECT if the session has no token: comparing two empty values returns True
-    if not token or not hmac.compare_digest(token.encode(), form_token.encode()):
+    # REJECT if the session has no token: comparing
+    # two empty values returns True
+    if not token or not hmac.compare_digest(
+            token.encode(), form_token.encode()):
         return "Invalid CSRF token", 403
     
     # 2. Carry out the operation
@@ -363,7 +372,8 @@ response.set_cookie(
     session_id,
     httponly=True,     # No access from JavaScript
     secure=True,       # HTTPS only
-    samesite='Lax'     # Not sent with cross-site POSTs, embedded frames or background requests
+    # Not sent with cross-site POSTs, embedded frames or background requests
+    samesite='Lax'
 )
 ```
 

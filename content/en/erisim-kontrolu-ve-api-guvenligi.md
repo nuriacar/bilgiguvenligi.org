@@ -105,7 +105,8 @@ def get_order(order_id):
     
     # IS THIS USER ALLOWED TO ACCESS THIS ORDER?
     if order.user_id != user.id and user.role != Role.ADMIN:
-        return {"error": "Order not found"}, 404  # 404 instead of 403: don't reveal that it exists
+        # 404 instead of 403: don't reveal that it exists
+        return {"error": "Order not found"}, 404
     
     return order.to_dict()
 ```
@@ -122,7 +123,10 @@ import uuid
 class Order(db.Model):
     # Use a UUID instead of an int
     # The attacker can't try 1, 2, 3 in order
-    id = db.Column(db.String(36), primary_key=True, default=lambda: str(uuid.uuid4()))
+    id = db.Column(
+        db.String(36), primary_key=True,
+        default=lambda: str(uuid.uuid4())
+    )
     user_id = db.Column(db.Integer, db.ForeignKey('users.id'))
 ```
 
@@ -164,7 +168,8 @@ from pathlib import Path
 
 @app.route('/download/<filename>')
 def download_file(filename):
-    # 1. Check for a safe file name: only letters, digits, dots, underscores, hyphens
+    # 1. Check for a safe file name: only letters,
+    #    digits, dots, underscores, hyphens
     if not re.fullmatch(r'[a-zA-Z0-9._-]+', filename):
         return {"error": "Invalid file name"}, 400
     
@@ -173,14 +178,16 @@ def download_file(filename):
     filepath = (base_dir / filename).resolve()
     
     # 3. Is the resolved path inside the base directory?
-    # DON'T use startswith: "/app/uploads_private" also starts with "/app/uploads"
+    # DON'T use startswith: "/app/uploads_private"
+    # also starts with "/app/uploads"
     if not filepath.is_relative_to(base_dir):
         return {"error": "Access denied"}, 403
     
     if not filepath.is_file():
         return {"error": "File not found"}, 404
     
-    return send_file(filepath, as_attachment=True)  # from flask import send_file
+    # from flask import send_file
+    return send_file(filepath, as_attachment=True)
 ```
 
 **Three layers of defense:**
@@ -203,7 +210,8 @@ CORS relaxes the same-origin policy. Configure it wrongly, and any site can read
 @app.after_request
 def add_cors_headers(response):
     response.headers['Access-Control-Allow-Origin'] = '*'  # DANGEROUS!
-    response.headers['Access-Control-Allow-Credentials'] = 'true'  # EVEN MORE DANGEROUS!
+    # EVEN MORE DANGEROUS!
+    response.headers['Access-Control-Allow-Credentials'] = 'true'
     return response
 ```
 
@@ -212,7 +220,8 @@ Browsers reject the combination of `Access-Control-Allow-Origin: *` and `Access-
 ```python
 # BAD: Reflecting the Origin header
 origin = request.headers.get('Origin')
-response.headers['Access-Control-Allow-Origin'] = origin  # ACCEPTS EVERY ORIGIN!
+# ACCEPTS EVERY ORIGIN!
+response.headers['Access-Control-Allow-Origin'] = origin
 ```
 
 Together with the credentials header, this lets any site send requests with the user's credentials and read the answers. A disaster.
@@ -233,8 +242,10 @@ def add_cors_headers(response):
     if origin in ALLOWED_ORIGINS:
         response.headers['Access-Control-Allow-Origin'] = origin
         response.headers['Access-Control-Allow-Credentials'] = 'true'
-        response.headers['Access-Control-Allow-Methods'] = 'GET, POST, PUT, DELETE'
-        response.headers['Access-Control-Allow-Headers'] = 'Content-Type, Authorization'
+        response.headers['Access-Control-Allow-Methods'] = (
+            'GET, POST, PUT, DELETE')
+        response.headers['Access-Control-Allow-Headers'] = (
+            'Content-Type, Authorization')
     
     # Always set it: a cache must not serve one origin's response to another
     response.vary.add('Origin')
@@ -263,12 +274,16 @@ def rate_limit(max_requests: int, window_seconds: int):
         @wraps(func)
         def wrapper(*args, **kwargs):
             user = get_current_user()
-            # One counter per endpoint, so ordinary calls don't use up the login limit
+            # One counter per endpoint, so ordinary calls
+            # don't use up the login limit
             key = (func.__name__, user.id if user else request.remote_addr)
             
             now = time.time()
             # Count the requests in the last window_seconds seconds
-            recent = [t for t in request_counts[key] if now - t < window_seconds]
+            recent = [
+                t for t in request_counts[key]
+                if now - t < window_seconds
+            ]
             request_counts[key] = recent
             
             if len(recent) >= max_requests:

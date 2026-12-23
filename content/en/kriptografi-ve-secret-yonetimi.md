@@ -71,9 +71,11 @@ import os
 import sqlite3
 from cryptography.fernet import Fernet
 
-# 1. Generate the key ONCE, OUTSIDE the application, and store it somewhere safe:
+# 1. Generate the key ONCE, OUTSIDE the application,
+#    and store it somewhere safe:
 #    python -c "from cryptography.fernet import Fernet; print(Fernet.generate_key().decode())"
-# Don't call generate_key() at every startup: you could never open older records again!
+# Don't call generate_key() at every startup: you could
+# never open older records again!
 # The key is NOT in the database but in KMS / Vault or an environment variable
 fernet = Fernet(os.environ['NATIONAL_ID_ENCRYPTION_KEY'])
 
@@ -202,7 +204,8 @@ import hvac
 # Connect to Vault
 client = hvac.Client(
     url='https://vault.internal:8200',
-    token=os.environ['VAULT_TOKEN']  # Only this one secret is in the environment
+    # Only this one secret is in the environment
+    token=os.environ['VAULT_TOKEN']
 )
 
 # Read the secret from Vault at runtime
@@ -330,7 +333,8 @@ git secrets --register-aws
 # .pre-commit-config.yaml
 repos:
   - repo: https://github.com/trufflesecurity/trufflehog
-    rev: v3.101.0  # check for the current version: pre-commit autoupdate --freeze
+    # check for the current version: pre-commit autoupdate --freeze
+    rev: v3.101.0
     hooks:
       - id: trufflehog
 

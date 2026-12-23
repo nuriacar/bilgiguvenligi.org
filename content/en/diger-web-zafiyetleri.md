@@ -26,7 +26,8 @@ app = Flask(__name__)
 @app.route('/fetch_avatar')
 def fetch_avatar():
     url = request.args.get('url')
-    r = requests.get(url)  # the attacker can enter an internal IP/localhost/metadata address
+    # the attacker can enter an internal IP/localhost/metadata address
+    r = requests.get(url)
     return r.content
 
 # GOOD: allowlist + check every IP + connect to the IP you checked
@@ -38,16 +39,20 @@ import urllib3
 from flask import Response, abort
 
 ALLOWED_DOMAINS = {'cdn.example.com', 'avatars.githubusercontent.com'}
-ALLOWED_TYPES = {'image/png', 'image/jpeg', 'image/webp'}  # no SVG: it can contain scripts
+# no SVG: it can contain scripts
+ALLOWED_TYPES = {'image/png', 'image/jpeg', 'image/webp'}
 MAX_BYTES = 5 * 1024 * 1024
 
 def resolve_public_ip(hostname):
     """Resolve the address; reject it if even one IP is internal"""
-    infos = socket.getaddrinfo(hostname, 443, socket.AF_INET, socket.SOCK_STREAM)
+    infos = socket.getaddrinfo(
+        hostname, 443, socket.AF_INET, socket.SOCK_STREAM
+    )
     ips = [info[4][0] for info in infos]
     for ip in ips:
         addr = ipaddress.ip_address(ip)
-        # is_global: returns False for private networks, localhost, 169.254.x.x and 100.64.x.x
+        # is_global: returns False for private networks,
+        # localhost, 169.254.x.x and 100.64.x.x
         if not addr.is_global or addr.is_multicast:
             abort(400, 'Internal IP blocked')
     return ips[0]
@@ -109,7 +114,8 @@ def register():
     db.session.commit()
     return 'OK'
 
-# Attacker's payload: {"name": "x", "email": "x@x.com", "password": "x", "is_admin": true}
+# Attacker's payload: {"name": "x", "email": "x@x.com",
+# "password": "x", "is_admin": true}
 # The user was created as an admin!
 ```
 
@@ -132,7 +138,8 @@ def register():
 from pydantic import BaseModel, ConfigDict
 
 class RegisterDTO(BaseModel):
-    # The default behavior is to ignore extra fields SILENTLY; reject them with forbid
+    # The default behavior is to ignore extra fields
+    # SILENTLY; reject them with forbid
     model_config = ConfigDict(extra='forbid')
 
     name: str
@@ -178,7 +185,8 @@ def session_data():
 # class Attack:
 #     def __reduce__(self):
 #         return (os.system, ('id',))
-# The moment the server opens the cookie, os.system('id') runs. It could be any command
+# The moment the server opens the cookie,
+# os.system('id') runs. It could be any command
 ```
 
 ```python
@@ -194,14 +202,17 @@ class SessionData(BaseModel):
     username: str
     # no role here: read permissions from the database on every request
 
-# At sign-in: response.set_cookie('session', signer.dumps({'username': username}),
-#                                 httponly=True, secure=True, samesite='Lax')
+# At sign-in:
+# response.set_cookie(
+#     'session', signer.dumps({'username': username}),
+#     httponly=True, secure=True, samesite='Lax')
 
 @app.route('/session')
 def session_data():
     try:
         # Raises BadSignature if the signature is wrong or older than 1 hour.
-        # DON'T use unsigned JSON: a user could edit the cookie and become someone else.
+        # DON'T use unsigned JSON: a user could edit the
+        # cookie and become someone else.
         raw = signer.loads(request.cookies.get('session', ''), max_age=3600)
         session = SessionData(**raw)  # type checking, no RCE
     except (BadSignature, ValidationError):
@@ -294,14 +305,17 @@ RUN pip install --no-cache-dir --prefix=/install -r requirements.txt
 
 FROM python:3.12-slim@sha256:<digest>
 WORKDIR /app
-# brings everything installed with --prefix: the libraries and the gunicorn command
+# brings everything installed with --prefix: the
+# libraries and the gunicorn command
 COPY --from=builder /install /usr/local
 COPY . .
 RUN useradd -m appuser
 # not root
 USER appuser
 # the slim image has no curl, so use Python
-HEALTHCHECK --interval=30s CMD ["python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8000/health', timeout=3)"]
+HEALTHCHECK --interval=30s CMD ["python", "-c", \
+  "import urllib.request; \
+  urllib.request.urlopen('http://localhost:8000/health', timeout=3)"]
 CMD ["gunicorn", "--bind", "0.0.0.0:8000", "app:app"]
 ```
 
@@ -327,7 +341,8 @@ function Comment({ text }) {
   return <div>{text}</div>;  // text, not HTML: safe automatically
 }
 
-// For Markdown: convert it to HTML first, then sanitize the result with DOMPurify
+// For Markdown: convert it to HTML first, then
+// sanitize the result with DOMPurify
 import DOMPurify from 'dompurify';
 import { marked } from 'marked';
 function Comment({ text }) {

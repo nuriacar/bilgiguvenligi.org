@@ -189,7 +189,10 @@ def validate_host(host):
 
 def ping_host(host):
     safe_host = validate_host(host)
-    subprocess.run(["ping", "-c", "1", safe_host], capture_output=True, timeout=5)
+    subprocess.run(
+        ["ping", "-c", "1", safe_host],
+        capture_output=True, timeout=5
+    )
 ```
 
 ## 58.3 XSS (Cross-Site Scripting)
@@ -315,7 +318,8 @@ import hmac
 import secrets
 
 app = Flask(__name__)
-app.secret_key = os.environ['FLASK_SECRET_KEY']  # Kodda DEĞİL, environment variable'da
+# Kodda DEĞİL, environment variable'da
+app.secret_key = os.environ['FLASK_SECRET_KEY']
 
 @app.route('/transfer', methods=['GET'])
 def transfer_form():
@@ -326,12 +330,14 @@ def transfer_form():
 
 @app.route('/transfer', methods=['POST'])
 def transfer():
-    # 1. CSRF token kontrol et (sabit süreli karşılaştırma - timing attack önlemi)
+    # 1. CSRF token kontrol et (sabit süreli
+    #    karşılaştırma - timing attack önlemi)
     token = session.get('csrf_token')
     form_token = request.form.get('csrf_token', '')
 
     # Oturumda token yoksa REDDET: iki boş değerin karşılaştırması True döner
-    if not token or not hmac.compare_digest(token.encode(), form_token.encode()):
+    if not token or not hmac.compare_digest(
+            token.encode(), form_token.encode()):
         return "CSRF token geçersiz", 403
     
     # 2. İşlemi gerçekleştir

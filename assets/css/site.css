@@ -512,9 +512,12 @@ table a:hover {
   border: 1px solid var(--bg-mid);
   border-radius: 0.375rem;
   padding: 0.75rem 1rem;
-  overflow-x: auto;
   margin: 1rem 0;
+  /* Kod yatay kaymaz: sığmayan satır alta iner, devamı içeriden başlar */
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
 }
+.prose pre .line { display: block; padding-left: 2ch; text-indent: -2ch; }
 
 .prose pre code {
   background: transparent;

@@ -53,8 +53,9 @@ def hash_password(password: str) -> bytes:
     # 1. Convert the password to bytes
     password_bytes = password.encode('utf-8')
 
-    # bcrypt processes at most 72 bytes. Older versions silently cut off the rest,
-    # bcrypt 5.0+ raises ValueError. Set the limit yourself and tell the user.
+    # bcrypt processes at most 72 bytes. Older versions silently
+    # cut off the rest, bcrypt 5.0+ raises ValueError. Set the
+    # limit yourself and tell the user.
     if len(password_bytes) > 72:
         raise ValueError("Password can't be longer than 72 bytes")
 
@@ -291,7 +292,8 @@ def create_jwt(user_id: int) -> str:
     payload = {
         'user_id': user_id,
         'iat': datetime.datetime.now(datetime.timezone.utc),  # Time of issue
-        'exp': datetime.datetime.now(datetime.timezone.utc) + datetime.timedelta(minutes=15),
+        'exp': (datetime.datetime.now(datetime.timezone.utc)
+                + datetime.timedelta(minutes=15)),
         'iss': 'myapp',  # Who issued the token
         'aud': 'myapp-users',  # Who the token is for
     }
@@ -321,7 +323,8 @@ def verify_jwt(token: str) -> dict:
 
 ```python
 # BAD: switches signature checking off completely (forged tokens are accepted)
-payload = jwt.decode(token, options={"verify_signature": False})  # NEVER do this!
+# NEVER do this!
+payload = jwt.decode(token, options={"verify_signature": False})
 
 # GOOD: accepts only HS256, and verifies issuer and audience too
 payload = jwt.decode(token, SECRET_KEY, algorithms=['HS256'],
@@ -369,7 +372,8 @@ auth_url = "https://auth.example.com/authorize?" + urlencode({
     "scope": "openid profile email",
     "state": state,                    # CSRF protection
     "code_challenge": pkce_challenge,  # PKCE
-    "code_challenge_method": "S256",   # If you leave this out, "plain" is assumed!
+    # If you leave this out, "plain" is assumed!
+    "code_challenge_method": "S256",
 })
 # The browser is redirected to auth_url
 
@@ -377,7 +381,8 @@ auth_url = "https://auth.example.com/authorize?" + urlencode({
 # https://app.example.com/callback?code=xyz123&state=xxx
 expected = session.pop('oauth_state', None)
 received = request.args.get('state', '')
-if not expected or not hmac.compare_digest(expected.encode(), received.encode()):
+if not expected or not hmac.compare_digest(
+        expected.encode(), received.encode()):
     abort(400, "state mismatch")
 
 # 4. Exchange the code for an access token
@@ -414,7 +419,8 @@ import pyotp
 
 # 1. Generate a unique secret for the user
 secret = pyotp.random_base32()  # 32 base32 characters
-# Store this secret with the user, ENCRYPTED (don't hash it: you need to read it back)
+# Store this secret with the user, ENCRYPTED (don't
+# hash it: you need to read it back)
 # Show it to the user as a QR code (scanned with an authenticator app)
 
 # 2. Generate a 6-digit code (changes every 30 seconds)
@@ -424,7 +430,8 @@ current_code = totp.now()  # for example: "123456"
 # 3. At sign-in, verify the code the user entered
 user_code = request.form['mfa_code']
 step = int(time.time()) // 30
-# Reject a second sign-in in the same time step, so a stolen code can't be reused
+# Reject a second sign-in in the same time step, so
+# a stolen code can't be reused
 if totp.verify(user_code) and user.last_totp_step != step:
     user.last_totp_step = step  # save to the database
     print("MFA verified")
@@ -442,11 +449,13 @@ def generate_backup_codes(count=10) -> list:
     """Generate single-use backup codes"""
     codes = []
     for _ in range(count):
-        # Each code has 16 characters, separated by hyphens (for example: A1B2-C3D4-E5F6-0789)
+        # Each code has 16 characters, separated by hyphens
+        # (for example: A1B2-C3D4-E5F6-0789)
         raw = secrets.token_hex(8).upper()
         formatted = '-'.join([raw[i:i+4] for i in range(0, 16, 4)])
         codes.append(formatted)
-    # Show them to the user once. Store them hashed, and delete each one after use.
+    # Show them to the user once. Store them hashed,
+    # and delete each one after use.
     return codes
 ```
 
@@ -528,8 +537,10 @@ const credential = await navigator.credentials.create({
       { type: "public-key", alg: -257 }  // RS256
     ],
     authenticatorSelection: {
-      residentKey: "required",      // passkey: sign in without typing a username
-      userVerification: "required"  // device unlock is mandatory: biometrics or PIN
+      // passkey: sign in without typing a username
+      residentKey: "required",
+      // device unlock is mandatory: biometrics or PIN
+      userVerification: "required"
     }
   }
 });
@@ -543,8 +554,9 @@ const assertion = await navigator.credentials.get({
   }
 });
 
-// Send both results to the server. The server must verify the challenge, origin,
-// rpId and signature. Don't write this by hand: use a library such as simplewebauthn or py_webauthn.
+// Send both results to the server. The server must verify the
+// challenge, origin, rpId and signature. Don't write this by hand: use
+// a library such as simplewebauthn or py_webauthn.
 ```
 
 **Migration strategy:**

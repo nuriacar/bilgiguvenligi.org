@@ -50,8 +50,10 @@ def handle_error(error):
     if isinstance(error, HTTPException):
         return error  # 404, 403 gibi beklenen hatalar
     error_id = uuid.uuid4().hex
-    logger.exception('unexpected error id=%s', error_id)  # Ayrıntı yalnızca logda
-    return {'error': 'Something went wrong', 'id': error_id}, 500  # Kullanıcıya numara yeter
+    # Ayrıntı yalnızca logda
+    logger.exception('unexpected error id=%s', error_id)
+    # Kullanıcıya numara yeter
+    return {'error': 'Something went wrong', 'id': error_id}, 500
 ```
 
 Kullanıcı destek hattına numarayı söyler, sen logda o numarayı ararsın. Herkes mutlu, saldırgan hariç.
@@ -62,7 +64,8 @@ Kullanıcı destek hattına numarayı söyler, sen logda o numarayı ararsın. H
 # KÖTÜ: Parola loga düştü. Logu gören herkes görür, yedeklerde yıllarca kalır
 logger.info(f"login: {username} {password}")
 
-# İYİ: Kim, nereden, ne oldu. %r satır sonlarını kaçışlar, sahte log satırı eklenemez
+# İYİ: Kim, nereden, ne oldu. %r satır sonlarını
+# kaçışlar, sahte log satırı eklenemez
 logger.info("login failed user=%r ip=%s", username, request.remote_addr)
 ```
 
@@ -84,14 +87,20 @@ Kimsenin bakmadığı log, log değildir. En az şunlara uyarı kur: bir hesaba 
 
 ```python
 # KÖTÜ: Kontrol ile işaretleme arasında boşluk var
-coupon = db.execute("SELECT used FROM coupons WHERE code = ?", (code,)).fetchone()
+coupon = db.execute(
+    "SELECT used FROM coupons WHERE code = ?", (code,)
+).fetchone()
 if coupon and not coupon[0]:
     apply_discount(order)
     db.execute("UPDATE coupons SET used = 1 WHERE code = ?", (code,))
 
-# İYİ: Kontrol ve işaretleme tek adımda. Yalnızca bir istek 1 satır değiştirebilir
+# İYİ: Kontrol ve işaretleme tek adımda. Yalnızca
+# bir istek 1 satır değiştirebilir
 def redeem_coupon(db, code):
-    result = db.execute("UPDATE coupons SET used = 1 WHERE code = ? AND used = 0", (code,))
+    result = db.execute(
+        "UPDATE coupons SET used = 1 WHERE code = ? AND used = 0",
+        (code,)
+    )
     db.commit()
     return result.rowcount == 1
 ```
@@ -108,20 +117,29 @@ import secrets
 import time
 
 def request_reset(db, email):
-    user = db.execute("SELECT id FROM users WHERE email = ?", (email,)).fetchone()
+    user = db.execute(
+        "SELECT id FROM users WHERE email = ?", (email,)
+    ).fetchone()
     if user:
         token = secrets.token_urlsafe(32)
         db.execute("DELETE FROM resets WHERE user_id = ?", (user[0],))
-        db.execute("INSERT INTO resets (token_hash, user_id, expires) VALUES (?, ?, ?)",
-                   (hashlib.sha256(token.encode()).hexdigest(), user[0], time.time() + 1800))
+        db.execute(
+            "INSERT INTO resets (token_hash, user_id, expires) "
+            "VALUES (?, ?, ?)",
+            (hashlib.sha256(token.encode()).hexdigest(),
+             user[0], time.time() + 1800)
+        )
         db.commit()
         send_mail(email, f"https://example.com/reset#{token}")
     return "Bu adres kayıtlıysa bağlantı gönderdik."
 
 def use_reset(db, token):
     token_hash = hashlib.sha256(token.encode()).hexdigest()
-    row = db.execute("DELETE FROM resets WHERE token_hash = ? AND expires > ? RETURNING user_id",
-                     (token_hash, time.time())).fetchone()
+    row = db.execute(
+        "DELETE FROM resets WHERE token_hash = ? AND expires > ? "
+        "RETURNING user_id",
+        (token_hash, time.time())
+    ).fetchone()
     db.commit()
     return row[0] if row else None  # Tek kullanımlık: kullanılınca silinir
 ```

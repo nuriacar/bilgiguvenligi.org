@@ -290,7 +290,8 @@ def create_jwt(user_id: int) -> str:
     payload = {
         'user_id': user_id,
         'iat': datetime.datetime.now(datetime.timezone.utc),  # Oluşturma zamanı
-        'exp': datetime.datetime.now(datetime.timezone.utc) + datetime.timedelta(minutes=15),
+        'exp': (datetime.datetime.now(datetime.timezone.utc)
+                + datetime.timedelta(minutes=15)),
         'iss': 'myapp',  # Token'ı kim yayınladı
         'aud': 'myapp-users',  # Token kimin için
     }
@@ -320,7 +321,8 @@ def verify_jwt(token: str) -> dict:
 
 ```python
 # KÖTÜ: imza kontrolünü tamamen kapatır (sahte token kabul edilir)
-payload = jwt.decode(token, options={"verify_signature": False})  # ASLA böyle yapma!
+# ASLA böyle yapma!
+payload = jwt.decode(token, options={"verify_signature": False})
 
 # İYİ: sadece HS256 kabul eder, issuer ve audience'ı da doğrular
 payload = jwt.decode(token, SECRET_KEY, algorithms=['HS256'],
@@ -376,7 +378,8 @@ auth_url = "https://auth.example.com/authorize?" + urlencode({
 # https://app.example.com/callback?code=xyz123&state=xxx
 expected = session.pop('oauth_state', None)
 received = request.args.get('state', '')
-if not expected or not hmac.compare_digest(expected.encode(), received.encode()):
+if not expected or not hmac.compare_digest(
+        expected.encode(), received.encode()):
     abort(400, "state uyuşmuyor")
 
 # 4. Kodu access token ile takas et
@@ -413,7 +416,8 @@ import pyotp
 
 # 1. Kullanıcı için benzersiz secret üret
 secret = pyotp.random_base32()  # 32 karakter base32
-# Bu secret'i ŞİFRELEYEREK kullanıcı ile birlikte sakla (hash'leme: geri okuman gerekir)
+# Bu secret'i ŞİFRELEYEREK kullanıcı ile birlikte sakla
+# (hash'leme: geri okuman gerekir)
 # Kullanıcıya QR kod olarak göster (Google Authenticator ile tara)
 
 # 2. 6 haneli kod üret (30 saniyede bir değişir)
@@ -445,7 +449,8 @@ def generate_backup_codes(count=10) -> list:
         raw = secrets.token_hex(8).upper()
         formatted = '-'.join([raw[i:i+4] for i in range(0, 16, 4)])
         codes.append(formatted)
-    # Kullanıcıya bir kez göster. Veritabanına hash'leyerek yaz, kullanılanı sil.
+    # Kullanıcıya bir kez göster. Veritabanına
+    # hash'leyerek yaz, kullanılanı sil.
     return codes
 ```
 
@@ -543,7 +548,8 @@ const assertion = await navigator.credentials.get({
 });
 
 // İki sonucu da sunucuya gönder. Sunucu challenge, origin, rpId ve imzayı
-// doğrulamalı. Bunu elle yazma: simplewebauthn veya py_webauthn gibi bir kütüphane kullan.
+// doğrulamalı. Bunu elle yazma: simplewebauthn veya
+// py_webauthn gibi bir kütüphane kullan.
 ```
 
 **Geçiş stratejisi:**

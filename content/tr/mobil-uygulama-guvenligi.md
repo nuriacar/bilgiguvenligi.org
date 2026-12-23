@@ -134,7 +134,8 @@ fun getOrCreateKey(): SecretKey {
         .setKeySize(256)
         .build()
 
-    return KeyGenerator.getInstance(KeyProperties.KEY_ALGORITHM_AES, "AndroidKeyStore")
+    return KeyGenerator
+        .getInstance(KeyProperties.KEY_ALGORITHM_AES, "AndroidKeyStore")
         .apply { init(spec) }
         .generateKey()
 }
@@ -142,13 +143,18 @@ fun getOrCreateKey(): SecretKey {
 fun encrypt(plain: String): Pair<ByteArray, ByteArray> {
     val cipher = Cipher.getInstance("AES/GCM/NoPadding")
     cipher.init(Cipher.ENCRYPT_MODE, getOrCreateKey())
-    // IV'yi Keystore her seferinde rastgele üretir; şifreli metinle birlikte sakla
+    // IV'yi Keystore her seferinde rastgele üretir;
+    // şifreli metinle birlikte sakla
     return cipher.iv to cipher.doFinal(plain.toByteArray())
 }
 
 fun decrypt(iv: ByteArray, data: ByteArray): String {
     val cipher = Cipher.getInstance("AES/GCM/NoPadding")
-    cipher.init(Cipher.DECRYPT_MODE, getOrCreateKey(), GCMParameterSpec(128, iv))
+    cipher.init(
+        Cipher.DECRYPT_MODE,
+        getOrCreateKey(),
+        GCMParameterSpec(128, iv)
+    )
     return String(cipher.doFinal(data))
 }
 // IV ve şifreli metni Base64 olarak SharedPreferences veya DataStore'a yaz
@@ -180,8 +186,11 @@ fun isDeviceRooted(): Boolean {
 ```swift
 // iOS - basit jailbreak detection
 func isJailbroken() -> Bool {
-    let paths = ["/Applications/Cydia.app", "/Library/MobileSubstrate/MobileSubstrate.dylib",
-                 "/bin/bash", "/usr/sbin/sshd", "/etc/apt"]
+    let paths = [
+        "/Applications/Cydia.app",
+        "/Library/MobileSubstrate/MobileSubstrate.dylib",
+        "/bin/bash", "/usr/sbin/sshd", "/etc/apt"
+    ]
     return paths.contains { FileManager.default.fileExists(atPath: $0) }
 }
 ```
@@ -195,11 +204,14 @@ Banka uygulamalarında kritik: ekran görüntüsü alındığında veya ekran ka
 ```swift
 // iOS - ekran kaydı koruması
 let field = UITextField()
-field.isSecureTextEntry = true  // sadece bu alanın içeriğini gizler, ekranı değil
+// sadece bu alanın içeriğini gizler, ekranı değil
+field.isSecureTextEntry = true
 
 // Ekran kaydı tespiti (iOS 11+)
-NotificationCenter.default.addObserver(self, selector: #selector(screenCaptured),
-                                       name: UIScreen.capturedDidChangeNotification, object: nil)
+NotificationCenter.default.addObserver(
+    self, selector: #selector(screenCaptured),
+    name: UIScreen.capturedDidChangeNotification, object: nil
+)
 ```
 
 ```kotlin

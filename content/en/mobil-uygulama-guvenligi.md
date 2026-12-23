@@ -135,7 +135,8 @@ fun getOrCreateKey(): SecretKey {
         .setKeySize(256)
         .build()
 
-    return KeyGenerator.getInstance(KeyProperties.KEY_ALGORITHM_AES, "AndroidKeyStore")
+    return KeyGenerator
+        .getInstance(KeyProperties.KEY_ALGORITHM_AES, "AndroidKeyStore")
         .apply { init(spec) }
         .generateKey()
 }
@@ -149,7 +150,11 @@ fun encrypt(plain: String): Pair<ByteArray, ByteArray> {
 
 fun decrypt(iv: ByteArray, data: ByteArray): String {
     val cipher = Cipher.getInstance("AES/GCM/NoPadding")
-    cipher.init(Cipher.DECRYPT_MODE, getOrCreateKey(), GCMParameterSpec(128, iv))
+    cipher.init(
+        Cipher.DECRYPT_MODE,
+        getOrCreateKey(),
+        GCMParameterSpec(128, iv)
+    )
     return String(cipher.doFinal(data))
 }
 // Write the IV and ciphertext to SharedPreferences or DataStore as Base64
@@ -181,8 +186,11 @@ fun isDeviceRooted(): Boolean {
 ```swift
 // iOS - basic jailbreak detection
 func isJailbroken() -> Bool {
-    let paths = ["/Applications/Cydia.app", "/Library/MobileSubstrate/MobileSubstrate.dylib",
-                 "/bin/bash", "/usr/sbin/sshd", "/etc/apt"]
+    let paths = [
+        "/Applications/Cydia.app",
+        "/Library/MobileSubstrate/MobileSubstrate.dylib",
+        "/bin/bash", "/usr/sbin/sshd", "/etc/apt"
+    ]
     return paths.contains { FileManager.default.fileExists(atPath: $0) }
 }
 ```
@@ -196,11 +204,14 @@ This is critical for banking apps: sensitive fields should be hidden when someon
 ```swift
 // iOS - screen capture protection
 let field = UITextField()
-field.isSecureTextEntry = true  // hides only this field's content, not the whole screen
+// hides only this field's content, not the whole screen
+field.isSecureTextEntry = true
 
 // Detect screen recording (iOS 11+)
-NotificationCenter.default.addObserver(self, selector: #selector(screenCaptured),
-                                       name: UIScreen.capturedDidChangeNotification, object: nil)
+NotificationCenter.default.addObserver(
+    self, selector: #selector(screenCaptured),
+    name: UIScreen.capturedDidChangeNotification, object: nil
+)
 ```
 
 ```kotlin

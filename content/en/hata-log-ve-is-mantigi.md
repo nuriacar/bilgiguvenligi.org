@@ -51,8 +51,10 @@ def handle_error(error):
     if isinstance(error, HTTPException):
         return error  # Expected errors such as 404 and 403
     error_id = uuid.uuid4().hex
-    logger.exception('unexpected error id=%s', error_id)  # The details go only to the log
-    return {'error': 'Something went wrong', 'id': error_id}, 500  # A number is enough for the user
+    # The details go only to the log
+    logger.exception('unexpected error id=%s', error_id)
+    # A number is enough for the user
+    return {'error': 'Something went wrong', 'id': error_id}, 500
 ```
 
 The user gives the number to support, and you look it up in the log. Everyone is happy except the attacker.
@@ -60,10 +62,12 @@ The user gives the number to support, and you look it up in the log. Everyone is
 ## 61.3 What to Log and What Not To
 
 ```python
-# BAD: The password is in the log. Everyone who reads the log sees it, and backups keep it for years
+# BAD: The password is in the log. Everyone who reads the log
+# sees it, and backups keep it for years
 logger.info(f"login: {username} {password}")
 
-# GOOD: Who, from where, what happened. %r escapes line breaks, so nobody can add fake log lines
+# GOOD: Who, from where, what happened. %r escapes line
+# breaks, so nobody can add fake log lines
 logger.info("login failed user=%r ip=%s", username, request.remote_addr)
 ```
 
@@ -85,14 +89,19 @@ A log nobody looks at isn't a log. Set up alerts at least for these: many failed
 
 ```python
 # BAD: There is a gap between checking and marking
-coupon = db.execute("SELECT used FROM coupons WHERE code = ?", (code,)).fetchone()
+coupon = db.execute(
+    "SELECT used FROM coupons WHERE code = ?", (code,)
+).fetchone()
 if coupon and not coupon[0]:
     apply_discount(order)
     db.execute("UPDATE coupons SET used = 1 WHERE code = ?", (code,))
 
 # GOOD: Checking and marking in one step. Only one request can change the row
 def redeem_coupon(db, code):
-    result = db.execute("UPDATE coupons SET used = 1 WHERE code = ? AND used = 0", (code,))
+    result = db.execute(
+        "UPDATE coupons SET used = 1 WHERE code = ? AND used = 0",
+        (code,)
+    )
     db.commit()
     return result.rowcount == 1
 ```
@@ -109,20 +118,29 @@ import secrets
 import time
 
 def request_reset(db, email):
-    user = db.execute("SELECT id FROM users WHERE email = ?", (email,)).fetchone()
+    user = db.execute(
+        "SELECT id FROM users WHERE email = ?", (email,)
+    ).fetchone()
     if user:
         token = secrets.token_urlsafe(32)
         db.execute("DELETE FROM resets WHERE user_id = ?", (user[0],))
-        db.execute("INSERT INTO resets (token_hash, user_id, expires) VALUES (?, ?, ?)",
-                   (hashlib.sha256(token.encode()).hexdigest(), user[0], time.time() + 1800))
+        db.execute(
+            "INSERT INTO resets (token_hash, user_id, expires) "
+            "VALUES (?, ?, ?)",
+            (hashlib.sha256(token.encode()).hexdigest(),
+             user[0], time.time() + 1800)
+        )
         db.commit()
         send_mail(email, f"https://example.com/reset#{token}")
     return "If this address is registered, we have sent a link."
 
 def use_reset(db, token):
     token_hash = hashlib.sha256(token.encode()).hexdigest()
-    row = db.execute("DELETE FROM resets WHERE token_hash = ? AND expires > ? RETURNING user_id",
-                     (token_hash, time.time())).fetchone()
+    row = db.execute(
+        "DELETE FROM resets WHERE token_hash = ? AND expires > ? "
+        "RETURNING user_id",
+        (token_hash, time.time())
+    ).fetchone()
     db.commit()
     return row[0] if row else None  # Works once: it is deleted when used
 ```

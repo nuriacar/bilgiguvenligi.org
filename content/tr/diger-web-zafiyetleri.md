@@ -37,16 +37,20 @@ import urllib3
 from flask import Response, abort
 
 ALLOWED_DOMAINS = {'cdn.example.com', 'avatars.githubusercontent.com'}
-ALLOWED_TYPES = {'image/png', 'image/jpeg', 'image/webp'}  # SVG yok: script içerebilir
+# SVG yok: script içerebilir
+ALLOWED_TYPES = {'image/png', 'image/jpeg', 'image/webp'}
 MAX_BYTES = 5 * 1024 * 1024
 
 def resolve_public_ip(hostname):
     """Adresi çöz; tek bir iç ağ IP'si bile varsa reddet"""
-    infos = socket.getaddrinfo(hostname, 443, socket.AF_INET, socket.SOCK_STREAM)
+    infos = socket.getaddrinfo(
+        hostname, 443, socket.AF_INET, socket.SOCK_STREAM
+    )
     ips = [info[4][0] for info in infos]
     for ip in ips:
         addr = ipaddress.ip_address(ip)
-        # is_global: özel ağ, localhost, 169.254.x.x ve 100.64.x.x için False döner
+        # is_global: özel ağ, localhost, 169.254.x.x ve
+        # 100.64.x.x için False döner
         if not addr.is_global or addr.is_multicast:
             abort(400, 'Internal IP blocked')
     return ips[0]
@@ -108,7 +112,8 @@ def register():
     db.session.commit()
     return 'OK'
 
-# Saldırgan payload: {"name": "x", "email": "x@x.com", "password": "x", "is_admin": true}
+# Saldırgan payload: {"name": "x", "email": "x@x.com",
+# "password": "x", "is_admin": true}
 # User admin olarak oluşturuldu!
 ```
 
@@ -177,7 +182,8 @@ def session_data():
 # class Saldiri:
 #     def __reduce__(self):
 #         return (os.system, ('id',))
-# Sunucu cookie'yi açtığı anda os.system('id') çalışır; 'id' yerine her komut gelebilir
+# Sunucu cookie'yi açtığı anda os.system('id') çalışır;
+# 'id' yerine her komut gelebilir
 ```
 
 ```python
@@ -300,7 +306,9 @@ RUN useradd -m appuser
 # root değil
 USER appuser
 # slim imajda curl yok, bu yüzden Python kullan
-HEALTHCHECK --interval=30s CMD ["python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8000/health', timeout=3)"]
+HEALTHCHECK --interval=30s CMD ["python", "-c", \
+  "import urllib.request; \
+  urllib.request.urlopen('http://localhost:8000/health', timeout=3)"]
 CMD ["gunicorn", "--bind", "0.0.0.0:8000", "app:app"]
 ```
 

@@ -218,7 +218,8 @@ jobs:
           pip install pip-audit
           pip-audit --requirement requirements.txt
 
-  # 3. Secret tarama (commit SHA ile pinle: @main de, surum tag'i de degistirilebilir)
+  # 3. Secret tarama (commit SHA ile pinle: @main de,
+  #    surum tag'i de degistirilebilir)
   secret-scan:
     runs-on: ubuntu-latest
     steps:
@@ -286,9 +287,12 @@ RUN pip install --no-cache-dir -r requirements.txt
 RUN useradd -m appuser
 # .dockerignore ile .env, .git, __pycache__ dislanmali
 COPY . .
-# root'tan cik, appuser olarak calis (kod dosyalari root'un, appuser degistiremez)
+# root'tan cik, appuser olarak calis (kod dosyalari
+# root'un, appuser degistiremez)
 USER appuser
-HEALTHCHECK --interval=30s CMD ["python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8000/health', timeout=3)"]
+HEALTHCHECK --interval=30s CMD ["python", "-c", \
+  "import urllib.request; \
+  urllib.request.urlopen('http://localhost:8000/health', timeout=3)"]
 CMD ["python", "app.py"]
 ```
 

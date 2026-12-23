@@ -82,13 +82,15 @@ Signing gives your artifacts a cryptographic signature. It's proof that "we prod
 3. **Fulcio:** A certificate authority that issues short-lived certificates (based on OIDC)
 
 ```bash
-# Sign a container image (keyless: proves your identity with OIDC in the browser or in CI)
+# Sign a container image (keyless: proves your identity
+# with OIDC in the browser or in CI)
 # Sign the digest, not the tag: a tag can point to a different image later
 cosign sign --yes myregistry.com/app@sha256:<digest>
 
 # Verify the signature: also check WHO signed it
 cosign verify \
-  --certificate-identity "https://github.com/ORG/REPO/.github/workflows/build.yml@refs/heads/main" \
+  --certificate-identity \
+    "https://github.com/ORG/REPO/.github/workflows/build.yml@refs/heads/main" \
   --certificate-oidc-issuer "https://token.actions.githubusercontent.com" \
   myregistry.com/app@sha256:<digest>
 ```
@@ -203,7 +205,8 @@ jobs:
         with:
           python-version: "3.12"
 
-      # 3. Install locked dependencies (the "build" package must be in this file too)
+      # 3. Install locked dependencies (the "build"
+      #    package must be in this file too)
       - run: pip install --require-hashes -r requirements.txt
 
       # 4. Build

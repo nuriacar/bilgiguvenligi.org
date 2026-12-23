@@ -49,7 +49,8 @@ Bulut güvenliğinin en zayıf noktalarından biri IAM'dir. Yanlış yazılmış
     "Resource": "*"
   }]
 }
-// Bu policy ile bir lambda, tüm S3'leri silebilir, IAM role oluşturabilir, EC2 açabilir
+// Bu policy ile bir lambda, tüm S3'leri silebilir, IAM
+// role oluşturabilir, EC2 açabilir
 ```
 
 ```json

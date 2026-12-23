@@ -104,7 +104,8 @@ def get_order(order_id):
     
     # KULLANICININ BU SİPARİŞE ERİŞİM YETKİSİ VAR MI?
     if order.user_id != user.id and user.role != Role.ADMIN:
-        return {"error": "Sipariş bulunamadı"}, 404  # 403 değil 404: varlık sızıntısını önle
+        # 403 değil 404: varlık sızıntısını önle
+        return {"error": "Sipariş bulunamadı"}, 404
     
     return order.to_dict()
 ```
@@ -121,8 +122,12 @@ import uuid
 class Order(db.Model):
     # int yerine UUID kullan
     # Saldırgan sırayla 1, 2, 3 deneyemez
-    # Rotayı da değiştir: <int:order_id> yerine <uuid:order_id>, sorguda str(order_id)
-    id = db.Column(db.String(36), primary_key=True, default=lambda: str(uuid.uuid4()))
+    # Rotayı da değiştir: <int:order_id> yerine
+    # <uuid:order_id>, sorguda str(order_id)
+    id = db.Column(
+        db.String(36), primary_key=True,
+        default=lambda: str(uuid.uuid4())
+    )
     user_id = db.Column(db.Integer, db.ForeignKey('users.id'))
 ```
 
@@ -180,7 +185,8 @@ def download_file(filename):
     if not filepath.is_file():
         return {"error": "Dosya bulunamadı"}, 404
     
-    return send_file(filepath, as_attachment=True)  # from flask import send_file
+    # from flask import send_file
+    return send_file(filepath, as_attachment=True)
 ```
 
 **Üç katmanlı savunma:**
@@ -203,7 +209,8 @@ CORS bu kuralı gevşetir. Ama yanlış yapılandırılırsa, her site API'nden 
 @app.after_request
 def add_cors_headers(response):
     response.headers['Access-Control-Allow-Origin'] = '*'  # TEHLİKELİ!
-    response.headers['Access-Control-Allow-Credentials'] = 'true'  # DAHA TEHLİKELİ!
+    # DAHA TEHLİKELİ!
+    response.headers['Access-Control-Allow-Credentials'] = 'true'
     return response
 ```
 
@@ -212,7 +219,8 @@ def add_cors_headers(response):
 ```python
 # KÖTÜ: Origin header'ini yansıtma
 origin = request.headers.get('Origin')
-response.headers['Access-Control-Allow-Origin'] = origin  # HER ORIGIN KABUL EDİLİR!
+# HER ORIGIN KABUL EDİLİR!
+response.headers['Access-Control-Allow-Origin'] = origin
 ```
 
 Credentials header'ıyla birleşince her site, kullanıcının oturumuyla istek gönderip yanıtını okuyabilir. Felaket.
@@ -233,10 +241,13 @@ def add_cors_headers(response):
     if origin in ALLOWED_ORIGINS:
         response.headers['Access-Control-Allow-Origin'] = origin
         response.headers['Access-Control-Allow-Credentials'] = 'true'
-        response.headers['Access-Control-Allow-Methods'] = 'GET, POST, PUT, DELETE'
-        response.headers['Access-Control-Allow-Headers'] = 'Content-Type, Authorization'
+        response.headers['Access-Control-Allow-Methods'] = (
+            'GET, POST, PUT, DELETE')
+        response.headers['Access-Control-Allow-Headers'] = (
+            'Content-Type, Authorization')
     
-    # İzin verilmeyen origin'de de ekle: yoksa önbellek yanlış yanıtı başkasına verir
+    # İzin verilmeyen origin'de de ekle: yoksa önbellek
+    # yanlış yanıtı başkasına verir
     response.vary.add('Origin')
     return response
 ```
@@ -263,12 +274,16 @@ def rate_limit(max_requests: int, window_seconds: int):
         @wraps(func)
         def wrapper(*args, **kwargs):
             user = get_current_user()
-            # Sayaç her uç nokta için ayrı: yoksa gevşek limitli uç, sıkı limitin kaydını siler
+            # Sayaç her uç nokta için ayrı: yoksa gevşek limitli
+            # uç, sıkı limitin kaydını siler
             key = (func.__name__, user.id if user else request.remote_addr)
             
             now = time.time()
             # Son window_seconds saniyedeki istekleri say
-            recent = [t for t in request_counts[key] if now - t < window_seconds]
+            recent = [
+                t for t in request_counts[key]
+                if now - t < window_seconds
+            ]
             request_counts[key] = recent
             
             if len(recent) >= max_requests:

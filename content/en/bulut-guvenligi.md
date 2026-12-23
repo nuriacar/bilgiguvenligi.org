@@ -50,7 +50,8 @@ IAM is one of the weakest points in cloud security. A single badly written polic
     "Resource": "*"
   }]
 }
-// With this policy a Lambda function can delete every S3 bucket, create IAM roles and launch EC2 instances
+// With this policy a Lambda function can delete every S3 bucket,
+// create IAM roles and launch EC2 instances
 ```
 
 ```json

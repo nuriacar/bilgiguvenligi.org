@@ -81,13 +81,15 @@ Artifact'lerin kriptografik imzası. "Bu binary'i biz ürettik, değiştirilmedi
 3. **Fulcio:** Kısa süreli certificate authority (OIDC tabanlı)
 
 ```bash
-# Container image'ı imzala (keyless: tarayıcıda veya CI'da OIDC ile kimlik doğrular)
+# Container image'ı imzala (keyless: tarayıcıda veya
+# CI'da OIDC ile kimlik doğrular)
 # Tag değil digest imzala: tag sonradan başka bir imaja işaret edebilir
 cosign sign --yes myregistry.com/app@sha256:<digest>
 
 # İmzayı doğrula: KİMİN imzaladığını da kontrol et
 cosign verify \
-  --certificate-identity "https://github.com/ORG/REPO/.github/workflows/build.yml@refs/heads/main" \
+  --certificate-identity \
+    "https://github.com/ORG/REPO/.github/workflows/build.yml@refs/heads/main" \
   --certificate-oidc-issuer "https://token.actions.githubusercontent.com" \
   myregistry.com/app@sha256:<digest>
 ```

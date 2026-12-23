@@ -49,10 +49,13 @@ def upload_photo():
     if file is None:
         abort(400)
     try:
-        image = Image.open(file.stream, formats=list(ALLOWED))  # Looks at the content, not the name
+        # Looks at the content, not the name
+        image = Image.open(file.stream, formats=list(ALLOWED))
         extension = ALLOWED[image.format]
         image = image.convert('RGB')
-        image.info = {}  # Pillow keeps the JPEG comment when saving; clear it so only pixels remain
+        # Pillow keeps the JPEG comment when saving;
+        # clear it so only pixels remain
+        image.info = {}
     except (OSError, ValueError, SyntaxError, Image.DecompressionBombError):
         abort(400)
     name = secrets.token_hex(16) + extension  # We choose the name
@@ -88,7 +91,8 @@ def safe_extract(archive_path, target):
     target = Path(target).resolve()
     with zipfile.ZipFile(archive_path) as archive:
         members = archive.infolist()
-        if len(members) > MAX_FILES or sum(m.file_size for m in members) > MAX_TOTAL:
+        if (len(members) > MAX_FILES
+                or sum(m.file_size for m in members) > MAX_TOTAL):
             raise ValueError('archive too large')
         for member in members:
             if not (target / member.filename).resolve().is_relative_to(target):
@@ -116,7 +120,8 @@ If your parser obeys, the note on the order now contains your server's user list
 # pip install defusedxml
 from defusedxml.ElementTree import fromstring
 
-root = fromstring(xml_text, forbid_dtd=True)  # Raises an error on DTDs and entities
+# Raises an error on DTDs and entities
+root = fromstring(xml_text, forbid_dtd=True)
 ```
 
 - **Python:** The built-in `xml.etree` doesn't load external entities, but use `defusedxml` against nested entities that blow up memory.
@@ -145,8 +150,13 @@ def payment_webhook():
     signature = request.headers.get('X-Signature', '')
     if not timestamp.isdecimal() or abs(time.time() - int(timestamp)) > 300:
         abort(400)  # Stops old requests from being sent again
-    expected = hmac.new(WEBHOOK_SECRET, timestamp.encode() + b'.' + body, hashlib.sha256).hexdigest()
-    if not hmac.compare_digest(expected.encode(), signature.encode()):  # Constant-time comparison
+    expected = hmac.new(
+        WEBHOOK_SECRET,
+        timestamp.encode() + b'.' + body,
+        hashlib.sha256
+    ).hexdigest()
+    # Constant-time comparison
+    if not hmac.compare_digest(expected.encode(), signature.encode()):
         abort(401)
     event = request.get_json()
     if already_processed(event['id']):  # The same event can arrive twice
